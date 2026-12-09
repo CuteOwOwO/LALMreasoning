@@ -1,0 +1,21 @@
+{
+  "case_id": "dog_30_tts_recognition",
+  "sample_id": "dog_30_tts",
+  "pair_id": "dog_30",
+  "concept": "dog",
+  "modality": "tts",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "d",
+  "prediction": "d",
+  "correct": true,
+  "response": "(D) dog",
+  "output_token_ids": [
+    5432,
+    8,
+    5562,
+    151645
+  ],
+  "input_tokens": 217,
+  "hit_token_limit": false
+}

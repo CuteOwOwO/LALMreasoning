@@ -1,0 +1,1 @@
+{"case_id": "pig_35_tts_rot3", "sample_id": "pig_35_tts", "pair_id": "pig_35", "concept": "pig", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "c", "prediction": "a", "correct": false, "response": "(a)", "output_token_ids": [2877, 8, 151645], "input_tokens": 134, "hit_token_limit": false, "copied_from_v007": false}

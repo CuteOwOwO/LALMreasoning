@@ -1,0 +1,1 @@
+{"sample_id": "dog_31_sound", "pair_id": "dog_31", "concept": "dog", "split": "test", "modality": "sound", "condition": "random1", "alpha": 1.0, "task": "reasoning", "response": "(d) Carnivore", "prediction": "d", "gold": "c", "correct": false, "generated_tokens": [1500, 8, 31649, 344, 460, 151645], "hit_token_limit": false, "patched_positions": 105, "seconds": 0.35}

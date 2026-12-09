@@ -1,0 +1,1 @@
+{"case_id": "pig_33_text_rot3", "sample_id": "pig_33_text", "pair_id": "pig_33", "concept": "pig", "modality": "text", "variant": "rot3", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Herbivore", "output_token_ids": [1500, 8, 73856, 344, 460, 151645], "input_tokens": 126, "hit_token_limit": false, "copied_from_v007": false}

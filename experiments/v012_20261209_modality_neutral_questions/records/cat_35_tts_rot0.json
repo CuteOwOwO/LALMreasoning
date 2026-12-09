@@ -1,0 +1,1 @@
+{"case_id": "cat_35_tts_rot0", "sample_id": "cat_35_tts", "pair_id": "cat_35", "concept": "cat", "modality": "tts", "variant": "rot0", "task": "reasoning", "gold": "c", "prediction": "d", "correct": false, "response": "(d) Oviparous", "output_token_ids": [1500, 8, 506, 64197, 277, 782, 151645], "input_tokens": 138, "hit_token_limit": false, "copied_from_v007": false}

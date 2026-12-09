@@ -1,0 +1,1 @@
+{"sample_id": "rooster_28_sound", "pair_id": "rooster_28", "concept": "rooster", "split": "validation", "modality": "sound", "condition": "shift100", "alpha": 1.0, "task": "recognition", "response": "(h)", "prediction": "h", "gold": "h", "correct": true, "generated_tokens": [3203, 8, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.207}

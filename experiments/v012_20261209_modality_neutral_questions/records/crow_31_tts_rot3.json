@@ -1,0 +1,1 @@
+{"case_id": "crow_31_tts_rot3", "sample_id": "crow_31_tts", "pair_id": "crow_31", "concept": "crow", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Cawing", "output_token_ids": [1337, 8, 356, 672, 287, 151645], "input_tokens": 116, "hit_token_limit": false, "copied_from_v007": false}

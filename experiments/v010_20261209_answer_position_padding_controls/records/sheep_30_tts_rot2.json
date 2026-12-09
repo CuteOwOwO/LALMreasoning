@@ -1,0 +1,1 @@
+{"case_id": "sheep_30_tts_rot2", "sample_id": "sheep_30_tts", "pair_id": "sheep_30", "concept": "sheep", "modality": "tts", "variant": "rot2", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Grazing", "output_token_ids": [1500, 8, 92930, 287, 151645], "input_tokens": 226, "hit_token_limit": false, "copied_from_v007": false}

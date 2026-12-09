@@ -1,0 +1,1 @@
+{"case_id": "pig_30_tts_rot0", "sample_id": "pig_30_tts", "pair_id": "pig_30", "concept": "pig", "modality": "tts", "variant": "rot0", "task": "reasoning", "gold": "b", "prediction": "c", "correct": false, "response": "(c) Oviparous", "output_token_ids": [1337, 8, 506, 64197, 277, 782, 151645], "hit_token_limit": false, "copied_from_v007": true}

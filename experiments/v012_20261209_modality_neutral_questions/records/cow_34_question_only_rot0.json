@@ -1,0 +1,1 @@
+{"case_id": "cow_34_question_only_rot0", "sample_id": "cow_34_question_only", "pair_id": "cow_34", "concept": "cow", "modality": "text", "variant": "rot0", "task": "reasoning", "gold": "a", "prediction": "c", "correct": false, "response": "(c) Croaking", "output_token_ids": [1337, 8, 24592, 1765, 151645], "input_tokens": 81, "hit_token_limit": false, "copied_from_v007": false}

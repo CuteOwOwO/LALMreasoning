@@ -1,0 +1,1 @@
+{"case_id": "pig_32_text_padded_recognition", "sample_id": "pig_32_text", "pair_id": "pig_32", "concept": "pig", "modality": "text", "variant": "padded", "task": "recognition", "gold": "g", "prediction": "g", "correct": true, "response": "(g) pig", "output_token_ids": [3268, 8, 23694, 151645], "hit_token_limit": false, "copied_from_v007": true}

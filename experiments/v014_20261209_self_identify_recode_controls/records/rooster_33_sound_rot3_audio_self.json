@@ -1,0 +1,33 @@
+{
+  "response": "(c)",
+  "prediction": "c",
+  "output_token_ids": [
+    1337,
+    8,
+    151645
+  ],
+  "input_tokens": 220,
+  "hit_token_limit": false,
+  "seconds": 0.213,
+  "rendered_prompt_sha256": "0547d95a62a5d0273e4a3a339609a373accf1a7ffe90774bfcb71fc2166799d8",
+  "generated_key": "28482dc7c7531e474c913273b0fa34373a1d11d09904eb3e6f0567a91ff602c7",
+  "cache_reused": false,
+  "copied_from_v012": false,
+  "case_id": "rooster_33_sound_rot3_audio_self",
+  "sample_id": "rooster_33_sound",
+  "pair_id": "rooster_33",
+  "concept": "rooster",
+  "modality": "sound",
+  "variant": "rot3",
+  "condition": "audio_self",
+  "gold": "c",
+  "correct": true,
+  "stage1_correct": true,
+  "inferred_concept": "rooster",
+  "rotated_concept": "sheep",
+  "stage2_text": "The target animal is a rooster.",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/rooster_33_sound.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 227
+}

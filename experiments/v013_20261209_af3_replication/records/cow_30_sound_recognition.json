@@ -1,0 +1,21 @@
+{
+  "case_id": "cow_30_sound_recognition",
+  "sample_id": "cow_30_sound",
+  "pair_id": "cow_30",
+  "concept": "cow",
+  "modality": "sound",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "b",
+  "prediction": "b",
+  "correct": true,
+  "response": "(B) cow",
+  "output_token_ids": [
+    5349,
+    8,
+    19362,
+    151645
+  ],
+  "input_tokens": 231,
+  "hit_token_limit": false
+}

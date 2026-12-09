@@ -1,0 +1,1 @@
+{"case_id": "hen_32_sound_padded_reasoning", "sample_id": "hen_32_sound", "pair_id": "hen_32", "concept": "hen", "modality": "sound", "variant": "padded", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Wings", "output_token_ids": [1337, 8, 45097, 151645], "input_tokens": 515, "hit_token_limit": false, "copied_from_v007": false}

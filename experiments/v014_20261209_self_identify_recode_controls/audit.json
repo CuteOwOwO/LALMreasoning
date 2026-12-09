@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "predictions": 2160,
+  "source_audio_wave_hashes_verified": 108,
+  "nonbaseline_prompts_reconstructed": 1728,
+  "distinct_new_generation_keys": 1528,
+  "cache_reuses": 200,
+  "parity_conditions": 36,
+  "source_and_run_hashes_verified": true,
+  "parser_recomputed": true,
+  "raw_record_parity": true,
+  "name_from_prediction_not_gold": true,
+  "note": "Gold remains evaluation metadata; reconstructed generation content uses stage1 prediction or fixed generic/rotated label only.",
+  "script_sha256": "6b20a8088a159ebef46315d8d210478ab2bb69fcf4707808ae85bf49ce66bc8f"
+}

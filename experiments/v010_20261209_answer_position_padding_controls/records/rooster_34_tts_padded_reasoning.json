@@ -1,0 +1,1 @@
+{"case_id": "rooster_34_tts_padded_reasoning", "sample_id": "rooster_34_tts", "pair_id": "rooster_34", "concept": "rooster", "modality": "tts", "variant": "padded", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Walking", "output_token_ids": [1337, 8, 39055, 151645], "input_tokens": 541, "hit_token_limit": false, "copied_from_v007": false}

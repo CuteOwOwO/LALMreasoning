@@ -1,0 +1,1 @@
+{"case_id": "frog_33_sound_rot2", "sample_id": "frog_33_sound", "pair_id": "frog_33", "concept": "frog", "modality": "sound", "variant": "rot2", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Insectivore", "output_token_ids": [1337, 8, 758, 9687, 344, 460, 151645], "input_tokens": 232, "hit_token_limit": false, "copied_from_v007": false}

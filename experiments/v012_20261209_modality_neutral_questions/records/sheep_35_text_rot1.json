@@ -1,0 +1,1 @@
+{"case_id": "sheep_35_text_rot1", "sample_id": "sheep_35_text", "pair_id": "sheep_35", "concept": "sheep", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d) Oviparous", "output_token_ids": [1500, 8, 506, 64197, 277, 782, 151645], "input_tokens": 94, "hit_token_limit": false, "copied_from_v007": false}

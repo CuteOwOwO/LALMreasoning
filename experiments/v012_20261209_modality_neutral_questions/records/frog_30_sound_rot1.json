@@ -1,0 +1,1 @@
+{"case_id": "frog_30_sound_rot1", "sample_id": "frog_30_sound", "pair_id": "frog_30", "concept": "frog", "modality": "sound", "variant": "rot1", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Carnivore", "output_token_ids": [1500, 8, 31649, 344, 460, 151645], "input_tokens": 102, "hit_token_limit": false, "copied_from_v007": false}

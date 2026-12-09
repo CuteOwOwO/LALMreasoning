@@ -1,0 +1,13 @@
+{
+  "torch": "2.8.0",
+  "transformers": "4.57.1",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "scikit-learn": "1.7.2",
+  "librosa": "0.11.0",
+  "soundfile": "0.13.1",
+  "matplotlib": "3.10.9",
+  "host": "RLG99",
+  "ffmpeg": "ffmpeg version 4.4.2-0ubuntu0.22.04.1 Copyright (c) 2000-2021 the FFmpeg developers",
+  "note": "Main campaign interpreter: /home/i_Angus/angus_MAI/.venv-research/bin/python; no full environment dump or credentials."
+}

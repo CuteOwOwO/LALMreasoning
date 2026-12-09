@@ -1,0 +1,21 @@
+{
+  "case_id": "rooster_35_sound_recognition",
+  "sample_id": "rooster_35_sound",
+  "pair_id": "rooster_35",
+  "concept": "rooster",
+  "modality": "sound",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "h",
+  "prediction": "c",
+  "correct": false,
+  "response": "(C) crow",
+  "output_token_ids": [
+    3025,
+    8,
+    9276,
+    151645
+  ],
+  "input_tokens": 231,
+  "hit_token_limit": false
+}

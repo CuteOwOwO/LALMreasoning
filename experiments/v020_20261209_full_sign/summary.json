@@ -1,0 +1,250 @@
+{
+  "sound_recognition": {
+    "identity": {
+      "correct": 51,
+      "n": 54,
+      "unparsed": 0,
+      "predictions": {
+        "a": 6,
+        "b": 6,
+        "c": 8,
+        "d": 6,
+        "e": 6,
+        "h": 7,
+        "f": 4,
+        "g": 5,
+        "i": 6
+      },
+      "rescued": 0,
+      "harmed": 0,
+      "paired_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "prior_parity_mismatches": 0
+    },
+    "negate": {
+      "correct": 0,
+      "n": 54,
+      "unparsed": 46,
+      "predictions": {
+        "unparsed": 46,
+        "i": 1,
+        "c": 3,
+        "a": 2,
+        "e": 2
+      },
+      "rescued": 0,
+      "harmed": 51,
+      "paired_pp": -94.44444444444444,
+      "ci_pp": [
+        -100.0,
+        -87.03703703703704
+      ],
+      "prior_parity_mismatches": null
+    },
+    "random_sign": {
+      "correct": 2,
+      "n": 54,
+      "unparsed": 28,
+      "predictions": {
+        "unparsed": 28,
+        "c": 18,
+        "d": 3,
+        "e": 3,
+        "g": 2
+      },
+      "rescued": 0,
+      "harmed": 49,
+      "paired_pp": -90.74074074074076,
+      "ci_pp": [
+        -98.14814814814815,
+        -83.33333333333333
+      ],
+      "prior_parity_mismatches": null
+    }
+  },
+  "sound_qa": {
+    "identity": {
+      "correct": 113,
+      "n": 216,
+      "unparsed": 0,
+      "predictions": {
+        "b": 22,
+        "a": 19,
+        "d": 102,
+        "c": 73
+      },
+      "rescued": 0,
+      "harmed": 0,
+      "paired_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "prior_parity_mismatches": 3
+    },
+    "negate": {
+      "correct": 12,
+      "n": 216,
+      "unparsed": 164,
+      "predictions": {
+        "a": 32,
+        "unparsed": 164,
+        "b": 8,
+        "d": 11,
+        "c": 1
+      },
+      "rescued": 6,
+      "harmed": 107,
+      "paired_pp": -46.75925925925925,
+      "ci_pp": [
+        -56.48148148148149,
+        -37.03703703703704
+      ],
+      "prior_parity_mismatches": null
+    },
+    "random_sign": {
+      "correct": 29,
+      "n": 216,
+      "unparsed": 113,
+      "predictions": {
+        "a": 11,
+        "unparsed": 113,
+        "c": 57,
+        "d": 27,
+        "b": 8
+      },
+      "rescued": 4,
+      "harmed": 88,
+      "paired_pp": -38.88888888888889,
+      "ci_pp": [
+        -48.61111111111111,
+        -29.166666666666668
+      ],
+      "prior_parity_mismatches": null
+    }
+  },
+  "tts_recognition": {
+    "identity": {
+      "correct": 53,
+      "n": 54,
+      "unparsed": 0,
+      "predictions": {
+        "a": 5,
+        "c": 7,
+        "b": 6,
+        "d": 6,
+        "e": 6,
+        "f": 6,
+        "g": 6,
+        "h": 6,
+        "i": 6
+      },
+      "rescued": 0,
+      "harmed": 0,
+      "paired_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "prior_parity_mismatches": 0
+    },
+    "negate": {
+      "correct": 0,
+      "n": 54,
+      "unparsed": 53,
+      "predictions": {
+        "unparsed": 53,
+        "a": 1
+      },
+      "rescued": 0,
+      "harmed": 53,
+      "paired_pp": -98.14814814814815,
+      "ci_pp": [
+        -100.0,
+        -94.44444444444444
+      ],
+      "prior_parity_mismatches": null
+    },
+    "random_sign": {
+      "correct": 1,
+      "n": 54,
+      "unparsed": 42,
+      "predictions": {
+        "unparsed": 42,
+        "d": 3,
+        "c": 7,
+        "a": 2
+      },
+      "rescued": 0,
+      "harmed": 52,
+      "paired_pp": -96.29629629629632,
+      "ci_pp": [
+        -100.0,
+        -90.74074074074076
+      ],
+      "prior_parity_mismatches": null
+    }
+  },
+  "tts_qa": {
+    "identity": {
+      "correct": 102,
+      "n": 216,
+      "unparsed": 0,
+      "predictions": {
+        "b": 26,
+        "a": 15,
+        "d": 91,
+        "c": 84
+      },
+      "rescued": 0,
+      "harmed": 0,
+      "paired_pp": 0.0,
+      "ci_pp": [
+        0.0,
+        0.0
+      ],
+      "prior_parity_mismatches": 3
+    },
+    "negate": {
+      "correct": 1,
+      "n": 216,
+      "unparsed": 212,
+      "predictions": {
+        "unparsed": 212,
+        "a": 2,
+        "c": 1,
+        "b": 1
+      },
+      "rescued": 1,
+      "harmed": 102,
+      "paired_pp": -46.75925925925927,
+      "ci_pp": [
+        -56.94444444444443,
+        -37.03703703703704
+      ],
+      "prior_parity_mismatches": null
+    },
+    "random_sign": {
+      "correct": 11,
+      "n": 216,
+      "unparsed": 175,
+      "predictions": {
+        "unparsed": 175,
+        "c": 18,
+        "d": 18,
+        "a": 5
+      },
+      "rescued": 2,
+      "harmed": 93,
+      "paired_pp": -42.129629629629626,
+      "ci_pp": [
+        -52.31481481481482,
+        -31.944444444444443
+      ],
+      "prior_parity_mismatches": null
+    }
+  }
+}

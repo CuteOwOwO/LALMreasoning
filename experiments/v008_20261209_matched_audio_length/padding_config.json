@@ -1,0 +1,8 @@
+{
+  "target_seconds": 17,
+  "source_manifest_sha256": "eded87259fc2ecc11e08151267ac4c95e5403344a24237a18073e17511f73d87",
+  "n_total": 972,
+  "audio_recomputed": 648,
+  "text_features_reused": 324,
+  "operation": "trailing zeros, PCM16, no truncation"
+}

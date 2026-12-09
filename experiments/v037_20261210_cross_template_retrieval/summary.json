@@ -1,0 +1,498 @@
+{
+  "model": "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "concepts": [
+    "cat",
+    "cow",
+    "crow",
+    "dog",
+    "frog",
+    "hen",
+    "pig",
+    "rooster",
+    "sheep"
+  ],
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "hashes": {
+    "features_index.jsonl": "2a50b815e41f2661df57e6e5bfdd5eda81ebe47ba7ca26f5b2bc6ec06fd9e987",
+    "protocol.md": "1879a99f44c9c9f3e90056e6dc446a363b242bb88469ca3b68e34b8ea823d655",
+    "run.py": "dd2837d7e06142ed383d71b6476f2af48ad06cc72a143927b787bbf169f77434",
+    "analyze.py": "7e09020541ebf8adea8490e00612a88adcd31a81e9b219813d70779b23f914b2"
+  },
+  "sources": {
+    "sound": {
+      "raw": {
+        "hits": 46,
+        "predictions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            6,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5
+          ],
+          [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        ],
+        "assignment": [
+          7,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      "centered": {
+        "hits": 47,
+        "predictions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            6,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            3,
+            7,
+            5,
+            7,
+            7,
+            7
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7,
+            3,
+            7
+          ],
+          [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        ],
+        "assignment": [
+          7,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      "open": [
+        {
+          "unknown": "cat",
+          "cutoff": 328.69999683679544,
+          "unknown_reject": 0,
+          "known_accept": 42,
+          "known_accept_correct": 40
+        },
+        {
+          "unknown": "cow",
+          "cutoff": 396.0494824672678,
+          "unknown_reject": 3,
+          "known_accept": 40,
+          "known_accept_correct": 39
+        },
+        {
+          "unknown": "crow",
+          "cutoff": 393.08886193877333,
+          "unknown_reject": 6,
+          "known_accept": 40,
+          "known_accept_correct": 39
+        },
+        {
+          "unknown": "dog",
+          "cutoff": 400.55857388158256,
+          "unknown_reject": 0,
+          "known_accept": 40,
+          "known_accept_correct": 39
+        },
+        {
+          "unknown": "frog",
+          "cutoff": 275.17162527205437,
+          "unknown_reject": 4,
+          "known_accept": 42,
+          "known_accept_correct": 41
+        },
+        {
+          "unknown": "hen",
+          "cutoff": 635.3613272937691,
+          "unknown_reject": 1,
+          "known_accept": 42,
+          "known_accept_correct": 42
+        },
+        {
+          "unknown": "pig",
+          "cutoff": 338.0355207139801,
+          "unknown_reject": 2,
+          "known_accept": 41,
+          "known_accept_correct": 40
+        },
+        {
+          "unknown": "rooster",
+          "cutoff": 616.169553867041,
+          "unknown_reject": 2,
+          "known_accept": 42,
+          "known_accept_correct": 42
+        },
+        {
+          "unknown": "sheep",
+          "cutoff": 375.64303417638257,
+          "unknown_reject": 1,
+          "known_accept": 41,
+          "known_accept_correct": 40
+        }
+      ]
+    },
+    "tts": {
+      "raw": {
+        "hits": 37,
+        "predictions": [
+          [
+            0,
+            0,
+            3,
+            3,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            3,
+            1,
+            1,
+            3
+          ],
+          [
+            2,
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            4,
+            3,
+            3,
+            4,
+            3,
+            4
+          ],
+          [
+            5,
+            5,
+            5,
+            3,
+            5,
+            3
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            5,
+            5,
+            5,
+            3,
+            5,
+            5
+          ],
+          [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        ],
+        "assignment": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      "centered": {
+        "hits": 46,
+        "predictions": [
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            3,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            7,
+            2,
+            2,
+            2
+          ],
+          [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          [
+            5,
+            3,
+            3,
+            3,
+            3,
+            3
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6
+          ],
+          [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ],
+          [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        ],
+        "assignment": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ]
+      },
+      "open": [
+        {
+          "unknown": "cat",
+          "cutoff": 180.64143102170783,
+          "unknown_reject": 0,
+          "known_accept": 42,
+          "known_accept_correct": 36
+        },
+        {
+          "unknown": "cow",
+          "cutoff": 99.03266006594004,
+          "unknown_reject": 2,
+          "known_accept": 46,
+          "known_accept_correct": 39
+        },
+        {
+          "unknown": "crow",
+          "cutoff": 76.63490220750009,
+          "unknown_reject": 0,
+          "known_accept": 45,
+          "known_accept_correct": 40
+        },
+        {
+          "unknown": "dog",
+          "cutoff": 201.17631698463083,
+          "unknown_reject": 0,
+          "known_accept": 43,
+          "known_accept_correct": 39
+        },
+        {
+          "unknown": "frog",
+          "cutoff": 105.35941825174905,
+          "unknown_reject": 3,
+          "known_accept": 43,
+          "known_accept_correct": 37
+        },
+        {
+          "unknown": "hen",
+          "cutoff": 107.68703960568746,
+          "unknown_reject": 1,
+          "known_accept": 41,
+          "known_accept_correct": 40
+        },
+        {
+          "unknown": "pig",
+          "cutoff": 70.28357587465871,
+          "unknown_reject": 0,
+          "known_accept": 45,
+          "known_accept_correct": 37
+        },
+        {
+          "unknown": "rooster",
+          "cutoff": 93.81581962357086,
+          "unknown_reject": 0,
+          "known_accept": 44,
+          "known_accept_correct": 37
+        },
+        {
+          "unknown": "sheep",
+          "cutoff": 74.37229559166735,
+          "unknown_reject": 1,
+          "known_accept": 44,
+          "known_accept_correct": 36
+        }
+      ]
+    }
+  }
+}

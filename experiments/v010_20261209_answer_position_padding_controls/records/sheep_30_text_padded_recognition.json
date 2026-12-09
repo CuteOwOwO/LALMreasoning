@@ -1,0 +1,1 @@
+{"case_id": "sheep_30_text_padded_recognition", "sample_id": "sheep_30_text", "pair_id": "sheep_30", "concept": "sheep", "modality": "text", "variant": "padded", "task": "recognition", "gold": "i", "prediction": "i", "correct": true, "response": "(i) sheep", "output_token_ids": [1956, 8, 31912, 151645], "hit_token_limit": false, "copied_from_v007": true}

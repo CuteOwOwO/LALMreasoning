@@ -1,0 +1,1 @@
+{"case_id": "dog_34_sound_rot3", "sample_id": "dog_34_sound", "pair_id": "dog_34", "concept": "dog", "modality": "sound", "variant": "rot3", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Walking", "output_token_ids": [1337, 8, 39055, 151645], "input_tokens": 257, "hit_token_limit": false, "copied_from_v007": false}

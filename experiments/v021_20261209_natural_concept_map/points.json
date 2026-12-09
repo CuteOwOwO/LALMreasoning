@@ -1,0 +1,2270 @@
+{
+  "cat_30_sound": {
+    "raw_full_neighbor": "cat_07_tts",
+    "raw_xy": [
+      27.653236925715937,
+      -34.743764122408706
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cat_20_tts",
+    "source_centered_xy": [
+      3.764089966706071,
+      21.808809130777245
+    ],
+    "source_centered_pca_neighbor": "frog_23_tts"
+  },
+  "cat_30_text": {
+    "raw_full_neighbor": "cat_21_tts",
+    "raw_xy": [
+      -87.82507961891291,
+      0.774428218465399
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "cat_03_tts",
+    "source_centered_xy": [
+      21.90084643821976,
+      11.58190590812036
+    ],
+    "source_centered_pca_neighbor": "cat_09_tts"
+  },
+  "cat_30_tts": {
+    "raw_full_neighbor": "cat_08_sound",
+    "raw_xy": [
+      33.99244193898557,
+      55.20319171751103
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cat_17_text",
+    "source_centered_xy": [
+      -3.874904736415924,
+      11.726670357702798
+    ],
+    "source_centered_pca_neighbor": "dog_17_sound"
+  },
+  "cat_31_sound": {
+    "raw_full_neighbor": "cat_17_tts",
+    "raw_xy": [
+      40.26414450416227,
+      -28.981567632988906
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cat_14_tts",
+    "source_centered_xy": [
+      -3.0023834800711366,
+      22.20644913820493
+    ],
+    "source_centered_pca_neighbor": "frog_17_tts"
+  },
+  "cat_31_text": {
+    "raw_full_neighbor": "cat_07_tts",
+    "raw_xy": [
+      -46.230392411789545,
+      4.297250449154799
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "cat_20_tts",
+    "source_centered_xy": [
+      -13.212437002023057,
+      17.26093117313872
+    ],
+    "source_centered_pca_neighbor": "cat_16_tts"
+  },
+  "cat_31_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      45.18576376415569,
+      31.527488884472127
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cat_01_sound",
+    "source_centered_xy": [
+      0.055567811811790234,
+      15.896753073181262
+    ],
+    "source_centered_pca_neighbor": "cat_18_sound"
+  },
+  "cat_32_sound": {
+    "raw_full_neighbor": "cat_05_tts",
+    "raw_xy": [
+      29.594201921877783,
+      -42.05283479713115
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cat_19_tts",
+    "source_centered_xy": [
+      4.158481070447103,
+      16.914933736824608
+    ],
+    "source_centered_pca_neighbor": "frog_07_tts"
+  },
+  "cat_32_text": {
+    "raw_full_neighbor": "cat_07_tts",
+    "raw_xy": [
+      -78.46463206289702,
+      -9.246278926790024
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "cat_19_tts",
+    "source_centered_xy": [
+      20.779935962935724,
+      8.44293569332912
+    ],
+    "source_centered_pca_neighbor": "cat_09_tts"
+  },
+  "cat_32_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      32.39045360683339,
+      29.048575598201516
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      7.986237870820227,
+      5.71974231168378
+    ],
+    "source_centered_pca_neighbor": "dog_19_text"
+  },
+  "cat_33_sound": {
+    "raw_full_neighbor": "cat_07_tts",
+    "raw_xy": [
+      23.161131855991883,
+      -48.06714798284329
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cat_15_tts",
+    "source_centered_xy": [
+      7.987343224978317,
+      13.826336759668555
+    ],
+    "source_centered_pca_neighbor": "cat_04_tts"
+  },
+  "cat_33_text": {
+    "raw_full_neighbor": "cat_09_tts",
+    "raw_xy": [
+      -76.21148315265329,
+      6.683722396666191
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "cat_10_tts",
+    "source_centered_xy": [
+      27.533384717430916,
+      16.61036129750879
+    ],
+    "source_centered_pca_neighbor": "frog_09_sound"
+  },
+  "cat_33_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      30.956834366079534,
+      48.341240109790604
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      5.935756789530726,
+      10.658557990395405
+    ],
+    "source_centered_pca_neighbor": "dog_08_sound"
+  },
+  "cat_34_sound": {
+    "raw_full_neighbor": "cat_07_tts",
+    "raw_xy": [
+      32.46995627047655,
+      -35.71456574442836
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cat_20_tts",
+    "source_centered_xy": [
+      8.0153667824998,
+      19.778640439555605
+    ],
+    "source_centered_pca_neighbor": "frog_23_tts"
+  },
+  "cat_34_text": {
+    "raw_full_neighbor": "cat_07_tts",
+    "raw_xy": [
+      -60.36742536501781,
+      -6.620824457546215
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "cat_18_tts",
+    "source_centered_xy": [
+      37.775758487133544,
+      19.868058245911783
+    ],
+    "source_centered_pca_neighbor": "frog_09_sound"
+  },
+  "cat_34_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      36.94638962312201,
+      32.408813522263195
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cat_02_text",
+    "source_centered_xy": [
+      13.89481783441278,
+      11.805744762045933
+    ],
+    "source_centered_pca_neighbor": "sheep_13_sound"
+  },
+  "cat_35_sound": {
+    "raw_full_neighbor": "cat_05_tts",
+    "raw_xy": [
+      33.3963952149075,
+      -34.73678019117517
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cat_19_tts",
+    "source_centered_xy": [
+      -2.182712307998535,
+      17.297135817017114
+    ],
+    "source_centered_pca_neighbor": "dog_02_tts"
+  },
+  "cat_35_text": {
+    "raw_full_neighbor": "cat_21_tts",
+    "raw_xy": [
+      -59.79807106502429,
+      10.338996824223823
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "cat_20_tts",
+    "source_centered_xy": [
+      -16.018639317613992,
+      12.123132540557888
+    ],
+    "source_centered_pca_neighbor": "cat_08_tts"
+  },
+  "cat_35_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      36.674134133965985,
+      34.78839268269078
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cat_23_sound",
+    "source_centered_xy": [
+      3.51608368704731,
+      8.077948139683281
+    ],
+    "source_centered_pca_neighbor": "crow_19_sound"
+  },
+  "cow_30_sound": {
+    "raw_full_neighbor": "cow_07_tts",
+    "raw_xy": [
+      32.94972731645235,
+      -29.591765519516958
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cow_23_tts",
+    "source_centered_xy": [
+      -0.17372196347978067,
+      0.8987949806788785
+    ],
+    "source_centered_pca_neighbor": "hen_20_tts"
+  },
+  "cow_30_text": {
+    "raw_full_neighbor": "cow_13_tts",
+    "raw_xy": [
+      -87.20067502222047,
+      -4.778911734574512
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "cow_15_tts",
+    "source_centered_xy": [
+      23.234341513761013,
+      -8.771115071086484
+    ],
+    "source_centered_pca_neighbor": "cow_03_sound"
+  },
+  "cow_30_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      34.23111117195161,
+      47.701935706274284
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cow_15_text",
+    "source_centered_xy": [
+      0.45910833051195377,
+      -7.241917790034051
+    ],
+    "source_centered_pca_neighbor": "sheep_12_sound"
+  },
+  "cow_31_sound": {
+    "raw_full_neighbor": "cow_07_tts",
+    "raw_xy": [
+      30.461737170121452,
+      -51.81968748175384
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cow_15_tts",
+    "source_centered_xy": [
+      7.242262384798195,
+      -9.254818609754004
+    ],
+    "source_centered_pca_neighbor": "crow_23_tts"
+  },
+  "cow_31_text": {
+    "raw_full_neighbor": "cow_07_tts",
+    "raw_xy": [
+      -49.17385346925484,
+      -12.639289009614817
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "cow_06_tts",
+    "source_centered_xy": [
+      -0.15868540117847327,
+      -3.0786830508689063
+    ],
+    "source_centered_pca_neighbor": "cat_05_tts"
+  },
+  "cow_31_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      42.632292144454745,
+      23.11074985256954
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cow_08_sound",
+    "source_centered_xy": [
+      5.762421469541117,
+      0.5056490848878714
+    ],
+    "source_centered_pca_neighbor": "pig_10_sound"
+  },
+  "cow_32_sound": {
+    "raw_full_neighbor": "cow_06_tts",
+    "raw_xy": [
+      46.98323101274543,
+      -14.08514903633898
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_14_tts",
+    "source_centered_xy": [
+      -11.4489843669905,
+      0.9199491713363813
+    ],
+    "source_centered_pca_neighbor": "hen_06_tts"
+  },
+  "cow_32_text": {
+    "raw_full_neighbor": "cow_07_tts",
+    "raw_xy": [
+      -78.8004029040997,
+      -15.9054476761081
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "cow_19_tts",
+    "source_centered_xy": [
+      23.093689516825485,
+      -13.468890544813604
+    ],
+    "source_centered_pca_neighbor": "cow_03_sound"
+  },
+  "cow_32_tts": {
+    "raw_full_neighbor": "cow_07_sound",
+    "raw_xy": [
+      29.666497716750236,
+      17.08371728687643
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      11.615722195944901,
+      -6.798000985450193
+    ],
+    "source_centered_pca_neighbor": "cow_10_sound"
+  },
+  "cow_33_sound": {
+    "raw_full_neighbor": "cow_07_tts",
+    "raw_xy": [
+      29.17754836608991,
+      -53.33706297346236
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cow_21_tts",
+    "source_centered_xy": [
+      12.5567796791292,
+      -4.175238715251809
+    ],
+    "source_centered_pca_neighbor": "sheep_09_tts"
+  },
+  "cow_33_text": {
+    "raw_full_neighbor": "cow_09_tts",
+    "raw_xy": [
+      -79.30789071982373,
+      2.2935353013093227
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "cow_03_tts",
+    "source_centered_xy": [
+      30.70591142106018,
+      0.10300234044792833
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "cow_33_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      33.85080383218033,
+      42.788047304125854
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "rooster_11_sound",
+    "source_centered_xy": [
+      9.151498014950258,
+      -2.932096891512994
+    ],
+    "source_centered_pca_neighbor": "cow_22_sound"
+  },
+  "cow_34_sound": {
+    "raw_full_neighbor": "cow_07_tts",
+    "raw_xy": [
+      27.67416033163586,
+      -50.08245830119045
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cow_15_tts",
+    "source_centered_xy": [
+      10.659113316841765,
+      -11.747401346713673
+    ],
+    "source_centered_pca_neighbor": "hen_03_tts"
+  },
+  "cow_34_text": {
+    "raw_full_neighbor": "cow_07_tts",
+    "raw_xy": [
+      -59.68403141123286,
+      -15.28794832800613
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "sheep_18_tts",
+    "source_centered_xy": [
+      45.25004036011033,
+      2.913455460089927
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "cow_34_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      37.69389820874575,
+      29.00881626198028
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cow_08_sound",
+    "source_centered_xy": [
+      15.469672470328495,
+      0.9373953220858093
+    ],
+    "source_centered_pca_neighbor": "crow_20_text"
+  },
+  "cow_35_sound": {
+    "raw_full_neighbor": "cow_07_tts",
+    "raw_xy": [
+      30.64935552537697,
+      -44.76394691977474
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cow_19_tts",
+    "source_centered_xy": [
+      8.570761716647773,
+      -8.774073860617753
+    ],
+    "source_centered_pca_neighbor": "sheep_23_tts"
+  },
+  "cow_35_text": {
+    "raw_full_neighbor": "cow_21_tts",
+    "raw_xy": [
+      -60.10564553273395,
+      4.844895352566557
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "cow_20_tts",
+    "source_centered_xy": [
+      -12.627179957348519,
+      -5.375980937885804
+    ],
+    "source_centered_pca_neighbor": "cow_08_tts"
+  },
+  "cow_35_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      35.61296628172297,
+      24.53923289349023
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cow_08_sound",
+    "source_centered_xy": [
+      7.529329665511417,
+      -4.482597303797653
+    ],
+    "source_centered_pca_neighbor": "pig_16_sound"
+  },
+  "crow_30_sound": {
+    "raw_full_neighbor": "crow_07_tts",
+    "raw_xy": [
+      34.413065935177436,
+      -39.84586759392254
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "crow_10_tts",
+    "source_centered_xy": [
+      -5.2958723630406785,
+      5.268329370667837
+    ],
+    "source_centered_pca_neighbor": "crow_12_tts"
+  },
+  "crow_30_text": {
+    "raw_full_neighbor": "crow_21_tts",
+    "raw_xy": [
+      -82.31034495863383,
+      -3.5943580128712114
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "crow_15_tts",
+    "source_centered_xy": [
+      15.834623900747127,
+      -2.6595926525619316
+    ],
+    "source_centered_pca_neighbor": "pig_09_tts"
+  },
+  "crow_30_tts": {
+    "raw_full_neighbor": "cat_08_sound",
+    "raw_xy": [
+      34.403820315372975,
+      47.092301503786516
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "rooster_11_sound",
+    "source_centered_xy": [
+      -2.757752862299838,
+      -3.8418558137981815
+    ],
+    "source_centered_pca_neighbor": "pig_09_sound"
+  },
+  "crow_31_sound": {
+    "raw_full_neighbor": "crow_07_tts",
+    "raw_xy": [
+      41.966795455526835,
+      -39.38420107999412
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "crow_10_tts",
+    "source_centered_xy": [
+      -10.182072269376086,
+      3.5610559025429733
+    ],
+    "source_centered_pca_neighbor": "pig_16_tts"
+  },
+  "crow_31_text": {
+    "raw_full_neighbor": "crow_07_tts",
+    "raw_xy": [
+      -35.70562432338009,
+      6.547941429542103
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "crow_06_tts",
+    "source_centered_xy": [
+      -21.22335382080876,
+      7.1260345822370095
+    ],
+    "source_centered_pca_neighbor": "dog_08_tts"
+  },
+  "crow_31_tts": {
+    "raw_full_neighbor": "frog_13_sound",
+    "raw_xy": [
+      36.1586831329588,
+      10.320277778799259
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "dog_07_sound",
+    "source_centered_xy": [
+      13.366292511350544,
+      2.2686017060228933
+    ],
+    "source_centered_pca_neighbor": "crow_20_text"
+  },
+  "crow_32_sound": {
+    "raw_full_neighbor": "crow_07_tts",
+    "raw_xy": [
+      42.85701662650962,
+      -28.837813804158277
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "crow_10_tts",
+    "source_centered_xy": [
+      -12.530413594732494,
+      4.572391495223301
+    ],
+    "source_centered_pca_neighbor": "crow_06_tts"
+  },
+  "crow_32_text": {
+    "raw_full_neighbor": "crow_07_tts",
+    "raw_xy": [
+      -75.16018761631832,
+      -11.202945723536162
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "crow_23_tts",
+    "source_centered_xy": [
+      16.015791105525597,
+      -3.8750567386022174
+    ],
+    "source_centered_pca_neighbor": "pig_09_tts"
+  },
+  "crow_32_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      28.713946428138883,
+      19.265265781108766
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      11.230941442790254,
+      -5.528129511788194
+    ],
+    "source_centered_pca_neighbor": "sheep_18_sound"
+  },
+  "crow_33_sound": {
+    "raw_full_neighbor": "crow_07_tts",
+    "raw_xy": [
+      44.74909171243403,
+      -32.16368617203477
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "crow_10_tts",
+    "source_centered_xy": [
+      -11.843664265797747,
+      6.1702605423209755
+    ],
+    "source_centered_pca_neighbor": "cow_16_tts"
+  },
+  "crow_33_text": {
+    "raw_full_neighbor": "crow_03_tts",
+    "raw_xy": [
+      -76.24195844927854,
+      5.53235897911604
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "crow_10_tts",
+    "source_centered_xy": [
+      21.703046821810773,
+      5.004970016100574
+    ],
+    "source_centered_pca_neighbor": "dog_09_tts"
+  },
+  "crow_33_tts": {
+    "raw_full_neighbor": "cat_08_sound",
+    "raw_xy": [
+      38.80867958182303,
+      44.193241588495994
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "crow_01_sound",
+    "source_centered_xy": [
+      3.078958565806904,
+      2.765627722908312
+    ],
+    "source_centered_pca_neighbor": "pig_11_sound"
+  },
+  "crow_34_sound": {
+    "raw_full_neighbor": "crow_07_tts",
+    "raw_xy": [
+      41.53373137407228,
+      -36.97036413727252
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "crow_10_tts",
+    "source_centered_xy": [
+      -7.35413035347592,
+      5.342476293734298
+    ],
+    "source_centered_pca_neighbor": "crow_12_tts"
+  },
+  "crow_34_text": {
+    "raw_full_neighbor": "crow_07_tts",
+    "raw_xy": [
+      -56.93880182057033,
+      -13.161849076450395
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "crow_18_tts",
+    "source_centered_xy": [
+      34.00218377597702,
+      7.98088966478869
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "crow_34_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      35.52038770568824,
+      26.943166259813452
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "crow_01_sound",
+    "source_centered_xy": [
+      15.338572334442324,
+      1.8169322057446182
+    ],
+    "source_centered_pca_neighbor": "crow_20_text"
+  },
+  "crow_35_sound": {
+    "raw_full_neighbor": "crow_07_tts",
+    "raw_xy": [
+      40.10689783266572,
+      -39.46396444048193
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "crow_10_tts",
+    "source_centered_xy": [
+      -8.600782256752886,
+      1.1643717444754793
+    ],
+    "source_centered_pca_neighbor": "hen_12_tts"
+  },
+  "crow_35_text": {
+    "raw_full_neighbor": "crow_21_tts",
+    "raw_xy": [
+      -54.655223634590556,
+      9.884871403969019
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "crow_20_tts",
+    "source_centered_xy": [
+      -24.428078188851668,
+      1.2446588022916574
+    ],
+    "source_centered_pca_neighbor": "crow_14_tts"
+  },
+  "crow_35_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      36.83763353218149,
+      22.44918522505141
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      7.8825099287332465,
+      -3.4163869159875855
+    ],
+    "source_centered_pca_neighbor": "cow_22_sound"
+  },
+  "dog_30_sound": {
+    "raw_full_neighbor": "dog_05_tts",
+    "raw_xy": [
+      33.00243527758474,
+      -45.22199474469848
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "dog_15_tts",
+    "source_centered_xy": [
+      2.645704438897643,
+      9.200951705349405
+    ],
+    "source_centered_pca_neighbor": "cow_10_tts"
+  },
+  "dog_30_text": {
+    "raw_full_neighbor": "dog_13_tts",
+    "raw_xy": [
+      -86.53259142742641,
+      0.29389818550221847
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "dog_03_tts",
+    "source_centered_xy": [
+      19.435099548612598,
+      8.329881296078286
+    ],
+    "source_centered_pca_neighbor": "cat_09_tts"
+  },
+  "dog_30_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      33.139644474693526,
+      51.237319019730734
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "dog_15_text",
+    "source_centered_xy": [
+      -1.4598093455449113,
+      8.502619006928237
+    ],
+    "source_centered_pca_neighbor": "cow_07_sound"
+  },
+  "dog_31_sound": {
+    "raw_full_neighbor": "dog_05_tts",
+    "raw_xy": [
+      39.69971229756119,
+      -37.68456655114133
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "dog_12_tts",
+    "source_centered_xy": [
+      -2.406840701139499,
+      11.05052211991552
+    ],
+    "source_centered_pca_neighbor": "hen_02_tts"
+  },
+  "dog_31_text": {
+    "raw_full_neighbor": "dog_21_tts",
+    "raw_xy": [
+      -45.21856811115007,
+      12.828740943633484
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "dog_20_tts",
+    "source_centered_xy": [
+      -20.773028556303824,
+      13.242871441639409
+    ],
+    "source_centered_pca_neighbor": "cat_08_tts"
+  },
+  "dog_31_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      38.25559996284901,
+      22.718194588685982
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "dog_07_sound",
+    "source_centered_xy": [
+      6.503820198042948,
+      5.253486419622053
+    ],
+    "source_centered_pca_neighbor": "cow_08_sound"
+  },
+  "dog_32_sound": {
+    "raw_full_neighbor": "dog_05_tts",
+    "raw_xy": [
+      41.87904719374549,
+      -37.19934043503167
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "dog_10_tts",
+    "source_centered_xy": [
+      -5.307934375068961,
+      13.193984612703542
+    ],
+    "source_centered_pca_neighbor": "crow_22_tts"
+  },
+  "dog_32_text": {
+    "raw_full_neighbor": "dog_09_tts",
+    "raw_xy": [
+      -78.51972648585276,
+      -8.750770522317005
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "dog_19_tts",
+    "source_centered_xy": [
+      19.861216855707482,
+      5.240298391680172
+    ],
+    "source_centered_pca_neighbor": "dog_09_tts"
+  },
+  "dog_32_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      32.81438804659447,
+      27.83326232701841
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "dog_01_sound",
+    "source_centered_xy": [
+      6.809495612515409,
+      1.3052324602837153
+    ],
+    "source_centered_pca_neighbor": "cow_08_sound"
+  },
+  "dog_33_sound": {
+    "raw_full_neighbor": "dog_05_tts",
+    "raw_xy": [
+      40.91706450131471,
+      -28.345380036794047
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "dog_10_tts",
+    "source_centered_xy": [
+      -9.608577530727596,
+      15.145162723913625
+    ],
+    "source_centered_pca_neighbor": "dog_16_tts"
+  },
+  "dog_33_text": {
+    "raw_full_neighbor": "dog_09_tts",
+    "raw_xy": [
+      -76.7640593303666,
+      6.040178758571223
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "dog_10_tts",
+    "source_centered_xy": [
+      27.89093009417902,
+      14.048507251028097
+    ],
+    "source_centered_pca_neighbor": "frog_09_sound"
+  },
+  "dog_33_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      31.964487250418372,
+      40.932285928250856
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "dog_01_sound",
+    "source_centered_xy": [
+      8.167214707801127,
+      5.826840304324894
+    ],
+    "source_centered_pca_neighbor": "dog_19_text"
+  },
+  "dog_34_sound": {
+    "raw_full_neighbor": "dog_05_tts",
+    "raw_xy": [
+      40.5979895916448,
+      -31.53603112686039
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "dog_00_tts",
+    "source_centered_xy": [
+      -8.743602403330497,
+      11.573596747676303
+    ],
+    "source_centered_pca_neighbor": "frog_05_tts"
+  },
+  "dog_34_text": {
+    "raw_full_neighbor": "dog_09_tts",
+    "raw_xy": [
+      -65.85924532810874,
+      -2.939970526996767
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "dog_18_tts",
+    "source_centered_xy": [
+      32.97535959593916,
+      16.194329077114396
+    ],
+    "source_centered_pca_neighbor": "frog_09_sound"
+  },
+  "dog_34_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      37.244904356240234,
+      38.26936795635506
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "dog_02_text",
+    "source_centered_xy": [
+      9.673331367743756,
+      8.812907005952074
+    ],
+    "source_centered_pca_neighbor": "cat_19_text"
+  },
+  "dog_35_sound": {
+    "raw_full_neighbor": "dog_05_tts",
+    "raw_xy": [
+      37.21514733128388,
+      -37.586360569811475
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "dog_12_tts",
+    "source_centered_xy": [
+      -0.5441846989923157,
+      11.388882160673557
+    ],
+    "source_centered_pca_neighbor": "dog_22_tts"
+  },
+  "dog_35_text": {
+    "raw_full_neighbor": "dog_21_tts",
+    "raw_xy": [
+      -56.59999525304432,
+      11.108748145611198
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "dog_20_tts",
+    "source_centered_xy": [
+      -17.860190774803204,
+      8.693015119527425
+    ],
+    "source_centered_pca_neighbor": "dog_08_tts"
+  },
+  "dog_35_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      34.35521478888599,
+      28.46654460293548
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cow_08_sound",
+    "source_centered_xy": [
+      6.655509574849982,
+      1.0053635441562019
+    ],
+    "source_centered_pca_neighbor": "pig_10_sound"
+  },
+  "frog_30_sound": {
+    "raw_full_neighbor": "pig_07_tts",
+    "raw_xy": [
+      28.181058044287248,
+      -38.063101166786744
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "cow_22_tts",
+    "source_centered_xy": [
+      10.353269926283563,
+      8.507383314888207
+    ],
+    "source_centered_pca_neighbor": "cat_19_text"
+  },
+  "frog_30_text": {
+    "raw_full_neighbor": "frog_17_tts",
+    "raw_xy": [
+      -90.473462922033,
+      -6.66694812141535
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "frog_15_tts",
+    "source_centered_xy": [
+      16.45074146007883,
+      41.049279270312276
+    ],
+    "source_centered_pca_neighbor": "frog_18_tts"
+  },
+  "frog_30_tts": {
+    "raw_full_neighbor": "frog_17_sound",
+    "raw_xy": [
+      30.971418434692957,
+      48.79187433367795
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "frog_08_sound",
+    "source_centered_xy": [
+      -5.580059717205526,
+      27.825746258100445
+    ],
+    "source_centered_pca_neighbor": "frog_23_sound"
+  },
+  "frog_31_sound": {
+    "raw_full_neighbor": "frog_19_tts",
+    "raw_xy": [
+      35.93206616455792,
+      -27.32007057755774
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "frog_04_tts",
+    "source_centered_xy": [
+      -10.980848411753573,
+      49.16785960992528
+    ],
+    "source_centered_pca_neighbor": "frog_17_text"
+  },
+  "frog_31_text": {
+    "raw_full_neighbor": "frog_07_tts",
+    "raw_xy": [
+      -52.33908641217365,
+      -8.338445360069498
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "frog_15_tts",
+    "source_centered_xy": [
+      -11.545172111783064,
+      39.89913091440517
+    ],
+    "source_centered_pca_neighbor": "frog_00_sound"
+  },
+  "frog_31_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      44.36787539324555,
+      33.37293153030956
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "frog_08_sound",
+    "source_centered_xy": [
+      -5.513231396242112,
+      32.71099555305472
+    ],
+    "source_centered_pca_neighbor": "frog_23_sound"
+  },
+  "frog_32_sound": {
+    "raw_full_neighbor": "frog_19_tts",
+    "raw_xy": [
+      43.084598616770705,
+      -14.984799281072483
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "frog_14_tts",
+    "source_centered_xy": [
+      -17.109958574971138,
+      53.29125155970783
+    ],
+    "source_centered_pca_neighbor": "frog_21_text"
+  },
+  "frog_32_text": {
+    "raw_full_neighbor": "frog_19_tts",
+    "raw_xy": [
+      -82.06114510631551,
+      -17.176310682523233
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "frog_19_tts",
+    "source_centered_xy": [
+      16.23812024979056,
+      36.36931109449188
+    ],
+    "source_centered_pca_neighbor": "frog_18_tts"
+  },
+  "frog_32_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      31.000513921263618,
+      31.34405539577653
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "frog_08_sound",
+    "source_centered_xy": [
+      1.9575629956797949,
+      20.710747605695214
+    ],
+    "source_centered_pca_neighbor": "cat_23_sound"
+  },
+  "frog_33_sound": {
+    "raw_full_neighbor": "frog_19_tts",
+    "raw_xy": [
+      45.16462827501535,
+      -15.96642029453019
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "frog_14_tts",
+    "source_centered_xy": [
+      -17.33557718624538,
+      44.833527069357764
+    ],
+    "source_centered_pca_neighbor": "frog_21_text"
+  },
+  "frog_33_text": {
+    "raw_full_neighbor": "frog_09_tts",
+    "raw_xy": [
+      -85.04330107090652,
+      0.6250545274500041
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "frog_09_tts",
+    "source_centered_xy": [
+      25.742552222059597,
+      39.373838732418115
+    ],
+    "source_centered_pca_neighbor": "frog_18_tts"
+  },
+  "frog_33_tts": {
+    "raw_full_neighbor": "frog_03_sound",
+    "raw_xy": [
+      31.48153860700109,
+      40.73366596251885
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "frog_08_sound",
+    "source_centered_xy": [
+      6.099596051999409,
+      25.029952529178086
+    ],
+    "source_centered_pca_neighbor": "cat_15_sound"
+  },
+  "frog_34_sound": {
+    "raw_full_neighbor": "frog_17_tts",
+    "raw_xy": [
+      36.94361944602878,
+      -25.69617215216571
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "frog_04_tts",
+    "source_centered_xy": [
+      -7.826162776786979,
+      50.94872726635954
+    ],
+    "source_centered_pca_neighbor": "frog_11_text"
+  },
+  "frog_34_text": {
+    "raw_full_neighbor": "frog_03_sound",
+    "raw_xy": [
+      -63.9913019036136,
+      -19.70581369728604
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "frog_18_tts",
+    "source_centered_xy": [
+      39.81425596650054,
+      42.52668009503149
+    ],
+    "source_centered_pca_neighbor": "frog_09_sound"
+  },
+  "frog_34_tts": {
+    "raw_full_neighbor": "frog_03_sound",
+    "raw_xy": [
+      34.15458923601791,
+      27.972887135747236
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "frog_08_sound",
+    "source_centered_xy": [
+      11.789477012009518,
+      26.66244414549721
+    ],
+    "source_centered_pca_neighbor": "frog_21_sound"
+  },
+  "frog_35_sound": {
+    "raw_full_neighbor": "frog_17_tts",
+    "raw_xy": [
+      41.06133220984795,
+      -22.414743363769812
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "frog_02_tts",
+    "source_centered_xy": [
+      -12.004038898455534,
+      51.865494262064296
+    ],
+    "source_centered_pca_neighbor": "frog_21_text"
+  },
+  "frog_35_text": {
+    "raw_full_neighbor": "frog_21_tts",
+    "raw_xy": [
+      -65.36977736182574,
+      4.692031561286157
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "frog_15_tts",
+    "source_centered_xy": [
+      -21.82602270126741,
+      36.91861327325909
+    ],
+    "source_centered_pca_neighbor": "frog_08_tts"
+  },
+  "frog_35_tts": {
+    "raw_full_neighbor": "frog_03_sound",
+    "raw_xy": [
+      34.46689876351275,
+      26.835884905418126
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "frog_08_sound",
+    "source_centered_xy": [
+      2.5601909701192547,
+      22.80828903741584
+    ],
+    "source_centered_pca_neighbor": "frog_22_sound"
+  },
+  "hen_30_sound": {
+    "raw_full_neighbor": "cow_07_tts",
+    "raw_xy": [
+      32.122074221525736,
+      -35.084052411537385
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "dog_00_tts",
+    "source_centered_xy": [
+      1.705938506371724,
+      7.286611030065681
+    ],
+    "source_centered_pca_neighbor": "crow_00_tts"
+  },
+  "hen_30_text": {
+    "raw_full_neighbor": "hen_21_tts",
+    "raw_xy": [
+      -81.33650027864202,
+      -7.768718697767097
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "hen_15_tts",
+    "source_centered_xy": [
+      19.50949989235724,
+      -27.24651250406694
+    ],
+    "source_centered_pca_neighbor": "hen_06_sound"
+  },
+  "hen_30_tts": {
+    "raw_full_neighbor": "cat_08_sound",
+    "raw_xy": [
+      33.45555277674751,
+      51.12989274029401
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "rooster_11_sound",
+    "source_centered_xy": [
+      -2.8461044677256515,
+      -3.481312168273735
+    ],
+    "source_centered_pca_neighbor": "pig_09_sound"
+  },
+  "hen_31_sound": {
+    "raw_full_neighbor": "rooster_07_tts",
+    "raw_xy": [
+      37.58909937845524,
+      -64.23645989626093
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_21_tts",
+    "source_centered_xy": [
+      12.566566151548196,
+      -34.85172557053741
+    ],
+    "source_centered_pca_neighbor": "rooster_07_tts"
+  },
+  "hen_31_text": {
+    "raw_full_neighbor": "rooster_21_tts",
+    "raw_xy": [
+      -41.53827467530473,
+      -4.633005370422621
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "hen_06_tts",
+    "source_centered_xy": [
+      -13.330013806288239,
+      -20.357064485816828
+    ],
+    "source_centered_pca_neighbor": "hen_13_tts"
+  },
+  "hen_31_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      44.28346890081316,
+      26.85339587833718
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      3.470477479945426,
+      0.48847699875579886
+    ],
+    "source_centered_pca_neighbor": "pig_11_sound"
+  },
+  "hen_32_sound": {
+    "raw_full_neighbor": "rooster_05_tts",
+    "raw_xy": [
+      40.103497280067295,
+      -55.0986643051862
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_15_tts",
+    "source_centered_xy": [
+      0.17789404256831917,
+      -40.432987594918345
+    ],
+    "source_centered_pca_neighbor": "rooster_17_tts"
+  },
+  "hen_32_text": {
+    "raw_full_neighbor": "hen_08_sound",
+    "raw_xy": [
+      -69.69201375034136,
+      -20.685774318725098
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "hen_19_tts",
+    "source_centered_xy": [
+      23.43108263815464,
+      -30.106514165710603
+    ],
+    "source_centered_pca_neighbor": "hen_06_sound"
+  },
+  "hen_32_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      30.68766678472285,
+      18.11446882997197
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      12.652895895745292,
+      -7.703127431736455
+    ],
+    "source_centered_pca_neighbor": "pig_19_text"
+  },
+  "hen_33_sound": {
+    "raw_full_neighbor": "rooster_05_tts",
+    "raw_xy": [
+      37.93635750582177,
+      -44.44344112454117
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "hen_23_tts",
+    "source_centered_xy": [
+      2.191598372398242,
+      -27.18064930262404
+    ],
+    "source_centered_pca_neighbor": "rooster_05_tts"
+  },
+  "hen_33_text": {
+    "raw_full_neighbor": "hen_10_tts",
+    "raw_xy": [
+      -72.02412835094628,
+      1.8519239436633157
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "hen_03_tts",
+    "source_centered_xy": [
+      23.679859073000202,
+      -14.569435815298132
+    ],
+    "source_centered_pca_neighbor": "cow_03_sound"
+  },
+  "hen_33_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      36.55690103390518,
+      47.92112245290346
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "rooster_11_sound",
+    "source_centered_xy": [
+      7.5323705163847094,
+      5.114781961761406
+    ],
+    "source_centered_pca_neighbor": "cow_08_sound"
+  },
+  "hen_34_sound": {
+    "raw_full_neighbor": "rooster_07_tts",
+    "raw_xy": [
+      35.271965135513426,
+      -56.4978466636544
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_15_tts",
+    "source_centered_xy": [
+      6.007809087487789,
+      -36.81395363919854
+    ],
+    "source_centered_pca_neighbor": "rooster_17_tts"
+  },
+  "hen_34_text": {
+    "raw_full_neighbor": "rooster_21_tts",
+    "raw_xy": [
+      -59.112578400060045,
+      -16.607321244670228
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "hen_20_tts",
+    "source_centered_xy": [
+      39.65917798961662,
+      -13.731726031421779
+    ],
+    "source_centered_pca_neighbor": "cow_03_sound"
+  },
+  "hen_34_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      37.569056221611866,
+      23.36678996910318
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      17.482215098308444,
+      -0.04139006942271007
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "hen_35_sound": {
+    "raw_full_neighbor": "rooster_05_tts",
+    "raw_xy": [
+      43.41818967481722,
+      -43.14658087879292
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_15_tts",
+    "source_centered_xy": [
+      -1.367268446978604,
+      -21.805579451212918
+    ],
+    "source_centered_pca_neighbor": "rooster_01_tts"
+  },
+  "hen_35_text": {
+    "raw_full_neighbor": "hen_21_tts",
+    "raw_xy": [
+      -51.93547467683252,
+      7.310790056098774
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "hen_15_tts",
+    "source_centered_xy": [
+      -22.504284215819922,
+      -19.863954113117337
+    ],
+    "source_centered_pca_neighbor": "hen_08_tts"
+  },
+  "hen_35_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      42.98904747391313,
+      35.612613735761464
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cow_08_sound",
+    "source_centered_xy": [
+      3.0241602385164197,
+      4.413910277847556
+    ],
+    "source_centered_pca_neighbor": "cow_09_sound"
+  },
+  "pig_30_sound": {
+    "raw_full_neighbor": "pig_07_tts",
+    "raw_xy": [
+      37.92093681528187,
+      -33.26916955459869
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "pig_20_tts",
+    "source_centered_xy": [
+      -1.1316654859577457,
+      -7.422056131945742
+    ],
+    "source_centered_pca_neighbor": "dog_05_tts"
+  },
+  "pig_30_text": {
+    "raw_full_neighbor": "pig_21_tts",
+    "raw_xy": [
+      -86.38448271079726,
+      -5.154659973759413
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "pig_15_tts",
+    "source_centered_xy": [
+      22.83789811313364,
+      -5.104047877648651
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "pig_30_tts": {
+    "raw_full_neighbor": "cat_08_sound",
+    "raw_xy": [
+      32.21949177712014,
+      49.81497392908939
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "pig_15_text",
+    "source_centered_xy": [
+      -0.6528366858139905,
+      -0.16011577302526223
+    ],
+    "source_centered_pca_neighbor": "sheep_22_sound"
+  },
+  "pig_31_sound": {
+    "raw_full_neighbor": "pig_05_tts",
+    "raw_xy": [
+      42.29396935564628,
+      -36.59544844492616
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "pig_15_tts",
+    "source_centered_xy": [
+      -2.6858575407787466,
+      -6.696033784752267
+    ],
+    "source_centered_pca_neighbor": "rooster_12_tts"
+  },
+  "pig_31_text": {
+    "raw_full_neighbor": "pig_07_tts",
+    "raw_xy": [
+      -54.58621403727107,
+      -11.623937528338912
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "pig_20_tts",
+    "source_centered_xy": [
+      -5.507730775600603,
+      -3.1605988398230664
+    ],
+    "source_centered_pca_neighbor": "sheep_11_sound"
+  },
+  "pig_31_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      40.70689183282122,
+      19.197233473707684
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "cow_08_sound",
+    "source_centered_xy": [
+      10.519221294615754,
+      4.149034783889554
+    ],
+    "source_centered_pca_neighbor": "dog_19_text"
+  },
+  "pig_32_sound": {
+    "raw_full_neighbor": "pig_07_tts",
+    "raw_xy": [
+      34.67800830938952,
+      -47.731753605009956
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "pig_20_tts",
+    "source_centered_xy": [
+      11.457401254981532,
+      -1.7685419409800454
+    ],
+    "source_centered_pca_neighbor": "pig_03_tts"
+  },
+  "pig_32_text": {
+    "raw_full_neighbor": "pig_07_tts",
+    "raw_xy": [
+      -77.71888962157472,
+      -20.022107556901684
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "pig_19_tts",
+    "source_centered_xy": [
+      25.27847916702235,
+      -12.057726179113162
+    ],
+    "source_centered_pca_neighbor": "cow_03_sound"
+  },
+  "pig_32_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      35.7914950778719,
+      29.027715053871454
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      6.7517076952909765,
+      -3.0293485281066617
+    ],
+    "source_centered_pca_neighbor": "cow_22_sound"
+  },
+  "pig_33_sound": {
+    "raw_full_neighbor": "pig_05_tts",
+    "raw_xy": [
+      42.052736874803855,
+      -34.53943633337952
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "pig_15_tts",
+    "source_centered_xy": [
+      -0.06931976329299569,
+      -6.723201337248655
+    ],
+    "source_centered_pca_neighbor": "dog_05_tts"
+  },
+  "pig_33_text": {
+    "raw_full_neighbor": "pig_09_tts",
+    "raw_xy": [
+      -77.1062770318369,
+      1.2773958550409539
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "pig_03_tts",
+    "source_centered_xy": [
+      29.3922429927013,
+      2.463262431653596
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "pig_33_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      31.963276339707768,
+      40.7579304446169
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      6.897516973050694,
+      -0.026551014898129638
+    ],
+    "source_centered_pca_neighbor": "pig_10_sound"
+  },
+  "pig_34_sound": {
+    "raw_full_neighbor": "pig_05_tts",
+    "raw_xy": [
+      41.2787737561052,
+      -41.803691208084
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "pig_15_tts",
+    "source_centered_xy": [
+      1.3671012851452948,
+      -7.5211059729189795
+    ],
+    "source_centered_pca_neighbor": "pig_19_tts"
+  },
+  "pig_34_text": {
+    "raw_full_neighbor": "pig_07_tts",
+    "raw_xy": [
+      -62.87727024419317,
+      -15.697291484303937
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "pig_20_tts",
+    "source_centered_xy": [
+      43.32670532470668,
+      4.255014510061005
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "pig_34_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      38.74143969227834,
+      26.604357529413306
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "pig_00_text",
+    "source_centered_xy": [
+      17.071528434530716,
+      0.64993815743922
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "pig_35_sound": {
+    "raw_full_neighbor": "pig_05_tts",
+    "raw_xy": [
+      48.3812204267747,
+      -30.242436880953345
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "pig_16_tts",
+    "source_centered_xy": [
+      -4.984750633057217,
+      -3.5106761327662968
+    ],
+    "source_centered_pca_neighbor": "sheep_06_tts"
+  },
+  "pig_35_text": {
+    "raw_full_neighbor": "pig_21_tts",
+    "raw_xy": [
+      -60.406529769830335,
+      4.135539391928095
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "pig_15_tts",
+    "source_centered_xy": [
+      -15.043220657571666,
+      -3.1179385552500207
+    ],
+    "source_centered_pca_neighbor": "rooster_14_tts"
+  },
+  "pig_35_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      34.768391558404595,
+      21.547447591450116
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      7.515502900726259,
+      -5.171318859776875
+    ],
+    "source_centered_pca_neighbor": "pig_16_sound"
+  },
+  "rooster_30_sound": {
+    "raw_full_neighbor": "rooster_05_tts",
+    "raw_xy": [
+      40.389056442148174,
+      -50.6344464664073
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_15_tts",
+    "source_centered_xy": [
+      -5.046687125295389,
+      -34.76450309603078
+    ],
+    "source_centered_pca_neighbor": "hen_17_tts"
+  },
+  "rooster_30_text": {
+    "raw_full_neighbor": "rooster_07_tts",
+    "raw_xy": [
+      -88.75842386267232,
+      -9.050307160836505
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "rooster_03_tts",
+    "source_centered_xy": [
+      25.427182288894063,
+      -17.601241352273405
+    ],
+    "source_centered_pca_neighbor": "cow_03_sound"
+  },
+  "rooster_30_tts": {
+    "raw_full_neighbor": "cat_08_sound",
+    "raw_xy": [
+      40.93688915932157,
+      50.75724864231647
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "rooster_11_sound",
+    "source_centered_xy": [
+      -5.960366232158484,
+      -2.2362018632566167
+    ],
+    "source_centered_pca_neighbor": "sheep_11_sound"
+  },
+  "rooster_31_sound": {
+    "raw_full_neighbor": "rooster_05_tts",
+    "raw_xy": [
+      39.23613952534047,
+      -51.35171079018318
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_15_tts",
+    "source_centered_xy": [
+      0.8999806066337949,
+      -28.35820576649689
+    ],
+    "source_centered_pca_neighbor": "rooster_05_tts"
+  },
+  "rooster_31_text": {
+    "raw_full_neighbor": "rooster_07_tts",
+    "raw_xy": [
+      -53.13571426793657,
+      -10.868193249133888
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "rooster_11_tts",
+    "source_centered_xy": [
+      -6.686631764736348,
+      -18.77297153480631
+    ],
+    "source_centered_pca_neighbor": "hen_01_tts"
+  },
+  "rooster_31_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      42.495727388722294,
+      16.09106341750759
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      7.646091056916753,
+      -9.280861403978522
+    ],
+    "source_centered_pca_neighbor": "sheep_10_sound"
+  },
+  "rooster_32_sound": {
+    "raw_full_neighbor": "rooster_05_tts",
+    "raw_xy": [
+      41.9763785133285,
+      -55.83699178630728
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_15_tts",
+    "source_centered_xy": [
+      1.4981240369119482,
+      -34.27028119019173
+    ],
+    "source_centered_pca_neighbor": "rooster_17_tts"
+  },
+  "rooster_32_text": {
+    "raw_full_neighbor": "rooster_07_tts",
+    "raw_xy": [
+      -83.01039949999547,
+      -19.544707006500055
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "rooster_19_tts",
+    "source_centered_xy": [
+      24.6307106278646,
+      -21.984787024791807
+    ],
+    "source_centered_pca_neighbor": "sheep_07_tts"
+  },
+  "rooster_32_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      39.5216493304811,
+      32.68751121879489
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_16_sound",
+    "source_centered_xy": [
+      2.7456015964796427,
+      -10.51996973841331
+    ],
+    "source_centered_pca_neighbor": "pig_06_sound"
+  },
+  "rooster_33_sound": {
+    "raw_full_neighbor": "rooster_05_tts",
+    "raw_xy": [
+      43.707781438177165,
+      -44.29077830763319
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_15_tts",
+    "source_centered_xy": [
+      -4.541308765704479,
+      -29.564239572488198
+    ],
+    "source_centered_pca_neighbor": "rooster_13_tts"
+  },
+  "rooster_33_text": {
+    "raw_full_neighbor": "rooster_13_tts",
+    "raw_xy": [
+      -82.02109249209573,
+      -0.32157340946394086
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "rooster_03_tts",
+    "source_centered_xy": [
+      30.46113115095357,
+      -5.496653880599273
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "rooster_33_tts": {
+    "raw_full_neighbor": "cat_08_sound",
+    "raw_xy": [
+      39.635420362962364,
+      47.77986559108311
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "rooster_11_sound",
+    "source_centered_xy": [
+      1.0407970975509926,
+      -0.5503476308042445
+    ],
+    "source_centered_pca_neighbor": "cow_04_sound"
+  },
+  "rooster_34_sound": {
+    "raw_full_neighbor": "rooster_22_tts",
+    "raw_xy": [
+      48.56456289468671,
+      -32.38196736712097
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "crow_20_tts",
+    "source_centered_xy": [
+      -8.454583884236802,
+      -1.7831447324564165
+    ],
+    "source_centered_pca_neighbor": "hen_06_tts"
+  },
+  "rooster_34_text": {
+    "raw_full_neighbor": "rooster_07_tts",
+    "raw_xy": [
+      -68.42597055015875,
+      -19.930737460744073
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "rooster_03_tts",
+    "source_centered_xy": [
+      46.56639891993647,
+      -9.747147150948022
+    ],
+    "source_centered_pca_neighbor": "cow_03_sound"
+  },
+  "rooster_34_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      41.42804543214398,
+      30.913958673084593
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_16_sound",
+    "source_centered_xy": [
+      9.90006294063224,
+      -7.328017879570236
+    ],
+    "source_centered_pca_neighbor": "cow_20_sound"
+  },
+  "rooster_35_sound": {
+    "raw_full_neighbor": "rooster_05_tts",
+    "raw_xy": [
+      37.69193656151518,
+      -57.853203732359184
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "rooster_15_tts",
+    "source_centered_xy": [
+      1.2104054004471345,
+      -32.89721740726336
+    ],
+    "source_centered_pca_neighbor": "rooster_17_tts"
+  },
+  "rooster_35_text": {
+    "raw_full_neighbor": "rooster_21_tts",
+    "raw_xy": [
+      -63.789773465816054,
+      0.20675903141400553
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "rooster_15_tts",
+    "source_centered_xy": [
+      -16.607260117587167,
+      -18.398147329015035
+    ],
+    "source_centered_pca_neighbor": "crow_13_tts"
+  },
+  "rooster_35_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      35.72017431016509,
+      22.860401833448712
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "hen_08_sound",
+    "source_centered_xy": [
+      6.990769756919371,
+      -11.727893163495098
+    ],
+    "source_centered_pca_neighbor": "sheep_07_sound"
+  },
+  "sheep_30_sound": {
+    "raw_full_neighbor": "sheep_05_tts",
+    "raw_xy": [
+      31.324913810064622,
+      -31.84869371603641
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "sheep_20_tts",
+    "source_centered_xy": [
+      -0.2186934027826478,
+      -14.742795932561972
+    ],
+    "source_centered_pca_neighbor": "sheep_01_tts"
+  },
+  "sheep_30_text": {
+    "raw_full_neighbor": "sheep_13_tts",
+    "raw_xy": [
+      -85.44788864465534,
+      -5.5064091236926185
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "sheep_20_tts",
+    "source_centered_xy": [
+      25.406530147987972,
+      -9.81925247597701
+    ],
+    "source_centered_pca_neighbor": "cow_03_sound"
+  },
+  "sheep_30_tts": {
+    "raw_full_neighbor": "cat_08_sound",
+    "raw_xy": [
+      39.04775613577323,
+      54.706328797586224
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "sheep_11_sound",
+    "source_centered_xy": [
+      -4.635596300746918,
+      1.1848739931229928
+    ],
+    "source_centered_pca_neighbor": "crow_03_sound"
+  },
+  "sheep_31_sound": {
+    "raw_full_neighbor": "sheep_07_tts",
+    "raw_xy": [
+      32.473644514846775,
+      -47.19590654546535
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "sheep_15_tts",
+    "source_centered_xy": [
+      6.469847533859836,
+      -10.59814210593392
+    ],
+    "source_centered_pca_neighbor": "pig_21_tts"
+  },
+  "sheep_31_text": {
+    "raw_full_neighbor": "sheep_07_tts",
+    "raw_xy": [
+      -51.03285999331206,
+      -13.225022398867388
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "sheep_06_tts",
+    "source_centered_xy": [
+      0.05696519810379005,
+      -7.1674068181047295
+    ],
+    "source_centered_pca_neighbor": "sheep_12_sound"
+  },
+  "sheep_31_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      37.21148402648708,
+      17.637065138035425
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "sheep_19_sound",
+    "source_centered_xy": [
+      11.021033892885471,
+      -11.046662565123299
+    ],
+    "source_centered_pca_neighbor": "cow_01_sound"
+  },
+  "sheep_32_sound": {
+    "raw_full_neighbor": "sheep_07_tts",
+    "raw_xy": [
+      30.923064699881273,
+      -50.2922635799078
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "sheep_20_tts",
+    "source_centered_xy": [
+      14.0642008332088,
+      -10.260016987033216
+    ],
+    "source_centered_pca_neighbor": "sheep_19_text"
+  },
+  "sheep_32_text": {
+    "raw_full_neighbor": "sheep_08_sound",
+    "raw_xy": [
+      -77.76277189669923,
+      -21.70794245105281
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "sheep_19_tts",
+    "source_centered_xy": [
+      27.648797708839222,
+      -16.599929297853325
+    ],
+    "source_centered_pca_neighbor": "cow_03_sound"
+  },
+  "sheep_32_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      35.22070603107048,
+      34.73146194803978
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "sheep_02_text",
+    "source_centered_xy": [
+      7.319777391579119,
+      -8.980159011054742
+    ],
+    "source_centered_pca_neighbor": "sheep_10_sound"
+  },
+  "sheep_33_sound": {
+    "raw_full_neighbor": "sheep_07_tts",
+    "raw_xy": [
+      32.444156023474136,
+      -52.36640087304806
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "sheep_15_tts",
+    "source_centered_xy": [
+      13.190993937923459,
+      -10.983410064227012
+    ],
+    "source_centered_pca_neighbor": "sheep_19_text"
+  },
+  "sheep_33_text": {
+    "raw_full_neighbor": "sheep_13_tts",
+    "raw_xy": [
+      -78.93085536641712,
+      1.1738801882152394
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "sheep_03_tts",
+    "source_centered_xy": [
+      32.64970389662049,
+      -1.5897109649404895
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "sheep_33_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      34.30344068143224,
+      43.775635008035394
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "sheep_15_text",
+    "source_centered_xy": [
+      7.76009792825281,
+      -2.6986927631707984
+    ],
+    "source_centered_pca_neighbor": "cow_22_sound"
+  },
+  "sheep_34_sound": {
+    "raw_full_neighbor": "sheep_07_tts",
+    "raw_xy": [
+      30.061696452098865,
+      -24.8262081227758
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "sheep_20_tts",
+    "source_centered_xy": [
+      1.8309311979885714,
+      -0.5539923282686746
+    ],
+    "source_centered_pca_neighbor": "dog_11_tts"
+  },
+  "sheep_34_text": {
+    "raw_full_neighbor": "sheep_21_tts",
+    "raw_xy": [
+      -60.734427323597835,
+      -16.502388292793245
+    ],
+    "raw_pca_neighbor": "sheep_07_tts",
+    "source_centered_full_neighbor": "sheep_18_tts",
+    "source_centered_xy": [
+      47.731828189009576,
+      0.7614672940868062
+    ],
+    "source_centered_pca_neighbor": "cow_00_sound"
+  },
+  "sheep_34_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      35.72125589777813,
+      26.893258403439
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "sheep_02_text",
+    "source_centered_xy": [
+      17.33794157526599,
+      -5.478218458175039
+    ],
+    "source_centered_pca_neighbor": "cow_18_sound"
+  },
+  "sheep_35_sound": {
+    "raw_full_neighbor": "sheep_05_tts",
+    "raw_xy": [
+      33.766183313542356,
+      -35.62404349145339
+    ],
+    "raw_pca_neighbor": "crow_07_tts",
+    "source_centered_full_neighbor": "sheep_20_tts",
+    "source_centered_xy": [
+      2.416218598809039,
+      -5.894233487388144
+    ],
+    "source_centered_pca_neighbor": "pig_19_tts"
+  },
+  "sheep_35_text": {
+    "raw_full_neighbor": "sheep_21_tts",
+    "raw_xy": [
+      -58.820609948609466,
+      4.288208597129685
+    ],
+    "raw_pca_neighbor": "cat_07_tts",
+    "source_centered_full_neighbor": "sheep_20_tts",
+    "source_centered_xy": [
+      -11.657957755221819,
+      -5.328931327093693
+    ],
+    "source_centered_pca_neighbor": "cow_08_tts"
+  },
+  "sheep_35_tts": {
+    "raw_full_neighbor": "dog_10_sound",
+    "raw_xy": [
+      36.58163469617677,
+      28.34427269881506
+    ],
+    "raw_pca_neighbor": "dog_10_sound",
+    "source_centered_full_neighbor": "sheep_17_sound",
+    "source_centered_xy": [
+      6.047566774145287,
+      -8.895499480878605
+    ],
+    "source_centered_pca_neighbor": "sheep_00_sound"
+  }
+}

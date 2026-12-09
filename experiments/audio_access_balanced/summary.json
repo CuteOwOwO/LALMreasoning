@@ -1,0 +1,170 @@
+{
+  "valid_text_questions": {
+    "identify": true,
+    "one_0": false,
+    "two_0": false,
+    "one_1": false,
+    "two_1": false,
+    "one_2": false,
+    "two_2": false,
+    "one_3": false,
+    "two_3": false
+  },
+  "recognition_pass_by_clip": {
+    "cat_0": true,
+    "cat_1": true,
+    "cat_2": true,
+    "dog_0": true,
+    "dog_1": true,
+    "dog_2": true,
+    "rooster_0": true,
+    "rooster_1": true,
+    "rooster_2": true
+  },
+  "by_type": {
+    "identify": {
+      "all": {
+        "n": 9,
+        "correct": {
+          "text": 9,
+          "speech": 9,
+          "sound": 9,
+          "silence": 3
+        },
+        "non_letter_greedy": {
+          "text": 0,
+          "speech": 0,
+          "sound": 0,
+          "silence": 0
+        },
+        "paired_text_vs_speech": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        },
+        "paired_text_vs_sound": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        }
+      },
+      "text_and_recognition_pass": {
+        "n": 9,
+        "correct": {
+          "text": 9,
+          "speech": 9,
+          "sound": 9,
+          "silence": 3
+        },
+        "non_letter_greedy": {
+          "text": 0,
+          "speech": 0,
+          "sound": 0,
+          "silence": 0
+        },
+        "paired_text_vs_speech": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        },
+        "paired_text_vs_sound": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        }
+      }
+    },
+    "one_rule": {
+      "all": {
+        "n": 36,
+        "correct": {
+          "text": 24,
+          "speech": 18,
+          "sound": 23,
+          "silence": 12
+        },
+        "non_letter_greedy": {
+          "text": 3,
+          "speech": 0,
+          "sound": 0,
+          "silence": 0
+        },
+        "paired_text_vs_speech": {
+          "text_correct_other_wrong": 6,
+          "text_wrong_other_correct": 0
+        },
+        "paired_text_vs_sound": {
+          "text_correct_other_wrong": 1,
+          "text_wrong_other_correct": 0
+        }
+      },
+      "text_and_recognition_pass": {
+        "n": 0,
+        "correct": {
+          "text": 0,
+          "speech": 0,
+          "sound": 0,
+          "silence": 0
+        },
+        "non_letter_greedy": {
+          "text": 0,
+          "speech": 0,
+          "sound": 0,
+          "silence": 0
+        },
+        "paired_text_vs_speech": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        },
+        "paired_text_vs_sound": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        }
+      }
+    },
+    "two_rules": {
+      "all": {
+        "n": 36,
+        "correct": {
+          "text": 15,
+          "speech": 15,
+          "sound": 15,
+          "silence": 12
+        },
+        "non_letter_greedy": {
+          "text": 27,
+          "speech": 0,
+          "sound": 0,
+          "silence": 0
+        },
+        "paired_text_vs_speech": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        },
+        "paired_text_vs_sound": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        }
+      },
+      "text_and_recognition_pass": {
+        "n": 0,
+        "correct": {
+          "text": 0,
+          "speech": 0,
+          "sound": 0,
+          "silence": 0
+        },
+        "non_letter_greedy": {
+          "text": 0,
+          "speech": 0,
+          "sound": 0,
+          "silence": 0
+        },
+        "paired_text_vs_speech": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        },
+        "paired_text_vs_sound": {
+          "text_correct_other_wrong": 0,
+          "text_wrong_other_correct": 0
+        }
+      }
+    }
+  }
+}

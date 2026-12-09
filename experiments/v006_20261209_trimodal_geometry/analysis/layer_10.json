@@ -1,0 +1,5864 @@
+[
+  {
+    "task": "modality_nuisance",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "covariates",
+    "validation_balanced_accuracy": 0.8271604938271605,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.9197530864197532,
+    "test_accuracy": 0.9197530864197531,
+    "confusion": [
+      [
+        46,
+        0,
+        8
+      ],
+      [
+        0,
+        54,
+        0
+      ],
+      [
+        5,
+        0,
+        49
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      0.8765432098765432,
+      0.9506172839506173
+    ]
+  },
+  {
+    "task": "modality",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0,
+        0
+      ],
+      [
+        0,
+        54,
+        0
+      ],
+      [
+        0,
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "modality_a": 0,
+    "modality_b": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      1
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "modality_a": 0,
+    "modality_b": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      2
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "modality_a": 1,
+    "modality_b": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      1,
+      2
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_all",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "validation_balanced_accuracy": 0.8950617283950617,
+    "alpha": 0.01,
+    "test_balanced_accuracy": 0.8395061728395061,
+    "test_accuracy": 0.8395061728395061,
+    "confusion": [
+      [
+        12,
+        1,
+        0,
+        2,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        2,
+        0,
+        3,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        14,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        16,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        14,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      0.7654320987654321,
+      0.9135802469135802
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "source_modality": 0,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 0.9814814814814815,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.9814814814814815,
+    "test_accuracy": 0.9814814814814815,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.9444444444444444,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "source_modality": 0,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 0.9814814814814815,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.09259259259259259,
+    "test_accuracy": 0.09259259259259259,
+    "confusion": [
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        1
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.2037037037037037
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "source_modality": 0,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 0.9814814814814815,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.14814814814814814,
+    "test_accuracy": 0.14814814814814814,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        3,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.018518518518518517,
+      0.3703703703703704
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "source_modality": 1,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.037037037037037035,
+    "test_accuracy": 0.037037037037037035,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.1111111111111111
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "source_modality": 1,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "source_modality": 1,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.18518518518518517,
+    "test_accuracy": 0.18518518518518517,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.4444444444444444
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "source_modality": 2,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 0.6296296296296297,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.2222222222222222,
+    "test_accuracy": 0.2222222222222222,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.4444444444444444
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "source_modality": 2,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 0.6296296296296297,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.14814814814814814,
+    "test_accuracy": 0.14814814814814814,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.37037037037037035
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "raw",
+    "source_modality": 2,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 0.6296296296296297,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.6111111111111112,
+    "test_accuracy": 0.6111111111111112,
+    "confusion": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.38888888888888884,
+      0.8333333333333334
+    ]
+  },
+  {
+    "task": "modality",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0,
+        0
+      ],
+      [
+        0,
+        54,
+        0
+      ],
+      [
+        0,
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "modality_a": 0,
+    "modality_b": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      1
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "modality_a": 0,
+    "modality_b": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      2
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "modality_a": 1,
+    "modality_b": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      1,
+      2
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_all",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "validation_balanced_accuracy": 0.8950617283950617,
+    "alpha": 0.01,
+    "test_balanced_accuracy": 0.8395061728395061,
+    "test_accuracy": 0.8395061728395061,
+    "confusion": [
+      [
+        12,
+        1,
+        0,
+        2,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        16,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        12,
+        2,
+        0,
+        2,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        14,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        16,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        14,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      0.7654320987654321,
+      0.9135802469135802
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "source_modality": 0,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 0.9814814814814815,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "source_modality": 0,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 0.9814814814814815,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.12962962962962962,
+    "test_accuracy": 0.12962962962962962,
+    "confusion": [
+      [
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        0,
+        1
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.018518518518518517,
+      0.25925925925925924
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "source_modality": 0,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 0.9814814814814815,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.14814814814814814,
+    "test_accuracy": 0.14814814814814814,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        1,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.018518518518518517,
+      0.3703703703703704
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "source_modality": 1,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.037037037037037035,
+    "test_accuracy": 0.037037037037037035,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.09259259259259259
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "source_modality": 1,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "source_modality": 1,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.16666666666666666,
+    "test_accuracy": 0.16666666666666666,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        2,
+        0,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.4444444444444444
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "source_modality": 2,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 0.6296296296296297,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.24074074074074078,
+    "test_accuracy": 0.24074074074074073,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.5
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "source_modality": 2,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 0.6296296296296297,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.14814814814814814,
+    "test_accuracy": 0.14814814814814814,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.37037037037037035
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "anchor",
+    "normalization": "unit",
+    "source_modality": 2,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 0.6296296296296297,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.5925925925925926,
+    "test_accuracy": 0.5925925925925926,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.35185185185185186,
+      0.8333333333333334
+    ]
+  },
+  {
+    "task": "modality_nuisance",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "covariates",
+    "validation_balanced_accuracy": 0.8950617283950617,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.9259259259259259,
+    "test_accuracy": 0.9259259259259259,
+    "confusion": [
+      [
+        50,
+        0,
+        4
+      ],
+      [
+        8,
+        46,
+        0
+      ],
+      [
+        0,
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      0.8950617283950617,
+      0.95679012345679
+    ]
+  },
+  {
+    "task": "modality",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0,
+        0
+      ],
+      [
+        0,
+        54,
+        0
+      ],
+      [
+        0,
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "modality_a": 0,
+    "modality_b": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      1
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "modality_a": 0,
+    "modality_b": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      2
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "modality_a": 1,
+    "modality_b": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      1,
+      2
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_all",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "validation_balanced_accuracy": 0.9876543209876544,
+    "alpha": 0.01,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "source_modality": 0,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "source_modality": 0,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.16666666666666669,
+    "test_accuracy": 0.16666666666666666,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        3,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        4,
+        0,
+        0,
+        1
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.018518518518518517,
+      0.3703703703703704
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "source_modality": 0,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.1111111111111111,
+    "test_accuracy": 0.1111111111111111,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.3333333333333333
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "source_modality": 1,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.1851851851851852,
+    "test_accuracy": 0.18518518518518517,
+    "confusion": [
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.40740740740740744
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "source_modality": 1,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "source_modality": 1,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.25925925925925924,
+    "test_accuracy": 0.25925925925925924,
+    "confusion": [
+      [
+        1,
+        4,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.037037037037037035,
+      0.5
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "source_modality": 2,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 0.9629629629629631,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 0.2592592592592593,
+    "test_accuracy": 0.25925925925925924,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        2
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.037037037037037035,
+      0.5185185185185186
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "source_modality": 2,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 0.9629629629629631,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 0.2222222222222222,
+    "test_accuracy": 0.2222222222222222,
+    "confusion": [
+      [
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        3,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.07407407407407407,
+      0.38888888888888895
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "raw",
+    "source_modality": 2,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 0.9629629629629631,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 0.9074074074074076,
+    "test_accuracy": 0.9074074074074074,
+    "confusion": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.8333333333333334,
+      0.9814814814814815
+    ]
+  },
+  {
+    "task": "modality",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0,
+        0
+      ],
+      [
+        0,
+        54,
+        0
+      ],
+      [
+        0,
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "modality_a": 0,
+    "modality_b": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      1
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "modality_a": 0,
+    "modality_b": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      0,
+      2
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "modality_pairwise",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "modality_a": 1,
+    "modality_b": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        54,
+        0
+      ],
+      [
+        0,
+        54
+      ]
+    ],
+    "classes": [
+      1,
+      2
+    ],
+    "n_train": 432,
+    "n_val": 108,
+    "n_test": 108,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_all",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "validation_balanced_accuracy": 0.9876543209876544,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 0.9753086419753088,
+    "test_accuracy": 0.9753086419753086,
+    "confusion": [
+      [
+        17,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        17,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        16,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        18
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 648,
+    "n_val": 162,
+    "n_test": 162,
+    "concept_cluster_accuracy_ci": [
+      0.9506172839506173,
+      0.9938271604938271
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "source_modality": 0,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "source_modality": 0,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.1111111111111111,
+    "test_accuracy": 0.1111111111111111,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.2777777777777778
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "source_modality": 0,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.001,
+    "test_balanced_accuracy": 0.12962962962962965,
+    "test_accuracy": 0.12962962962962962,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.35185185185185186
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "source_modality": 1,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 0.25925925925925924,
+    "test_accuracy": 0.25925925925925924,
+    "confusion": [
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        3,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.07407407407407407,
+      0.48148148148148145
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "source_modality": 1,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 1.0,
+    "test_accuracy": 1.0,
+    "confusion": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      1.0,
+      1.0
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "source_modality": 1,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 1.0,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 0.14814814814814814,
+    "test_accuracy": 0.14814814814814814,
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.0,
+      0.37037037037037035
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "source_modality": 2,
+    "target_modality": 0,
+    "validation_balanced_accuracy": 0.9814814814814815,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 0.3888888888888889,
+    "test_accuracy": 0.3888888888888889,
+    "confusion": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        4,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        4
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.14814814814814817,
+      0.6296296296296297
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "source_modality": 2,
+    "target_modality": 1,
+    "validation_balanced_accuracy": 0.9814814814814815,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 0.462962962962963,
+    "test_accuracy": 0.46296296296296297,
+    "confusion": [
+      [
+        3,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.2962962962962963,
+      0.6296296296296297
+    ]
+  },
+  {
+    "task": "concept_transfer",
+    "layer": 10,
+    "view": "content_mean",
+    "normalization": "unit",
+    "source_modality": 2,
+    "target_modality": 2,
+    "validation_balanced_accuracy": 0.9814814814814815,
+    "alpha": 0.1,
+    "test_balanced_accuracy": 0.9629629629629631,
+    "test_accuracy": 0.9629629629629629,
+    "confusion": [
+      [
+        5,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ],
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "n_train": 216,
+    "n_val": 54,
+    "n_test": 54,
+    "concept_cluster_accuracy_ci": [
+      0.9074074074074076,
+      1.0
+    ]
+  }
+]

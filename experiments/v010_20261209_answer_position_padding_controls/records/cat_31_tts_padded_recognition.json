@@ -1,0 +1,1 @@
+{"case_id": "cat_31_tts_padded_recognition", "sample_id": "cat_31_tts", "pair_id": "cat_31", "concept": "cat", "modality": "tts", "variant": "padded", "task": "recognition", "gold": "a", "prediction": "a", "correct": true, "response": "(a)", "output_token_ids": [2877, 8, 151645], "input_tokens": 527, "hit_token_limit": false, "copied_from_v007": false}

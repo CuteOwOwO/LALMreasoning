@@ -1,0 +1,53 @@
+{
+  "host": "RLG99",
+  "physical_device": "0",
+  "resources": "Wed Dec  9 21:17:03 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 560.35.05              Driver Version: 560.35.05      CUDA Version: 12.6     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 3090        Off |   00000000:1C:00.0 Off |                  N/A |\n| 41%   30C    P2             35W /  350W |     264MiB /  24576MiB |      2%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA GeForce RTX 3090        Off |   00000000:1D:00.0 Off |                  N/A |\n|  0%   46C    P2            112W /  370W |    6495MiB /  20480MiB |     18%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   2  NVIDIA GeForce RTX 3090        Off |   00000000:3E:00.0 Off |                  N/A |\n| 42%   38C    P2            117W /  350W |    1204MiB /  24576MiB |     31%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   3  NVIDIA GeForce RTX 3090        Off |   00000000:3F:00.0 Off |                  N/A |\n| 42%   28C    P8             22W /  350W |       4MiB /  24576MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A   2307785      C   ...angus_MAI/.venv-research/bin/python        254MiB |\n|    1   N/A  N/A   1791483      C   /workspace/build/go/style_go                 3198MiB |\n|    1   N/A  N/A   1792451      C   /workspace/build/go/style_go                 3282MiB |\n|    2   N/A  N/A   2307799      C   ...on/candidates/astra-r001-c01/katago          0MiB |\n+-----------------------------------------------------------------------------------------+\n",
+  "torch": "2.8.0+cu128",
+  "numpy": "2.2.6",
+  "transformers": "4.57.1",
+  "model": "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "seed": 20261209,
+  "loader": "bf16 SDPA offline",
+  "decoding": "greedy 64, matched triplets per batch",
+  "hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v017_20261209_reversible_alignment/run.py": "d4abedee4cc8dd77382d75e7ef66f89d6f99222afc085b42720eebde6827e06e",
+    "/home/i_Angus/angus_LALM/experiments/v017_20261209_reversible_alignment/protocol.md": "0b397be3d138a6048d15d674f06a2ec049483d04e70bf231293320fd39ca01f3",
+    "/home/i_Angus/angus_LALM/experiments/v017_20261209_reversible_alignment/geometry.json": "cd3ee70f36553cfca39d3a081dedaf0f67228509465fd3be0c4081c8adfb100a",
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/manifest.jsonl": "eded87259fc2ecc11e08151267ac4c95e5403344a24237a18073e17511f73d87",
+    "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/run.py": "b4fa14e7eb91ca00f307c9a6abce38f041905c20e1572be89fcae3f998da6f06",
+    "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/predictions.jsonl": "c66e2114784e37fd624b3037e629b0aaa067860d67653a90cac4049a2063dfab",
+    "/home/i_Angus/angus_LALM/experiments/v012_20261209_modality_neutral_questions/manifest.jsonl": "a69543b95e3e6e052190bc1239d728e6be7a27423008b8aa01bbf7b33dc78bf8",
+    "/home/i_Angus/angus_LALM/experiments/v012_20261209_modality_neutral_questions/predictions.jsonl": "62e8c9c9c007846ed7f69229d61f2797cdde501e4035a8f3ea183c1089136c9d",
+    "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a/config.json": "ab122e112e2450f10cec59216185bd519ccd7529c79d4c1c00255d43b97a037d"
+  },
+  "status": "completed",
+  "seconds": 167.64733029389754,
+  "peak_bytes": 17755510784,
+  "recognition": {
+    "validation_sound": {
+      "counts": [
+        52,
+        49,
+        42
+      ],
+      "passed": false
+    },
+    "validation_tts": {
+      "counts": [
+        49,
+        49,
+        49
+      ],
+      "passed": true
+    },
+    "test_tts": {
+      "counts": [
+        53,
+        54,
+        54
+      ],
+      "passed": true
+    }
+  },
+  "behavior_sha256": "16f1a73c81d803fe3593d8ab3feef31be17f1784c3ac05ae72b6613f9a3611ee"
+}

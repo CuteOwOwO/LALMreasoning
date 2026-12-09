@@ -1,0 +1,1 @@
+{"sample_id": "sheep_30_tts", "pair_id": "sheep_30", "concept": "sheep", "split": "test", "modality": "tts", "condition": "random2", "alpha": 1.0, "task": "reasoning", "response": "(b) Grazing", "prediction": "b", "gold": "b", "correct": true, "generated_tokens": [1883, 8, 92930, 287, 151645], "hit_token_limit": false, "patched_positions": 115, "seconds": 0.308}

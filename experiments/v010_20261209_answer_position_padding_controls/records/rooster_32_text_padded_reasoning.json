@@ -1,0 +1,1 @@
+{"case_id": "rooster_32_text_padded_reasoning", "sample_id": "rooster_32_text", "pair_id": "rooster_32", "concept": "rooster", "modality": "text", "variant": "padded", "task": "reasoning", "gold": "c", "prediction": "d", "correct": false, "response": "(d)", "output_token_ids": [1500, 8, 151645], "hit_token_limit": false, "copied_from_v007": true}

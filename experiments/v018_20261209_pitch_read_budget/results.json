@@ -1,0 +1,1745 @@
+{
+  "python": "3.10.12",
+  "script_sha256": "8d4d5e2079778ff1e2102ae2dfc5a49c16c875940c016ba2c082f4402c8ab222",
+  "design_sha256": "9a5f09377476b3a3689bd93e2fa017c99e32485ff01ccf418a0302b6596db0b0",
+  "cells": [
+    {
+      "shift": 1,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 1,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 2,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 3,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 4,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 5,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 6,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 7,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 8,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 9,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 10,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "pitch",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "pitch",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 1,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "interval",
+      "encoding": "absolute",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 0,
+      "best_correct": 12,
+      "n": 144,
+      "optimal_columns": [
+        []
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 1,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "shift": 11,
+      "question": "interval",
+      "encoding": "relative",
+      "budget": 2,
+      "best_correct": 144,
+      "n": 144,
+      "optimal_columns": [
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ]
+}

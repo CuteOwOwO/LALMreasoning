@@ -1,0 +1,1 @@
+{"case_id": "dog_33_text_rot2", "sample_id": "dog_33_text", "pair_id": "dog_33", "concept": "dog", "modality": "text", "variant": "rot2", "task": "reasoning", "gold": "b", "prediction": "c", "correct": false, "response": "(c) Oviparous", "output_token_ids": [1337, 8, 506, 64197, 277, 782, 151645], "input_tokens": 100, "hit_token_limit": false, "copied_from_v007": false}

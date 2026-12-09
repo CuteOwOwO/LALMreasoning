@@ -1,0 +1,1 @@
+{"case_id": "pig_33_sound_rot0", "sample_id": "pig_33_sound", "pair_id": "pig_33", "concept": "pig", "modality": "sound", "variant": "rot0", "task": "reasoning", "gold": "d", "prediction": "c", "correct": false, "response": "(c)", "output_token_ids": [1337, 8, 151645], "hit_token_limit": false, "copied_from_v007": true}

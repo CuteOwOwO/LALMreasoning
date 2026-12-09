@@ -1,0 +1,33 @@
+{
+  "response": "(c)",
+  "prediction": "c",
+  "output_token_ids": [
+    1337,
+    8,
+    151645
+  ],
+  "input_tokens": 220,
+  "hit_token_limit": false,
+  "seconds": 0.2208,
+  "rendered_prompt_sha256": "f8351bbb790741e6dfb4df30e9353839af9ace13de48c076d1b7e31762994990",
+  "generated_key": "3c1950df997f809accb220cd6add9f57f68454276febe0fc80b5cea669946d2d",
+  "cache_reused": false,
+  "copied_from_v012": false,
+  "case_id": "cow_32_sound_rot3_audio_rotated",
+  "sample_id": "cow_32_sound",
+  "pair_id": "cow_32",
+  "concept": "cow",
+  "modality": "sound",
+  "variant": "rot3",
+  "condition": "audio_rotated",
+  "gold": "d",
+  "correct": false,
+  "stage1_correct": true,
+  "inferred_concept": "cow",
+  "rotated_concept": "crow",
+  "stage2_text": "The target animal is a crow.",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/cow_32_sound.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 227
+}

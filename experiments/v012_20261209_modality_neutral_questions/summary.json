@@ -1,0 +1,77 @@
+{
+  "by_modality": {
+    "sound": {
+      "n": 216,
+      "original_correct": 110,
+      "neutral_correct": 112,
+      "rescues": 11,
+      "harms": 9,
+      "unparsed": 0,
+      "truncated": 0,
+      "rewrite_gap": 0.009259259259259259,
+      "rewrite_gap_ci": [
+        -0.041666666666666664,
+        0.05092592592592592
+      ]
+    },
+    "text": {
+      "n": 216,
+      "original_correct": 132,
+      "neutral_correct": 128,
+      "rescues": 7,
+      "harms": 11,
+      "unparsed": 0,
+      "truncated": 0,
+      "rewrite_gap": -0.018518518518518517,
+      "rewrite_gap_ci": [
+        -0.05555555555555555,
+        0.018518518518518517
+      ]
+    },
+    "tts": {
+      "n": 216,
+      "original_correct": 101,
+      "neutral_correct": 103,
+      "rescues": 14,
+      "harms": 12,
+      "unparsed": 0,
+      "truncated": 0,
+      "rewrite_gap": 0.009259259259259259,
+      "rewrite_gap_ci": [
+        -0.05555555555555555,
+        0.08333333333333333
+      ]
+    }
+  },
+  "gaps": {
+    "text_vs_sound": {
+      "original_gap": 0.10185185185185185,
+      "neutral_gap": 0.07407407407407407,
+      "neutral_concept_cluster_ci": [
+        -0.018518518518518517,
+        0.1712962962962963
+      ]
+    },
+    "text_vs_tts": {
+      "original_gap": 0.14351851851851852,
+      "neutral_gap": 0.11574074074074074,
+      "neutral_concept_cluster_ci": [
+        0.023148148148148147,
+        0.21296296296296297
+      ]
+    },
+    "tts_vs_sound": {
+      "original_gap": -0.041666666666666664,
+      "neutral_gap": -0.041666666666666664,
+      "neutral_concept_cluster_ci": [
+        -0.08796296296296297,
+        0.013888888888888888
+      ]
+    }
+  },
+  "question_only": {
+    "n": 216,
+    "reference_hits": 80,
+    "unparsed": 5
+  }
+}

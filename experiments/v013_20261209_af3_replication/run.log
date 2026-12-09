@@ -1,0 +1,77 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 198/830 [00:00<00:00, 1978.59it/s]Loading weights:  67%|██████▋   | 556/830 [00:00<00:00, 2919.79it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 3891.64it/s]
+smoke cat_00_sound True '(A) cat'
+smoke cat_00_text True '(A) cat'
+smoke cat_00_tts True '(A) cat'
+smoke cow_00_sound True '(B) cow'
+smoke cow_00_text True '(B) cow'
+smoke cow_00_tts True '(B) cow'
+smoke crow_00_sound True '(C) crow'
+smoke crow_00_text True '(C) crow'
+smoke crow_00_tts True '(C) crow'
+smoke dog_00_sound True '(D) dog'
+smoke dog_00_text True '(D) dog'
+smoke dog_00_tts True '(D) dog'
+smoke frog_00_sound False '(C) crow'
+smoke frog_00_text False '(e'
+smoke frog_00_tts False '(e'
+smoke hen_00_sound False '(C) crow'
+smoke hen_00_text False '(f'
+smoke hen_00_tts True 'f'
+smoke pig_00_sound True '(g) pig'
+smoke pig_00_text True '(g) pig'
+smoke pig_00_tts True '(g) pig'
+smoke rooster_00_sound False '(C) crow'
+smoke rooster_00_text False '(C) crow'
+smoke rooster_00_tts False '(C) crow'
+smoke sheep_00_sound False '(B) cow'
+smoke sheep_00_text False '(s)'
+smoke sheep_00_tts False '(sheep)'
+features 1 /972 (30, 2, 3584)
+features 25 /972 (30, 2, 3584)
+features 49 /972 (30, 2, 3584)
+features 73 /972 (30, 2, 3584)
+features 97 /972 (30, 2, 3584)
+features 121 /972 (30, 2, 3584)
+features 145 /972 (30, 2, 3584)
+features 169 /972 (30, 2, 3584)
+features 193 /972 (30, 2, 3584)
+features 217 /972 (30, 2, 3584)
+features 241 /972 (30, 2, 3584)
+features 265 /972 (30, 2, 3584)
+features 289 /972 (30, 2, 3584)
+features 313 /972 (30, 2, 3584)
+features 337 /972 (30, 2, 3584)
+features 361 /972 (30, 2, 3584)
+features 385 /972 (30, 2, 3584)
+features 409 /972 (30, 2, 3584)
+features 433 /972 (30, 2, 3584)
+features 457 /972 (30, 2, 3584)
+features 481 /972 (30, 2, 3584)
+features 505 /972 (30, 2, 3584)
+features 529 /972 (30, 2, 3584)
+features 553 /972 (30, 2, 3584)
+features 577 /972 (30, 2, 3584)
+features 601 /972 (30, 2, 3584)
+features 625 /972 (30, 2, 3584)
+features 649 /972 (30, 2, 3584)
+features 673 /972 (30, 2, 3584)
+features 697 /972 (30, 2, 3584)
+features 721 /972 (30, 2, 3584)
+features 745 /972 (30, 2, 3584)
+features 769 /972 (30, 2, 3584)
+features 793 /972 (30, 2, 3584)
+features 817 /972 (30, 2, 3584)
+features 841 /972 (30, 2, 3584)
+features 865 /972 (30, 2, 3584)
+features 889 /972 (30, 2, 3584)
+features 913 /972 (30, 2, 3584)
+features 937 /972 (30, 2, 3584)
+features 961 /972 (30, 2, 3584)
+behavior 1 / 162 cat_30_sound True
+behavior 25 / 162 cow_32_sound True
+behavior 49 / 162 crow_34_sound True
+behavior 73 / 162 frog_30_sound False
+behavior 97 / 162 hen_32_sound False
+behavior 121 / 162 pig_34_sound True
+behavior 145 / 162 sheep_30_sound False
+{"status": "complete", "model": "nvidia/audio-flamingo-3-hf", "revision_from_local_manifest": "7d4bae64ee29878af6504ae6f6bb3e40492838ad", "model_path": "/mnt/local/i_Angus/audio_model_setup/models/audio-flamingo-3-hf", "host": "RLG99", "gpu_info": "0, NVIDIA GeForce RTX 3090, 24576 MiB, 6627 MiB, 9 %\n1, NVIDIA GeForce RTX 3090, 20480 MiB, 13070 MiB, 22 %\n2, NVIDIA GeForce RTX 3090, 24576 MiB, 2 MiB, 0 %\n3, NVIDIA GeForce RTX 3090, 24576 MiB, 12788 MiB, 18 %\n", "cuda_visible_devices": "2", "torch": "2.7.1+cu126", "transformers": "5.12.1", "dtype": "bfloat16", "script_sha256": "7ac1892c8652c35450358caf56f6d404812297f4d06bb3791b551f6eccf02884", "manifest_sha256": "eded87259fc2ecc11e08151267ac4c95e5403344a24237a18073e17511f73d87", "checkpoint_config_sha256": "547254e919aad4846ddd90340f30a9a935c3c4d033fead9cc1121ecdd3b13ef7", "native_system_prompt": true, "seed": 20261209, "max_new_tokens": 64, "hidden_size": 3584, "layers": ["merged_input", "block_1", "block_2", "block_3", "block_4", "block_5", "block_6", "block_7", "block_8", "block_9", "block_10", "block_11", "block_12", "block_13", "block_14", "block_15", "block_16", "block_17", "block_18", "block_19", "block_20", "block_21", "block_22", "block_23", "block_24", "block_25", "block_26", "block_27", "block_28", "final_norm"], "views": ["anchor", "content_mean"], "smoke_text_gate": false, "feature_count": 972, "behavior_count": 162, "elapsed_seconds": 164.6, "peak_allocated_bytes": 16734259712}

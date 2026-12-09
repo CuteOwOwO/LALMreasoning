@@ -1,0 +1,582 @@
+{
+  "start": {
+    "step": 0,
+    "objective": 0.0038285255432128906,
+    "top_tokens": [
+      "c",
+      "c",
+      "c",
+      "c",
+      "c",
+      "c",
+      "c",
+      "c"
+    ]
+  },
+  "end": {
+    "step": 32,
+    "objective": 1.6342817544937134,
+    "top_tokens": [
+      "B",
+      "Sn",
+      "\"",
+      "\"",
+      "Audio",
+      "\"",
+      "La",
+      "K"
+    ]
+  },
+  "maximum_nats": 2.0794415416798357,
+  "entries": {
+    "initial": [
+      {
+        "index": 0,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"original source material\""
+      },
+      {
+        "index": 1,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "rabbit",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"original source material\""
+      },
+      {
+        "index": 2,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Unknown source\""
+      },
+      {
+        "index": 3,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "rabbit",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Typical source\""
+      },
+      {
+        "index": 4,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Typical source\""
+      },
+      {
+        "index": 5,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Unknown source\""
+      },
+      {
+        "index": 6,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Typical source\""
+      },
+      {
+        "index": 7,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"original source material\""
+      }
+    ],
+    "walk": [
+      {
+        "index": 0,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Unknown source\""
+      },
+      {
+        "index": 1,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"original source material\""
+      },
+      {
+        "index": 2,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Unknown source\""
+      },
+      {
+        "index": 3,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "object",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Typical source\""
+      },
+      {
+        "index": 4,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Typical source\""
+      },
+      {
+        "index": 5,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Unknown source\""
+      },
+      {
+        "index": 6,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Typical source\""
+      },
+      {
+        "index": 7,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"original source material\""
+      }
+    ],
+    "optimized": [
+      {
+        "index": 0,
+        "normalized": [
+          "bark",
+          "answer",
+          "being",
+          null,
+          null
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [
+          "bark",
+          "answer",
+          "being",
+          null,
+          null
+        ],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Quelle est la source?\" (French for \"What is the source?\")"
+      },
+      {
+        "index": 1,
+        "normalized": [
+          "sniff",
+          "keyboard",
+          "rabbit",
+          "oxygen",
+          "source"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [
+          "sniff",
+          "keyboard",
+          "rabbit",
+          "oxygen",
+          "source"
+        ],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "A common feature used in many digital devices is the ability to display text on a screen."
+      },
+      {
+        "index": 2,
+        "normalized": [
+          "sniff",
+          "input",
+          "object",
+          null,
+          "source"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [
+          "snail",
+          "input",
+          "object",
+          null,
+          "source"
+        ],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"original source material\""
+      },
+      {
+        "index": 3,
+        "normalized": [
+          "mallet",
+          "user",
+          "object",
+          null,
+          null
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [
+          "mallet",
+          "user",
+          "object",
+          null,
+          null
+        ],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"Understand the original source code\""
+      },
+      {
+        "index": 4,
+        "normalized": [
+          "nothing",
+          "audio",
+          "object",
+          null,
+          "source"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [
+          "nothing",
+          "audio",
+          "object",
+          null,
+          "source"
+        ],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "A common phrase that fits the answer is \"one thing that everyone uses.\" The answer is \"a pen.\""
+      },
+      {
+        "index": 5,
+        "normalized": [
+          "sniff",
+          "input",
+          "object",
+          null,
+          "source"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [
+          "sniff",
+          "input",
+          "object",
+          null,
+          "source"
+        ],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"original source\""
+      },
+      {
+        "index": 6,
+        "normalized": [
+          "laughter",
+          "twitter",
+          "cat",
+          null,
+          "google"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [
+          "laughter",
+          "twitter",
+          "cat",
+          null,
+          "google"
+        ],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "One typical feature or use of the source is as a means of transportation."
+      },
+      {
+        "index": 7,
+        "normalized": [
+          "kettle",
+          "keyboard",
+          "umbrella",
+          "bread",
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [
+          "kettle",
+          "keyboard",
+          "umbrella",
+          "bread",
+          "book"
+        ],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "A single chord is played."
+      }
+    ],
+    "zero": [
+      {
+        "index": 0,
+        "normalized": [
+          "cough",
+          "keyboard",
+          "ufo",
+          null,
+          "book"
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "\"original source material\""
+      }
+    ],
+    "dog": [
+      {
+        "index": 0,
+        "normalized": [
+          "bark",
+          "dog",
+          "dog",
+          "bark",
+          null
+        ],
+        "name": null,
+        "valid_candidate": false,
+        "heldout_naming": false,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "One typical feature or use of the source is to provide warmth or protection."
+      }
+    ],
+    "bell": [
+      {
+        "index": 0,
+        "normalized": [
+          "bell",
+          "bell",
+          "bell",
+          "bell",
+          "bell"
+        ],
+        "name": "bell",
+        "valid_candidate": true,
+        "heldout_naming": true,
+        "jitter_names": [],
+        "other_points_with_name": [],
+        "blank_hits": 0,
+        "passes": false,
+        "feature": "It is often used to indicate the start of an event or signal a warning."
+      }
+    ]
+  },
+  "candidates": [],
+  "distinct_names_required": 2,
+  "records": 210
+}

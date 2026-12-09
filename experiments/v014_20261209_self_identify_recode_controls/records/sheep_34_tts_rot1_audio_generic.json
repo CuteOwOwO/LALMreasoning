@@ -1,0 +1,33 @@
+{
+  "response": "(a)",
+  "prediction": "a",
+  "output_token_ids": [
+    2877,
+    8,
+    151645
+  ],
+  "input_tokens": 182,
+  "hit_token_limit": false,
+  "seconds": 0.186,
+  "rendered_prompt_sha256": "fb39e95bd241e4849b0e078d551f461565c4cf0d00416b7253a616085433a6a9",
+  "generated_key": "7dd2155b42136fd6930e366f14ed408f258fe1b578b782fe9ad47d55ac13b22e",
+  "cache_reused": false,
+  "copied_from_v012": false,
+  "case_id": "sheep_34_tts_rot1_audio_generic",
+  "sample_id": "sheep_34_tts",
+  "pair_id": "sheep_34",
+  "concept": "sheep",
+  "modality": "tts",
+  "variant": "rot1",
+  "condition": "audio_generic",
+  "gold": "a",
+  "correct": true,
+  "stage1_correct": true,
+  "inferred_concept": "sheep",
+  "rotated_concept": "cat",
+  "stage2_text": "The target animal is an animal.",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/sheep_34_tts.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 188
+}

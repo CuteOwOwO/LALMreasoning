@@ -1,0 +1,1 @@
+{"sample_id": "rooster_34_tts", "pair_id": "rooster_34", "concept": "rooster", "split": "test", "modality": "tts", "condition": "random3", "alpha": 1.0, "task": "reasoning", "response": "(c) Walking", "prediction": "c", "gold": "c", "correct": true, "generated_tokens": [1337, 8, 39055, 151645], "hit_token_limit": false, "patched_positions": 86, "seconds": 0.248}

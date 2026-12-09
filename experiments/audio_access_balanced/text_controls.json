@@ -1,0 +1,461 @@
+{
+  "identify_cat": {
+    "pred": "C",
+    "choice_logits": [
+      10.25,
+      10.3125,
+      19.625
+    ],
+    "greedy_token": "C",
+    "top_tokens": [
+      "C",
+      "(C",
+      "The",
+      "(A",
+      "Cat"
+    ],
+    "input_tokens": 49
+  },
+  "identify_dog": {
+    "pred": "B",
+    "choice_logits": [
+      9.6875,
+      20.25,
+      8.4375
+    ],
+    "greedy_token": "B",
+    "top_tokens": [
+      "B",
+      "(B",
+      "The",
+      "D",
+      "Dog"
+    ],
+    "input_tokens": 49
+  },
+  "identify_rooster": {
+    "pred": "A",
+    "choice_logits": [
+      19.875,
+      11.4375,
+      11.9375
+    ],
+    "greedy_token": "A",
+    "top_tokens": [
+      "A",
+      "(A",
+      "The",
+      "(C",
+      "C"
+    ],
+    "input_tokens": 50
+  },
+  "one_0_cat": {
+    "pred": "C",
+    "choice_logits": [
+      11.0625,
+      12.5,
+      18.875
+    ],
+    "greedy_token": "C",
+    "top_tokens": [
+      "C",
+      "The",
+      "Based",
+      "(C",
+      "green"
+    ],
+    "input_tokens": 71
+  },
+  "one_0_dog": {
+    "pred": "B",
+    "choice_logits": [
+      13.625,
+      17.875,
+      16.125
+    ],
+    "greedy_token": "B",
+    "top_tokens": [
+      "B",
+      "Based",
+      "C",
+      "The",
+      "I"
+    ],
+    "input_tokens": 71
+  },
+  "one_0_rooster": {
+    "pred": "B",
+    "choice_logits": [
+      11.5,
+      17.5,
+      13.375
+    ],
+    "greedy_token": "B",
+    "top_tokens": [
+      "B",
+      "Based",
+      "The",
+      "C",
+      "(B"
+    ],
+    "input_tokens": 72
+  },
+  "two_0_cat": {
+    "pred": "C",
+    "choice_logits": [
+      13.9375,
+      14.0,
+      18.375
+    ],
+    "greedy_token": "C",
+    "top_tokens": [
+      "C",
+      "Based",
+      "The",
+      "According",
+      "(C"
+    ],
+    "input_tokens": 87
+  },
+  "two_0_dog": {
+    "pred": "C",
+    "choice_logits": [
+      14.4375,
+      15.1875,
+      17.125
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "C",
+      "The",
+      "I",
+      "B"
+    ],
+    "input_tokens": 87
+  },
+  "two_0_rooster": {
+    "pred": "C",
+    "choice_logits": [
+      13.125,
+      12.5,
+      17.125
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "C",
+      "The",
+      "According",
+      "Red"
+    ],
+    "input_tokens": 88
+  },
+  "one_1_cat": {
+    "pred": "C",
+    "choice_logits": [
+      11.375,
+      11.375,
+      18.75
+    ],
+    "greedy_token": "C",
+    "top_tokens": [
+      "C",
+      "The",
+      "Based",
+      "(C",
+      "Red"
+    ],
+    "input_tokens": 71
+  },
+  "one_1_dog": {
+    "pred": "B",
+    "choice_logits": [
+      12.875,
+      19.875,
+      14.25
+    ],
+    "greedy_token": "B",
+    "top_tokens": [
+      "B",
+      "Based",
+      "The",
+      "Blue",
+      "C"
+    ],
+    "input_tokens": 71
+  },
+  "one_1_rooster": {
+    "pred": "C",
+    "choice_logits": [
+      12.8125,
+      12.5625,
+      17.625
+    ],
+    "greedy_token": "C",
+    "top_tokens": [
+      "C",
+      "Based",
+      "The",
+      "(C",
+      "I"
+    ],
+    "input_tokens": 72
+  },
+  "two_1_cat": {
+    "pred": "C",
+    "choice_logits": [
+      14.3125,
+      15.25,
+      17.5
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "C",
+      "The",
+      "B",
+      "Red"
+    ],
+    "input_tokens": 87
+  },
+  "two_1_dog": {
+    "pred": "C",
+    "choice_logits": [
+      14.1875,
+      17.0,
+      17.875
+    ],
+    "greedy_token": "C",
+    "top_tokens": [
+      "C",
+      "Based",
+      "B",
+      "The",
+      "Blue"
+    ],
+    "input_tokens": 87
+  },
+  "two_1_rooster": {
+    "pred": "C",
+    "choice_logits": [
+      14.625,
+      15.3125,
+      16.5
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "C",
+      "The",
+      "B",
+      "A"
+    ],
+    "input_tokens": 88
+  },
+  "one_2_cat": {
+    "pred": "C",
+    "choice_logits": [
+      12.75,
+      15.9375,
+      18.375
+    ],
+    "greedy_token": "C",
+    "top_tokens": [
+      "C",
+      "Based",
+      "The",
+      "B",
+      "I"
+    ],
+    "input_tokens": 71
+  },
+  "one_2_dog": {
+    "pred": "B",
+    "choice_logits": [
+      12.125,
+      19.125,
+      14.0625
+    ],
+    "greedy_token": "B",
+    "top_tokens": [
+      "B",
+      "Based",
+      "The",
+      "I",
+      "Green"
+    ],
+    "input_tokens": 71
+  },
+  "one_2_rooster": {
+    "pred": "C",
+    "choice_logits": [
+      10.9375,
+      13.6875,
+      17.75
+    ],
+    "greedy_token": "C",
+    "top_tokens": [
+      "C",
+      "The",
+      "Based",
+      "(C",
+      "Blue"
+    ],
+    "input_tokens": 72
+  },
+  "two_2_cat": {
+    "pred": "B",
+    "choice_logits": [
+      14.1875,
+      17.5,
+      16.0
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "B",
+      "C",
+      "The",
+      "I"
+    ],
+    "input_tokens": 87
+  },
+  "two_2_dog": {
+    "pred": "B",
+    "choice_logits": [
+      14.125,
+      16.875,
+      15.875
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "B",
+      "C",
+      "The",
+      "I"
+    ],
+    "input_tokens": 87
+  },
+  "two_2_rooster": {
+    "pred": "B",
+    "choice_logits": [
+      14.6875,
+      16.375,
+      15.9375
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "The",
+      "B",
+      "C",
+      "A"
+    ],
+    "input_tokens": 88
+  },
+  "one_3_cat": {
+    "pred": "C",
+    "choice_logits": [
+      11.75,
+      14.625,
+      19.125
+    ],
+    "greedy_token": "C",
+    "top_tokens": [
+      "C",
+      "The",
+      "(C",
+      "Based",
+      "B"
+    ],
+    "input_tokens": 71
+  },
+  "one_3_dog": {
+    "pred": "B",
+    "choice_logits": [
+      14.5,
+      16.25,
+      16.25
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "C",
+      "B",
+      "The",
+      "green"
+    ],
+    "input_tokens": 71
+  },
+  "one_3_rooster": {
+    "pred": "B",
+    "choice_logits": [
+      12.4375,
+      18.125,
+      14.0625
+    ],
+    "greedy_token": "B",
+    "top_tokens": [
+      "B",
+      "Based",
+      "The",
+      "C",
+      "I"
+    ],
+    "input_tokens": 72
+  },
+  "two_3_cat": {
+    "pred": "B",
+    "choice_logits": [
+      14.3125,
+      19.125,
+      16.375
+    ],
+    "greedy_token": "B",
+    "top_tokens": [
+      "B",
+      "Based",
+      "The",
+      "C",
+      "According"
+    ],
+    "input_tokens": 87
+  },
+  "two_3_dog": {
+    "pred": "B",
+    "choice_logits": [
+      13.5625,
+      17.0,
+      16.625
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "B",
+      "C",
+      "The",
+      "I"
+    ],
+    "input_tokens": 87
+  },
+  "two_3_rooster": {
+    "pred": "C",
+    "choice_logits": [
+      14.1875,
+      15.25,
+      16.0
+    ],
+    "greedy_token": "Based",
+    "top_tokens": [
+      "Based",
+      "C",
+      "The",
+      "B",
+      "A"
+    ],
+    "input_tokens": 88
+  }
+}

@@ -1,0 +1,1 @@
+{"case_id": "frog_30_tts_rot3", "sample_id": "frog_30_tts", "pair_id": "frog_30", "concept": "frog", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c)", "output_token_ids": [1337, 8, 151645], "input_tokens": 239, "hit_token_limit": false, "copied_from_v007": false}

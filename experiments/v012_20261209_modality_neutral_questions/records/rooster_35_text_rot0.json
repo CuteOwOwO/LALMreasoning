@@ -1,0 +1,1 @@
+{"case_id": "rooster_35_text_rot0", "sample_id": "rooster_35_text", "pair_id": "rooster_35", "concept": "rooster", "modality": "text", "variant": "rot0", "task": "reasoning", "gold": "a", "prediction": "c", "correct": false, "response": "(c) Herbivore", "output_token_ids": [1337, 8, 73856, 344, 460, 151645], "input_tokens": 92, "hit_token_limit": false, "copied_from_v007": false}

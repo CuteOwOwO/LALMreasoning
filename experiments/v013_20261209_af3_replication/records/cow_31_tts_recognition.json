@@ -1,0 +1,21 @@
+{
+  "case_id": "cow_31_tts_recognition",
+  "sample_id": "cow_31_tts",
+  "pair_id": "cow_31",
+  "concept": "cow",
+  "modality": "tts",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "b",
+  "prediction": "b",
+  "correct": true,
+  "response": "(B) cow",
+  "output_token_ids": [
+    5349,
+    8,
+    19362,
+    151645
+  ],
+  "input_tokens": 133,
+  "hit_token_limit": false
+}

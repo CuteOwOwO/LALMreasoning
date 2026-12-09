@@ -1,0 +1,1 @@
+{"sample_id": "pig_33_sound", "pair_id": "pig_33", "concept": "pig", "split": "test", "modality": "sound", "condition": "random3", "alpha": 1.0, "task": "recognition", "response": "(g)", "prediction": "g", "gold": "g", "correct": true, "generated_tokens": [3268, 8, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.21}

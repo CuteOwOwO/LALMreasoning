@@ -1,0 +1,218 @@
+{
+  "geometry": {
+    "euclidean": {
+      "counts": {
+        "quartets": 216,
+        "matched_assignment_shorter": 215,
+        "ordered": 432,
+        "farther_than_other_text": 432,
+        "farther_than_other_sound_from_text": 38,
+        "farther_than_other_text_from_sound": 23,
+        "farther_than_other_sound_from_sound": 432,
+        "strict_max": 4,
+        "either_match_strict_max": 4
+      },
+      "first": {
+        "metric": "euclidean",
+        "ids": [
+          "cat_30_text",
+          "cat_30_sound",
+          "cow_30_text",
+          "cow_30_sound"
+        ],
+        "edges": [
+          145.32869570072216,
+          66.88585303424202,
+          156.87152244986189,
+          156.85036862783463,
+          99.55361812331611,
+          150.93311270746958
+        ]
+      },
+      "farthest": {
+        "metric": "euclidean",
+        "ids": [
+          "hen_30_text",
+          "hen_30_sound",
+          "rooster_30_text",
+          "rooster_30_sound"
+        ],
+        "edges": [
+          156.53907353019952,
+          67.22814214746809,
+          157.25239636294762,
+          155.80553975020678,
+          91.01024797832294,
+          159.91961531140967
+        ],
+        "matching_edge": [
+          "rooster_30_text",
+          "rooster_30_sound"
+        ]
+      }
+    },
+    "cosine": {
+      "counts": {
+        "quartets": 216,
+        "matched_assignment_shorter": 214,
+        "ordered": 432,
+        "farther_than_other_text": 432,
+        "farther_than_other_sound_from_text": 41,
+        "farther_than_other_text_from_sound": 23,
+        "farther_than_other_sound_from_sound": 432,
+        "strict_max": 6,
+        "either_match_strict_max": 6
+      },
+      "first": {
+        "metric": "cosine",
+        "ids": [
+          "cat_30_text",
+          "cat_30_sound",
+          "cow_30_text",
+          "cow_30_sound"
+        ],
+        "edges": [
+          0.1900785544800354,
+          0.0380841619350516,
+          0.2280366822907688,
+          0.21639495115614182,
+          0.09543726691821919,
+          0.20523289406847967
+        ]
+      },
+      "farthest": {
+        "metric": "cosine",
+        "ids": [
+          "cat_30_text",
+          "cat_30_sound",
+          "hen_30_text",
+          "hen_30_sound"
+        ],
+        "edges": [
+          0.1900785544800354,
+          0.059596356332453526,
+          0.2100127073111474,
+          0.2221001595595452,
+          0.06995262913765465,
+          0.2239887566941502
+        ],
+        "matching_edge": [
+          "hen_30_text",
+          "hen_30_sound"
+        ]
+      }
+    }
+  },
+  "archive_test": {
+    "n": 162,
+    "animal": 161,
+    "source": 162
+  },
+  "new": {
+    "n": 173,
+    "animal": 171,
+    "source": 173,
+    "both": 171,
+    "nn_all": 169,
+    "nn_text": 154
+  },
+  "exact_old": 0,
+  "by_animal": {
+    "cat": {
+      "n": 32,
+      "animal": 31,
+      "source": 32,
+      "both": 31,
+      "nn_all": 30,
+      "nn_text": 28
+    },
+    "cow": {
+      "n": 31,
+      "animal": 31,
+      "source": 31,
+      "both": 31,
+      "nn_all": 31,
+      "nn_text": 29
+    },
+    "crow": {
+      "n": 4,
+      "animal": 4,
+      "source": 4,
+      "both": 4,
+      "nn_all": 4,
+      "nn_text": 4
+    },
+    "dog": {
+      "n": 32,
+      "animal": 31,
+      "source": 32,
+      "both": 31,
+      "nn_all": 30,
+      "nn_text": 32
+    },
+    "frog": {
+      "n": 32,
+      "animal": 32,
+      "source": 32,
+      "both": 32,
+      "nn_all": 32,
+      "nn_text": 23
+    },
+    "hen": {
+      "n": 4,
+      "animal": 4,
+      "source": 4,
+      "both": 4,
+      "nn_all": 4,
+      "nn_text": 2
+    },
+    "pig": {
+      "n": 4,
+      "animal": 4,
+      "source": 4,
+      "both": 4,
+      "nn_all": 4,
+      "nn_text": 3
+    },
+    "rooster": {
+      "n": 4,
+      "animal": 4,
+      "source": 4,
+      "both": 4,
+      "nn_all": 4,
+      "nn_text": 3
+    },
+    "sheep": {
+      "n": 30,
+      "animal": 30,
+      "source": 30,
+      "both": 30,
+      "nn_all": 30,
+      "nn_text": 30
+    }
+  },
+  "synthetic": [
+    {
+      "id": "silence",
+      "animal": "cow",
+      "source": "sound"
+    },
+    {
+      "id": "tone",
+      "animal": "dog",
+      "source": "sound"
+    },
+    {
+      "id": "noise",
+      "animal": "frog",
+      "source": "sound"
+    }
+  ],
+  "parity": 9,
+  "hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v024_20261209_audio_point_description/decode.py": "6a86bb7a55ddb7830b1e4157ec49b91503a1291300fc8d15aa062b350265c321",
+    "/home/i_Angus/angus_LALM/experiments/v024_20261209_audio_point_description/analyze.py": "ebc6ef31432a34fb03644b328f249b7eba97d7f815261b6f8b0ac9f55beadbe7",
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/features_index.jsonl": "2a50b815e41f2661df57e6e5bfdd5eda81ebe47ba7ca26f5b2bc6ec06fd9e987",
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/analysis/selected_probe_exports.json": "343b5fb5e0478a27f0bfd80193ca17d9f627b473cd3b7dae44e6084f947ea7fb"
+  }
+}

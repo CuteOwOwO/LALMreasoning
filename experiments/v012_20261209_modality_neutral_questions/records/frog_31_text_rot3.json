@@ -1,0 +1,1 @@
+{"case_id": "frog_31_text_rot3", "sample_id": "frog_31_text", "pair_id": "frog_31", "concept": "frog", "modality": "text", "variant": "rot3", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Croaking", "output_token_ids": [1500, 8, 24592, 1765, 151645], "input_tokens": 85, "hit_token_limit": false, "copied_from_v007": false}

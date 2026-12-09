@@ -1,0 +1,1 @@
+{"case_id": "rooster_33_text_rot1", "sample_id": "rooster_33_text", "pair_id": "rooster_33", "concept": "rooster", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Tentacles", "output_token_ids": [1500, 8, 66580, 18209, 151645], "input_tokens": 93, "hit_token_limit": false, "copied_from_v007": false}

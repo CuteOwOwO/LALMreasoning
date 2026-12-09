@@ -1,0 +1,1 @@
+{"case_id": "dog_35_text_padded_reasoning", "sample_id": "dog_35_text", "pair_id": "dog_35", "concept": "dog", "modality": "text", "variant": "padded", "task": "reasoning", "gold": "c", "prediction": "d", "correct": false, "response": "(d)", "output_token_ids": [1500, 8, 151645], "hit_token_limit": false, "copied_from_v007": true}

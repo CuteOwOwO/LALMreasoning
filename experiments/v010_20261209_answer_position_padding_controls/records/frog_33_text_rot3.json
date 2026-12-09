@@ -1,0 +1,1 @@
+{"case_id": "frog_33_text_rot3", "sample_id": "frog_33_text", "pair_id": "frog_33", "concept": "frog", "modality": "text", "variant": "rot3", "task": "reasoning", "gold": "b", "prediction": "b", "correct": true, "response": "(b) Insectivore", "output_token_ids": [1883, 8, 758, 9687, 344, 460, 151645], "input_tokens": 112, "hit_token_limit": false, "copied_from_v007": false}

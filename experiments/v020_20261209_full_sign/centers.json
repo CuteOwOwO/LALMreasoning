@@ -1,0 +1,36 @@
+{
+  "sound": {
+    "identity": {
+      "audio_only": 6,
+      "both": 6,
+      "n": 54
+    },
+    "negate": {
+      "audio_only": 4,
+      "both": 6,
+      "n": 54
+    },
+    "random_sign": {
+      "audio_only": 16,
+      "both": 6,
+      "n": 54
+    }
+  },
+  "tts": {
+    "identity": {
+      "audio_only": 4,
+      "both": 4,
+      "n": 54
+    },
+    "negate": {
+      "audio_only": 3,
+      "both": 4,
+      "n": 54
+    },
+    "random_sign": {
+      "audio_only": 8,
+      "both": 4,
+      "n": 54
+    }
+  }
+}

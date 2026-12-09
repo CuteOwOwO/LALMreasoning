@@ -1,0 +1,1 @@
+{"case_id": "cow_35_tts_rot0", "sample_id": "cow_35_tts", "pair_id": "cow_35", "concept": "cow", "modality": "tts", "variant": "rot0", "task": "reasoning", "gold": "a", "prediction": "a", "correct": true, "response": "(a)", "output_token_ids": [2877, 8, 151645], "input_tokens": 137, "hit_token_limit": false, "copied_from_v007": false}

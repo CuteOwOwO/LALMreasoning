@@ -1,0 +1,32 @@
+{
+  "case_id": "pig_32_sound_rot2_direct",
+  "sample_id": "pig_32_sound",
+  "pair_id": "pig_32",
+  "concept": "pig",
+  "modality": "sound",
+  "variant": "rot2",
+  "task": "reasoning",
+  "gold": "c",
+  "prediction": "d",
+  "correct": false,
+  "response": "(d)",
+  "output_token_ids": [
+    1500,
+    8,
+    151645
+  ],
+  "input_tokens": 219,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": false,
+  "inferred_concept": "crow",
+  "rotated_concept": "dog",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/pig_32_sound.json",
+  "stage1_output_tokens": 4,
+  "stage1_input_tokens": 227
+}

@@ -1,0 +1,47 @@
+{
+  "cat_identify": {
+    "pred": "A",
+    "gold": "A",
+    "greedy_token": "A"
+  },
+  "cat_one_rule": {
+    "pred": "B",
+    "gold": "B",
+    "greedy_token": "B"
+  },
+  "cat_two_rules": {
+    "pred": "C",
+    "gold": "C",
+    "greedy_token": "C"
+  },
+  "dog_identify": {
+    "pred": "C",
+    "gold": "C",
+    "greedy_token": "C"
+  },
+  "dog_one_rule": {
+    "pred": "B",
+    "gold": "A",
+    "greedy_token": "B"
+  },
+  "dog_two_rules": {
+    "pred": "C",
+    "gold": "C",
+    "greedy_token": "C"
+  },
+  "rooster_identify": {
+    "pred": "B",
+    "gold": "B",
+    "greedy_token": "B"
+  },
+  "rooster_one_rule": {
+    "pred": "C",
+    "gold": "C",
+    "greedy_token": "C"
+  },
+  "rooster_two_rules": {
+    "pred": "B",
+    "gold": "C",
+    "greedy_token": "Based"
+  }
+}

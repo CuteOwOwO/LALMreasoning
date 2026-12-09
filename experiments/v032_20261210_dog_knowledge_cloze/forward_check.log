@@ -1,0 +1,8 @@
+index, memory.used [MiB], utilization.gpu [%]
+0, 498 MiB, 92 %
+1, 498 MiB, 95 %
+2, 1745 MiB, 99 %
+3, 4 MiB, 0 %
+
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:00<00:00, 29.72it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 42.87it/s]
+[{'subject': 'dog_01_sound', 'key': 'recognition0', 'delta': 2.384185791015625e-07, 'full_delta': 0.0010560154914855957}, {'subject': 'dog_01_sound', 'key': 'test_7_1', 'delta': 0.015171229839324951, 'full_delta': 0.0055481791496276855}, {'subject': 'dog_01_sound', 'key': 'dev_0', 'delta': 2.0675827272498282e-08, 'full_delta': 5.630031228065491e-05}, {'subject': 'dog_01_sound', 'key': 'test_7', 'delta': 0.0016279276460409164, 'full_delta': 0.013116300106048584}, {'subject': 'dog_01_text', 'key': 'recognition0', 'delta': 1.1920928955078125e-07, 'full_delta': 5.245208740234375e-06}, {'subject': 'dog_01_text', 'key': 'test_7_1', 'delta': 0.012464165687561035, 'full_delta': 0.001710250973701477}, {'subject': 'dog_01_text', 'key': 'dev_0', 'delta': 2.2130052457214333e-08, 'full_delta': 0.010551393032073975}, {'subject': 'dog_01_text', 'key': 'test_7', 'delta': 0.0, 'full_delta': 0.006511211395263672}, {'subject': 'dog_01_tts', 'key': 'recognition0', 'delta': 7.152557373046875e-07, 'full_delta': 9.5367431640625e-07}, {'subject': 'dog_01_tts', 'key': 'test_7_1', 'delta': 0.0, 'full_delta': 0.00015924125909805298}, {'subject': 'dog_01_tts', 'key': 'dev_0', 'delta': 3.5762786865234375e-07, 'full_delta': 0.011716485023498535}, {'subject': 'dog_01_tts', 'key': 'test_7', 'delta': 0.002980053424835205, 'full_delta': 0.009511888027191162}]

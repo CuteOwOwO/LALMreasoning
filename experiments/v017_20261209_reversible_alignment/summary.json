@@ -1,0 +1,128 @@
+{
+  "n": 1134,
+  "sha256": "16f1a73c81d803fe3593d8ab3feef31be17f1784c3ac05ae72b6613f9a3611ee",
+  "cells": {
+    "validation_sound_recognition": {
+      "counts": {
+        "identity": {
+          "n": 54,
+          "correct": 52,
+          "unparsed": 0,
+          "relative_change_mean": 0.0
+        },
+        "target": {
+          "n": 54,
+          "correct": 49,
+          "unparsed": 0,
+          "relative_change_mean": 0.5337953975907078
+        },
+        "sham": {
+          "n": 54,
+          "correct": 42,
+          "unparsed": 0,
+          "relative_change_mean": 0.5123606980950745
+        }
+      },
+      "parity": {
+        "baseline_response_equal": 4,
+        "baseline_score_equal": 1
+      }
+    },
+    "validation_tts_recognition": {
+      "counts": {
+        "identity": {
+          "n": 54,
+          "correct": 49,
+          "unparsed": 0,
+          "relative_change_mean": 0.0
+        },
+        "target": {
+          "n": 54,
+          "correct": 49,
+          "unparsed": 0,
+          "relative_change_mean": 0.5389106571674347
+        },
+        "sham": {
+          "n": 54,
+          "correct": 49,
+          "unparsed": 0,
+          "relative_change_mean": 0.49182148112191093
+        }
+      },
+      "parity": {
+        "baseline_response_equal": 4,
+        "baseline_score_equal": 0
+      }
+    },
+    "test_tts_recognition": {
+      "counts": {
+        "identity": {
+          "n": 54,
+          "correct": 53,
+          "unparsed": 0,
+          "relative_change_mean": 0.0
+        },
+        "target": {
+          "n": 54,
+          "correct": 54,
+          "unparsed": 0,
+          "relative_change_mean": 0.5511974681306768
+        },
+        "sham": {
+          "n": 54,
+          "correct": 54,
+          "unparsed": 0,
+          "relative_change_mean": 0.48853113419479793
+        }
+      },
+      "parity": {
+        "baseline_response_equal": 1,
+        "baseline_score_equal": 0
+      }
+    },
+    "test_tts_qa": {
+      "counts": {
+        "identity": {
+          "n": 216,
+          "correct": 102,
+          "unparsed": 0,
+          "relative_change_mean": 0.0
+        },
+        "target": {
+          "n": 216,
+          "correct": 94,
+          "unparsed": 0,
+          "relative_change_mean": 0.5511974681306768
+        },
+        "sham": {
+          "n": 216,
+          "correct": 94,
+          "unparsed": 0,
+          "relative_change_mean": 0.48853113419479793
+        }
+      },
+      "parity": {
+        "baseline_response_equal": 8,
+        "baseline_score_equal": 3
+      },
+      "target_minus_identity": {
+        "pp": -3.7037037037037033,
+        "interval_pp": [
+          -8.796296296296296,
+          0.0
+        ],
+        "rescued": 5,
+        "harmed": 13
+      },
+      "target_minus_sham": {
+        "pp": -7.709882115452476e-17,
+        "interval_pp": [
+          -2.7777777777777777,
+          2.7777777777777777
+        ],
+        "rescued": 8,
+        "harmed": 8
+      }
+    }
+  }
+}

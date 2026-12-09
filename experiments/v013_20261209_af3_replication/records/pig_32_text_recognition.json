@@ -1,0 +1,21 @@
+{
+  "case_id": "pig_32_text_recognition",
+  "sample_id": "pig_32_text",
+  "pair_id": "pig_32",
+  "concept": "pig",
+  "modality": "text",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "g",
+  "prediction": "g",
+  "correct": true,
+  "response": "(g) pig",
+  "output_token_ids": [
+    3268,
+    8,
+    23694,
+    151645
+  ],
+  "input_tokens": 118,
+  "hit_token_limit": false
+}

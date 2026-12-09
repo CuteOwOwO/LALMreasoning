@@ -1,0 +1,1 @@
+{"sample_id": "sheep_32_sound", "pair_id": "sheep_32", "concept": "sheep", "split": "test", "modality": "sound", "condition": "baseline", "alpha": 0.0, "task": "recognition", "response": "(i) sheep", "prediction": "i", "gold": "i", "correct": true, "generated_tokens": [1956, 8, 31912, 151645], "hit_token_limit": false, "patched_positions": 31, "seconds": 0.223}

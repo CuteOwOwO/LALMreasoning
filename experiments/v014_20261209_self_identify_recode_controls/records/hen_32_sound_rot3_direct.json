@@ -1,0 +1,32 @@
+{
+  "case_id": "hen_32_sound_rot3_direct",
+  "sample_id": "hen_32_sound",
+  "pair_id": "hen_32",
+  "concept": "hen",
+  "modality": "sound",
+  "variant": "rot3",
+  "task": "reasoning",
+  "gold": "d",
+  "prediction": "c",
+  "correct": false,
+  "response": "(c)",
+  "output_token_ids": [
+    1337,
+    8,
+    151645
+  ],
+  "input_tokens": 212,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": true,
+  "inferred_concept": "hen",
+  "rotated_concept": "pig",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/hen_32_sound.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 227
+}

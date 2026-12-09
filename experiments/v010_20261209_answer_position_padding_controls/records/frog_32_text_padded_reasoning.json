@@ -1,0 +1,1 @@
+{"case_id": "frog_32_text_padded_reasoning", "sample_id": "frog_32_text", "pair_id": "frog_32", "concept": "frog", "modality": "text", "variant": "padded", "task": "reasoning", "gold": "a", "prediction": "a", "correct": true, "response": "(a)", "output_token_ids": [2877, 8, 151645], "hit_token_limit": false, "copied_from_v007": true}

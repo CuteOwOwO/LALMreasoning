@@ -1,0 +1,18 @@
+{
+  "status": "loading",
+  "model": "nvidia/audio-flamingo-3-hf",
+  "revision_from_local_manifest": "7d4bae64ee29878af6504ae6f6bb3e40492838ad",
+  "model_path": "/mnt/local/i_Angus/audio_model_setup/models/audio-flamingo-3-hf",
+  "host": "RLG99",
+  "gpu_info": "0, NVIDIA GeForce RTX 3090, 24576 MiB, 6627 MiB, 7 %\n1, NVIDIA GeForce RTX 3090, 20480 MiB, 13070 MiB, 24 %\n2, NVIDIA GeForce RTX 3090, 24576 MiB, 2 MiB, 0 %\n3, NVIDIA GeForce RTX 3090, 24576 MiB, 12788 MiB, 27 %\n",
+  "cuda_visible_devices": "2",
+  "torch": "2.7.1+cu126",
+  "transformers": "5.12.1",
+  "dtype": "bfloat16",
+  "script_sha256": "a38f6006eab1aa376dcf32f4c9b84e6a22c169dff7c917739c171a3b75aef2d0",
+  "manifest_sha256": "eded87259fc2ecc11e08151267ac4c95e5403344a24237a18073e17511f73d87",
+  "checkpoint_config_sha256": "547254e919aad4846ddd90340f30a9a935c3c4d033fead9cc1121ecdd3b13ef7",
+  "native_system_prompt": true,
+  "seed": 20261209,
+  "max_new_tokens": 64
+}

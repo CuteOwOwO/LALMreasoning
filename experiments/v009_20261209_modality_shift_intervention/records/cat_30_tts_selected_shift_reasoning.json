@@ -1,0 +1,1 @@
+{"sample_id": "cat_30_tts", "pair_id": "cat_30", "concept": "cat", "split": "test", "modality": "tts", "condition": "selected_shift", "alpha": 1.0, "task": "reasoning", "response": "(d) Insect trap", "prediction": "d", "gold": "b", "correct": false, "generated_tokens": [1500, 8, 758, 9687, 22862, 151645], "hit_token_limit": false, "patched_positions": 114, "seconds": 0.461}

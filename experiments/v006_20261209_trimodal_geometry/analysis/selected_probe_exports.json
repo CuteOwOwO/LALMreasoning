@@ -1,0 +1,42 @@
+[
+  {
+    "file": "selected_concept_all_anchor_L31.npz",
+    "sha256": "f36bf74907839e511506c7402773a40c6360210249c8a74a53b0274b8f33ce0f",
+    "task": "concept_all",
+    "view": "anchor",
+    "layer": 31,
+    "alpha": 0.001,
+    "test_prediction_parity": true,
+    "application": "classes[argmax(raw_float_hidden @ weights + bias)]"
+  },
+  {
+    "file": "selected_modality_anchor_L31.npz",
+    "sha256": "0cc2bae5da1008b7e0916006432e95f72045537359ae0c061a9b8a204baa5f95",
+    "task": "modality",
+    "view": "anchor",
+    "layer": 31,
+    "alpha": 0.001,
+    "test_prediction_parity": true,
+    "application": "classes[argmax(raw_float_hidden @ weights + bias)]"
+  },
+  {
+    "file": "selected_concept_all_content_mean_L8.npz",
+    "sha256": "52dc2417c6de21c01e3617ad55e8eef54b391e4b3b0c629292c1de710765a915",
+    "task": "concept_all",
+    "view": "content_mean",
+    "layer": 8,
+    "alpha": 0.1,
+    "test_prediction_parity": true,
+    "application": "classes[argmax(raw_float_hidden @ weights + bias)]"
+  },
+  {
+    "file": "selected_modality_content_mean_L8.npz",
+    "sha256": "2894008479006f1c276b78a8ca04ca9e8c95df938180d7b0a38583431a8d5758",
+    "task": "modality",
+    "view": "content_mean",
+    "layer": 8,
+    "alpha": 0.001,
+    "test_prediction_parity": true,
+    "application": "classes[argmax(raw_float_hidden @ weights + bias)]"
+  }
+]

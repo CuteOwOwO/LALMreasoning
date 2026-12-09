@@ -1,0 +1,21 @@
+{
+  "case_id": "crow_31_text_recognition",
+  "sample_id": "crow_31_text",
+  "pair_id": "crow_31",
+  "concept": "crow",
+  "modality": "text",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "c",
+  "prediction": "c",
+  "correct": true,
+  "response": "(C) crow",
+  "output_token_ids": [
+    3025,
+    8,
+    9276,
+    151645
+  ],
+  "input_tokens": 110,
+  "hit_token_limit": false
+}

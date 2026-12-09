@@ -1,0 +1,1 @@
+{"case_id": "hen_33_sound_rot2", "sample_id": "hen_33_sound", "pair_id": "hen_33", "concept": "hen", "modality": "sound", "variant": "rot2", "task": "reasoning", "gold": "a", "prediction": "c", "correct": false, "response": "(c) Swimming", "output_token_ids": [1337, 8, 74700, 151645], "input_tokens": 243, "hit_token_limit": false, "copied_from_v007": false}

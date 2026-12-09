@@ -1,0 +1,23 @@
+{
+  "model": "Qwen/Qwen2-Audio-7B-Instruct",
+  "revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "seed": 20261209,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "bfloat16",
+  "layers_block_output_1_indexed": [
+    8,
+    16,
+    24
+  ],
+  "patch": "replace final prompt token after selected block; one donor per forward",
+  "score": "argmax over logits for tokenizer single-token A/B/C at the final prompt position",
+  "candidate_token_ids": [
+    32,
+    33,
+    34
+  ],
+  "peak_allocated_bytes": 16887277056,
+  "elapsed_seconds": 26.5
+}

@@ -1,0 +1,32 @@
+{
+  "case_id": "hen_30_sound_rot3_direct",
+  "sample_id": "hen_30_sound",
+  "pair_id": "hen_30",
+  "concept": "hen",
+  "modality": "sound",
+  "variant": "rot3",
+  "task": "reasoning",
+  "gold": "a",
+  "prediction": "a",
+  "correct": true,
+  "response": "(a)",
+  "output_token_ids": [
+    2877,
+    8,
+    151645
+  ],
+  "input_tokens": 220,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": false,
+  "inferred_concept": "crow",
+  "rotated_concept": "dog",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/hen_30_sound.json",
+  "stage1_output_tokens": 4,
+  "stage1_input_tokens": 227
+}

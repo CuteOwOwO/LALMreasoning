@@ -1,0 +1,1 @@
+{"case_id": "dog_32_sound_rot1", "sample_id": "dog_32_sound", "pair_id": "dog_32", "concept": "dog", "modality": "sound", "variant": "rot1", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d)", "output_token_ids": [1500, 8, 151645], "input_tokens": 219, "hit_token_limit": false, "copied_from_v007": false}

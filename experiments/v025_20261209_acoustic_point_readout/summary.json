@@ -1,0 +1,35 @@
+{
+  "metrics": {
+    "duration_seconds": {
+      "mean_abs_log2": 0.16927176501215524,
+      "baseline_mean_abs_log2": 0.6084982342238291,
+      "median_abs_error": 0.27137583282845057,
+      "baseline_median_abs_error": 0.0831950798444332,
+      "spearman": 0.852403835439868,
+      "coverage": 0.8092485549132948
+    },
+    "spectral_median_hz": {
+      "mean_abs_log2": 0.7140494302808124,
+      "baseline_mean_abs_log2": 0.7348164781140156,
+      "median_abs_error": 296.4979937357707,
+      "baseline_median_abs_error": 312.5,
+      "spearman": 0.6343936573754687,
+      "coverage": 0.6358381502890174
+    }
+  },
+  "counts": [
+    216,
+    54,
+    173
+  ],
+  "skipped": [],
+  "numpy": "2.2.6",
+  "librosa": "0.11.0",
+  "hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v025_20261209_acoustic_point_readout/acoustics.py": "07173ddcc8f190c117e3fa5f5b3f3117bdcbbea639120abf7c0d8f47c8159cda",
+    "/home/i_Angus/angus_LALM/experiments/v025_20261209_acoustic_point_readout/protocol.md": "acd609d273d6bf3dc5d6c220932dbde68f8280eb4c8dacd707c39f5d5b68dd33",
+    "/home/i_Angus/angus_LALM/experiments/v025_20261209_acoustic_point_readout/head.npz": "df3041ec834f7e09c6c8684eb0397e39af9548465e023fa7a16588da9e041e99",
+    "/home/i_Angus/angus_LALM/experiments/v024_20261209_audio_point_description/manifest.json": "da0d790d5ae62c9dd212caa4d3dbead4053e12109c3cc76a31963796e298ac24",
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/features_index.jsonl": "2a50b815e41f2661df57e6e5bfdd5eda81ebe47ba7ca26f5b2bc6ec06fd9e987"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "response": "(c)",
+  "prediction": "c",
+  "output_token_ids": [
+    1337,
+    8,
+    151645
+  ],
+  "input_tokens": 109,
+  "hit_token_limit": false,
+  "seconds": 0.1967,
+  "rendered_prompt_sha256": "a369b8ddecae9fe2581a016bd51589b7a53ee1f8dc2f20d0ea7bb97655b84ca2",
+  "generated_key": "9aa5831ff9d6591f3324d2fd98b2d61804048e8788e3dda144081c07ae05ec78",
+  "cache_reused": false,
+  "copied_from_v012": false,
+  "case_id": "frog_30_sound_rot1_audio_rotated",
+  "sample_id": "frog_30_sound",
+  "pair_id": "frog_30",
+  "concept": "frog",
+  "modality": "sound",
+  "variant": "rot1",
+  "condition": "audio_rotated",
+  "gold": "a",
+  "correct": false,
+  "stage1_correct": true,
+  "inferred_concept": "frog",
+  "rotated_concept": "hen",
+  "stage2_text": "The target animal is a hen.",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/frog_30_sound.json",
+  "stage1_output_tokens": 4,
+  "stage1_input_tokens": 112
+}

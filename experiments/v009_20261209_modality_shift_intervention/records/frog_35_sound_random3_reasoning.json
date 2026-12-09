@@ -1,0 +1,1 @@
+{"sample_id": "frog_35_sound", "pair_id": "frog_35", "concept": "frog", "split": "test", "modality": "sound", "condition": "random3", "alpha": 1.0, "task": "reasoning", "response": "(c)", "prediction": "c", "gold": "b", "correct": false, "generated_tokens": [1337, 8, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.215}

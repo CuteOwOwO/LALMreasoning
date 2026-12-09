@@ -1,0 +1,1 @@
+{"case_id": "pig_35_tts_padded_recognition", "sample_id": "pig_35_tts", "pair_id": "pig_35", "concept": "pig", "modality": "tts", "variant": "padded", "task": "recognition", "gold": "g", "prediction": "g", "correct": true, "response": "(g)", "output_token_ids": [3268, 8, 151645], "input_tokens": 527, "hit_token_limit": false, "copied_from_v007": false}

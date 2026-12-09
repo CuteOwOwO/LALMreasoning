@@ -1,0 +1,1 @@
+{"sample_id": "pig_33_tts", "pair_id": "pig_33", "concept": "pig", "split": "test", "modality": "tts", "condition": "baseline", "alpha": 0.0, "task": "reasoning", "response": "(c)", "prediction": "c", "gold": "d", "correct": false, "generated_tokens": [1337, 8, 151645], "hit_token_limit": false, "patched_positions": 102, "seconds": 0.212}

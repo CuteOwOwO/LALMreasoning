@@ -1,0 +1,1 @@
+{"case_id": "cow_30_tts_rot2", "sample_id": "cow_30_tts", "pair_id": "cow_30", "concept": "cow", "modality": "tts", "variant": "rot2", "task": "reasoning", "gold": "b", "prediction": "b", "correct": true, "response": "(b) Chewing cud", "output_token_ids": [1883, 8, 910, 78410, 78587, 151645], "input_tokens": 238, "hit_token_limit": false, "copied_from_v007": false}

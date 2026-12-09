@@ -1,0 +1,1 @@
+{"case_id": "sheep_33_text_rot0", "sample_id": "sheep_33_text", "pair_id": "sheep_33", "concept": "sheep", "modality": "text", "variant": "rot0", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Bleating", "output_token_ids": [1337, 8, 38185, 1095, 151645], "input_tokens": 93, "hit_token_limit": false, "copied_from_v007": false}

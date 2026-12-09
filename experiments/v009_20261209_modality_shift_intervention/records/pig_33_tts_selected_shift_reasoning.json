@@ -1,0 +1,1 @@
+{"sample_id": "pig_33_tts", "pair_id": "pig_33", "concept": "pig", "split": "test", "modality": "tts", "condition": "selected_shift", "alpha": 1.0, "task": "reasoning", "response": "(c) Herbivore", "prediction": "c", "gold": "d", "correct": false, "generated_tokens": [1337, 8, 73856, 344, 460, 151645], "hit_token_limit": false, "patched_positions": 102, "seconds": 0.38}

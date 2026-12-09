@@ -1,0 +1,1 @@
+{"case_id": "pig_34_text_rot1", "sample_id": "pig_34_text", "pair_id": "pig_34", "concept": "pig", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Mud bath area.", "output_token_ids": [1500, 8, 68340, 8885, 3082, 13, 151645], "input_tokens": 97, "hit_token_limit": false, "copied_from_v007": false}

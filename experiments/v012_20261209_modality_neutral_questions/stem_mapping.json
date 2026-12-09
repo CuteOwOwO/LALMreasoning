@@ -1,0 +1,272 @@
+{
+  "cat_30": {
+    "original": "From the sound and the characteristics of the animal producing it, which item would typically be needed to ensure its health and well-being?",
+    "neutral": "Which listed item is most commonly used to care for the target animal?",
+    "task_type": "care"
+  },
+  "cat_31": {
+    "original": "Considering the animal in the audio, what is its most typical behavior from the given list?",
+    "neutral": "Which listed behavior is most typical of the target animal?",
+    "task_type": "behavior"
+  },
+  "cat_32": {
+    "original": "Taking into account the sound from the recording and the natural tendencies of this type of animal making the sound, which of the following behaviors is most representative of how it typically acts?",
+    "neutral": "Which listed behavior is most typical of the target animal?",
+    "task_type": "behavior"
+  },
+  "cat_33": {
+    "original": "Based on the sound of the animal in the audio, which item listed below is most commonly required to care for it?",
+    "neutral": "Which listed item is most commonly used to care for the target animal?",
+    "task_type": "care"
+  },
+  "cat_34": {
+    "original": "Considering the sound provided in the audio and the natural behaviors typically exhibited by animals in this audio, which of the following locomotion methods most accurately describes how the animal in the audio moves?",
+    "neutral": "Which listed locomotion type is typical of the target animal?",
+    "task_type": "movement"
+  },
+  "cat_35": {
+    "original": "Considering the audio recording and what is typically known about animals that produce similar sounds, which of the listed reproductive methods most accurately matches the natural strategy used by the animal in the sound?",
+    "neutral": "Which listed reproductive method is typical of the target animal?",
+    "task_type": "reproduction"
+  },
+  "cow_30": {
+    "original": "When listening to the sound of the animal in the audio and considering what is commonly known about the behaviors of animals in this audio, which of the following actions best represents its natural or most typical way of acting?",
+    "neutral": "Which listed behavior is most typical of the target animal?",
+    "task_type": "behavior"
+  },
+  "cow_31": {
+    "original": "From the provided options, which one reflects the reproductive strategy most commonly associated with the animal in the sound?",
+    "neutral": "Which listed reproductive method is typical of the target animal?",
+    "task_type": "reproduction"
+  },
+  "cow_32": {
+    "original": "Based on the audio clues, which of the following physical traits is most likely associated with the animal in the audio?",
+    "neutral": "Which listed physical trait is characteristic of the target animal?",
+    "task_type": "physical"
+  },
+  "cow_33": {
+    "original": "From the provided recording, and reflecting on the typical reproduction strategies of animals producing similar sounds, which of the following best describes the method used by the animal in question to produce offspring?",
+    "neutral": "Which listed reproductive method is typical of the target animal?",
+    "task_type": "reproduction"
+  },
+  "cow_34": {
+    "original": "Based on the sound in the recording, which of the listed vocalizations is most similar to the one made by the animal in the recording?",
+    "neutral": "Which listed vocalization is typical of the target animal?",
+    "task_type": "vocalization"
+  },
+  "cow_35": {
+    "original": "From the sound of the animal in the audio and reflecting on the usual items or tools required for animals in this group, which option best matches what is commonly needed to take care of this animal?",
+    "neutral": "Which listed item is most commonly used to care for the target animal?",
+    "task_type": "care"
+  },
+  "crow_30": {
+    "original": "Based on the audio clues, which of the following physical traits is most likely associated with the animal in the audio?",
+    "neutral": "Which listed physical trait is characteristic of the target animal?",
+    "task_type": "physical"
+  },
+  "crow_31": {
+    "original": "Based on the sound in the recording, which of the listed vocalizations is most similar to the one made by the animal in the recording?",
+    "neutral": "Which listed vocalization is typical of the target animal?",
+    "task_type": "vocalization"
+  },
+  "crow_32": {
+    "original": "Given the sound provided and the biological characteristics associated with this type of animal in the sound, which locomotion mode listed below do you believe is the most fitting and accurate representation of how it navigates its environment?",
+    "neutral": "Which listed locomotion type is typical of the target animal?",
+    "task_type": "movement"
+  },
+  "crow_33": {
+    "original": "From the provided options, which diet category best matches the animal in the recording?",
+    "neutral": "Which listed diet category best describes the target animal?",
+    "task_type": "diet"
+  },
+  "crow_34": {
+    "original": "From the provided options, which of these items is most suitable for meeting the care needs of the animal in the recording?",
+    "neutral": "Which listed item is most commonly used to care for the target animal?",
+    "task_type": "care"
+  },
+  "crow_35": {
+    "original": "Based on the characteristics of the animal producing the sound, which item would you consider most essential for ensuring its well-being?",
+    "neutral": "Which listed item is most commonly used to care for the target animal?",
+    "task_type": "care"
+  },
+  "dog_30": {
+    "original": "From the provided options, which one reflects the reproductive strategy most commonly associated with the animal in the sound?",
+    "neutral": "Which listed reproductive method is typical of the target animal?",
+    "task_type": "reproduction"
+  },
+  "dog_31": {
+    "original": "Which of the listed diet types best reflects the main type of food the animal in the provided sound consumes in its natural habitat?",
+    "neutral": "Which listed diet category best describes the target animal?",
+    "task_type": "diet"
+  },
+  "dog_32": {
+    "original": "Taking into account the taxonomic classification system, including categories such as family, genus, and species, which of the listed animals is most closely connected to the animal observed in the audio recording?",
+    "neutral": "Which listed animal is most closely related to the target animal?",
+    "task_type": "taxonomy"
+  },
+  "dog_33": {
+    "original": "Considering the audio recording and what is typically known about animals that produce similar sounds, which of the listed reproductive methods most accurately matches the natural strategy used by the animal in the sound?",
+    "neutral": "Which listed reproductive method is typical of the target animal?",
+    "task_type": "reproduction"
+  },
+  "dog_34": {
+    "original": "From the listed locomotion types, which one matches the typical movement of the animal in the sound?",
+    "neutral": "Which listed locomotion type is typical of the target animal?",
+    "task_type": "movement"
+  },
+  "dog_35": {
+    "original": "According to the taxonomic hierarchy defined by biological classification, which animal is most closely related to the one in the audio file?",
+    "neutral": "Which listed animal is most closely related to the target animal?",
+    "task_type": "taxonomy"
+  },
+  "frog_30": {
+    "original": "When analyzing the sound in the audio and reflecting on the natural dietary habits of the type of animal making this sound, which of the following categories best represents its primary diet or the type of food it relies on for survival?",
+    "neutral": "Which listed diet category best describes the target animal?",
+    "task_type": "diet"
+  },
+  "frog_31": {
+    "original": "From the provided recording, and reflecting on the characteristics of the sound made by the animal shown in the recording, which of the listed vocalizations do you believe best resembles it?",
+    "neutral": "Which listed vocalization is typical of the target animal?",
+    "task_type": "vocalization"
+  },
+  "frog_32": {
+    "original": "Reflecting on the animal in the provided sound and what is known about its biological characteristics and common behaviors, which of the listed actions would you say best represents this animal?",
+    "neutral": "Which listed behavior is most typical of the target animal?",
+    "task_type": "behavior"
+  },
+  "frog_33": {
+    "original": "Based on the sound of the animal in the audio, which of the following diet types most accurately describes what it primarily eats?",
+    "neutral": "Which listed diet category best describes the target animal?",
+    "task_type": "diet"
+  },
+  "frog_34": {
+    "original": "What physical attribute is most plausible for the animal that produced this sound?",
+    "neutral": "Which listed physical trait is characteristic of the target animal?",
+    "task_type": "physical"
+  },
+  "frog_35": {
+    "original": "Based on the sound provided, which of the following options is the most likely way the animal in the sound moves?",
+    "neutral": "Which listed locomotion type is typical of the target animal?",
+    "task_type": "movement"
+  },
+  "hen_30": {
+    "original": "From the provided options, which one reflects the reproductive strategy most commonly associated with the animal in the sound?",
+    "neutral": "Which listed reproductive method is typical of the target animal?",
+    "task_type": "reproduction"
+  },
+  "hen_31": {
+    "original": "Reflecting on the animal heard in the recording, what is its most likely reproductive method from the given choices?",
+    "neutral": "Which listed reproductive method is typical of the target animal?",
+    "task_type": "reproduction"
+  },
+  "hen_32": {
+    "original": "What physical attribute is most plausible for the animal that produced this sound?",
+    "neutral": "Which listed physical trait is characteristic of the target animal?",
+    "task_type": "physical"
+  },
+  "hen_33": {
+    "original": "Given the sound provided and the biological characteristics associated with this type of animal in the sound, which locomotion mode listed below do you believe is the most fitting and accurate representation of how it navigates its environment?",
+    "neutral": "Which listed locomotion type is typical of the target animal?",
+    "task_type": "movement"
+  },
+  "hen_34": {
+    "original": "Which physical trait best matches the animal in this audio?",
+    "neutral": "Which listed physical trait is characteristic of the target animal?",
+    "task_type": "physical"
+  },
+  "hen_35": {
+    "original": "Considering the audio and the types of sounds typically made by animals, which vocalization listed below best aligns with the animal in the recording?",
+    "neutral": "Which listed vocalization is typical of the target animal?",
+    "task_type": "vocalization"
+  },
+  "pig_30": {
+    "original": "Based on the sound provided, and considering the ecological and biological traits of animals in this sound, which reproductive method listed below best matches how the animal in the audio gives birth or reproduces?",
+    "neutral": "Which listed reproductive method is typical of the target animal?",
+    "task_type": "reproduction"
+  },
+  "pig_31": {
+    "original": "Based on the recording provided and considering the vocalization patterns commonly associated with animals of this kind, which of the listed sounds would you identify as being most similar to the one heard in the audio?",
+    "neutral": "Which listed vocalization is typical of the target animal?",
+    "task_type": "vocalization"
+  },
+  "pig_32": {
+    "original": "Considering the principles of biological classification, which of the following animals shares the closest relationship with the animal represented in the audio file?",
+    "neutral": "Which listed animal is most closely related to the target animal?",
+    "task_type": "taxonomy"
+  },
+  "pig_33": {
+    "original": "Given the provided audio and reflecting on the natural habits of animals in the recording, which dietary category in the list below do you think best aligns with what this animal primarily eats in its ecosystem?",
+    "neutral": "Which listed diet category best describes the target animal?",
+    "task_type": "diet"
+  },
+  "pig_34": {
+    "original": "From the sound of the animal in the audio and reflecting on the usual items or tools required for animals in this group, which option best matches what is commonly needed to take care of this animal?",
+    "neutral": "Which listed item is most commonly used to care for the target animal?",
+    "task_type": "care"
+  },
+  "pig_35": {
+    "original": "Based on the sound provided, which diet type from the list below is most likely to match the feeding habits of the animal in the sound?",
+    "neutral": "Which listed diet category best describes the target animal?",
+    "task_type": "diet"
+  },
+  "rooster_30": {
+    "original": "From the given choices, which dietary classification is most appropriate for the animal you heard in the recording?",
+    "neutral": "Which listed diet category best describes the target animal?",
+    "task_type": "diet"
+  },
+  "rooster_31": {
+    "original": "When considering the sound of the animal in the audio and the typical care routines associated with animals in this category, which of the following items would most likely be required to provide for its needs and well-being?",
+    "neutral": "Which listed item is most commonly used to care for the target animal?",
+    "task_type": "care"
+  },
+  "rooster_32": {
+    "original": "Which animal in the list shares the closest phylogenetic lineage with the species identified in the audio file?",
+    "neutral": "Which listed animal is most closely related to the target animal?",
+    "task_type": "taxonomy"
+  },
+  "rooster_33": {
+    "original": "Which of the listed features aligns best with the physical appearance of the animal in the sound?",
+    "neutral": "Which listed physical trait is characteristic of the target animal?",
+    "task_type": "physical"
+  },
+  "rooster_34": {
+    "original": "When analyzing the sound of the animal in the audio and reflecting on the movement styles common to animals in this group, which locomotion method from the given list would you consider most appropriate for this animal?",
+    "neutral": "Which listed locomotion type is typical of the target animal?",
+    "task_type": "movement"
+  },
+  "rooster_35": {
+    "original": "Given the provided audio and reflecting on the natural habits of animals in the recording, which dietary category in the list below do you think best aligns with what this animal primarily eats in its ecosystem?",
+    "neutral": "Which listed diet category best describes the target animal?",
+    "task_type": "diet"
+  },
+  "sheep_30": {
+    "original": "Based on the sound in the audio, which of the following actions best represents the behavior typically seen in the type of animal making the provided sound?",
+    "neutral": "Which listed behavior is most typical of the target animal?",
+    "task_type": "behavior"
+  },
+  "sheep_31": {
+    "original": "Taking into account the animal\u2019s likely biological traits and its ecological habits, which of the following locomotion methods best corresponds to how the animal in the audio typically moves in its natural habitat?",
+    "neutral": "Which listed locomotion type is typical of the target animal?",
+    "task_type": "movement"
+  },
+  "sheep_32": {
+    "original": "Considering the audio provided, which of the following options best describes the primary mode of locomotion for the animal in the sound?",
+    "neutral": "Which listed locomotion type is typical of the target animal?",
+    "task_type": "movement"
+  },
+  "sheep_33": {
+    "original": "Reflecting on the sound in the audio and taking into account the natural vocalization behaviors of animals, which of the listed options would you say is the closest match to the sound produced by the animal in the provided audio?",
+    "neutral": "Which listed vocalization is typical of the target animal?",
+    "task_type": "vocalization"
+  },
+  "sheep_34": {
+    "original": "Based on the audio, which of these sounds is most likely to be similar to the one made by the animal in the recording?",
+    "neutral": "Which listed vocalization is typical of the target animal?",
+    "task_type": "vocalization"
+  },
+  "sheep_35": {
+    "original": "Based on the sound provided, and considering the ecological and biological traits of animals in this sound, which reproductive method listed below best matches how the animal in the audio gives birth or reproduces?",
+    "neutral": "Which listed reproductive method is typical of the target animal?",
+    "task_type": "reproduction"
+  }
+}

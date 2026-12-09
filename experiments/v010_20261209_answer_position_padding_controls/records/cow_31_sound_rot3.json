@@ -1,0 +1,1 @@
+{"case_id": "cow_31_sound_rot3", "sample_id": "cow_31_sound", "pair_id": "cow_31", "concept": "cow", "modality": "sound", "variant": "rot3", "task": "reasoning", "gold": "b", "prediction": "c", "correct": false, "response": "(c)", "output_token_ids": [1337, 8, 151645], "input_tokens": 230, "hit_token_limit": false, "copied_from_v007": false}

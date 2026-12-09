@@ -1,0 +1,32 @@
+{
+  "case_id": "pig_35_tts_rot3_direct",
+  "sample_id": "pig_35_tts",
+  "pair_id": "pig_35",
+  "concept": "pig",
+  "modality": "tts",
+  "variant": "rot3",
+  "task": "reasoning",
+  "gold": "c",
+  "prediction": "a",
+  "correct": false,
+  "response": "(a)",
+  "output_token_ids": [
+    2877,
+    8,
+    151645
+  ],
+  "input_tokens": 134,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": true,
+  "inferred_concept": "pig",
+  "rotated_concept": "rooster",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/pig_35_tts.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 144
+}

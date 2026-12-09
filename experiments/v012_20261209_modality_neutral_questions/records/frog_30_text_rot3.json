@@ -1,0 +1,1 @@
+{"case_id": "frog_30_text_rot3", "sample_id": "frog_30_text", "pair_id": "frog_30", "concept": "frog", "modality": "text", "variant": "rot3", "task": "reasoning", "gold": "c", "prediction": "d", "correct": false, "response": "(d) Omnivore", "output_token_ids": [1500, 8, 89834, 344, 460, 151645], "input_tokens": 98, "hit_token_limit": false, "copied_from_v007": false}

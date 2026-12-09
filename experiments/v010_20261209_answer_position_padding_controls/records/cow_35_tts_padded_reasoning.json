@@ -1,0 +1,1 @@
+{"case_id": "cow_35_tts_padded_reasoning", "sample_id": "cow_35_tts", "pair_id": "cow_35", "concept": "cow", "modality": "tts", "variant": "padded", "task": "reasoning", "gold": "a", "prediction": "c", "correct": false, "response": "(c) Birdcage", "output_token_ids": [1337, 8, 23331, 66, 424, 151645], "input_tokens": 544, "hit_token_limit": false, "copied_from_v007": false}

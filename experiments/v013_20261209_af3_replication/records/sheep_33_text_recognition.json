@@ -1,0 +1,20 @@
+{
+  "case_id": "sheep_33_text_recognition",
+  "sample_id": "sheep_33_text",
+  "pair_id": "sheep_33",
+  "concept": "sheep",
+  "modality": "text",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "i",
+  "prediction": null,
+  "correct": false,
+  "response": "(s)",
+  "output_token_ids": [
+    1141,
+    8,
+    151645
+  ],
+  "input_tokens": 118,
+  "hit_token_limit": false
+}

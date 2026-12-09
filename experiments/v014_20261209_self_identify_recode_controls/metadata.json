@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "host": "RLG99",
+  "model": "Qwen/Qwen2-Audio-7B-Instruct",
+  "revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "script_sha256": "6fc39c7566c6bea97303e4b5d58bfa1a5f5d1d030c0f160a08a851dca8d54cef",
+  "seed": 20261209,
+  "gpu_snapshot": "0, GPU-f05a3827-da89-447c-436b-bcd3e8341d8b, NVIDIA GeForce RTX 3090, 24576 MiB, 6627 MiB, 10 %\n1, GPU-4faca54b-3154-4eeb-8570-4cbcddcf39f2, NVIDIA GeForce RTX 3090, 20480 MiB, 13070 MiB, 48 %\n2, GPU-c4f53a63-ff3b-dc4b-e509-48734f4017e0, NVIDIA GeForce RTX 3090, 24576 MiB, 4 MiB, 0 %\n3, GPU-df3ec2ab-5496-6af4-0b20-f886e2c50ecc, NVIDIA GeForce RTX 3090, 24576 MiB, 12788 MiB, 35 %\n",
+  "gpu_processes": "1788181, GPU-f05a3827-da89-447c-436b-bcd3e8341d8b, 3330 MiB\n1790526, GPU-f05a3827-da89-447c-436b-bcd3e8341d8b, 3282 MiB\n1777484, GPU-4faca54b-3154-4eeb-8570-4cbcddcf39f2, 3282 MiB\n1778459, GPU-4faca54b-3154-4eeb-8570-4cbcddcf39f2, 3282 MiB\n1791483, GPU-4faca54b-3154-4eeb-8570-4cbcddcf39f2, 3198 MiB\n1792451, GPU-4faca54b-3154-4eeb-8570-4cbcddcf39f2, 3282 MiB\n1789414, GPU-df3ec2ab-5496-6af4-0b20-f886e2c50ecc, 3156 MiB\n1790522, GPU-df3ec2ab-5496-6af4-0b20-f886e2c50ecc, 3042 MiB\n1791245, GPU-df3ec2ab-5496-6af4-0b20-f886e2c50ecc, 3282 MiB\n1791575, GPU-df3ec2ab-5496-6af4-0b20-f886e2c50ecc, 3282 MiB\n",
+  "cuda_visible_devices": "2",
+  "max_new_tokens": 64,
+  "do_sample": false,
+  "stage1": "reuse v007 same nine-choice recognition; no gold correction",
+  "source_hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/run.py": "b4fa14e7eb91ca00f307c9a6abce38f041905c20e1572be89fcae3f998da6f06",
+    "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/predictions.jsonl": "c66e2114784e37fd624b3037e629b0aaa067860d67653a90cac4049a2063dfab",
+    "/home/i_Angus/angus_LALM/experiments/v012_20261209_modality_neutral_questions/manifest.jsonl": "a69543b95e3e6e052190bc1239d728e6be7a27423008b8aa01bbf7b33dc78bf8",
+    "/home/i_Angus/angus_LALM/experiments/v012_20261209_modality_neutral_questions/predictions.jsonl": "62e8c9c9c007846ed7f69229d61f2797cdde501e4035a8f3ea183c1089136c9d",
+    "/home/i_Angus/angus_LALM/experiments/v014_20261209_self_identify_recode_controls/manifest.jsonl": "8ac98f134f1c75c842e89b55a5abe3dc080f9ab5411b881d675c9207336c0d17",
+    "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a/config.json": "ab122e112e2450f10cec59216185bd519ccd7529c79d4c1c00255d43b97a037d"
+  },
+  "parity_correctness_mismatches": 0,
+  "parity_response_mismatches": 0,
+  "count": 2160,
+  "new_generation_count_excluding_parity": 1528,
+  "parity_generations": 36,
+  "elapsed_seconds": 465.1,
+  "peak_allocated_bytes": 17041878528
+}

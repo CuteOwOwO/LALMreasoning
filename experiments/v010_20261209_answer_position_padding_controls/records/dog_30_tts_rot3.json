@@ -1,0 +1,1 @@
+{"case_id": "dog_30_tts_rot3", "sample_id": "dog_30_tts", "pair_id": "dog_30", "concept": "dog", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c)", "output_token_ids": [1337, 8, 151645], "input_tokens": 216, "hit_token_limit": false, "copied_from_v007": false}

@@ -1,0 +1,47 @@
+{
+  "source": "/mnt/local/i_Angus/audio_model_setup/manifests/core-models.json",
+  "source_sha256": "971a2b1ccf96f33d59fed867984242e1dc3d24d4757c36aa39d9cdfa015470e3",
+  "entry": {
+    "repo_id": "nvidia/audio-flamingo-3-hf",
+    "revision": "7d4bae64ee29878af6504ae6f6bb3e40492838ad",
+    "path": "/mnt/local/i_Angus/audio_model_setup/models/audio-flamingo-3-hf",
+    "present": true,
+    "bytes": 34496397592,
+    "file_count": 84,
+    "weight_files": [
+      "model-00001-of-00004.safetensors",
+      "model-00002-of-00004.safetensors",
+      "model-00003-of-00004.safetensors",
+      "model-00004-of-00004.safetensors",
+      "model.safetensors",
+      "think/adapter_model.safetensors",
+      "think/non_lora_trainables.bin"
+    ],
+    "index_files": [
+      "model.safetensors.index.json"
+    ],
+    "config_hashes": [
+      {
+        "path": "config.json",
+        "sha256": "547254e919aad4846ddd90340f30a9a935c3c4d033fead9cc1121ecdd3b13ef7"
+      },
+      {
+        "path": "generation_config.json",
+        "sha256": "d6b329f8e2422195fda3ea6a5257035de7d973e3e6c2a664b86bbed6c03b367d"
+      },
+      {
+        "path": "processor_config.json",
+        "sha256": "0fda61e0f2a823aa5a1f0dd0ded8d0ced97ed0861ecaf9072c5b50758de5c23a"
+      },
+      {
+        "path": "think/config.json",
+        "sha256": "047ca89b39d08f9ce45be2573e3ce14a154140c074f659ca728a580de47f0699"
+      }
+    ],
+    "zero_byte_weights": [],
+    "broken_symlinks": [],
+    "missing_index_shards": [],
+    "valid": true
+  },
+  "note": "Existing local setup manifest copied for provenance; no claim of newly downloading or externally verifying this revision."
+}

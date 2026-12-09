@@ -1,0 +1,1 @@
+{"sample_id": "dog_34_tts", "pair_id": "dog_34", "concept": "dog", "split": "test", "modality": "tts", "condition": "random2", "alpha": 1.0, "task": "reasoning", "response": "(c)", "prediction": "c", "gold": "b", "correct": false, "generated_tokens": [1337, 8, 151645], "hit_token_limit": false, "patched_positions": 82, "seconds": 0.209}

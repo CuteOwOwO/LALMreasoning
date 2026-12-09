@@ -1,0 +1,191 @@
+[
+  {
+    "qid": "identify",
+    "typ": "identify",
+    "prompt": "Which animal is represented by the input?",
+    "choices": [
+      "rooster",
+      "dog",
+      "cat"
+    ],
+    "answers": {
+      "cat": "cat",
+      "dog": "dog",
+      "rooster": "rooster"
+    },
+    "question": "Which animal is represented by the input?\n(A) rooster  (B) dog  (C) cat\nAnswer with only the letter A, B, or C.",
+    "gold_by_concept": {
+      "cat": "C",
+      "dog": "B",
+      "rooster": "A"
+    }
+  },
+  {
+    "qid": "one_0",
+    "typ": "one_rule",
+    "prompt": "Use these arbitrary rules: dog maps to blue; cat maps to green; rooster maps to red. Which color maps from the animal in the input?",
+    "choices": [
+      "blue",
+      "red",
+      "green"
+    ],
+    "answers": {
+      "cat": "green",
+      "dog": "blue",
+      "rooster": "red"
+    },
+    "question": "Use these arbitrary rules: dog maps to blue; cat maps to green; rooster maps to red. Which color maps from the animal in the input?\n(A) blue  (B) red  (C) green\nAnswer with only the letter A, B, or C.",
+    "gold_by_concept": {
+      "cat": "C",
+      "dog": "A",
+      "rooster": "B"
+    }
+  },
+  {
+    "qid": "two_0",
+    "typ": "two_rules",
+    "prompt": "Use these arbitrary rules: dog maps to blue; cat maps to green; rooster maps to red. Then green maps to triangle; red maps to circle; blue maps to square. Which shape maps from the animal in the input?",
+    "choices": [
+      "square",
+      "circle",
+      "triangle"
+    ],
+    "answers": {
+      "cat": "triangle",
+      "dog": "square",
+      "rooster": "circle"
+    },
+    "question": "Use these arbitrary rules: dog maps to blue; cat maps to green; rooster maps to red. Then green maps to triangle; red maps to circle; blue maps to square. Which shape maps from the animal in the input?\n(A) square  (B) circle  (C) triangle\nAnswer with only the letter A, B, or C.",
+    "gold_by_concept": {
+      "cat": "C",
+      "dog": "A",
+      "rooster": "B"
+    }
+  },
+  {
+    "qid": "one_1",
+    "typ": "one_rule",
+    "prompt": "Use these arbitrary rules: rooster maps to green; dog maps to blue; cat maps to red. Which color maps from the animal in the input?",
+    "choices": [
+      "green",
+      "blue",
+      "red"
+    ],
+    "answers": {
+      "cat": "red",
+      "dog": "blue",
+      "rooster": "green"
+    },
+    "question": "Use these arbitrary rules: rooster maps to green; dog maps to blue; cat maps to red. Which color maps from the animal in the input?\n(A) green  (B) blue  (C) red\nAnswer with only the letter A, B, or C.",
+    "gold_by_concept": {
+      "cat": "C",
+      "dog": "B",
+      "rooster": "A"
+    }
+  },
+  {
+    "qid": "two_1",
+    "typ": "two_rules",
+    "prompt": "Use these arbitrary rules: rooster maps to green; dog maps to blue; cat maps to red. Then red maps to square; green maps to triangle; blue maps to circle. Which shape maps from the animal in the input?",
+    "choices": [
+      "triangle",
+      "square",
+      "circle"
+    ],
+    "answers": {
+      "cat": "square",
+      "dog": "circle",
+      "rooster": "triangle"
+    },
+    "question": "Use these arbitrary rules: rooster maps to green; dog maps to blue; cat maps to red. Then red maps to square; green maps to triangle; blue maps to circle. Which shape maps from the animal in the input?\n(A) triangle  (B) square  (C) circle\nAnswer with only the letter A, B, or C.",
+    "gold_by_concept": {
+      "cat": "B",
+      "dog": "C",
+      "rooster": "A"
+    }
+  },
+  {
+    "qid": "one_2",
+    "typ": "one_rule",
+    "prompt": "Use these arbitrary rules: cat maps to red; dog maps to green; rooster maps to blue. Which color maps from the animal in the input?",
+    "choices": [
+      "red",
+      "green",
+      "blue"
+    ],
+    "answers": {
+      "cat": "red",
+      "dog": "green",
+      "rooster": "blue"
+    },
+    "question": "Use these arbitrary rules: cat maps to red; dog maps to green; rooster maps to blue. Which color maps from the animal in the input?\n(A) red  (B) green  (C) blue\nAnswer with only the letter A, B, or C.",
+    "gold_by_concept": {
+      "cat": "A",
+      "dog": "B",
+      "rooster": "C"
+    }
+  },
+  {
+    "qid": "two_2",
+    "typ": "two_rules",
+    "prompt": "Use these arbitrary rules: cat maps to red; dog maps to green; rooster maps to blue. Then red maps to triangle; green maps to square; blue maps to circle. Which shape maps from the animal in the input?",
+    "choices": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "answers": {
+      "cat": "triangle",
+      "dog": "square",
+      "rooster": "circle"
+    },
+    "question": "Use these arbitrary rules: cat maps to red; dog maps to green; rooster maps to blue. Then red maps to triangle; green maps to square; blue maps to circle. Which shape maps from the animal in the input?\n(A) circle  (B) triangle  (C) square\nAnswer with only the letter A, B, or C.",
+    "gold_by_concept": {
+      "cat": "B",
+      "dog": "C",
+      "rooster": "A"
+    }
+  },
+  {
+    "qid": "one_3",
+    "typ": "one_rule",
+    "prompt": "Use these arbitrary rules: rooster maps to red; dog maps to green; cat maps to blue. Which color maps from the animal in the input?",
+    "choices": [
+      "green",
+      "red",
+      "blue"
+    ],
+    "answers": {
+      "cat": "blue",
+      "dog": "green",
+      "rooster": "red"
+    },
+    "question": "Use these arbitrary rules: rooster maps to red; dog maps to green; cat maps to blue. Which color maps from the animal in the input?\n(A) green  (B) red  (C) blue\nAnswer with only the letter A, B, or C.",
+    "gold_by_concept": {
+      "cat": "C",
+      "dog": "A",
+      "rooster": "B"
+    }
+  },
+  {
+    "qid": "two_3",
+    "typ": "two_rules",
+    "prompt": "Use these arbitrary rules: rooster maps to red; dog maps to green; cat maps to blue. Then blue maps to triangle; green maps to circle; red maps to square. Which shape maps from the animal in the input?",
+    "choices": [
+      "circle",
+      "triangle",
+      "square"
+    ],
+    "answers": {
+      "cat": "triangle",
+      "dog": "circle",
+      "rooster": "square"
+    },
+    "question": "Use these arbitrary rules: rooster maps to red; dog maps to green; cat maps to blue. Then blue maps to triangle; green maps to circle; red maps to square. Which shape maps from the animal in the input?\n(A) circle  (B) triangle  (C) square\nAnswer with only the letter A, B, or C.",
+    "gold_by_concept": {
+      "cat": "B",
+      "dog": "A",
+      "rooster": "C"
+    }
+  }
+]

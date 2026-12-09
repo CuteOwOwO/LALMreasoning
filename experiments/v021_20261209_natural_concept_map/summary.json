@@ -1,0 +1,66 @@
+{
+  "geometry": {
+    "raw": {
+      "train_variance": [
+        0.3172909566835462,
+        0.13984570759020257
+      ],
+      "cross_source_hits": {
+        "full": 111,
+        "pca": 20
+      }
+    },
+    "source_centered": {
+      "train_variance": [
+        0.07883653059515872,
+        0.07418236699316653
+      ],
+      "cross_source_hits": {
+        "full": 133,
+        "pca": 57
+      }
+    }
+  },
+  "behavior": {
+    "all": {
+      "n": 54,
+      "hits": {
+        "local": 125,
+        "group": 126,
+        "text": 128,
+        "average": 114.33333333333333
+      },
+      "delta_ci": [
+        -0.0787037037037037,
+        0.05092592592592592
+      ]
+    },
+    "recognized": {
+      "n": 50,
+      "hits": {
+        "local": 112,
+        "group": 114,
+        "text": 115,
+        "average": 102.66666666666666
+      },
+      "delta_ci": [
+        -0.078125,
+        0.035
+      ]
+    }
+  },
+  "seed": 20261209,
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "sklearn": "1.7.2",
+  "hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/manifest.jsonl": "eded87259fc2ecc11e08151267ac4c95e5403344a24237a18073e17511f73d87",
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/features_index.jsonl": "2a50b815e41f2661df57e6e5bfdd5eda81ebe47ba7ca26f5b2bc6ec06fd9e987",
+    "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/predictions.jsonl": "c66e2114784e37fd624b3037e629b0aaa067860d67653a90cac4049a2063dfab",
+    "/home/i_Angus/angus_LALM/experiments/v012_20261209_modality_neutral_questions/predictions.jsonl": "62e8c9c9c007846ed7f69229d61f2797cdde501e4035a8f3ea183c1089136c9d",
+    "/home/i_Angus/angus_LALM/experiments/v021_20261209_natural_concept_map/map.py": "3e405eb48173094b92f14da061587e57e1bb2803166abed44b8963fa1631ce62",
+    "/home/i_Angus/angus_LALM/experiments/v021_20261209_natural_concept_map/selection.json": "4d903e6aa1c3ce78970c78555be992743e0b50df04f2827cdf1f0149bd5f00a7",
+    "/home/i_Angus/angus_LALM/experiments/v021_20261209_natural_concept_map/protocol.md": "9b39d08884a14144f0e5cff2d03b4bcddee0fba139d7356ce331b044ad69364b"
+  },
+  "checkpoint": "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a"
+}

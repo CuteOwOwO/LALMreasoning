@@ -1,0 +1,1 @@
+{"case_id": "frog_33_text_rot2", "sample_id": "frog_33_text", "pair_id": "frog_33", "concept": "frog", "modality": "text", "variant": "rot2", "task": "reasoning", "gold": "c", "prediction": null, "correct": false, "response": "Carnivore", "output_token_ids": [34, 1885, 344, 460, 151645], "input_tokens": 112, "hit_token_limit": false, "copied_from_v007": false}

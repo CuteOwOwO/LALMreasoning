@@ -1,0 +1,21 @@
+{
+  "case_id": "frog_30_sound_recognition",
+  "sample_id": "frog_30_sound",
+  "pair_id": "frog_30",
+  "concept": "frog",
+  "modality": "sound",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "e",
+  "prediction": "c",
+  "correct": false,
+  "response": "(C) crow",
+  "output_token_ids": [
+    3025,
+    8,
+    9276,
+    151645
+  ],
+  "input_tokens": 116,
+  "hit_token_limit": false
+}

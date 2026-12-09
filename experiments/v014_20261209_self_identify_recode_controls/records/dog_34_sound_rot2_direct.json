@@ -1,0 +1,33 @@
+{
+  "case_id": "dog_34_sound_rot2_direct",
+  "sample_id": "dog_34_sound",
+  "pair_id": "dog_34",
+  "concept": "dog",
+  "modality": "sound",
+  "variant": "rot2",
+  "task": "reasoning",
+  "gold": "d",
+  "prediction": "d",
+  "correct": true,
+  "response": "(d) Walking",
+  "output_token_ids": [
+    1500,
+    8,
+    39055,
+    151645
+  ],
+  "input_tokens": 257,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": true,
+  "inferred_concept": "dog",
+  "rotated_concept": "frog",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/dog_34_sound.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 272
+}

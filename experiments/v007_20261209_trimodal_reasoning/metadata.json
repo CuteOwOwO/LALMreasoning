@@ -1,0 +1,23 @@
+{
+  "status": "complete",
+  "host": "RLG99",
+  "cuda_visible_devices": "2",
+  "model": "Qwen/Qwen2-Audio-7B-Instruct",
+  "revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "seed": 20261209,
+  "max_new_tokens": 64,
+  "do_sample": false,
+  "script_sha256": "b4fa14e7eb91ca00f307c9a6abce38f041905c20e1572be89fcae3f998da6f06",
+  "manifest_sha256": "eded87259fc2ecc11e08151267ac4c95e5403344a24237a18073e17511f73d87",
+  "prompts": {
+    "preamble": "The input identifies one target animal. It may be named in words or making a natural animal sound. Use that target animal to answer the question. ",
+    "format": " Answer using only one option letter in parentheses.",
+    "anchor": "Input complete."
+  },
+  "started_unix": 1796751640.817711,
+  "count": 972,
+  "elapsed_seconds": 548.7,
+  "peak_allocated_bytes": 17268142080
+}

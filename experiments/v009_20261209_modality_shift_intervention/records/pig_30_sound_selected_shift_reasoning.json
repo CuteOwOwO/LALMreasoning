@@ -1,0 +1,1 @@
+{"sample_id": "pig_30_sound", "pair_id": "pig_30", "concept": "pig", "split": "test", "modality": "sound", "condition": "selected_shift", "alpha": 1.0, "task": "reasoning", "response": "(c) Oviparous", "prediction": "c", "gold": "b", "correct": false, "generated_tokens": [1337, 8, 506, 64197, 277, 782, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.362}

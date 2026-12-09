@@ -1,0 +1,41 @@
+{
+  "status": "complete",
+  "layer": 8,
+  "seed": 20261209,
+  "source": "training-only modality content means",
+  "model": "Qwen/Qwen2-Audio-7B-Instruct",
+  "revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "script_sha256": "c49d0489643572c4269a94c1b5c9d121b1d90ad590b51521b07d8097ad3f6193",
+  "alpha_grid": [
+    0.25,
+    0.5,
+    1.0
+  ],
+  "selection": {
+    "sound": {
+      "baseline_accuracy": 0.9444444444444444,
+      "validation_rates": {
+        "0.25": 0.9814814814814815,
+        "0.5": 1.0,
+        "1.0": 0.9444444444444444
+      },
+      "selected_alpha": 1.0
+    },
+    "tts": {
+      "baseline_accuracy": 0.9074074074074074,
+      "validation_rates": {
+        "0.25": 0.8888888888888888,
+        "0.5": 0.9259259259259259,
+        "1.0": 0.8888888888888888
+      },
+      "selected_alpha": 1.0
+    }
+  },
+  "validation_records": 432,
+  "test_records": 1080,
+  "baseline_validation_correctness_mismatches": 0,
+  "elapsed_seconds": 397.3,
+  "peak_allocated_bytes": 17125015552
+}

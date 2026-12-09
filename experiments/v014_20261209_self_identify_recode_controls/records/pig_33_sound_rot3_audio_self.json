@@ -1,0 +1,33 @@
+{
+  "response": "(d)",
+  "prediction": "d",
+  "output_token_ids": [
+    1500,
+    8,
+    151645
+  ],
+  "input_tokens": 224,
+  "hit_token_limit": false,
+  "seconds": 0.2123,
+  "rendered_prompt_sha256": "dddcd400378bcc9d5aa8bf43622e2489f3e1a8a2ed967c46a8d0ed5b13980161",
+  "generated_key": "f956f4eb975a6190b03ad18b8fdaaf16deed24ef07d75be3487baae71b1a0e9a",
+  "cache_reused": false,
+  "copied_from_v012": false,
+  "case_id": "pig_33_sound_rot3_audio_self",
+  "sample_id": "pig_33_sound",
+  "pair_id": "pig_33",
+  "concept": "pig",
+  "modality": "sound",
+  "variant": "rot3",
+  "condition": "audio_self",
+  "gold": "a",
+  "correct": false,
+  "stage1_correct": true,
+  "inferred_concept": "pig",
+  "rotated_concept": "rooster",
+  "stage2_text": "The target animal is a pig.",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/pig_33_sound.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 227
+}

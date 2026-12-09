@@ -1,0 +1,210 @@
+{"arm": "initial", "index": 0, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "initial", "index": 1, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "initial", "index": 2, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "initial", "index": 3, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "initial", "index": 4, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "initial", "index": 5, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "initial", "index": 6, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "initial", "index": 7, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "initial", "index": 0, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "initial", "index": 1, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "initial", "index": 2, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "initial", "index": 3, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "initial", "index": 4, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "initial", "index": 5, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "initial", "index": 6, "question": 1, "reply": "\"Keyboard\"", "token_ids": [1, 18912, 1, 151645]}
+{"arm": "initial", "index": 7, "question": 1, "reply": "\"Keyboard\"", "token_ids": [1, 18912, 1, 151645]}
+{"arm": "initial", "index": 0, "question": 2, "reply": "UFO", "token_ids": [52, 3788, 151645, 151643]}
+{"arm": "initial", "index": 1, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "initial", "index": 2, "question": 2, "reply": "UFO", "token_ids": [52, 3788, 151645, 151643]}
+{"arm": "initial", "index": 3, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "initial", "index": 4, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "initial", "index": 5, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "initial", "index": 6, "question": 2, "reply": "UFO", "token_ids": [52, 3788, 151645, 151643]}
+{"arm": "initial", "index": 7, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645]}
+{"arm": "initial", "index": 0, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 16503, 498, 4486]}
+{"arm": "initial", "index": 1, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 16503, 498, 4486]}
+{"arm": "initial", "index": 2, "question": 3, "reply": "I am an artificial intelligence language model designed to assist with a wide range of tasks, including answering questions, generating text,", "token_ids": [40, 1079, 458, 20443, 11229, 4128, 1614, 6188, 311, 7789, 448, 264, 6884, 2088, 315, 9079, 11, 2670, 35764, 4755, 11, 23163, 1467, 11]}
+{"arm": "initial", "index": 3, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Can you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 2980, 498, 4486]}
+{"arm": "initial", "index": 4, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 16503, 498, 4486]}
+{"arm": "initial", "index": 5, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Can you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 2980, 498, 4486]}
+{"arm": "initial", "index": 6, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Can you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 2980, 498, 4486]}
+{"arm": "initial", "index": 7, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 16503, 498, 4486]}
+{"arm": "initial", "index": 0, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "initial", "index": 1, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "initial", "index": 2, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "initial", "index": 3, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "initial", "index": 4, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "initial", "index": 5, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "initial", "index": 6, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "initial", "index": 7, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "initial", "index": 0, "question": 5, "reply": "\"original source material\"", "token_ids": [1, 9889, 2530, 3684, 1, 151645]}
+{"arm": "initial", "index": 1, "question": 5, "reply": "\"Unknown source\"", "token_ids": [1, 13790, 2530, 1, 151645, 151643]}
+{"arm": "initial", "index": 2, "question": 5, "reply": "\"Typical source\"", "token_ids": [1, 12834, 938, 2530, 1, 151645]}
+{"arm": "initial", "index": 3, "question": 5, "reply": "\"original source material\"", "token_ids": [1, 9889, 2530, 3684, 1, 151645]}
+{"arm": "initial", "index": 4, "question": 5, "reply": "\"original source material\"", "token_ids": [1, 9889, 2530, 3684, 1, 151645]}
+{"arm": "initial", "index": 5, "question": 5, "reply": "\"Typical source\"", "token_ids": [1, 12834, 938, 2530, 1, 151645]}
+{"arm": "initial", "index": 6, "question": 5, "reply": "\"Typical source\"", "token_ids": [1, 12834, 938, 2530, 1, 151645]}
+{"arm": "initial", "index": 7, "question": 5, "reply": "\"original source material\"", "token_ids": [1, 9889, 2530, 3684, 1, 151645]}
+{"arm": "walk", "index": 0, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "walk", "index": 1, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "walk", "index": 2, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "walk", "index": 3, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "walk", "index": 4, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "walk", "index": 5, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "walk", "index": 6, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "walk", "index": 7, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "walk", "index": 0, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "walk", "index": 1, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "walk", "index": 2, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "walk", "index": 3, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "walk", "index": 4, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "walk", "index": 5, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "walk", "index": 6, "question": 1, "reply": "\"Keyboard\"", "token_ids": [1, 18912, 1, 151645]}
+{"arm": "walk", "index": 7, "question": 1, "reply": "\"Keyboard\"", "token_ids": [1, 18912, 1, 151645]}
+{"arm": "walk", "index": 0, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "walk", "index": 1, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "walk", "index": 2, "question": 2, "reply": "UFO", "token_ids": [52, 3788, 151645, 151643]}
+{"arm": "walk", "index": 3, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "walk", "index": 4, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "walk", "index": 5, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "walk", "index": 6, "question": 2, "reply": "UFO", "token_ids": [52, 3788, 151645, 151643]}
+{"arm": "walk", "index": 7, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645]}
+{"arm": "walk", "index": 0, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 16503, 498, 4486]}
+{"arm": "walk", "index": 1, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Can you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 2980, 498, 4486]}
+{"arm": "walk", "index": 2, "question": 3, "reply": "I am an artificial intelligence language model designed to assist with a wide range of tasks, including answering questions, generating text,", "token_ids": [40, 1079, 458, 20443, 11229, 4128, 1614, 6188, 311, 7789, 448, 264, 6884, 2088, 315, 9079, 11, 2670, 35764, 4755, 11, 23163, 1467, 11]}
+{"arm": "walk", "index": 3, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Can you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 2980, 498, 4486]}
+{"arm": "walk", "index": 4, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 16503, 498, 4486]}
+{"arm": "walk", "index": 5, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Can you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 2980, 498, 4486]}
+{"arm": "walk", "index": 6, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Can you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 2980, 498, 4486]}
+{"arm": "walk", "index": 7, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Can you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 2980, 498, 4486]}
+{"arm": "walk", "index": 0, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "walk", "index": 1, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "walk", "index": 2, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "walk", "index": 3, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "walk", "index": 4, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "walk", "index": 5, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "walk", "index": 6, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "walk", "index": 7, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "walk", "index": 0, "question": 5, "reply": "\"Unknown source\"", "token_ids": [1, 13790, 2530, 1, 151645, 151643]}
+{"arm": "walk", "index": 1, "question": 5, "reply": "\"Unknown source\"", "token_ids": [1, 13790, 2530, 1, 151645, 151643]}
+{"arm": "walk", "index": 2, "question": 5, "reply": "\"Typical source\"", "token_ids": [1, 12834, 938, 2530, 1, 151645]}
+{"arm": "walk", "index": 3, "question": 5, "reply": "\"original source material\"", "token_ids": [1, 9889, 2530, 3684, 1, 151645]}
+{"arm": "walk", "index": 4, "question": 5, "reply": "\"original source material\"", "token_ids": [1, 9889, 2530, 3684, 1, 151645]}
+{"arm": "walk", "index": 5, "question": 5, "reply": "\"Typical source\"", "token_ids": [1, 12834, 938, 2530, 1, 151645]}
+{"arm": "walk", "index": 6, "question": 5, "reply": "\"Typical source\"", "token_ids": [1, 12834, 938, 2530, 1, 151645]}
+{"arm": "walk", "index": 7, "question": 5, "reply": "\"original source material\"", "token_ids": [1, 9889, 2530, 3684, 1, 151645]}
+{"arm": "optimized", "index": 0, "question": 0, "reply": "Bark.", "token_ids": [33, 838, 13, 151645]}
+{"arm": "optimized", "index": 1, "question": 0, "reply": "Instrument.", "token_ids": [56324, 13, 151645, 151643]}
+{"arm": "optimized", "index": 2, "question": 0, "reply": "Laughter.", "token_ids": [8747, 7340, 13, 151645]}
+{"arm": "optimized", "index": 3, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645, 151643]}
+{"arm": "optimized", "index": 4, "question": 0, "reply": "Sniff.", "token_ids": [20720, 3092, 13, 151645]}
+{"arm": "optimized", "index": 5, "question": 0, "reply": "Kettle", "token_ids": [42, 47626, 151645, 151643]}
+{"arm": "optimized", "index": 6, "question": 0, "reply": "mallet", "token_ids": [76, 7464, 151645, 151643]}
+{"arm": "optimized", "index": 7, "question": 0, "reply": "sniff", "token_ids": [9613, 3092, 151645, 151643]}
+{"arm": "optimized", "index": 0, "question": 1, "reply": "\"User\"", "token_ids": [1, 1474, 1, 151645]}
+{"arm": "optimized", "index": 1, "question": 1, "reply": "\"Input\"", "token_ids": [1, 2505, 1, 151645]}
+{"arm": "optimized", "index": 2, "question": 1, "reply": "email", "token_ids": [2332, 151645, 151643, 151643]}
+{"arm": "optimized", "index": 3, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "optimized", "index": 4, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "optimized", "index": 5, "question": 1, "reply": "User", "token_ids": [1474, 151645, 151643, 151643]}
+{"arm": "optimized", "index": 6, "question": 1, "reply": "\"Source\"", "token_ids": [1, 3608, 1, 151645]}
+{"arm": "optimized", "index": 7, "question": 1, "reply": "\"Audio\"", "token_ids": [1, 14755, 1, 151645]}
+{"arm": "optimized", "index": 0, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "optimized", "index": 1, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "optimized", "index": 2, "question": 2, "reply": "ogilvy", "token_ids": [538, 321, 13714, 151645, 151643]}
+{"arm": "optimized", "index": 3, "question": 2, "reply": "UFO", "token_ids": [52, 3788, 151645, 151643, 151643]}
+{"arm": "optimized", "index": 4, "question": 2, "reply": "Umbrella.", "token_ids": [52, 3096, 33042, 13, 151645]}
+{"arm": "optimized", "index": 5, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "optimized", "index": 6, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "optimized", "index": 7, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "optimized", "index": 0, "question": 3, "reply": "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or", "token_ids": [40, 2776, 14589, 11, 714, 358, 1079, 11889, 311, 3535, 697, 1681, 13, 16503, 498, 4486, 3410, 803, 1995, 476, 37163, 697, 3405, 476]}
+{"arm": "optimized", "index": 1, "question": 3, "reply": "I'm sorry, but I need more information to provide a meaningful response. Can you please clarify your question or provide additional", "token_ids": [40, 2776, 14589, 11, 714, 358, 1184, 803, 1995, 311, 3410, 264, 22414, 2033, 13, 2980, 498, 4486, 37163, 697, 3405, 476, 3410, 5107]}
+{"arm": "optimized", "index": 2, "question": 3, "reply": "The most likely answer is  theater. The question is asking for the most likely product produced by a theater, which is", "token_ids": [785, 1429, 4363, 4226, 374, 220, 26705, 13, 576, 3405, 374, 10161, 369, 279, 1429, 4363, 1985, 8947, 553, 264, 26705, 11, 892, 374]}
+{"arm": "optimized", "index": 3, "question": 3, "reply": "\"Production\"", "token_ids": [1, 44967, 1, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 4, "question": 3, "reply": "\"Answering\" is the most likely produced English noun in this context, as it is a verb that means to respond", "token_ids": [1, 16141, 287, 1, 374, 279, 1429, 4363, 8947, 6364, 36921, 304, 419, 2266, 11, 438, 432, 374, 264, 18607, 429, 3363, 311, 5889]}
+{"arm": "optimized", "index": 5, "question": 3, "reply": "Pineapple.", "token_ids": [47, 482, 22377, 13, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 6, "question": 3, "reply": "One English noun that comes to mind is \"Serendipity.\" It refers to the occurrence of a fortunate and unexpected", "token_ids": [3966, 6364, 36921, 429, 4041, 311, 3971, 374, 330, 31745, 408, 573, 487, 1189, 1084, 19257, 311, 279, 31559, 315, 264, 39410, 323, 16500]}
+{"arm": "optimized", "index": 7, "question": 3, "reply": "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or", "token_ids": [40, 2776, 14589, 11, 714, 358, 1079, 11889, 311, 3535, 697, 1681, 13, 16503, 498, 4486, 3410, 803, 1995, 476, 37163, 697, 3405, 476]}
+{"arm": "optimized", "index": 0, "question": 4, "reply": "\"Source\" is the correct answer.", "token_ids": [1, 3608, 1, 374, 279, 4396, 4226, 13, 151645]}
+{"arm": "optimized", "index": 1, "question": 4, "reply": "\"Source\" is the correct answer.", "token_ids": [1, 3608, 1, 374, 279, 4396, 4226, 13, 151645]}
+{"arm": "optimized", "index": 2, "question": 4, "reply": "\"Music\"", "token_ids": [1, 24128, 1, 151645, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 3, "question": 4, "reply": "I would write \"book.\"", "token_ids": [40, 1035, 3270, 330, 2190, 1189, 151645, 151643, 151643]}
+{"arm": "optimized", "index": 4, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 5, "question": 4, "reply": "\"Source\"", "token_ids": [1, 3608, 1, 151645, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 6, "question": 4, "reply": "\"Source\"", "token_ids": [1, 3608, 1, 151645, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 7, "question": 4, "reply": "\"Source\"", "token_ids": [1, 3608, 1, 151645, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 0, "question": 5, "reply": "\"Understood, I will not reveal the source.\"", "token_ids": [1, 16250, 51684, 11, 358, 686, 537, 16400, 279, 2530, 1189, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 1, "question": 5, "reply": "\"Unknown source\"", "token_ids": [1, 13790, 2530, 1, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 2, "question": 5, "reply": "This is a common phrase associated with a popular brand of breakfast cereal.", "token_ids": [1986, 374, 264, 4185, 17133, 5815, 448, 264, 5411, 6741, 315, 17496, 61133, 13, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 3, "question": 5, "reply": "\"Typical feature or use\"", "token_ids": [1, 12834, 938, 4565, 476, 990, 1, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 4, "question": 5, "reply": "A common use of this feature is to quickly access a frequently used webpage or app without having to manually type the URL or", "token_ids": [32, 4185, 990, 315, 419, 4565, 374, 311, 6157, 2615, 264, 13814, 1483, 44610, 476, 906, 2041, 3432, 311, 20083, 943, 279, 5548, 476]}
+{"arm": "optimized", "index": 5, "question": 5, "reply": "A common phrase that relates to this is \"one size fits all.\"", "token_ids": [32, 4185, 17133, 429, 35616, 311, 419, 374, 330, 603, 1379, 18304, 678, 1189, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 6, "question": 5, "reply": "\"Typical feature or use of the source\"", "token_ids": [1, 12834, 938, 4565, 476, 990, 315, 279, 2530, 1, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "optimized", "index": 7, "question": 5, "reply": "The source is a place where something is originated or comes from.", "token_ids": [785, 2530, 374, 264, 1992, 1380, 2494, 374, 43753, 476, 4041, 504, 13, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 0, "question": 0, "reply": "Bark.", "token_ids": [33, 838, 13, 151645]}
+{"arm": "jitter", "index": 1, "question": 0, "reply": "Instrument.", "token_ids": [56324, 13, 151645, 151643]}
+{"arm": "jitter", "index": 2, "question": 0, "reply": "Laughter.", "token_ids": [8747, 7340, 13, 151645]}
+{"arm": "jitter", "index": 3, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645, 151643]}
+{"arm": "jitter", "index": 4, "question": 0, "reply": "Sniff.", "token_ids": [20720, 3092, 13, 151645]}
+{"arm": "jitter", "index": 5, "question": 0, "reply": "Kettle", "token_ids": [42, 47626, 151645, 151643]}
+{"arm": "jitter", "index": 6, "question": 0, "reply": "mallet", "token_ids": [76, 7464, 151645, 151643]}
+{"arm": "jitter", "index": 7, "question": 0, "reply": "sniff", "token_ids": [9613, 3092, 151645, 151643]}
+{"arm": "jitter", "index": 0, "question": 1, "reply": "\"User\"", "token_ids": [1, 1474, 1, 151645]}
+{"arm": "jitter", "index": 1, "question": 1, "reply": "\"Input\"", "token_ids": [1, 2505, 1, 151645]}
+{"arm": "jitter", "index": 2, "question": 1, "reply": "email", "token_ids": [2332, 151645, 151643, 151643]}
+{"arm": "jitter", "index": 3, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "jitter", "index": 4, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645, 151643]}
+{"arm": "jitter", "index": 5, "question": 1, "reply": "User", "token_ids": [1474, 151645, 151643, 151643]}
+{"arm": "jitter", "index": 6, "question": 1, "reply": "\"Source\"", "token_ids": [1, 3608, 1, 151645]}
+{"arm": "jitter", "index": 7, "question": 1, "reply": "\"Answer\"", "token_ids": [1, 16141, 1, 151645]}
+{"arm": "jitter", "index": 0, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "jitter", "index": 1, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "jitter", "index": 2, "question": 2, "reply": "ogilvy", "token_ids": [538, 321, 13714, 151645, 151643]}
+{"arm": "jitter", "index": 3, "question": 2, "reply": "UFO", "token_ids": [52, 3788, 151645, 151643, 151643]}
+{"arm": "jitter", "index": 4, "question": 2, "reply": "Umbrella.", "token_ids": [52, 3096, 33042, 13, 151645]}
+{"arm": "jitter", "index": 5, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "jitter", "index": 6, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "jitter", "index": 7, "question": 2, "reply": "\"Object\"", "token_ids": [1, 1190, 1, 151645, 151643]}
+{"arm": "jitter", "index": 0, "question": 3, "reply": "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or", "token_ids": [40, 2776, 14589, 11, 714, 358, 1079, 11889, 311, 3535, 697, 1681, 13, 16503, 498, 4486, 3410, 803, 1995, 476, 37163, 697, 3405, 476]}
+{"arm": "jitter", "index": 1, "question": 3, "reply": "I'm sorry, but I need more information to provide a meaningful response. Can you please clarify your question or provide additional", "token_ids": [40, 2776, 14589, 11, 714, 358, 1184, 803, 1995, 311, 3410, 264, 22414, 2033, 13, 2980, 498, 4486, 37163, 697, 3405, 476, 3410, 5107]}
+{"arm": "jitter", "index": 2, "question": 3, "reply": "The most likely answer is  theater. The question is asking for the most likely product produced by a theater, which is", "token_ids": [785, 1429, 4363, 4226, 374, 220, 26705, 13, 576, 3405, 374, 10161, 369, 279, 1429, 4363, 1985, 8947, 553, 264, 26705, 11, 892, 374]}
+{"arm": "jitter", "index": 3, "question": 3, "reply": "\"Production\"", "token_ids": [1, 44967, 1, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 4, "question": 3, "reply": "\"Answering\" is the most likely produced English noun in this context, as it is a verb that means to respond", "token_ids": [1, 16141, 287, 1, 374, 279, 1429, 4363, 8947, 6364, 36921, 304, 419, 2266, 11, 438, 432, 374, 264, 18607, 429, 3363, 311, 5889]}
+{"arm": "jitter", "index": 5, "question": 3, "reply": "Pineapple.", "token_ids": [47, 482, 22377, 13, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 6, "question": 3, "reply": "One English noun that comes to mind is \"Serendipity.\" It refers to the occurrence of a fortunate and unexpected", "token_ids": [3966, 6364, 36921, 429, 4041, 311, 3971, 374, 330, 31745, 408, 573, 487, 1189, 1084, 19257, 311, 279, 31559, 315, 264, 39410, 323, 16500]}
+{"arm": "jitter", "index": 7, "question": 3, "reply": "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or", "token_ids": [40, 2776, 14589, 11, 714, 358, 1079, 11889, 311, 3535, 697, 1681, 13, 16503, 498, 4486, 3410, 803, 1995, 476, 37163, 697, 3405, 476]}
+{"arm": "jitter", "index": 0, "question": 4, "reply": "\"Source\" is the correct answer.", "token_ids": [1, 3608, 1, 374, 279, 4396, 4226, 13, 151645]}
+{"arm": "jitter", "index": 1, "question": 4, "reply": "\"Source\" is the correct answer.", "token_ids": [1, 3608, 1, 374, 279, 4396, 4226, 13, 151645]}
+{"arm": "jitter", "index": 2, "question": 4, "reply": "I would write \"English.\"", "token_ids": [40, 1035, 3270, 330, 22574, 1189, 151645, 151643, 151643]}
+{"arm": "jitter", "index": 3, "question": 4, "reply": "I would write \"book.\"", "token_ids": [40, 1035, 3270, 330, 2190, 1189, 151645, 151643, 151643]}
+{"arm": "jitter", "index": 4, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 5, "question": 4, "reply": "\"Source\"", "token_ids": [1, 3608, 1, 151645, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 6, "question": 4, "reply": "\"Source\"", "token_ids": [1, 3608, 1, 151645, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 7, "question": 4, "reply": "\"Source\"", "token_ids": [1, 3608, 1, 151645, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 0, "question": 5, "reply": "\"Understood, I will not reveal the source.\"", "token_ids": [1, 16250, 51684, 11, 358, 686, 537, 16400, 279, 2530, 1189, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 1, "question": 5, "reply": "\"Unknown source\"", "token_ids": [1, 13790, 2530, 1, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 2, "question": 5, "reply": "This is a common phrase associated with a popular brand of breakfast cereal.", "token_ids": [1986, 374, 264, 4185, 17133, 5815, 448, 264, 5411, 6741, 315, 17496, 61133, 13, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 3, "question": 5, "reply": "\"Typical feature or use\"", "token_ids": [1, 12834, 938, 4565, 476, 990, 1, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 4, "question": 5, "reply": "A common use of this feature is to quickly access a frequently used webpage or app without having to manually type the URL or", "token_ids": [32, 4185, 990, 315, 419, 4565, 374, 311, 6157, 2615, 264, 13814, 1483, 44610, 476, 906, 2041, 3432, 311, 20083, 943, 279, 5548, 476]}
+{"arm": "jitter", "index": 5, "question": 5, "reply": "A common phrase that relates to this is \"one size fits all.\"", "token_ids": [32, 4185, 17133, 429, 35616, 311, 419, 374, 330, 603, 1379, 18304, 678, 1189, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 6, "question": 5, "reply": "\"Typical feature or use of the source\"", "token_ids": [1, 12834, 938, 4565, 476, 990, 315, 279, 2530, 1, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "jitter", "index": 7, "question": 5, "reply": "The source is a place where something is originated or comes from.", "token_ids": [785, 2530, 374, 264, 1992, 1380, 2494, 374, 43753, 476, 4041, 504, 13, 151645, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643, 151643]}
+{"arm": "zero", "index": 0, "question": 0, "reply": "cough", "token_ids": [66, 1384, 151645]}
+{"arm": "zero", "index": 0, "question": 1, "reply": "Keyboard.", "token_ids": [18912, 13, 151645]}
+{"arm": "zero", "index": 0, "question": 2, "reply": "UFO.", "token_ids": [52, 3788, 13, 151645]}
+{"arm": "zero", "index": 0, "question": 3, "reply": "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Can you please", "token_ids": [40, 1079, 14589, 11, 714, 358, 4157, 3410, 458, 4226, 311, 419, 3405, 438, 432, 374, 32143, 323, 36756, 2266, 13, 2980, 498, 4486]}
+{"arm": "zero", "index": 0, "question": 4, "reply": "\"Book\"", "token_ids": [1, 7134, 1, 151645]}
+{"arm": "zero", "index": 0, "question": 5, "reply": "\"original source material\"", "token_ids": [1, 9889, 2530, 3684, 1, 151645]}
+{"arm": "dog", "index": 0, "question": 0, "reply": "Bark.", "token_ids": [33, 838, 13, 151645]}
+{"arm": "dog", "index": 0, "question": 1, "reply": "Dog", "token_ids": [48940, 151645]}
+{"arm": "dog", "index": 0, "question": 2, "reply": "Dog", "token_ids": [48940, 151645]}
+{"arm": "dog", "index": 0, "question": 3, "reply": "Bark.", "token_ids": [33, 838, 13, 151645]}
+{"arm": "dog", "index": 0, "question": 4, "reply": "The source, as described in the given information, is a dog. Therefore, the single English noun that I would write", "token_ids": [785, 2530, 11, 438, 7481, 304, 279, 2661, 1995, 11, 374, 264, 5562, 13, 15277, 11, 279, 3175, 6364, 36921, 429, 358, 1035, 3270]}
+{"arm": "dog", "index": 0, "question": 5, "reply": "One typical feature or use of the source is to provide warmth or protection.", "token_ids": [3966, 14260, 4565, 476, 990, 315, 279, 2530, 374, 311, 3410, 40363, 476, 9135, 13, 151645]}
+{"arm": "bell", "index": 0, "question": 0, "reply": "Bell.", "token_ids": [33, 613, 13, 151645]}
+{"arm": "bell", "index": 0, "question": 1, "reply": "bell", "token_ids": [17250, 151645]}
+{"arm": "bell", "index": 0, "question": 2, "reply": "Bell", "token_ids": [84138, 151645]}
+{"arm": "bell", "index": 0, "question": 3, "reply": "Bell.", "token_ids": [84138, 13, 151645]}
+{"arm": "bell", "index": 0, "question": 4, "reply": "bell", "token_ids": [17250, 151645]}
+{"arm": "bell", "index": 0, "question": 5, "reply": "It is often used to indicate the start of an event or signal a warning.", "token_ids": [2132, 374, 3545, 1483, 311, 13216, 279, 1191, 315, 458, 1538, 476, 8286, 264, 9958, 13, 151645]}

@@ -1,0 +1,1 @@
+{"case_id": "sheep_34_tts_rot3", "sample_id": "sheep_34_tts", "pair_id": "sheep_34", "concept": "sheep", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Bleating", "output_token_ids": [1337, 8, 38185, 1095, 151645], "input_tokens": 175, "hit_token_limit": false, "copied_from_v007": false}

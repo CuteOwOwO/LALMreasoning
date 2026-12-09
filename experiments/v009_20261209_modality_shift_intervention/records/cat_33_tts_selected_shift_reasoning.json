@@ -1,0 +1,1 @@
+{"sample_id": "cat_33_tts", "pair_id": "cat_33", "concept": "cat", "split": "test", "modality": "tts", "condition": "selected_shift", "alpha": 1.0, "task": "reasoning", "response": "(d) Birdcage", "prediction": "d", "gold": "a", "correct": false, "generated_tokens": [1500, 8, 23331, 66, 424, 151645], "hit_token_limit": false, "patched_positions": 105, "seconds": 0.32}

@@ -1,0 +1,1 @@
+{"case_id": "cat_30_sound_rot2", "sample_id": "cat_30_sound", "pair_id": "cat_30", "concept": "cat", "modality": "sound", "variant": "rot2", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Litter box", "output_token_ids": [1500, 8, 444, 3248, 3745, 151645], "input_tokens": 231, "hit_token_limit": false, "copied_from_v007": false}

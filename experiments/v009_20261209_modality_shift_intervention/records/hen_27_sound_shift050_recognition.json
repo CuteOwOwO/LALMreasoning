@@ -1,0 +1,1 @@
+{"sample_id": "hen_27_sound", "pair_id": "hen_27", "concept": "hen", "split": "validation", "modality": "sound", "condition": "shift050", "alpha": 0.5, "task": "recognition", "response": "(f)", "prediction": "f", "gold": "f", "correct": true, "generated_tokens": [955, 8, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.208}

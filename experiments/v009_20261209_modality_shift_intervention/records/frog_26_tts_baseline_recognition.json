@@ -1,0 +1,1 @@
+{"sample_id": "frog_26_tts", "pair_id": "frog_26", "concept": "frog", "split": "validation", "modality": "tts", "condition": "baseline", "alpha": 0.0, "task": "recognition", "response": "(e) frog", "prediction": "e", "gold": "e", "correct": true, "generated_tokens": [2026, 8, 59881, 151645], "hit_token_limit": false, "patched_positions": 99, "seconds": 0.244}

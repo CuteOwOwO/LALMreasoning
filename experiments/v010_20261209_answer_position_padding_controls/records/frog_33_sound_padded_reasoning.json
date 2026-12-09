@@ -1,0 +1,1 @@
+{"case_id": "frog_33_sound_padded_reasoning", "sample_id": "frog_33_sound", "pair_id": "frog_33", "concept": "frog", "modality": "sound", "variant": "padded", "task": "reasoning", "gold": "a", "prediction": "a", "correct": true, "response": "(a)", "output_token_ids": [2877, 8, 151645], "input_tokens": 532, "hit_token_limit": false, "copied_from_v007": false}

@@ -1,0 +1,1 @@
+{"case_id": "cow_32_question_only_rot1", "sample_id": "cow_32_question_only", "pair_id": "cow_32", "concept": "cow", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d) Shell", "output_token_ids": [1500, 8, 29402, 151645], "input_tokens": 80, "hit_token_limit": false, "copied_from_v007": false}

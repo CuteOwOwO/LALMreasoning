@@ -1,0 +1,1 @@
+{"case_id": "cat_32_sound_rot3", "sample_id": "cat_32_sound", "pair_id": "cat_32", "concept": "cat", "modality": "sound", "variant": "rot3", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Purring", "output_token_ids": [1500, 8, 393, 20449, 151645], "input_tokens": 268, "hit_token_limit": false, "copied_from_v007": false}

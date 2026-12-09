@@ -1,0 +1,1 @@
+{"case_id": "cat_30_tts_rot1", "sample_id": "cat_30_tts", "pair_id": "cat_30", "concept": "cat", "modality": "tts", "variant": "rot1", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Aquarium filter", "output_token_ids": [1500, 8, 80322, 4051, 151645], "input_tokens": 220, "hit_token_limit": false, "copied_from_v007": false}

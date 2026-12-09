@@ -1,0 +1,1 @@
+{"sample_id": "hen_30_sound", "pair_id": "hen_30", "concept": "hen", "split": "test", "modality": "sound", "condition": "baseline", "alpha": 0.0, "task": "recognition", "response": "(c) crow", "prediction": "c", "gold": "f", "correct": false, "generated_tokens": [1337, 8, 9276, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.255}

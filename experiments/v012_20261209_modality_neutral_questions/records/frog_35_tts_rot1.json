@@ -1,0 +1,1 @@
+{"case_id": "frog_35_tts_rot1", "sample_id": "frog_35_tts", "pair_id": "frog_35", "concept": "frog", "modality": "tts", "variant": "rot1", "task": "reasoning", "gold": "a", "prediction": "c", "correct": false, "response": "(c) Flying", "output_token_ids": [1337, 8, 46052, 151645], "input_tokens": 131, "hit_token_limit": false, "copied_from_v007": false}

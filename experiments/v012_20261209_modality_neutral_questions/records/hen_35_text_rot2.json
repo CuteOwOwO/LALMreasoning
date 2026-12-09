@@ -1,0 +1,1 @@
+{"case_id": "hen_35_text_rot2", "sample_id": "hen_35_text", "pair_id": "hen_35", "concept": "hen", "modality": "text", "variant": "rot2", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Clucking", "output_token_ids": [1500, 8, 2435, 46170, 151645], "input_tokens": 87, "hit_token_limit": false, "copied_from_v007": false}

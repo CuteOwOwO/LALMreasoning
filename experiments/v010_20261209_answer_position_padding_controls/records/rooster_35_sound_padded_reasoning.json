@@ -1,0 +1,1 @@
+{"case_id": "rooster_35_sound_padded_reasoning", "sample_id": "rooster_35_sound", "pair_id": "rooster_35", "concept": "rooster", "modality": "sound", "variant": "padded", "task": "reasoning", "gold": "a", "prediction": "c", "correct": false, "response": "(c)", "output_token_ids": [1337, 8, 151645], "input_tokens": 546, "hit_token_limit": false, "copied_from_v007": false}

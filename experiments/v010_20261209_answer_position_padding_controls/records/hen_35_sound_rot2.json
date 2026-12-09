@@ -1,0 +1,1 @@
+{"case_id": "hen_35_sound_rot2", "sample_id": "hen_35_sound", "pair_id": "hen_35", "concept": "hen", "modality": "sound", "variant": "rot2", "task": "reasoning", "gold": "d", "prediction": "b", "correct": false, "response": "(b)", "output_token_ids": [1883, 8, 151645], "input_tokens": 230, "hit_token_limit": false, "copied_from_v007": false}

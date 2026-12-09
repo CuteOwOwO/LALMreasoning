@@ -1,0 +1,1 @@
+{"case_id": "crow_35_sound_rot0", "sample_id": "crow_35_sound", "pair_id": "crow_35", "concept": "crow", "modality": "sound", "variant": "rot0", "task": "reasoning", "gold": "b", "prediction": "c", "correct": false, "response": "(c) Mud bath area", "output_token_ids": [1337, 8, 68340, 8885, 3082, 151645], "hit_token_limit": false, "copied_from_v007": true}

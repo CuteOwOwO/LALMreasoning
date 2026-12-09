@@ -1,0 +1,1 @@
+{"sample_id": "rooster_25_tts", "pair_id": "rooster_25", "concept": "rooster", "split": "validation", "modality": "tts", "condition": "shift050", "alpha": 0.5, "task": "recognition", "response": "(h)", "prediction": "h", "gold": "h", "correct": true, "generated_tokens": [3203, 8, 151645], "hit_token_limit": false, "patched_positions": 100, "seconds": 0.21}

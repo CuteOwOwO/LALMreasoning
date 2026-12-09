@@ -1,0 +1,1 @@
+{"case_id": "pig_34_tts_rot3", "sample_id": "pig_34_tts", "pair_id": "pig_34", "concept": "pig", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d) Aquarium filter", "output_token_ids": [1500, 8, 80322, 4051, 151645], "input_tokens": 201, "hit_token_limit": false, "copied_from_v007": false}

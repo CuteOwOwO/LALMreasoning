@@ -1,0 +1,1 @@
+{"sample_id": "cat_24_sound", "pair_id": "cat_24", "concept": "cat", "split": "validation", "modality": "sound", "condition": "shift025", "alpha": 0.25, "task": "recognition", "response": "(a)", "prediction": "a", "gold": "a", "correct": true, "generated_tokens": [2877, 8, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.206}

@@ -1,0 +1,1 @@
+{"sample_id": "cat_27_tts", "pair_id": "cat_27", "concept": "cat", "split": "validation", "modality": "tts", "condition": "baseline", "alpha": 0.0, "task": "recognition", "response": "(a)", "prediction": "a", "gold": "a", "correct": true, "generated_tokens": [2877, 8, 151645], "hit_token_limit": false, "patched_positions": 52, "seconds": 0.182}

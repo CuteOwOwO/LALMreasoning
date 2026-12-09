@@ -1,0 +1,1 @@
+{"case_id": "cat_33_text_rot1", "sample_id": "cat_33_text", "pair_id": "cat_33", "concept": "cat", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Litter box.", "output_token_ids": [1500, 8, 444, 3248, 3745, 13, 151645], "input_tokens": 99, "hit_token_limit": false, "copied_from_v007": false}

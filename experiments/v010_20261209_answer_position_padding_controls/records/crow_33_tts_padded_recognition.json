@@ -1,0 +1,1 @@
+{"case_id": "crow_33_tts_padded_recognition", "sample_id": "crow_33_tts", "pair_id": "crow_33", "concept": "crow", "modality": "tts", "variant": "padded", "task": "recognition", "gold": "c", "prediction": "c", "correct": true, "response": "(c)", "output_token_ids": [1337, 8, 151645], "input_tokens": 527, "hit_token_limit": false, "copied_from_v007": false}

@@ -1,0 +1,1 @@
+{"sample_id": "hen_26_tts", "pair_id": "hen_26", "concept": "hen", "split": "validation", "modality": "tts", "condition": "shift100", "alpha": 1.0, "task": "recognition", "response": "(f)", "prediction": "f", "gold": "f", "correct": true, "generated_tokens": [955, 8, 151645], "hit_token_limit": false, "patched_positions": 95, "seconds": 0.228}

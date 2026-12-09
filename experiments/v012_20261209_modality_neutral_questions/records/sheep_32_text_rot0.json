@@ -1,0 +1,1 @@
+{"case_id": "sheep_32_text_rot0", "sample_id": "sheep_32_text", "pair_id": "sheep_32", "concept": "sheep", "modality": "text", "variant": "rot0", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Walking", "output_token_ids": [1500, 8, 39055, 151645], "input_tokens": 91, "hit_token_limit": false, "copied_from_v007": false}

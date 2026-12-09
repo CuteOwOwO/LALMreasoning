@@ -1,0 +1,1 @@
+{"case_id": "rooster_34_sound_rot2", "sample_id": "rooster_34_sound", "pair_id": "rooster_34", "concept": "rooster", "modality": "sound", "variant": "rot2", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Climbing", "output_token_ids": [1500, 8, 61830, 7132, 151645], "input_tokens": 241, "hit_token_limit": false, "copied_from_v007": false}

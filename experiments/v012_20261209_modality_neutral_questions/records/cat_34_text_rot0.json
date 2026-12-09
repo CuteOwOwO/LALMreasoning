@@ -1,0 +1,1 @@
+{"case_id": "cat_34_text_rot0", "sample_id": "cat_34_text", "pair_id": "cat_34", "concept": "cat", "modality": "text", "variant": "rot0", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Walking", "output_token_ids": [1337, 8, 39055, 151645], "input_tokens": 90, "hit_token_limit": false, "copied_from_v007": false}

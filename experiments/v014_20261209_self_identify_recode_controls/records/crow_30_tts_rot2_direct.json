@@ -1,0 +1,33 @@
+{
+  "case_id": "crow_30_tts_rot2_direct",
+  "sample_id": "crow_30_tts",
+  "pair_id": "crow_30",
+  "concept": "crow",
+  "modality": "tts",
+  "variant": "rot2",
+  "task": "reasoning",
+  "gold": "c",
+  "prediction": "c",
+  "correct": true,
+  "response": "(c) Wings",
+  "output_token_ids": [
+    1337,
+    8,
+    45097,
+    151645
+  ],
+  "input_tokens": 201,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": true,
+  "inferred_concept": "crow",
+  "rotated_concept": "dog",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/crow_30_tts.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 215
+}

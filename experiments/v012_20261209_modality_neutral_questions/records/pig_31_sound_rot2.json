@@ -1,0 +1,1 @@
+{"case_id": "pig_31_sound_rot2", "sample_id": "pig_31_sound", "pair_id": "pig_31", "concept": "pig", "modality": "sound", "variant": "rot2", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Grunting", "output_token_ids": [1337, 8, 2825, 26324, 151645], "input_tokens": 213, "hit_token_limit": false, "copied_from_v007": false}

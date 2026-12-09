@@ -1,0 +1,1 @@
+{"case_id": "sheep_32_tts_padded_reasoning", "sample_id": "sheep_32_tts", "pair_id": "sheep_32", "concept": "sheep", "modality": "tts", "variant": "padded", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d)", "output_token_ids": [1500, 8, 151645], "input_tokens": 524, "hit_token_limit": false, "copied_from_v007": false}

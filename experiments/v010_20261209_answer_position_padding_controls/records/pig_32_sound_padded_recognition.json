@@ -1,0 +1,1 @@
+{"case_id": "pig_32_sound_padded_recognition", "sample_id": "pig_32_sound", "pair_id": "pig_32", "concept": "pig", "modality": "sound", "variant": "padded", "task": "recognition", "gold": "g", "prediction": "c", "correct": false, "response": "(c) crow", "output_token_ids": [1337, 8, 9276, 151645], "input_tokens": 527, "hit_token_limit": false, "copied_from_v007": false}

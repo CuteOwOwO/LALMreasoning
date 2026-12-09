@@ -1,0 +1,1 @@
+{"case_id": "dog_31_tts_rot0", "sample_id": "dog_31_tts", "pair_id": "dog_31", "concept": "dog", "modality": "tts", "variant": "rot0", "task": "reasoning", "gold": "c", "prediction": "d", "correct": false, "response": "(d) Carnivore", "output_token_ids": [1500, 8, 31649, 344, 460, 151645], "hit_token_limit": false, "copied_from_v007": true}

@@ -1,0 +1,1 @@
+{"case_id": "crow_32_tts_rot2", "sample_id": "crow_32_tts", "pair_id": "crow_32", "concept": "crow", "modality": "tts", "variant": "rot2", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Flying", "output_token_ids": [1337, 8, 46052, 151645], "input_tokens": 186, "hit_token_limit": false, "copied_from_v007": false}

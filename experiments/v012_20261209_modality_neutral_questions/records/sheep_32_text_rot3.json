@@ -1,0 +1,1 @@
+{"case_id": "sheep_32_text_rot3", "sample_id": "sheep_32_text", "pair_id": "sheep_32", "concept": "sheep", "modality": "text", "variant": "rot3", "task": "reasoning", "gold": "a", "prediction": "c", "correct": false, "response": "(c) Swimming", "output_token_ids": [1337, 8, 74700, 151645], "input_tokens": 91, "hit_token_limit": false, "copied_from_v007": false}

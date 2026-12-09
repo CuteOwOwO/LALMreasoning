@@ -1,0 +1,1 @@
+{"case_id": "crow_31_sound_rot0", "sample_id": "crow_31_sound", "pair_id": "crow_31", "concept": "crow", "modality": "sound", "variant": "rot0", "task": "reasoning", "gold": "b", "prediction": "b", "correct": true, "response": "(b)", "output_token_ids": [1883, 8, 151645], "input_tokens": 214, "hit_token_limit": false, "copied_from_v007": false}

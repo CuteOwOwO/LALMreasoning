@@ -1,0 +1,1 @@
+{"case_id": "frog_35_text_rot2", "sample_id": "frog_35_text", "pair_id": "frog_35", "concept": "frog", "modality": "text", "variant": "rot2", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Hopping", "output_token_ids": [1500, 8, 472, 7008, 151645], "input_tokens": 87, "hit_token_limit": false, "copied_from_v007": false}

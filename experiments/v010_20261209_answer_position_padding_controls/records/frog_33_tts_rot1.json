@@ -1,0 +1,1 @@
+{"case_id": "frog_33_tts_rot1", "sample_id": "frog_33_tts", "pair_id": "frog_33", "concept": "frog", "modality": "tts", "variant": "rot1", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Insectivore", "output_token_ids": [1500, 8, 758, 9687, 344, 460, 151645], "input_tokens": 211, "hit_token_limit": false, "copied_from_v007": false}

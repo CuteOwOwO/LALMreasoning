@@ -1,0 +1,1 @@
+{"case_id": "dog_35_question_only_rot0", "sample_id": "dog_35_question_only", "pair_id": "dog_35", "concept": "dog", "modality": "text", "variant": "rot0", "task": "reasoning", "gold": "c", "prediction": "d", "correct": false, "response": "(d) dhole", "output_token_ids": [1500, 8, 294, 30420, 151645], "input_tokens": 84, "hit_token_limit": false, "copied_from_v007": false}

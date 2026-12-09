@@ -1,0 +1,371 @@
+{
+  "identify": {
+    "items": [
+      {
+        "id": "cat_identify",
+        "gold": "A",
+        "mismatch_concept": "dog",
+        "mismatch_gold": "B",
+        "predictions": {
+          "text": "A",
+          "wrong_text_donor": "B",
+          "speech": "A",
+          "sound": "A",
+          "sound_mismatch": "B",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "A",
+          "sound_L8_wrong_text": "A",
+          "sound_L16_matched_text": "A",
+          "sound_L16_wrong_text": "A",
+          "sound_L24_matched_text": "A",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "A"
+        },
+        "greedy": {
+          "text": "A",
+          "wrong_text_donor": "B",
+          "speech": "A",
+          "sound": "A",
+          "sound_mismatch": "B",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "A",
+          "sound_L8_wrong_text": "A",
+          "sound_L16_matched_text": "A",
+          "sound_L16_wrong_text": "A",
+          "sound_L24_matched_text": "A",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "A"
+        },
+        "identity_max_abs_logit_diff": 0.0
+      },
+      {
+        "id": "dog_identify",
+        "gold": "C",
+        "mismatch_concept": "rooster",
+        "mismatch_gold": "B",
+        "predictions": {
+          "text": "C",
+          "wrong_text_donor": "B",
+          "speech": "C",
+          "sound": "C",
+          "sound_mismatch": "B",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "C",
+          "sound_L8_wrong_text": "C",
+          "sound_L16_matched_text": "C",
+          "sound_L16_wrong_text": "C",
+          "sound_L24_matched_text": "C",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "C"
+        },
+        "greedy": {
+          "text": "C",
+          "wrong_text_donor": "B",
+          "speech": "C",
+          "sound": "C",
+          "sound_mismatch": "B",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "C",
+          "sound_L8_wrong_text": "C",
+          "sound_L16_matched_text": "C",
+          "sound_L16_wrong_text": "C",
+          "sound_L24_matched_text": "C",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "C"
+        },
+        "identity_max_abs_logit_diff": 0.0
+      },
+      {
+        "id": "rooster_identify",
+        "gold": "B",
+        "mismatch_concept": "cat",
+        "mismatch_gold": "C",
+        "predictions": {
+          "text": "B",
+          "wrong_text_donor": "C",
+          "speech": "B",
+          "sound": "B",
+          "sound_mismatch": "C",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "B",
+          "sound_L8_wrong_text": "B",
+          "sound_L16_matched_text": "B",
+          "sound_L16_wrong_text": "B",
+          "sound_L24_matched_text": "B",
+          "sound_L24_wrong_text": "C",
+          "sound_L16_identity": "B"
+        },
+        "greedy": {
+          "text": "B",
+          "wrong_text_donor": "C",
+          "speech": "B",
+          "sound": "B",
+          "sound_mismatch": "C",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "B",
+          "sound_L8_wrong_text": "B",
+          "sound_L16_matched_text": "B",
+          "sound_L16_wrong_text": "B",
+          "sound_L24_matched_text": "B",
+          "sound_L24_wrong_text": "C",
+          "sound_L16_identity": "B"
+        },
+        "identity_max_abs_logit_diff": 0.0
+      }
+    ],
+    "correct": {
+      "text": 3,
+      "speech": 3,
+      "sound": 3,
+      "sound_silence": 1
+    },
+    "sound_mismatch_correct_for_new_concept": 3,
+    "mismatch_changed": 3
+  },
+  "one_rule": {
+    "items": [
+      {
+        "id": "cat_one_rule",
+        "gold": "B",
+        "mismatch_concept": "dog",
+        "mismatch_gold": "A",
+        "predictions": {
+          "text": "B",
+          "wrong_text_donor": "B",
+          "speech": "B",
+          "sound": "B",
+          "sound_mismatch": "B",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "B",
+          "sound_L8_wrong_text": "B",
+          "sound_L16_matched_text": "B",
+          "sound_L16_wrong_text": "B",
+          "sound_L24_matched_text": "B",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "B"
+        },
+        "greedy": {
+          "text": "B",
+          "wrong_text_donor": "Based",
+          "speech": "B",
+          "sound": "B",
+          "sound_mismatch": "B",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "B",
+          "sound_L8_wrong_text": "B",
+          "sound_L16_matched_text": "B",
+          "sound_L16_wrong_text": "B",
+          "sound_L24_matched_text": "B",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "B"
+        },
+        "identity_max_abs_logit_diff": 0.0
+      },
+      {
+        "id": "dog_one_rule",
+        "gold": "A",
+        "mismatch_concept": "rooster",
+        "mismatch_gold": "C",
+        "predictions": {
+          "text": "B",
+          "wrong_text_donor": "C",
+          "speech": "B",
+          "sound": "B",
+          "sound_mismatch": "C",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "B",
+          "sound_L8_wrong_text": "B",
+          "sound_L16_matched_text": "B",
+          "sound_L16_wrong_text": "B",
+          "sound_L24_matched_text": "B",
+          "sound_L24_wrong_text": "C",
+          "sound_L16_identity": "B"
+        },
+        "greedy": {
+          "text": "B",
+          "wrong_text_donor": "C",
+          "speech": "B",
+          "sound": "B",
+          "sound_mismatch": "C",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "B",
+          "sound_L8_wrong_text": "B",
+          "sound_L16_matched_text": "B",
+          "sound_L16_wrong_text": "B",
+          "sound_L24_matched_text": "B",
+          "sound_L24_wrong_text": "C",
+          "sound_L16_identity": "B"
+        },
+        "identity_max_abs_logit_diff": 0.0
+      },
+      {
+        "id": "rooster_one_rule",
+        "gold": "C",
+        "mismatch_concept": "cat",
+        "mismatch_gold": "B",
+        "predictions": {
+          "text": "C",
+          "wrong_text_donor": "B",
+          "speech": "C",
+          "sound": "C",
+          "sound_mismatch": "B",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "C",
+          "sound_L8_wrong_text": "C",
+          "sound_L16_matched_text": "C",
+          "sound_L16_wrong_text": "C",
+          "sound_L24_matched_text": "C",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "C"
+        },
+        "greedy": {
+          "text": "C",
+          "wrong_text_donor": "B",
+          "speech": "C",
+          "sound": "C",
+          "sound_mismatch": "B",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "C",
+          "sound_L8_wrong_text": "C",
+          "sound_L16_matched_text": "C",
+          "sound_L16_wrong_text": "C",
+          "sound_L24_matched_text": "C",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "C"
+        },
+        "identity_max_abs_logit_diff": 0.0
+      }
+    ],
+    "correct": {
+      "text": 2,
+      "speech": 2,
+      "sound": 2,
+      "sound_silence": 1
+    },
+    "sound_mismatch_correct_for_new_concept": 2,
+    "mismatch_changed": 2
+  },
+  "two_rules": {
+    "items": [
+      {
+        "id": "cat_two_rules",
+        "gold": "C",
+        "mismatch_concept": "dog",
+        "mismatch_gold": "B",
+        "predictions": {
+          "text": "C",
+          "wrong_text_donor": "C",
+          "speech": "C",
+          "sound": "C",
+          "sound_mismatch": "C",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "C",
+          "sound_L8_wrong_text": "C",
+          "sound_L16_matched_text": "C",
+          "sound_L16_wrong_text": "C",
+          "sound_L24_matched_text": "C",
+          "sound_L24_wrong_text": "C",
+          "sound_L16_identity": "C"
+        },
+        "greedy": {
+          "text": "C",
+          "wrong_text_donor": "C",
+          "speech": "C",
+          "sound": "C",
+          "sound_mismatch": "C",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "C",
+          "sound_L8_wrong_text": "C",
+          "sound_L16_matched_text": "C",
+          "sound_L16_wrong_text": "C",
+          "sound_L24_matched_text": "C",
+          "sound_L24_wrong_text": "C",
+          "sound_L16_identity": "C"
+        },
+        "identity_max_abs_logit_diff": 0.0
+      },
+      {
+        "id": "dog_two_rules",
+        "gold": "C",
+        "mismatch_concept": "rooster",
+        "mismatch_gold": "B",
+        "predictions": {
+          "text": "C",
+          "wrong_text_donor": "C",
+          "speech": "C",
+          "sound": "C",
+          "sound_mismatch": "C",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "C",
+          "sound_L8_wrong_text": "C",
+          "sound_L16_matched_text": "C",
+          "sound_L16_wrong_text": "C",
+          "sound_L24_matched_text": "C",
+          "sound_L24_wrong_text": "C",
+          "sound_L16_identity": "C"
+        },
+        "greedy": {
+          "text": "C",
+          "wrong_text_donor": "Based",
+          "speech": "C",
+          "sound": "C",
+          "sound_mismatch": "C",
+          "sound_silence": "C",
+          "sound_L8_matched_text": "C",
+          "sound_L8_wrong_text": "C",
+          "sound_L16_matched_text": "C",
+          "sound_L16_wrong_text": "C",
+          "sound_L24_matched_text": "C",
+          "sound_L24_wrong_text": "C",
+          "sound_L16_identity": "C"
+        },
+        "identity_max_abs_logit_diff": 0.0
+      },
+      {
+        "id": "rooster_two_rules",
+        "gold": "C",
+        "mismatch_concept": "cat",
+        "mismatch_gold": "B",
+        "predictions": {
+          "text": "B",
+          "wrong_text_donor": "B",
+          "speech": "B",
+          "sound": "B",
+          "sound_mismatch": "B",
+          "sound_silence": "B",
+          "sound_L8_matched_text": "B",
+          "sound_L8_wrong_text": "B",
+          "sound_L16_matched_text": "B",
+          "sound_L16_wrong_text": "B",
+          "sound_L24_matched_text": "B",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "B"
+        },
+        "greedy": {
+          "text": "Based",
+          "wrong_text_donor": "Based",
+          "speech": "B",
+          "sound": "B",
+          "sound_mismatch": "B",
+          "sound_silence": "B",
+          "sound_L8_matched_text": "B",
+          "sound_L8_wrong_text": "B",
+          "sound_L16_matched_text": "B",
+          "sound_L16_wrong_text": "B",
+          "sound_L24_matched_text": "B",
+          "sound_L24_wrong_text": "B",
+          "sound_L16_identity": "B"
+        },
+        "identity_max_abs_logit_diff": 0.0
+      }
+    ],
+    "correct": {
+      "text": 2,
+      "speech": 2,
+      "sound": 2,
+      "sound_silence": 2
+    },
+    "sound_mismatch_correct_for_new_concept": 1,
+    "mismatch_changed": 0
+  }
+}

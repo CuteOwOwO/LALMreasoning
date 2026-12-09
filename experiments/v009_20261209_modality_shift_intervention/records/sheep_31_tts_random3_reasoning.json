@@ -1,0 +1,1 @@
+{"sample_id": "sheep_31_tts", "pair_id": "sheep_31", "concept": "sheep", "split": "test", "modality": "tts", "condition": "random3", "alpha": 1.0, "task": "reasoning", "response": "(d) Walking", "prediction": "d", "gold": "d", "correct": true, "generated_tokens": [1500, 8, 39055, 151645], "hit_token_limit": false, "patched_positions": 29, "seconds": 0.225}

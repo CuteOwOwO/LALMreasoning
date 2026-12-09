@@ -1,0 +1,52 @@
+{
+  "coverage": {
+    "scaled": {
+      "sound": 0,
+      "text": 54,
+      "tts": 0
+    },
+    "raw": {
+      "sound": 0,
+      "text": 54,
+      "tts": 0
+    }
+  },
+  "retrieval": {
+    "raw": {
+      "sound": {
+        "hits": 409,
+        "bank_hits": 407,
+        "assignment": 215
+      },
+      "tts": {
+        "hits": 377,
+        "bank_hits": 370,
+        "assignment": 216
+      }
+    },
+    "centered": {
+      "sound": {
+        "hits": 406,
+        "bank_hits": 412,
+        "assignment": 214
+      },
+      "tts": {
+        "hits": 390,
+        "bank_hits": 397,
+        "assignment": 216
+      }
+    },
+    "scaled": {
+      "sound": {
+        "hits": 408,
+        "bank_hits": 412,
+        "assignment": 215
+      },
+      "tts": {
+        "hits": 390,
+        "bank_hits": 398,
+        "assignment": 216
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"sample_id": "pig_30_tts", "pair_id": "pig_30", "concept": "pig", "split": "test", "modality": "tts", "condition": "baseline", "alpha": 0.0, "task": "reasoning", "response": "(c) Oviparous", "prediction": "c", "gold": "b", "correct": false, "generated_tokens": [1337, 8, 506, 64197, 277, 782, 151645], "hit_token_limit": false, "patched_positions": 111, "seconds": 0.408}

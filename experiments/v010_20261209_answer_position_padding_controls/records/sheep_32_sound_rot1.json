@@ -1,0 +1,1 @@
+{"case_id": "sheep_32_sound_rot1", "sample_id": "sheep_32_sound", "pair_id": "sheep_32", "concept": "sheep", "modality": "sound", "variant": "rot1", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Walking", "output_token_ids": [1337, 8, 39055, 151645], "input_tokens": 130, "hit_token_limit": false, "copied_from_v007": false}

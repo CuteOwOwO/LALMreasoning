@@ -1,0 +1,21 @@
+{
+  "case_id": "hen_34_sound_recognition",
+  "sample_id": "hen_34_sound",
+  "pair_id": "hen_34",
+  "concept": "hen",
+  "modality": "sound",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "f",
+  "prediction": "c",
+  "correct": false,
+  "response": "(C) crow",
+  "output_token_ids": [
+    3025,
+    8,
+    9276,
+    151645
+  ],
+  "input_tokens": 231,
+  "hit_token_limit": false
+}

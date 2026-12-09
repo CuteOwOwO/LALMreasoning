@@ -1,0 +1,1 @@
+{"case_id": "rooster_34_text_padded_recognition", "sample_id": "rooster_34_text", "pair_id": "rooster_34", "concept": "rooster", "modality": "text", "variant": "padded", "task": "recognition", "gold": "h", "prediction": "h", "correct": true, "response": "(h)", "output_token_ids": [3203, 8, 151645], "hit_token_limit": false, "copied_from_v007": true}

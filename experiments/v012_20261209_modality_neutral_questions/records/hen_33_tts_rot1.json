@@ -1,0 +1,1 @@
+{"case_id": "hen_33_tts_rot1", "sample_id": "hen_33_tts", "pair_id": "hen_33", "concept": "hen", "modality": "tts", "variant": "rot1", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d) Swimming", "output_token_ids": [1500, 8, 74700, 151645], "input_tokens": 190, "hit_token_limit": false, "copied_from_v007": false}

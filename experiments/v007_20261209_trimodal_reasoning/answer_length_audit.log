@@ -1,0 +1,26 @@
+{
+  "sound": {
+    "n": 324,
+    "parsed_first_occurrence_n": 324,
+    "total_tokens_mean": 4.055555555555555,
+    "total_tokens_median": 3.0,
+    "tokens_to_first_marker_equal_final_parsed_answer_mean": 2.0,
+    "tokens_to_first_marker_equal_final_parsed_answer_median": 2.0
+  },
+  "text": {
+    "n": 324,
+    "parsed_first_occurrence_n": 323,
+    "total_tokens_mean": 8.228395061728396,
+    "total_tokens_median": 5.0,
+    "tokens_to_first_marker_equal_final_parsed_answer_mean": 3.8328173374613,
+    "tokens_to_first_marker_equal_final_parsed_answer_median": 2.0
+  },
+  "tts": {
+    "n": 324,
+    "parsed_first_occurrence_n": 324,
+    "total_tokens_mean": 4.20679012345679,
+    "total_tokens_median": 3.0,
+    "tokens_to_first_marker_equal_final_parsed_answer_mean": 2.2746913580246915,
+    "tokens_to_first_marker_equal_final_parsed_answer_median": 2.0
+  }
+}

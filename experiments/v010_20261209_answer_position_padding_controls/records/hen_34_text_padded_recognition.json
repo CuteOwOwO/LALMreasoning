@@ -1,0 +1,1 @@
+{"case_id": "hen_34_text_padded_recognition", "sample_id": "hen_34_text", "pair_id": "hen_34", "concept": "hen", "modality": "text", "variant": "padded", "task": "recognition", "gold": "f", "prediction": "f", "correct": true, "response": "(f)", "output_token_ids": [955, 8, 151645], "hit_token_limit": false, "copied_from_v007": true}

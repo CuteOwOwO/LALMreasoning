@@ -1,0 +1,1 @@
+{"case_id": "hen_33_tts_rot0", "sample_id": "hen_33_tts", "pair_id": "hen_33", "concept": "hen", "modality": "tts", "variant": "rot0", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Walking", "output_token_ids": [1337, 8, 39055, 151645], "input_tokens": 190, "hit_token_limit": false, "copied_from_v007": false}

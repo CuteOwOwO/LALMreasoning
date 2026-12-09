@@ -1,0 +1,1 @@
+{"case_id": "dog_33_text_padded_reasoning", "sample_id": "dog_33_text", "pair_id": "dog_33", "concept": "dog", "modality": "text", "variant": "padded", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Viviparous", "output_token_ids": [1500, 8, 41036, 573, 277, 782, 151645], "hit_token_limit": false, "copied_from_v007": true}

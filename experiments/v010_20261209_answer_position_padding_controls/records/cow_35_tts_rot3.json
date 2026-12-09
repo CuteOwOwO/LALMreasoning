@@ -1,0 +1,1 @@
+{"case_id": "cow_35_tts_rot3", "sample_id": "cow_35_tts", "pair_id": "cow_35", "concept": "cow", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "b", "prediction": "c", "correct": false, "response": "(c) Aquarium filter", "output_token_ids": [1337, 8, 80322, 4051, 151645], "input_tokens": 162, "hit_token_limit": false, "copied_from_v007": false}

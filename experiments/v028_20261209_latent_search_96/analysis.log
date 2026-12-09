@@ -1,0 +1,213 @@
+{'step': 0, 'objective': 0.005587577819824219, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.7327775955200195, 'top_tokens': ['F', 'User', 'speech', 'c', 'human', '"', '"', '"']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', 'blue', 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', 'blue', 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', 'blue', 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', 'blue', 'book'], False), (None, ['rabbit', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+optimized [(None, ['umbrella', 'bread', 'source'], False), (None, ['patient', None, None], False), (None, ['eve', 'data', None], False), (None, ['pineapple', 'answering', 'source'], False), (None, ['sign', 'born', None], False), (None, ['object', None, None], False), (None, ['object', None, None], False), (None, ['object', None, None], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.006457328796386719, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.6179522275924683, 'top_tokens': ['"', '"', 'La', '"', 'S', 'c', 'K', '"']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['object', 'blue', 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+optimized [(None, ['object', None, None], False), (None, ['object', None, None], False), (None, ['iota', None, None], False), (None, ['object', None, None], False), (None, ['object', 'born', None], False), (None, [None, 'book', None], False), (None, ['object', 'bread', 'label'], False), (None, ['object', None, None], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.004635810852050781, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.6297650337219238, 'top_tokens': ['"', 'K', '"', '"', '"', 'H', 'Keyboard', 'User']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+optimized [(None, ['rabbit', None, None], False), (None, ['umbrella', 'bread', 'person'], False), (None, ['object', None, 'source'], False), (None, ['entity', None, None], False), (None, ['object', None, None], False), (None, ['horse', 'horse', None], False), (None, ['object', 'yes', None], False), (None, ['object', 'born', None], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.004784584045410156, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.9517189264297485, 'top_tokens': ['email', 'm', 'S', '"', 'La', 'F', '"', 'You']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+optimized [(None, ['person', None, None], False), (None, ['being', None, 'source'], False), (None, ['object', 'human', None], False), (None, ['object', None, None], False), (None, ['object', None, None], False), (None, ['object', 'bread', 'source'], False), (None, ['object', None, None], False), (None, ['sheep', 'sheep', 'she'], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.00359344482421875, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.691441297531128, 'top_tokens': ['"', '"', '"', 'person', 'm', 'human', 'Keyboard', '"']}
+initial [(None, ['object', None, 'book'], False), (None, ['rabbit', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['rabbit', None, 'book'], False)]
+walk [(None, ['rabbit', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False)]
+optimized [(None, ['object', None, None], False), (None, ['object', None, None], False), (None, ['object', None, 'source'], False), (None, ['person', None, None], False), (None, ['cathode', None, 'source'], False), (None, ['human', 'human', 'english'], False), (None, ['object', 'china', None], False), (None, ['object', 'television', 'source'], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.006585121154785156, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.822418212890625, 'top_tokens': ['La', '"', 'Keyboard', 'm', 'F', 'S', '"', '"']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', 'blue', 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['rabbit', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', 'blue', 'book'], False), (None, ['object', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+optimized [(None, ['umbrella', None, None], False), (None, ['object', None, 'source'], False), (None, ['ufo', None, 'source'], False), (None, ['object', 'answering', 'source'], False), (None, ['ferry', 'fork', 'restaurant'], False), (None, [None, 'bread', None], False), (None, ['object', None, None], False), (None, ['object', None, None], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.006329536437988281, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.8226910829544067, 'top_tokens': ['M', 'User', 'sn', '"', 'email', 'S', '"', 'F']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['rabbit', None, 'book'], False), (None, ['object', None, 'book'], False), (None, ['rabbit', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['rabbit', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', 'one', 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+optimized [(None, ['object', None, None], False), (None, ['object', None, None], False), (None, [None, None, None], False), (None, ['object', None, None], False), (None, ['pontificate', None, None], False), (None, [None, 'answering', None], False), (None, ['object', None, None], False), (None, ['object', 'baked', 'england'], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.004932403564453125, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.6468216180801392, 'top_tokens': ['"', '"', 'La', 'c', 'Sn', 'K', '"', '"']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['object', None, 'book'], False)]
+optimized [(None, ['object', None, None], False), (None, ['object', None, None], False), (None, ['ogilvy', None, 'music'], False), (None, ['ufo', 'production', None], False), (None, ['umbrella', None, 'book'], False), (None, ['object', 'pineapple', 'source'], False), (None, ['object', None, 'source'], False), (None, ['object', None, 'source'], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.004398822784423828, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.8011820316314697, 'top_tokens': ['"', '"', 'S', 'None', 'Keyboard', '"', 's', 'F']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+optimized [(None, ['object', None, None], False), (None, ['object', None, None], False), (None, ['object', None, None], False), (None, ['venus', 'egg', 'english'], False), (None, ['umbrella', None, 'source'], False), (None, ['object', None, None], False), (None, [None, None, None], False), (None, ['ufo', None, None], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.005948543548583984, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.61858332157135, 'top_tokens': ['B', 'c', 'F', '"', 'S', '"', 'K', '"']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False)]
+optimized [(None, ['being', None, None], False), (None, [None, None, None], False), (None, ['boat', 'fork', 'river'], False), (None, ['object', None, 'source'], False), (None, ['object', None, None], False), (None, ['object', None, None], False), (None, ['umbrella', 'bread', 'answering'], False), (None, ['object', None, None], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{'step': 0, 'objective': 0.004050254821777344, 'top_tokens': ['c', 'c', 'c', 'c', 'c', 'c', 'c', 'c']} {'step': 32, 'objective': 1.760230302810669, 'top_tokens': ['K', '"', '"', 'Facebook', 'Human', '"', 's', 'Keyboard']}
+initial [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', 'blue', 'book'], False), (None, ['ufo', None, 'book'], False)]
+walk [(None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', None, 'book'], False), (None, ['ufo', 'blue', 'book'], False), (None, ['ufo', None, 'book'], False)]
+optimized [(None, ['ufo', 'productive', 'source'], False), (None, ['object', None, None], False), (None, ['object', None, 'source'], False), (None, ['facebook', 'bread', 'facebook'], False), (None, ['object', 'wine', 'program'], False), (None, ['object', 'answering', 'source'], False), (None, ['object', 'bread', 'english'], False), (None, ['whale', 'wheat', None], False)]
+zero [(None, ['ufo', None, 'book'], False)]
+dog [(None, ['dog', 'bark', None], False)]
+bell [('bell', ['bell', 'bell', 'bell'], False)]
+candidates []
+{
+  "fresh": {
+    "by_arm": {
+      "optimized": {
+        "points": 88,
+        "same_word": 0,
+        "heldout": 0,
+        "final": 0
+      },
+      "initial": {
+        "points": 88,
+        "same_word": 0,
+        "heldout": 0,
+        "final": 0
+      },
+      "walk": {
+        "points": 88,
+        "same_word": 0,
+        "heldout": 0,
+        "final": 0
+      }
+    },
+    "passing_batches": 0,
+    "batches": 11,
+    "end_objective_median": 1.7327775955200195,
+    "distinct_passed": [],
+    "first_question_counts": {
+      "cough": 10,
+      "sniff": 10,
+      "mallet": 10,
+      "sneeze": 9,
+      "bark": 7,
+      "laughter": 5,
+      "kettle": 4,
+      "guitar": 3,
+      "instrument": 3,
+      "fist": 2,
+      "horse": 2,
+      "(unparsed)": 2,
+      "none": 2,
+      "singing": 1,
+      "kneading": 1,
+      "ceramic": 1,
+      "fingers": 1,
+      "sheep": 1,
+      "uplifting": 1,
+      "human": 1,
+      "duck": 1,
+      "mouth": 1,
+      "oven": 1,
+      "melody": 1,
+      "bicycle": 1,
+      "fork": 1,
+      "finger": 1,
+      "bite": 1,
+      "frog": 1,
+      "string": 1,
+      "whirring": 1,
+      "baking": 1
+    },
+    "zero_event_upper95_batch": 0.2384041903808527
+  },
+  "all": {
+    "by_arm": {
+      "optimized": {
+        "points": 96,
+        "same_word": 0,
+        "heldout": 0,
+        "final": 0
+      },
+      "initial": {
+        "points": 96,
+        "same_word": 0,
+        "heldout": 0,
+        "final": 0
+      },
+      "walk": {
+        "points": 96,
+        "same_word": 0,
+        "heldout": 0,
+        "final": 0
+      }
+    },
+    "passing_batches": 0,
+    "batches": 12,
+    "end_objective_median": 1.7121094465255737,
+    "distinct_passed": [],
+    "first_question_counts": {
+      "sniff": 13,
+      "mallet": 11,
+      "cough": 10,
+      "sneeze": 9,
+      "bark": 8,
+      "laughter": 6,
+      "kettle": 5,
+      "guitar": 3,
+      "instrument": 3,
+      "fist": 2,
+      "horse": 2,
+      "(unparsed)": 2,
+      "none": 2,
+      "nothing": 1,
+      "singing": 1,
+      "kneading": 1,
+      "ceramic": 1,
+      "fingers": 1,
+      "sheep": 1,
+      "uplifting": 1,
+      "human": 1,
+      "duck": 1,
+      "mouth": 1,
+      "oven": 1,
+      "melody": 1,
+      "bicycle": 1,
+      "fork": 1,
+      "finger": 1,
+      "bite": 1,
+      "frog": 1,
+      "string": 1,
+      "whirring": 1,
+      "baking": 1
+    },
+    "zero_event_upper95_batch": 0.22092219194555585
+  }
+}

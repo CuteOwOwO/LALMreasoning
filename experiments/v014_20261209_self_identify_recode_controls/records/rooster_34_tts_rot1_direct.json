@@ -1,0 +1,33 @@
+{
+  "case_id": "rooster_34_tts_rot1_direct",
+  "sample_id": "rooster_34_tts",
+  "pair_id": "rooster_34",
+  "concept": "rooster",
+  "modality": "tts",
+  "variant": "rot1",
+  "task": "reasoning",
+  "gold": "b",
+  "prediction": "b",
+  "correct": true,
+  "response": "(b) Walking",
+  "output_token_ids": [
+    1883,
+    8,
+    39055,
+    151645
+  ],
+  "input_tokens": 174,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": true,
+  "inferred_concept": "rooster",
+  "rotated_concept": "sheep",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/rooster_34_tts.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 188
+}

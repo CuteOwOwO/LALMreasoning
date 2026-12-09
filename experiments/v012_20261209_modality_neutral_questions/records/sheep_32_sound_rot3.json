@@ -1,0 +1,1 @@
+{"case_id": "sheep_32_sound_rot3", "sample_id": "sheep_32_sound", "pair_id": "sheep_32", "concept": "sheep", "modality": "sound", "variant": "rot3", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Flying", "output_token_ids": [1500, 8, 46052, 151645], "input_tokens": 117, "hit_token_limit": false, "copied_from_v007": false}

@@ -1,0 +1,3 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:00<00:00, 27.48it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 39.45it/s]
+test sound {'counts': [51, 0, 2], 'passed': False}
+test tts {'counts': [53, 0, 1], 'passed': False}

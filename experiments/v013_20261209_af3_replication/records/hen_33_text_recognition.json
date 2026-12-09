@@ -1,0 +1,19 @@
+{
+  "case_id": "hen_33_text_recognition",
+  "sample_id": "hen_33_text",
+  "pair_id": "hen_33",
+  "concept": "hen",
+  "modality": "text",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "f",
+  "prediction": null,
+  "correct": false,
+  "response": "(f",
+  "output_token_ids": [
+    955,
+    151645
+  ],
+  "input_tokens": 118,
+  "hit_token_limit": false
+}

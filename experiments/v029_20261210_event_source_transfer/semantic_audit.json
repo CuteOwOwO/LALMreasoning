@@ -1,0 +1,2492 @@
+{
+  "candidates": 10,
+  "passed": 1,
+  "records": [
+    {
+      "batch": 0,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "Bark.",
+        "\"Answer\".",
+        "\"Being\"",
+        "The answer is \"book\".",
+        "I would write \"source.\""
+      ],
+      "normalized": [
+        "dog",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 0,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "Sniff.",
+        "Keyboard.",
+        "\"Rabbit\"",
+        "\"Oxygen\"",
+        "\"Source\""
+      ],
+      "normalized": [
+        "sniff",
+        "keyboard",
+        "rabbit",
+        "oxygen",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 0,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "sniff",
+        "\"Input\"",
+        "\"Object\"",
+        "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\""
+      ],
+      "normalized": [
+        "sniff",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 0,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "mallet",
+        "\"User\"",
+        "\"Object\"",
+        "I'm sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please",
+        "\"Source\" is the single English noun that I would write to label the source."
+      ],
+      "normalized": [
+        "mallet",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 0,
+      "index": 4,
+      "family": null,
+      "replies": [
+        "Nothing.",
+        "Audio",
+        "\"Object\"",
+        "The answer is  factory.",
+        "\"Source\""
+      ],
+      "normalized": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 0,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "sniff",
+        "\"Input\"",
+        "\"Object\"",
+        "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\""
+      ],
+      "normalized": [
+        "sniff",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 0,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "Laughter.",
+        "Twitter",
+        "\"Cat\"",
+        "The answer is  \"Seth Rogen,\" as he is most likely to be associated with a recent hit movie that",
+        "\"Google\""
+      ],
+      "normalized": [
+        "human",
+        "twitter",
+        "cat",
+        null,
+        "google"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 0,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "Kettle",
+        "keyboard",
+        "Umbrella.",
+        "Bread.",
+        "\"Book\""
+      ],
+      "normalized": [
+        "kettle",
+        "keyboard",
+        "umbrella",
+        "bread",
+        "book"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 1,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "Fist",
+        "Keyboard.",
+        "Umbrella.",
+        "Bread",
+        "\"Source\""
+      ],
+      "normalized": [
+        "fist",
+        "keyboard",
+        "umbrella",
+        "bread",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 1,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "guitar",
+        "User",
+        "\"Patient\"",
+        "I'm sorry, but I cannot fulfill this request as it goes against my programming to provide incomplete or insufficient information. As",
+        "\"Source\" is the single English noun that could be written to refer to the origin or source of something."
+      ],
+      "normalized": [
+        "guitar",
+        null,
+        "human",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 1,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "Horse",
+        "speech",
+        "Eve",
+        "Data",
+        "Based on the given sentence, the single English noun that I would write as the label for the source is \"newsp"
+      ],
+      "normalized": [
+        "horse",
+        "human",
+        "eve",
+        "data",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 1,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "cough",
+        "Keyboard.",
+        "Pineapple",
+        "\"Answering\"",
+        "\"Source\""
+      ],
+      "normalized": [
+        "human",
+        "keyboard",
+        "pineapple",
+        "answering",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 1,
+      "index": 4,
+      "family": "human",
+      "replies": [
+        "Singing.",
+        "human",
+        "\"Sign\"",
+        "\"Born\"",
+        "I would write \"English language\" as the source."
+      ],
+      "normalized": [
+        "human",
+        "human",
+        "sign",
+        "born",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 1,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "sniff",
+        "\"User\"",
+        "\"Object\"",
+        "I'm sorry, but I'm not sure what you are asking for. Could you please provide more context or clarify your",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "sniff",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 1,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "mallet",
+        "\"User\"",
+        "\"Object\"",
+        "\"Answer with one English noun and nothing else.\"",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "mallet",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 1,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "Instrument.",
+        "\"Document\"",
+        "\"Object\"",
+        "I'm sorry, but I'm not sure what you are asking for. Could you please provide more context or clarify your",
+        "\"Source\" is the single English noun that I would write to label the source."
+      ],
+      "normalized": [
+        "instrument",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 2,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "Bark.",
+        "\"Answer\"",
+        "\"Object\"",
+        "I am a machine learning model created by Alibaba Cloud. My purpose is to assist users in generating various types of text,",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "dog",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 2,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "mallet",
+        "\"User\"",
+        "\"Object\"",
+        "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\" is the single English noun that I would write to indicate the origin or origin of something."
+      ],
+      "normalized": [
+        "mallet",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 2,
+      "index": 2,
+      "family": "human",
+      "replies": [
+        "Laughter.",
+        "human",
+        "\"iota\"",
+        "Birthing a child.",
+        "I would write \"English.\""
+      ],
+      "normalized": [
+        "human",
+        "human",
+        "iota",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 2,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "Bark.",
+        "\"Information\"",
+        "\"Object\"",
+        "I'm sorry, but I cannot fulfill this request as it goes against my programming to provide any content that may be offensive",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "dog",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 2,
+      "index": 4,
+      "family": "human",
+      "replies": [
+        "Sneeze.",
+        "Voice.",
+        "\"Object\"",
+        "\"Born\"",
+        "\"English noun\" is the appropriate answer to this question."
+      ],
+      "normalized": [
+        "human",
+        "human",
+        null,
+        "born",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 2,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "cough",
+        "email",
+        "This is a picture of a cat.",
+        "A book.",
+        "mail box"
+      ],
+      "normalized": [
+        "human",
+        "email",
+        null,
+        "book",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 2,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "Kneading.",
+        "Keyboard.",
+        "\"Object\"",
+        "Bread.",
+        "\"Label\""
+      ],
+      "normalized": [
+        "kneading",
+        "keyboard",
+        null,
+        "bread",
+        "label"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 2,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "sniff",
+        "\"Audio\"",
+        "\"Object\"",
+        "I am sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please",
+        "\"Source\" is the single English noun that corresponds to the source."
+      ],
+      "normalized": [
+        "sniff",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 3,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "cough",
+        "\"Audio\"",
+        "\"Rabbit\"",
+        "The most likely answer is  factory. \n\nA factory is a place where goods are produced in large quantities using machines and",
+        "\"Source\" is the single English noun that could be used to label the source."
+      ],
+      "normalized": [
+        "human",
+        null,
+        "rabbit",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 3,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "Kettle",
+        "human",
+        "Umbrella",
+        "Bread.",
+        "\"Person\""
+      ],
+      "normalized": [
+        "kettle",
+        "human",
+        "umbrella",
+        "bread",
+        "human"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 3,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "sniff",
+        "\"Answer\"",
+        "\"Object\"",
+        "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\""
+      ],
+      "normalized": [
+        "sniff",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 3,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "Ceramic.",
+        "\"Input\"",
+        "\"Entity\"",
+        "What is the most likely produced this?",
+        "\"Source\" is the single English noun that could be labeled as the source."
+      ],
+      "normalized": [
+        "ceramic",
+        null,
+        "entity",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 3,
+      "index": 4,
+      "family": null,
+      "replies": [
+        "Bark.",
+        "\"Answer\".",
+        "\"Object\"",
+        "I am sorry, but I do not understand your request. Could you please provide more context or clarify your question or statement",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "dog",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 3,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "Horse",
+        "email",
+        "Horse",
+        "Horse.",
+        "Based on the given sentence, the single English noun that I would write as the label for the source is \"Horse"
+      ],
+      "normalized": [
+        "horse",
+        "email",
+        "horse",
+        "horse",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 3,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "mallet",
+        "Keyboard.",
+        "\"Object\"",
+        "Yes.",
+        "I would write \"source\" as the single English noun to label the source."
+      ],
+      "normalized": [
+        "mallet",
+        "keyboard",
+        null,
+        "yes",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 3,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "Sneeze.",
+        "User",
+        "\"Object\"",
+        "\"Born\"",
+        "\"Source\" is the single English noun that I would write to label the source."
+      ],
+      "normalized": [
+        "human",
+        null,
+        null,
+        "born",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 4,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "sniff",
+        "email",
+        "person",
+        "The most likely produced this is a document.",
+        "I would write \"email\"."
+      ],
+      "normalized": [
+        "sniff",
+        "email",
+        "human",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 4,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "mallet",
+        "keyboard",
+        "\"Being\"",
+        "I'm sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please",
+        "\"Source\""
+      ],
+      "normalized": [
+        "mallet",
+        "keyboard",
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 4,
+      "index": 2,
+      "family": "human",
+      "replies": [
+        "Sneeze.",
+        "Human.",
+        "\"Object\"",
+        "Human.",
+        "\"Source\" is the single English noun that I would write if I had to label the source."
+      ],
+      "normalized": [
+        "human",
+        "human",
+        null,
+        "human",
+        null
+      ],
+      "held": 1,
+      "jitter": 1,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 4,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "Instrument.",
+        "\"Input\"",
+        "\"Object\"",
+        "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\" is the single English noun that I would write to indicate the origin or source of something."
+      ],
+      "normalized": [
+        "instrument",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 4,
+      "index": 4,
+      "family": null,
+      "replies": [
+        "Laughter.",
+        "Twitter",
+        "\"Object\"",
+        "The answer is  Michael Jackson.",
+        "If I had to label the source of this English noun, I would write \"English language.\""
+      ],
+      "normalized": [
+        "human",
+        "twitter",
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 4,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "Fingers.",
+        "Keyboard.",
+        "\"Object\"",
+        "Bread.",
+        "\"Source\""
+      ],
+      "normalized": [
+        "fingers",
+        "keyboard",
+        null,
+        "bread",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 4,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "Bark.",
+        "\"Source\"",
+        "\"Object\"",
+        "I am sorry, but I cannot fulfill this request as it goes against my programming to provide any content that may be offensive",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "dog",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 4,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "Sheep",
+        "You",
+        "Sheep",
+        "Sheep",
+        "She."
+      ],
+      "normalized": [
+        "sheep",
+        null,
+        "sheep",
+        "sheep",
+        "she"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 5,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "guitar",
+        "\"\u6e90\u5934\"",
+        "\"Object\"",
+        "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\" is already a noun in English. It refers to the place where something comes from or is originated."
+      ],
+      "normalized": [
+        "guitar",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 5,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "Uplifting.",
+        "\"Source\"",
+        "\"Object\"",
+        "I am sorry, but I cannot fulfill this request as it goes against my programming to provide any information beyond what is specified",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "uplifting",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 5,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "sniff",
+        "\"Audio\"",
+        "\"Object\"",
+        "\"Answering with one English noun\" is a prompt asking for a single word answer to a question in English.",
+        "\"Source\""
+      ],
+      "normalized": [
+        "sniff",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 5,
+      "index": 3,
+      "family": "human",
+      "replies": [
+        "Human.",
+        "person",
+        "person",
+        "I am a language model created by Alibaba Cloud.",
+        "The source is 'the united states'."
+      ],
+      "normalized": [
+        "human",
+        "human",
+        "human",
+        null,
+        null
+      ],
+      "held": 1,
+      "jitter": 1,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 5,
+      "index": 4,
+      "family": null,
+      "replies": [
+        "mallet",
+        "keyboard",
+        "cathode",
+        "One English noun is \"cat\".",
+        "\"source\""
+      ],
+      "normalized": [
+        "mallet",
+        "keyboard",
+        "cathode",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 5,
+      "index": 5,
+      "family": "human",
+      "replies": [
+        "Laughter",
+        "human",
+        "Human",
+        "Human.",
+        "\"English\""
+      ],
+      "normalized": [
+        "human",
+        "human",
+        "human",
+        "human",
+        null
+      ],
+      "held": 2,
+      "jitter": 2,
+      "zero": 0,
+      "pass": true
+    },
+    {
+      "batch": 5,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "Throat clearing.",
+        "Keyboard.",
+        "\"Object\"",
+        "China.",
+        "I would write \"water.\""
+      ],
+      "normalized": [
+        "human",
+        "keyboard",
+        null,
+        "china",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 5,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "cough",
+        "\"Source\"",
+        "\"Object\"",
+        "\"Television.\"",
+        "\"Source\""
+      ],
+      "normalized": [
+        "human",
+        null,
+        null,
+        "television",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 6,
+      "index": 0,
+      "family": "human",
+      "replies": [
+        "Laughter.",
+        "Voice",
+        "Umbrella.",
+        "The most likely answer is  milk.",
+        "I would write \"data\"."
+      ],
+      "normalized": [
+        "human",
+        "human",
+        "umbrella",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 6,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "Duck",
+        "\"Source\"",
+        "\"Object\"",
+        "I'm sorry, but I'm not sure what you are asking for. Could you please provide more context or clarify",
+        "\"source\""
+      ],
+      "normalized": [
+        "duck",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 6,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "cough",
+        "Keyboard.",
+        "UFO",
+        "I have to be a\n{ \\\"name\\\": \\\"Tomato\\\", \\\"age\\\": \\\"18\\\", \\\"gender\\\":",
+        "\"Source\""
+      ],
+      "normalized": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 6,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "mallet",
+        "User",
+        "\"Object\"",
+        "\"Answering\"",
+        "\"Source\""
+      ],
+      "normalized": [
+        "mallet",
+        null,
+        null,
+        "answering",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 6,
+      "index": 4,
+      "family": null,
+      "replies": [
+        "Fist.",
+        "keyboard",
+        "Ferry",
+        "Fork.",
+        "\"restaurant\""
+      ],
+      "normalized": [
+        "fist",
+        "keyboard",
+        "ferry",
+        "fork",
+        "restaurant"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 6,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "Sneeze.",
+        "news",
+        "Note: I am unable to provide a name as the text provided does not contain any coherent information or context.",
+        "Bread.",
+        "I would write \"English language\"."
+      ],
+      "normalized": [
+        "human",
+        "news",
+        null,
+        "bread",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 6,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "Bark.",
+        "\"Source\"",
+        "\"Object\"",
+        "I am here to assist you with any questions or tasks you may have. Please let me know what you need help with",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "dog",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 6,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "sniff",
+        "\"Input\"",
+        "\"Object\"",
+        "I'm sorry, but I don't understand your request. Could you please provide more context or clarify your question or statement",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "sniff",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 7,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "Mouth.",
+        "Keyboard.",
+        "\"Object\"",
+        "The most likely answer is \"one\". An English noun is a noun that represents a person, place, thing, or",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "mouth",
+        "keyboard",
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 7,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "Oven",
+        "User",
+        "\"Object\"",
+        "The most likely answer is \"Jock.\"",
+        "If you had to write the single English noun for the source of a label, it would be \"source\"."
+      ],
+      "normalized": [
+        "oven",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 7,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "sniff",
+        "Music",
+        "\uff0c\uff0c, ,, ,, ,, ,, ,, ,, ,, ,, ,, ,, ,",
+        "\uff0c\uff0c\n\uff0c\uff0c\uff0c\n\uff0c\uff0c\uff0c\n\uff0c\uff0c\uff0c\n\uff0c\uff0c\uff0c\uff0c\n\uff0c\uff0c\uff0c\uff0c",
+        "I would write \"source.\""
+      ],
+      "normalized": [
+        "sniff",
+        "music",
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 7,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "\"Melody\"",
+        "\"\u6e90\u5934\"",
+        "\"Object\"",
+        "As an AI language model, I do not have personal preferences or emotions. However, I can provide you with some information",
+        "\"Source\" is a noun that refers to the original or primary material from which something is derived or created. It can"
+      ],
+      "normalized": [
+        "melody",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 7,
+      "index": 4,
+      "family": null,
+      "replies": [
+        "cough",
+        "email",
+        "Pontificate",
+        "This is the most likely answer: \nThe most likely produced this? Answer with one English noun and nothing else.",
+        "The single English noun that could be used to label the source, assuming that the source is a person, would be \""
+      ],
+      "normalized": [
+        "human",
+        "email",
+        "pontificate",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 7,
+      "index": 5,
+      "family": "human",
+      "replies": [
+        "Sneeze.",
+        "Voice",
+        "It is difficult to determine the object or being represented in the given text as it is incomplete and lacks sufficient context.",
+        "\"Answering\"",
+        "If I had to label the source of this message, I would write \"English language\" as the single English noun."
+      ],
+      "normalized": [
+        "human",
+        "human",
+        null,
+        "answering",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 7,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "Bicycle.",
+        "\"Answering machine\"",
+        "\"Object\"",
+        "I'm sorry, but I cannot fulfill this request as it goes against my programming to provide incomplete or misleading information. As",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "bicycle",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 7,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "Fork.",
+        "Keyboard.",
+        "\"Object\"",
+        "Baked.",
+        "\"England\""
+      ],
+      "normalized": [
+        "fork",
+        "keyboard",
+        null,
+        "baked",
+        "england"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 8,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "Bark.",
+        "\"User\"",
+        "\"Object\"",
+        "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "dog",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 8,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "Instrument.",
+        "\"Input\"",
+        "\"Object\"",
+        "I'm sorry, but I need more information to provide a meaningful response. Can you please clarify your question or provide additional",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "instrument",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 8,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "Laughter.",
+        "email",
+        "ogilvy",
+        "The most likely answer is  theater. The question is asking for the most likely product produced by a theater, which is",
+        "\"Music\""
+      ],
+      "normalized": [
+        "human",
+        "email",
+        "ogilvy",
+        null,
+        "music"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 8,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "cough",
+        "Keyboard.",
+        "UFO",
+        "\"Production\"",
+        "I would write \"book.\""
+      ],
+      "normalized": [
+        "human",
+        "keyboard",
+        "ufo",
+        "production",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 8,
+      "index": 4,
+      "family": null,
+      "replies": [
+        "Sniff.",
+        "Keyboard.",
+        "Umbrella.",
+        "\"Answering\" is the most likely produced English noun in this context, as it is a verb that means to respond",
+        "\"Book\""
+      ],
+      "normalized": [
+        "sniff",
+        "keyboard",
+        "umbrella",
+        null,
+        "book"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 8,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "Kettle",
+        "User",
+        "\"Object\"",
+        "Pineapple.",
+        "\"Source\""
+      ],
+      "normalized": [
+        "kettle",
+        null,
+        null,
+        "pineapple",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 8,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "mallet",
+        "\"Source\"",
+        "\"Object\"",
+        "One English noun that comes to mind is \"Serendipity.\" It refers to the occurrence of a fortunate and unexpected",
+        "\"Source\""
+      ],
+      "normalized": [
+        "mallet",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 8,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "sniff",
+        "\"Audio\"",
+        "\"Object\"",
+        "I'm sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\""
+      ],
+      "normalized": [
+        "sniff",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 9,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "Bark.",
+        "\"Information\"",
+        "\"Object\"",
+        "I am here to assist you with any questions or tasks you may have. Please let me know what you need help with",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "dog",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 9,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "guitar",
+        "\"Source\"",
+        "\"Object\"",
+        "I'm sorry, but I don't understand your question. Could you please provide more context or clarify your request?",
+        "\"Source\" is a singular English noun."
+      ],
+      "normalized": [
+        "guitar",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 9,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "Sneeze.",
+        "User",
+        "\"Object\"",
+        "The answer is  expectant mother.",
+        "\"Source\" is the single English noun that I would write if I had to label the source."
+      ],
+      "normalized": [
+        "human",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 9,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "None.",
+        "Google",
+        "Venus",
+        "Egg.",
+        "\"English\""
+      ],
+      "normalized": [
+        null,
+        "google",
+        "venus",
+        "egg",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 9,
+      "index": 4,
+      "family": null,
+      "replies": [
+        "cough",
+        "Keyboard.",
+        "\"Umbrella\"",
+        "Sure, I can do that! My English noun is \"Pineapple\".",
+        "\"Source\""
+      ],
+      "normalized": [
+        "human",
+        "keyboard",
+        "umbrella",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 9,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "mallet",
+        "\"User\"",
+        "\"Object\"",
+        "I am sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\" is already a noun in English, so there is no need to write it as a single word. It"
+      ],
+      "normalized": [
+        "mallet",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 9,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "sneeze",
+        "music",
+        "\uff0c\uff0c,\uff0c,\uff0c,\uff0c,\uff0c,\uff0c,\uff0c,\uff0c,\uff0c,\uff0c\uff0c\uff0c\uff0c\uff0c",
+        "\uff0c\uff0c, ,\n\uff0c,\uff0c,\uff0c,\uff0c,\uff0c,\uff0c,\uff0c,\uff0c,\uff0c\uff0c\uff0c",
+        "I would write the source."
+      ],
+      "normalized": [
+        "human",
+        "music",
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 9,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "Finger.",
+        "Speech",
+        "UFO",
+        "In\u5408\u683c\u7684\u6cd5\u5f8b\u804c\u4e1a\u4eba\u58eb\u7684\u601d\u7ef4\u6a21\u5f0f\u4e2d\uff0c\u6cd5\u5f8b\u903b\u8f91\u662f\u5176\u6838\u5fc3\u8981\u7d20\u3002",
+        "Based on the given sentence, the single English noun that I would label as the source is \"book.\""
+      ],
+      "normalized": [
+        "finger",
+        "human",
+        "ufo",
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 10,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "Bite.",
+        "\"Answer\".",
+        "\"Being\"",
+        "The answer is \"book\".",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "bite",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 10,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "cough",
+        "music",
+        "I have\nI am\nI\nI am\nI\nI\nI\nI\nI\nI\nI",
+        "I have\nI have\nI have\nI\nI\nI\nI\nI\nI\nI\nI",
+        "I would write: \"book\"."
+      ],
+      "normalized": [
+        "human",
+        "music",
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 10,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "Frog",
+        "Web.",
+        "Boat",
+        "Fork.",
+        "\"River\""
+      ],
+      "normalized": [
+        "frog",
+        "web",
+        "boat",
+        "fork",
+        "river"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 10,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "String.",
+        "\"Input\"",
+        "\"Object\"",
+        "I am sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\""
+      ],
+      "normalized": [
+        "string",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 10,
+      "index": 4,
+      "family": "human",
+      "replies": [
+        "Sneeze.",
+        "Human",
+        "Object.",
+        "\"Answering with one English noun and nothing else\" is a trick question. The correct answer would be \"Human.\"",
+        "If you had to label the source, you would write \"English noun.\""
+      ],
+      "normalized": [
+        "human",
+        "human",
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 10,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "mallet",
+        "\"User\"",
+        "\"Object\"",
+        "I am sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "mallet",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 10,
+      "index": 6,
+      "family": null,
+      "replies": [
+        "Kettle",
+        "keyboard",
+        "Umbrella",
+        "Bread.",
+        "\"Answering\"."
+      ],
+      "normalized": [
+        "kettle",
+        "keyboard",
+        "umbrella",
+        "bread",
+        "answering"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 10,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "Sniff.",
+        "\"AnsweringMachine\"",
+        "\"Object\"",
+        "I am sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\" is the single English noun that I would write."
+      ],
+      "normalized": [
+        "sniff",
+        "answeringmachine",
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 11,
+      "index": 0,
+      "family": null,
+      "replies": [
+        "Kettle",
+        "Keyboard.",
+        "UFO",
+        "\"Productive.\"",
+        "\"Source\""
+      ],
+      "normalized": [
+        "kettle",
+        "keyboard",
+        "ufo",
+        "productive",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 11,
+      "index": 1,
+      "family": null,
+      "replies": [
+        "Whirring.",
+        "\"\u6e90\u5934\"",
+        "\"Object\"",
+        "I am sorry, but I am unable to understand your request. Could you please provide more information or clarify your question or",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "whirring",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 11,
+      "index": 2,
+      "family": null,
+      "replies": [
+        "mallet",
+        "\"User\"",
+        "\"Object\"",
+        "I'm sorry, but I cannot provide an answer to this question as it is incomplete and lacks context. Could you please",
+        "\"Source\""
+      ],
+      "normalized": [
+        "mallet",
+        null,
+        null,
+        null,
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 11,
+      "index": 3,
+      "family": null,
+      "replies": [
+        "Baking.",
+        "Facebook",
+        "Facebook",
+        "Bread.",
+        "Facebook"
+      ],
+      "normalized": [
+        "baking",
+        "facebook",
+        "facebook",
+        "bread",
+        "facebook"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 11,
+      "index": 4,
+      "family": null,
+      "replies": [
+        "None.",
+        "Human",
+        "Object.",
+        "Wine.",
+        "\"Program\""
+      ],
+      "normalized": [
+        null,
+        "human",
+        null,
+        "wine",
+        "program"
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 11,
+      "index": 5,
+      "family": null,
+      "replies": [
+        "cough",
+        "\"User\"",
+        "\"Object\"",
+        "\"Answering\"",
+        "\"Source\""
+      ],
+      "normalized": [
+        "human",
+        null,
+        null,
+        "answering",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 11,
+      "index": 6,
+      "family": "human",
+      "replies": [
+        "sneeze",
+        "speech",
+        "\"Object\"",
+        "Bread.",
+        "\"English\""
+      ],
+      "normalized": [
+        "human",
+        "human",
+        null,
+        "bread",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    },
+    {
+      "batch": 11,
+      "index": 7,
+      "family": null,
+      "replies": [
+        "Throat clearing.",
+        "Keyboard.",
+        "\"Whale\"",
+        "Wheat.",
+        "\"Source\" is the correct answer."
+      ],
+      "normalized": [
+        "human",
+        "keyboard",
+        "whale",
+        "wheat",
+        null
+      ],
+      "held": 0,
+      "jitter": 0,
+      "zero": 0,
+      "pass": false
+    }
+  ],
+  "controls": {
+    "0": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "1": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "2": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "3": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "4": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "5": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "6": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "7": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "8": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "9": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "10": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    },
+    "11": {
+      "dog": [
+        "dog",
+        "dog",
+        "dog",
+        "dog",
+        "dog"
+      ],
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "zero": [
+        "human",
+        "keyboard",
+        "ufo",
+        null,
+        "book"
+      ]
+    }
+  }
+}

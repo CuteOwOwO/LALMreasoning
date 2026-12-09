@@ -1,0 +1,21 @@
+{
+  "case_id": "cat_33_tts_recognition",
+  "sample_id": "cat_33_tts",
+  "pair_id": "cat_33",
+  "concept": "cat",
+  "modality": "tts",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "a",
+  "prediction": "a",
+  "correct": true,
+  "response": "(A) cat",
+  "output_token_ids": [
+    4346,
+    8,
+    8251,
+    151645
+  ],
+  "input_tokens": 211,
+  "hit_token_limit": false
+}

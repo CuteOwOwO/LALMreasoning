@@ -1,0 +1,1 @@
+{"case_id": "cat_33_tts_rot0", "sample_id": "cat_33_tts", "pair_id": "cat_33", "concept": "cat", "modality": "tts", "variant": "rot0", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Birdcage", "output_token_ids": [1500, 8, 23331, 66, 424, 151645], "input_tokens": 199, "hit_token_limit": false, "copied_from_v007": false}

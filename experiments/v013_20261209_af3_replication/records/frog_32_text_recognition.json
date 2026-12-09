@@ -1,0 +1,19 @@
+{
+  "case_id": "frog_32_text_recognition",
+  "sample_id": "frog_32_text",
+  "pair_id": "frog_32",
+  "concept": "frog",
+  "modality": "text",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "e",
+  "prediction": null,
+  "correct": false,
+  "response": "(e",
+  "output_token_ids": [
+    2026,
+    151645
+  ],
+  "input_tokens": 118,
+  "hit_token_limit": false
+}

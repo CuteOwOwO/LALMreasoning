@@ -1,0 +1,3242 @@
+[
+  {
+    "sample_id": "cat_00_sound",
+    "audio_positions": 292,
+    "merged_vs_static_l2": 5591.0029296875
+  },
+  {
+    "sample_id": "cat_00_tts",
+    "audio_positions": 87,
+    "merged_vs_static_l2": 3769.3134765625
+  },
+  {
+    "sample_id": "cat_01_sound",
+    "audio_positions": 28,
+    "merged_vs_static_l2": 1722.388916015625
+  },
+  {
+    "sample_id": "cat_01_tts",
+    "audio_positions": 106,
+    "merged_vs_static_l2": 4006.50732421875
+  },
+  {
+    "sample_id": "cat_02_sound",
+    "audio_positions": 295,
+    "merged_vs_static_l2": 6478.90966796875
+  },
+  {
+    "sample_id": "cat_02_tts",
+    "audio_positions": 82,
+    "merged_vs_static_l2": 3857.648681640625
+  },
+  {
+    "sample_id": "cat_03_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4674.0947265625
+  },
+  {
+    "sample_id": "cat_03_tts",
+    "audio_positions": 122,
+    "merged_vs_static_l2": 3881.409912109375
+  },
+  {
+    "sample_id": "cat_04_sound",
+    "audio_positions": 44,
+    "merged_vs_static_l2": 3276.261474609375
+  },
+  {
+    "sample_id": "cat_04_tts",
+    "audio_positions": 105,
+    "merged_vs_static_l2": 3735.13916015625
+  },
+  {
+    "sample_id": "cat_05_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4634.14990234375
+  },
+  {
+    "sample_id": "cat_05_tts",
+    "audio_positions": 71,
+    "merged_vs_static_l2": 3620.68505859375
+  },
+  {
+    "sample_id": "cat_06_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4326.25048828125
+  },
+  {
+    "sample_id": "cat_06_tts",
+    "audio_positions": 44,
+    "merged_vs_static_l2": 3348.622802734375
+  },
+  {
+    "sample_id": "cat_07_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4332.2734375
+  },
+  {
+    "sample_id": "cat_07_tts",
+    "audio_positions": 44,
+    "merged_vs_static_l2": 3145.4384765625
+  },
+  {
+    "sample_id": "cat_08_sound",
+    "audio_positions": 300,
+    "merged_vs_static_l2": 6613.720703125
+  },
+  {
+    "sample_id": "cat_08_tts",
+    "audio_positions": 93,
+    "merged_vs_static_l2": 3572.4892578125
+  },
+  {
+    "sample_id": "cat_09_sound",
+    "audio_positions": 15,
+    "merged_vs_static_l2": 1541.7408447265625
+  },
+  {
+    "sample_id": "cat_09_tts",
+    "audio_positions": 95,
+    "merged_vs_static_l2": 3455.221435546875
+  },
+  {
+    "sample_id": "cat_10_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4338.75537109375
+  },
+  {
+    "sample_id": "cat_10_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3665.328857421875
+  },
+  {
+    "sample_id": "cat_11_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4482.34619140625
+  },
+  {
+    "sample_id": "cat_11_tts",
+    "audio_positions": 81,
+    "merged_vs_static_l2": 3672.143310546875
+  },
+  {
+    "sample_id": "cat_12_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4500.7998046875
+  },
+  {
+    "sample_id": "cat_12_tts",
+    "audio_positions": 55,
+    "merged_vs_static_l2": 3632.96826171875
+  },
+  {
+    "sample_id": "cat_13_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4502.34814453125
+  },
+  {
+    "sample_id": "cat_13_tts",
+    "audio_positions": 117,
+    "merged_vs_static_l2": 3946.021240234375
+  },
+  {
+    "sample_id": "cat_14_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 3866.46142578125
+  },
+  {
+    "sample_id": "cat_14_tts",
+    "audio_positions": 112,
+    "merged_vs_static_l2": 4110.75146484375
+  },
+  {
+    "sample_id": "cat_15_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5035.529296875
+  },
+  {
+    "sample_id": "cat_15_tts",
+    "audio_positions": 93,
+    "merged_vs_static_l2": 3656.35302734375
+  },
+  {
+    "sample_id": "cat_16_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4627.72900390625
+  },
+  {
+    "sample_id": "cat_16_tts",
+    "audio_positions": 86,
+    "merged_vs_static_l2": 3931.478515625
+  },
+  {
+    "sample_id": "cat_17_sound",
+    "audio_positions": 270,
+    "merged_vs_static_l2": 6111.00244140625
+  },
+  {
+    "sample_id": "cat_17_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3549.146728515625
+  },
+  {
+    "sample_id": "cat_18_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4289.44775390625
+  },
+  {
+    "sample_id": "cat_18_tts",
+    "audio_positions": 96,
+    "merged_vs_static_l2": 3700.5498046875
+  },
+  {
+    "sample_id": "cat_19_sound",
+    "audio_positions": 22,
+    "merged_vs_static_l2": 1866.73095703125
+  },
+  {
+    "sample_id": "cat_19_tts",
+    "audio_positions": 121,
+    "merged_vs_static_l2": 3896.79052734375
+  },
+  {
+    "sample_id": "cat_20_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4725.47021484375
+  },
+  {
+    "sample_id": "cat_20_tts",
+    "audio_positions": 60,
+    "merged_vs_static_l2": 3642.555908203125
+  },
+  {
+    "sample_id": "cat_21_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5037.5634765625
+  },
+  {
+    "sample_id": "cat_21_tts",
+    "audio_positions": 75,
+    "merged_vs_static_l2": 3582.982177734375
+  },
+  {
+    "sample_id": "cat_22_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4176.8828125
+  },
+  {
+    "sample_id": "cat_22_tts",
+    "audio_positions": 46,
+    "merged_vs_static_l2": 3186.158447265625
+  },
+  {
+    "sample_id": "cat_23_sound",
+    "audio_positions": 64,
+    "merged_vs_static_l2": 3884.5419921875
+  },
+  {
+    "sample_id": "cat_23_tts",
+    "audio_positions": 107,
+    "merged_vs_static_l2": 4009.99365234375
+  },
+  {
+    "sample_id": "cat_24_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4184.02734375
+  },
+  {
+    "sample_id": "cat_24_tts",
+    "audio_positions": 60,
+    "merged_vs_static_l2": 3330.24462890625
+  },
+  {
+    "sample_id": "cat_25_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4318.27978515625
+  },
+  {
+    "sample_id": "cat_25_tts",
+    "audio_positions": 105,
+    "merged_vs_static_l2": 3573.875732421875
+  },
+  {
+    "sample_id": "cat_26_sound",
+    "audio_positions": 254,
+    "merged_vs_static_l2": 5773.89404296875
+  },
+  {
+    "sample_id": "cat_26_tts",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 3489.861083984375
+  },
+  {
+    "sample_id": "cat_27_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4164.36865234375
+  },
+  {
+    "sample_id": "cat_27_tts",
+    "audio_positions": 52,
+    "merged_vs_static_l2": 3352.386962890625
+  },
+  {
+    "sample_id": "cat_28_sound",
+    "audio_positions": 235,
+    "merged_vs_static_l2": 5903.125
+  },
+  {
+    "sample_id": "cat_28_tts",
+    "audio_positions": 38,
+    "merged_vs_static_l2": 3243.6015625
+  },
+  {
+    "sample_id": "cat_29_sound",
+    "audio_positions": 41,
+    "merged_vs_static_l2": 3477.077880859375
+  },
+  {
+    "sample_id": "cat_29_tts",
+    "audio_positions": 90,
+    "merged_vs_static_l2": 3477.451416015625
+  },
+  {
+    "sample_id": "cat_30_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4428.07373046875
+  },
+  {
+    "sample_id": "cat_30_tts",
+    "audio_positions": 114,
+    "merged_vs_static_l2": 3841.603271484375
+  },
+  {
+    "sample_id": "cat_31_sound",
+    "audio_positions": 161,
+    "merged_vs_static_l2": 4961.5068359375
+  },
+  {
+    "sample_id": "cat_31_tts",
+    "audio_positions": 27,
+    "merged_vs_static_l2": 3026.799560546875
+  },
+  {
+    "sample_id": "cat_32_sound",
+    "audio_positions": 151,
+    "merged_vs_static_l2": 5124.49462890625
+  },
+  {
+    "sample_id": "cat_32_tts",
+    "audio_positions": 100,
+    "merged_vs_static_l2": 3635.2900390625
+  },
+  {
+    "sample_id": "cat_33_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4350.2958984375
+  },
+  {
+    "sample_id": "cat_33_tts",
+    "audio_positions": 105,
+    "merged_vs_static_l2": 3526.518310546875
+  },
+  {
+    "sample_id": "cat_34_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4365.958984375
+  },
+  {
+    "sample_id": "cat_34_tts",
+    "audio_positions": 85,
+    "merged_vs_static_l2": 3549.713134765625
+  },
+  {
+    "sample_id": "cat_35_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4617.1875
+  },
+  {
+    "sample_id": "cat_35_tts",
+    "audio_positions": 43,
+    "merged_vs_static_l2": 3364.227294921875
+  },
+  {
+    "sample_id": "cow_00_sound",
+    "audio_positions": 40,
+    "merged_vs_static_l2": 2157.658447265625
+  },
+  {
+    "sample_id": "cow_00_tts",
+    "audio_positions": 90,
+    "merged_vs_static_l2": 4014.6728515625
+  },
+  {
+    "sample_id": "cow_01_sound",
+    "audio_positions": 40,
+    "merged_vs_static_l2": 3204.8623046875
+  },
+  {
+    "sample_id": "cow_01_tts",
+    "audio_positions": 107,
+    "merged_vs_static_l2": 4038.369873046875
+  },
+  {
+    "sample_id": "cow_02_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4347.10791015625
+  },
+  {
+    "sample_id": "cow_02_tts",
+    "audio_positions": 85,
+    "merged_vs_static_l2": 3879.7451171875
+  },
+  {
+    "sample_id": "cow_03_sound",
+    "audio_positions": 33,
+    "merged_vs_static_l2": 2536.8447265625
+  },
+  {
+    "sample_id": "cow_03_tts",
+    "audio_positions": 124,
+    "merged_vs_static_l2": 3738.94287109375
+  },
+  {
+    "sample_id": "cow_04_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4180.4970703125
+  },
+  {
+    "sample_id": "cow_04_tts",
+    "audio_positions": 108,
+    "merged_vs_static_l2": 4137.990234375
+  },
+  {
+    "sample_id": "cow_05_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4464.08203125
+  },
+  {
+    "sample_id": "cow_05_tts",
+    "audio_positions": 76,
+    "merged_vs_static_l2": 3526.54833984375
+  },
+  {
+    "sample_id": "cow_06_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4557.69482421875
+  },
+  {
+    "sample_id": "cow_06_tts",
+    "audio_positions": 44,
+    "merged_vs_static_l2": 2966.262451171875
+  },
+  {
+    "sample_id": "cow_07_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4174.40771484375
+  },
+  {
+    "sample_id": "cow_07_tts",
+    "audio_positions": 50,
+    "merged_vs_static_l2": 3200.4189453125
+  },
+  {
+    "sample_id": "cow_08_sound",
+    "audio_positions": 44,
+    "merged_vs_static_l2": 3430.429931640625
+  },
+  {
+    "sample_id": "cow_08_tts",
+    "audio_positions": 95,
+    "merged_vs_static_l2": 3987.702392578125
+  },
+  {
+    "sample_id": "cow_09_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4513.8095703125
+  },
+  {
+    "sample_id": "cow_09_tts",
+    "audio_positions": 102,
+    "merged_vs_static_l2": 3468.781982421875
+  },
+  {
+    "sample_id": "cow_10_sound",
+    "audio_positions": 109,
+    "merged_vs_static_l2": 4031.19873046875
+  },
+  {
+    "sample_id": "cow_10_tts",
+    "audio_positions": 101,
+    "merged_vs_static_l2": 3999.420166015625
+  },
+  {
+    "sample_id": "cow_11_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4327.55419921875
+  },
+  {
+    "sample_id": "cow_11_tts",
+    "audio_positions": 81,
+    "merged_vs_static_l2": 3698.41796875
+  },
+  {
+    "sample_id": "cow_12_sound",
+    "audio_positions": 42,
+    "merged_vs_static_l2": 3275.874267578125
+  },
+  {
+    "sample_id": "cow_12_tts",
+    "audio_positions": 54,
+    "merged_vs_static_l2": 3556.625244140625
+  },
+  {
+    "sample_id": "cow_13_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4559.857421875
+  },
+  {
+    "sample_id": "cow_13_tts",
+    "audio_positions": 117,
+    "merged_vs_static_l2": 3958.15234375
+  },
+  {
+    "sample_id": "cow_14_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4569.51220703125
+  },
+  {
+    "sample_id": "cow_14_tts",
+    "audio_positions": 115,
+    "merged_vs_static_l2": 4182.52294921875
+  },
+  {
+    "sample_id": "cow_15_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4339.552734375
+  },
+  {
+    "sample_id": "cow_15_tts",
+    "audio_positions": 93,
+    "merged_vs_static_l2": 3888.0517578125
+  },
+  {
+    "sample_id": "cow_16_sound",
+    "audio_positions": 41,
+    "merged_vs_static_l2": 3067.411865234375
+  },
+  {
+    "sample_id": "cow_16_tts",
+    "audio_positions": 90,
+    "merged_vs_static_l2": 3856.314208984375
+  },
+  {
+    "sample_id": "cow_17_sound",
+    "audio_positions": 112,
+    "merged_vs_static_l2": 4337.7021484375
+  },
+  {
+    "sample_id": "cow_17_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3683.599609375
+  },
+  {
+    "sample_id": "cow_18_sound",
+    "audio_positions": 103,
+    "merged_vs_static_l2": 4175.05322265625
+  },
+  {
+    "sample_id": "cow_18_tts",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 3827.12890625
+  },
+  {
+    "sample_id": "cow_19_sound",
+    "audio_positions": 41,
+    "merged_vs_static_l2": 2749.53857421875
+  },
+  {
+    "sample_id": "cow_19_tts",
+    "audio_positions": 123,
+    "merged_vs_static_l2": 3855.302001953125
+  },
+  {
+    "sample_id": "cow_20_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4479.05859375
+  },
+  {
+    "sample_id": "cow_20_tts",
+    "audio_positions": 60,
+    "merged_vs_static_l2": 3529.46240234375
+  },
+  {
+    "sample_id": "cow_21_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4728.59228515625
+  },
+  {
+    "sample_id": "cow_21_tts",
+    "audio_positions": 80,
+    "merged_vs_static_l2": 2532.603271484375
+  },
+  {
+    "sample_id": "cow_22_sound",
+    "audio_positions": 39,
+    "merged_vs_static_l2": 2205.50244140625
+  },
+  {
+    "sample_id": "cow_22_tts",
+    "audio_positions": 46,
+    "merged_vs_static_l2": 2923.7587890625
+  },
+  {
+    "sample_id": "cow_23_sound",
+    "audio_positions": 52,
+    "merged_vs_static_l2": 2728.647216796875
+  },
+  {
+    "sample_id": "cow_23_tts",
+    "audio_positions": 114,
+    "merged_vs_static_l2": 3987.88037109375
+  },
+  {
+    "sample_id": "cow_24_sound",
+    "audio_positions": 59,
+    "merged_vs_static_l2": 3491.001708984375
+  },
+  {
+    "sample_id": "cow_24_tts",
+    "audio_positions": 58,
+    "merged_vs_static_l2": 3462.037841796875
+  },
+  {
+    "sample_id": "cow_25_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5237.44189453125
+  },
+  {
+    "sample_id": "cow_25_tts",
+    "audio_positions": 104,
+    "merged_vs_static_l2": 3527.83984375
+  },
+  {
+    "sample_id": "cow_26_sound",
+    "audio_positions": 49,
+    "merged_vs_static_l2": 3109.73193359375
+  },
+  {
+    "sample_id": "cow_26_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3554.847412109375
+  },
+  {
+    "sample_id": "cow_27_sound",
+    "audio_positions": 51,
+    "merged_vs_static_l2": 3525.72607421875
+  },
+  {
+    "sample_id": "cow_27_tts",
+    "audio_positions": 49,
+    "merged_vs_static_l2": 3350.964599609375
+  },
+  {
+    "sample_id": "cow_28_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4316.828125
+  },
+  {
+    "sample_id": "cow_28_tts",
+    "audio_positions": 36,
+    "merged_vs_static_l2": 3208.554931640625
+  },
+  {
+    "sample_id": "cow_29_sound",
+    "audio_positions": 214,
+    "merged_vs_static_l2": 5177.1103515625
+  },
+  {
+    "sample_id": "cow_29_tts",
+    "audio_positions": 89,
+    "merged_vs_static_l2": 3466.225341796875
+  },
+  {
+    "sample_id": "cow_30_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4723.9931640625
+  },
+  {
+    "sample_id": "cow_30_tts",
+    "audio_positions": 113,
+    "merged_vs_static_l2": 3510.0419921875
+  },
+  {
+    "sample_id": "cow_31_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4295.22705078125
+  },
+  {
+    "sample_id": "cow_31_tts",
+    "audio_positions": 27,
+    "merged_vs_static_l2": 3015.03759765625
+  },
+  {
+    "sample_id": "cow_32_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4537.04052734375
+  },
+  {
+    "sample_id": "cow_32_tts",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 3661.368896484375
+  },
+  {
+    "sample_id": "cow_33_sound",
+    "audio_positions": 71,
+    "merged_vs_static_l2": 3938.723876953125
+  },
+  {
+    "sample_id": "cow_33_tts",
+    "audio_positions": 104,
+    "merged_vs_static_l2": 3662.274658203125
+  },
+  {
+    "sample_id": "cow_34_sound",
+    "audio_positions": 40,
+    "merged_vs_static_l2": 2423.054931640625
+  },
+  {
+    "sample_id": "cow_34_tts",
+    "audio_positions": 83,
+    "merged_vs_static_l2": 3558.740966796875
+  },
+  {
+    "sample_id": "cow_35_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4716.451171875
+  },
+  {
+    "sample_id": "cow_35_tts",
+    "audio_positions": 43,
+    "merged_vs_static_l2": 3340.25244140625
+  },
+  {
+    "sample_id": "crow_00_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4339.65771484375
+  },
+  {
+    "sample_id": "crow_00_tts",
+    "audio_positions": 91,
+    "merged_vs_static_l2": 3899.814697265625
+  },
+  {
+    "sample_id": "crow_01_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4514.98193359375
+  },
+  {
+    "sample_id": "crow_01_tts",
+    "audio_positions": 107,
+    "merged_vs_static_l2": 4072.519287109375
+  },
+  {
+    "sample_id": "crow_02_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4463.2919921875
+  },
+  {
+    "sample_id": "crow_02_tts",
+    "audio_positions": 85,
+    "merged_vs_static_l2": 3953.57666015625
+  },
+  {
+    "sample_id": "crow_03_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4470.6005859375
+  },
+  {
+    "sample_id": "crow_03_tts",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 3817.687744140625
+  },
+  {
+    "sample_id": "crow_04_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4489.1552734375
+  },
+  {
+    "sample_id": "crow_04_tts",
+    "audio_positions": 109,
+    "merged_vs_static_l2": 4137.9404296875
+  },
+  {
+    "sample_id": "crow_05_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4549.9189453125
+  },
+  {
+    "sample_id": "crow_05_tts",
+    "audio_positions": 73,
+    "merged_vs_static_l2": 3569.45556640625
+  },
+  {
+    "sample_id": "crow_06_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4506.25927734375
+  },
+  {
+    "sample_id": "crow_06_tts",
+    "audio_positions": 50,
+    "merged_vs_static_l2": 3552.34814453125
+  },
+  {
+    "sample_id": "crow_07_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4583.36572265625
+  },
+  {
+    "sample_id": "crow_07_tts",
+    "audio_positions": 47,
+    "merged_vs_static_l2": 2921.08154296875
+  },
+  {
+    "sample_id": "crow_08_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5193.18798828125
+  },
+  {
+    "sample_id": "crow_08_tts",
+    "audio_positions": 96,
+    "merged_vs_static_l2": 3946.6201171875
+  },
+  {
+    "sample_id": "crow_09_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4397.4853515625
+  },
+  {
+    "sample_id": "crow_09_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3744.0947265625
+  },
+  {
+    "sample_id": "crow_10_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4429.41748046875
+  },
+  {
+    "sample_id": "crow_10_tts",
+    "audio_positions": 102,
+    "merged_vs_static_l2": 4027.1748046875
+  },
+  {
+    "sample_id": "crow_11_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5184.66259765625
+  },
+  {
+    "sample_id": "crow_11_tts",
+    "audio_positions": 82,
+    "merged_vs_static_l2": 3650.8046875
+  },
+  {
+    "sample_id": "crow_12_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4434.91845703125
+  },
+  {
+    "sample_id": "crow_12_tts",
+    "audio_positions": 61,
+    "merged_vs_static_l2": 3735.7724609375
+  },
+  {
+    "sample_id": "crow_13_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5000.58154296875
+  },
+  {
+    "sample_id": "crow_13_tts",
+    "audio_positions": 119,
+    "merged_vs_static_l2": 3999.7919921875
+  },
+  {
+    "sample_id": "crow_14_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4378.37939453125
+  },
+  {
+    "sample_id": "crow_14_tts",
+    "audio_positions": 115,
+    "merged_vs_static_l2": 4061.92822265625
+  },
+  {
+    "sample_id": "crow_15_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4508.33837890625
+  },
+  {
+    "sample_id": "crow_15_tts",
+    "audio_positions": 94,
+    "merged_vs_static_l2": 3868.970458984375
+  },
+  {
+    "sample_id": "crow_16_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4260.49560546875
+  },
+  {
+    "sample_id": "crow_16_tts",
+    "audio_positions": 90,
+    "merged_vs_static_l2": 3759.7626953125
+  },
+  {
+    "sample_id": "crow_17_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4447.4306640625
+  },
+  {
+    "sample_id": "crow_17_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3531.639892578125
+  },
+  {
+    "sample_id": "crow_18_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4684.05126953125
+  },
+  {
+    "sample_id": "crow_18_tts",
+    "audio_positions": 100,
+    "merged_vs_static_l2": 3777.109130859375
+  },
+  {
+    "sample_id": "crow_19_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4395.87939453125
+  },
+  {
+    "sample_id": "crow_19_tts",
+    "audio_positions": 123,
+    "merged_vs_static_l2": 3827.244873046875
+  },
+  {
+    "sample_id": "crow_20_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4426.5927734375
+  },
+  {
+    "sample_id": "crow_20_tts",
+    "audio_positions": 66,
+    "merged_vs_static_l2": 3563.714111328125
+  },
+  {
+    "sample_id": "crow_21_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4518.32861328125
+  },
+  {
+    "sample_id": "crow_21_tts",
+    "audio_positions": 78,
+    "merged_vs_static_l2": 3384.003173828125
+  },
+  {
+    "sample_id": "crow_22_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4617.40673828125
+  },
+  {
+    "sample_id": "crow_22_tts",
+    "audio_positions": 52,
+    "merged_vs_static_l2": 3407.736572265625
+  },
+  {
+    "sample_id": "crow_23_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4381.02783203125
+  },
+  {
+    "sample_id": "crow_23_tts",
+    "audio_positions": 109,
+    "merged_vs_static_l2": 4041.466552734375
+  },
+  {
+    "sample_id": "crow_24_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4438.1943359375
+  },
+  {
+    "sample_id": "crow_24_tts",
+    "audio_positions": 57,
+    "merged_vs_static_l2": 3400.4501953125
+  },
+  {
+    "sample_id": "crow_25_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4440.66552734375
+  },
+  {
+    "sample_id": "crow_25_tts",
+    "audio_positions": 103,
+    "merged_vs_static_l2": 3600.557373046875
+  },
+  {
+    "sample_id": "crow_26_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4045.44775390625
+  },
+  {
+    "sample_id": "crow_26_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3557.201171875
+  },
+  {
+    "sample_id": "crow_27_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4640.18701171875
+  },
+  {
+    "sample_id": "crow_27_tts",
+    "audio_positions": 49,
+    "merged_vs_static_l2": 3363.02685546875
+  },
+  {
+    "sample_id": "crow_28_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4654.98876953125
+  },
+  {
+    "sample_id": "crow_28_tts",
+    "audio_positions": 36,
+    "merged_vs_static_l2": 2872.433349609375
+  },
+  {
+    "sample_id": "crow_29_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4359.62890625
+  },
+  {
+    "sample_id": "crow_29_tts",
+    "audio_positions": 88,
+    "merged_vs_static_l2": 3277.962158203125
+  },
+  {
+    "sample_id": "crow_30_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4463.85791015625
+  },
+  {
+    "sample_id": "crow_30_tts",
+    "audio_positions": 113,
+    "merged_vs_static_l2": 3738.18408203125
+  },
+  {
+    "sample_id": "crow_31_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4645.77978515625
+  },
+  {
+    "sample_id": "crow_31_tts",
+    "audio_positions": 27,
+    "merged_vs_static_l2": 2659.773681640625
+  },
+  {
+    "sample_id": "crow_32_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4429.46142578125
+  },
+  {
+    "sample_id": "crow_32_tts",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 3486.65771484375
+  },
+  {
+    "sample_id": "crow_33_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4304.779296875
+  },
+  {
+    "sample_id": "crow_33_tts",
+    "audio_positions": 104,
+    "merged_vs_static_l2": 3696.783447265625
+  },
+  {
+    "sample_id": "crow_34_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4751.6826171875
+  },
+  {
+    "sample_id": "crow_34_tts",
+    "audio_positions": 84,
+    "merged_vs_static_l2": 3571.0888671875
+  },
+  {
+    "sample_id": "crow_35_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4264.90966796875
+  },
+  {
+    "sample_id": "crow_35_tts",
+    "audio_positions": 42,
+    "merged_vs_static_l2": 3174.36962890625
+  },
+  {
+    "sample_id": "dog_00_sound",
+    "audio_positions": 19,
+    "merged_vs_static_l2": 1961.1695556640625
+  },
+  {
+    "sample_id": "dog_00_tts",
+    "audio_positions": 89,
+    "merged_vs_static_l2": 3914.5224609375
+  },
+  {
+    "sample_id": "dog_01_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4749.76953125
+  },
+  {
+    "sample_id": "dog_01_tts",
+    "audio_positions": 112,
+    "merged_vs_static_l2": 4020.759033203125
+  },
+  {
+    "sample_id": "dog_02_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4349.92578125
+  },
+  {
+    "sample_id": "dog_02_tts",
+    "audio_positions": 83,
+    "merged_vs_static_l2": 3799.34228515625
+  },
+  {
+    "sample_id": "dog_03_sound",
+    "audio_positions": 48,
+    "merged_vs_static_l2": 2250.28173828125
+  },
+  {
+    "sample_id": "dog_03_tts",
+    "audio_positions": 128,
+    "merged_vs_static_l2": 3781.261962890625
+  },
+  {
+    "sample_id": "dog_04_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4691.78173828125
+  },
+  {
+    "sample_id": "dog_04_tts",
+    "audio_positions": 107,
+    "merged_vs_static_l2": 4090.8154296875
+  },
+  {
+    "sample_id": "dog_05_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4367.548828125
+  },
+  {
+    "sample_id": "dog_05_tts",
+    "audio_positions": 72,
+    "merged_vs_static_l2": 3720.419921875
+  },
+  {
+    "sample_id": "dog_06_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4389.69677734375
+  },
+  {
+    "sample_id": "dog_06_tts",
+    "audio_positions": 43,
+    "merged_vs_static_l2": 3374.50244140625
+  },
+  {
+    "sample_id": "dog_07_sound",
+    "audio_positions": 20,
+    "merged_vs_static_l2": 2485.0859375
+  },
+  {
+    "sample_id": "dog_07_tts",
+    "audio_positions": 46,
+    "merged_vs_static_l2": 3058.698486328125
+  },
+  {
+    "sample_id": "dog_08_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4312.92626953125
+  },
+  {
+    "sample_id": "dog_08_tts",
+    "audio_positions": 94,
+    "merged_vs_static_l2": 3899.5400390625
+  },
+  {
+    "sample_id": "dog_09_sound",
+    "audio_positions": 73,
+    "merged_vs_static_l2": 4052.77880859375
+  },
+  {
+    "sample_id": "dog_09_tts",
+    "audio_positions": 101,
+    "merged_vs_static_l2": 3811.21826171875
+  },
+  {
+    "sample_id": "dog_10_sound",
+    "audio_positions": 35,
+    "merged_vs_static_l2": 3274.238525390625
+  },
+  {
+    "sample_id": "dog_10_tts",
+    "audio_positions": 100,
+    "merged_vs_static_l2": 3932.859375
+  },
+  {
+    "sample_id": "dog_11_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4593.2568359375
+  },
+  {
+    "sample_id": "dog_11_tts",
+    "audio_positions": 86,
+    "merged_vs_static_l2": 3877.181640625
+  },
+  {
+    "sample_id": "dog_12_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5047.580078125
+  },
+  {
+    "sample_id": "dog_12_tts",
+    "audio_positions": 53,
+    "merged_vs_static_l2": 3528.6220703125
+  },
+  {
+    "sample_id": "dog_13_sound",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 4258.75390625
+  },
+  {
+    "sample_id": "dog_13_tts",
+    "audio_positions": 123,
+    "merged_vs_static_l2": 4026.636962890625
+  },
+  {
+    "sample_id": "dog_14_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4594.96435546875
+  },
+  {
+    "sample_id": "dog_14_tts",
+    "audio_positions": 113,
+    "merged_vs_static_l2": 4141.689453125
+  },
+  {
+    "sample_id": "dog_15_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4582.89208984375
+  },
+  {
+    "sample_id": "dog_15_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3875.415283203125
+  },
+  {
+    "sample_id": "dog_16_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4342.62158203125
+  },
+  {
+    "sample_id": "dog_16_tts",
+    "audio_positions": 88,
+    "merged_vs_static_l2": 3956.892333984375
+  },
+  {
+    "sample_id": "dog_17_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4403.984375
+  },
+  {
+    "sample_id": "dog_17_tts",
+    "audio_positions": 102,
+    "merged_vs_static_l2": 3767.416748046875
+  },
+  {
+    "sample_id": "dog_18_sound",
+    "audio_positions": 87,
+    "merged_vs_static_l2": 4062.9775390625
+  },
+  {
+    "sample_id": "dog_18_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3673.95654296875
+  },
+  {
+    "sample_id": "dog_19_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4353.15625
+  },
+  {
+    "sample_id": "dog_19_tts",
+    "audio_positions": 127,
+    "merged_vs_static_l2": 3929.302978515625
+  },
+  {
+    "sample_id": "dog_20_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4503.904296875
+  },
+  {
+    "sample_id": "dog_20_tts",
+    "audio_positions": 59,
+    "merged_vs_static_l2": 3505.5439453125
+  },
+  {
+    "sample_id": "dog_21_sound",
+    "audio_positions": 18,
+    "merged_vs_static_l2": 1292.569091796875
+  },
+  {
+    "sample_id": "dog_21_tts",
+    "audio_positions": 77,
+    "merged_vs_static_l2": 3581.34130859375
+  },
+  {
+    "sample_id": "dog_22_sound",
+    "audio_positions": 425,
+    "merged_vs_static_l2": 7586.7294921875
+  },
+  {
+    "sample_id": "dog_22_tts",
+    "audio_positions": 45,
+    "merged_vs_static_l2": 3207.010498046875
+  },
+  {
+    "sample_id": "dog_23_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4760.3681640625
+  },
+  {
+    "sample_id": "dog_23_tts",
+    "audio_positions": 113,
+    "merged_vs_static_l2": 4020.457763671875
+  },
+  {
+    "sample_id": "dog_24_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4462.28125
+  },
+  {
+    "sample_id": "dog_24_tts",
+    "audio_positions": 57,
+    "merged_vs_static_l2": 3144.353759765625
+  },
+  {
+    "sample_id": "dog_25_sound",
+    "audio_positions": 6,
+    "merged_vs_static_l2": 970.9219360351562
+  },
+  {
+    "sample_id": "dog_25_tts",
+    "audio_positions": 102,
+    "merged_vs_static_l2": 3595.1005859375
+  },
+  {
+    "sample_id": "dog_26_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4657.88330078125
+  },
+  {
+    "sample_id": "dog_26_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3534.548828125
+  },
+  {
+    "sample_id": "dog_27_sound",
+    "audio_positions": 25,
+    "merged_vs_static_l2": 1948.4959716796875
+  },
+  {
+    "sample_id": "dog_27_tts",
+    "audio_positions": 48,
+    "merged_vs_static_l2": 3082.466796875
+  },
+  {
+    "sample_id": "dog_28_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4234.2265625
+  },
+  {
+    "sample_id": "dog_28_tts",
+    "audio_positions": 35,
+    "merged_vs_static_l2": 3088.56396484375
+  },
+  {
+    "sample_id": "dog_29_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4989.416015625
+  },
+  {
+    "sample_id": "dog_29_tts",
+    "audio_positions": 87,
+    "merged_vs_static_l2": 3296.76025390625
+  },
+  {
+    "sample_id": "dog_30_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5141.19482421875
+  },
+  {
+    "sample_id": "dog_30_tts",
+    "audio_positions": 111,
+    "merged_vs_static_l2": 3552.31787109375
+  },
+  {
+    "sample_id": "dog_31_sound",
+    "audio_positions": 105,
+    "merged_vs_static_l2": 4296.9755859375
+  },
+  {
+    "sample_id": "dog_31_tts",
+    "audio_positions": 25,
+    "merged_vs_static_l2": 2663.948486328125
+  },
+  {
+    "sample_id": "dog_32_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4607.111328125
+  },
+  {
+    "sample_id": "dog_32_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3544.83642578125
+  },
+  {
+    "sample_id": "dog_33_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4658.3388671875
+  },
+  {
+    "sample_id": "dog_33_tts",
+    "audio_positions": 102,
+    "merged_vs_static_l2": 3931.84765625
+  },
+  {
+    "sample_id": "dog_34_sound",
+    "audio_positions": 170,
+    "merged_vs_static_l2": 5189.63720703125
+  },
+  {
+    "sample_id": "dog_34_tts",
+    "audio_positions": 82,
+    "merged_vs_static_l2": 3455.0400390625
+  },
+  {
+    "sample_id": "dog_35_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4215.00830078125
+  },
+  {
+    "sample_id": "dog_35_tts",
+    "audio_positions": 40,
+    "merged_vs_static_l2": 3121.531494140625
+  },
+  {
+    "sample_id": "frog_00_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4410.29833984375
+  },
+  {
+    "sample_id": "frog_00_tts",
+    "audio_positions": 88,
+    "merged_vs_static_l2": 3810.447021484375
+  },
+  {
+    "sample_id": "frog_01_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4573.48974609375
+  },
+  {
+    "sample_id": "frog_01_tts",
+    "audio_positions": 108,
+    "merged_vs_static_l2": 3952.82275390625
+  },
+  {
+    "sample_id": "frog_02_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4167.30126953125
+  },
+  {
+    "sample_id": "frog_02_tts",
+    "audio_positions": 82,
+    "merged_vs_static_l2": 3823.87744140625
+  },
+  {
+    "sample_id": "frog_03_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4328.4150390625
+  },
+  {
+    "sample_id": "frog_03_tts",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 3644.616455078125
+  },
+  {
+    "sample_id": "frog_04_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4655.3818359375
+  },
+  {
+    "sample_id": "frog_04_tts",
+    "audio_positions": 106,
+    "merged_vs_static_l2": 4018.025390625
+  },
+  {
+    "sample_id": "frog_05_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4485.5458984375
+  },
+  {
+    "sample_id": "frog_05_tts",
+    "audio_positions": 70,
+    "merged_vs_static_l2": 3598.24462890625
+  },
+  {
+    "sample_id": "frog_06_sound",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 4324.7607421875
+  },
+  {
+    "sample_id": "frog_06_tts",
+    "audio_positions": 45,
+    "merged_vs_static_l2": 3435.492919921875
+  },
+  {
+    "sample_id": "frog_07_sound",
+    "audio_positions": 162,
+    "merged_vs_static_l2": 5095.287109375
+  },
+  {
+    "sample_id": "frog_07_tts",
+    "audio_positions": 45,
+    "merged_vs_static_l2": 2944.138916015625
+  },
+  {
+    "sample_id": "frog_08_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4394.013671875
+  },
+  {
+    "sample_id": "frog_08_tts",
+    "audio_positions": 93,
+    "merged_vs_static_l2": 3738.702392578125
+  },
+  {
+    "sample_id": "frog_09_sound",
+    "audio_positions": 29,
+    "merged_vs_static_l2": 1719.420166015625
+  },
+  {
+    "sample_id": "frog_09_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3722.70361328125
+  },
+  {
+    "sample_id": "frog_10_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4241.158203125
+  },
+  {
+    "sample_id": "frog_10_tts",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 3656.80126953125
+  },
+  {
+    "sample_id": "frog_11_sound",
+    "audio_positions": 88,
+    "merged_vs_static_l2": 3661.599609375
+  },
+  {
+    "sample_id": "frog_11_tts",
+    "audio_positions": 83,
+    "merged_vs_static_l2": 3707.22265625
+  },
+  {
+    "sample_id": "frog_12_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4082.42431640625
+  },
+  {
+    "sample_id": "frog_12_tts",
+    "audio_positions": 55,
+    "merged_vs_static_l2": 3428.138916015625
+  },
+  {
+    "sample_id": "frog_13_sound",
+    "audio_positions": 10,
+    "merged_vs_static_l2": 1388.65283203125
+  },
+  {
+    "sample_id": "frog_13_tts",
+    "audio_positions": 120,
+    "merged_vs_static_l2": 3975.115478515625
+  },
+  {
+    "sample_id": "frog_14_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4347.201171875
+  },
+  {
+    "sample_id": "frog_14_tts",
+    "audio_positions": 112,
+    "merged_vs_static_l2": 4109.744140625
+  },
+  {
+    "sample_id": "frog_15_sound",
+    "audio_positions": 80,
+    "merged_vs_static_l2": 4138.05908203125
+  },
+  {
+    "sample_id": "frog_15_tts",
+    "audio_positions": 95,
+    "merged_vs_static_l2": 3861.44580078125
+  },
+  {
+    "sample_id": "frog_16_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4963.44140625
+  },
+  {
+    "sample_id": "frog_16_tts",
+    "audio_positions": 87,
+    "merged_vs_static_l2": 3812.58837890625
+  },
+  {
+    "sample_id": "frog_17_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4288.38427734375
+  },
+  {
+    "sample_id": "frog_17_tts",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 3598.9755859375
+  },
+  {
+    "sample_id": "frog_18_sound",
+    "audio_positions": 121,
+    "merged_vs_static_l2": 4291.494140625
+  },
+  {
+    "sample_id": "frog_18_tts",
+    "audio_positions": 96,
+    "merged_vs_static_l2": 3445.099853515625
+  },
+  {
+    "sample_id": "frog_19_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4317.6904296875
+  },
+  {
+    "sample_id": "frog_19_tts",
+    "audio_positions": 123,
+    "merged_vs_static_l2": 3784.895751953125
+  },
+  {
+    "sample_id": "frog_20_sound",
+    "audio_positions": 18,
+    "merged_vs_static_l2": 2431.93701171875
+  },
+  {
+    "sample_id": "frog_20_tts",
+    "audio_positions": 60,
+    "merged_vs_static_l2": 3614.9814453125
+  },
+  {
+    "sample_id": "frog_21_sound",
+    "audio_positions": 62,
+    "merged_vs_static_l2": 3875.921630859375
+  },
+  {
+    "sample_id": "frog_21_tts",
+    "audio_positions": 75,
+    "merged_vs_static_l2": 3570.37890625
+  },
+  {
+    "sample_id": "frog_22_sound",
+    "audio_positions": 117,
+    "merged_vs_static_l2": 4577.8876953125
+  },
+  {
+    "sample_id": "frog_22_tts",
+    "audio_positions": 46,
+    "merged_vs_static_l2": 3201.4365234375
+  },
+  {
+    "sample_id": "frog_23_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4314.06396484375
+  },
+  {
+    "sample_id": "frog_23_tts",
+    "audio_positions": 109,
+    "merged_vs_static_l2": 3924.324462890625
+  },
+  {
+    "sample_id": "frog_24_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4303.96826171875
+  },
+  {
+    "sample_id": "frog_24_tts",
+    "audio_positions": 61,
+    "merged_vs_static_l2": 3421.620849609375
+  },
+  {
+    "sample_id": "frog_25_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4350.20068359375
+  },
+  {
+    "sample_id": "frog_25_tts",
+    "audio_positions": 105,
+    "merged_vs_static_l2": 3478.77392578125
+  },
+  {
+    "sample_id": "frog_26_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4253.05078125
+  },
+  {
+    "sample_id": "frog_26_tts",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 3170.552734375
+  },
+  {
+    "sample_id": "frog_27_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 3913.77197265625
+  },
+  {
+    "sample_id": "frog_27_tts",
+    "audio_positions": 51,
+    "merged_vs_static_l2": 3256.77734375
+  },
+  {
+    "sample_id": "frog_28_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4481.9609375
+  },
+  {
+    "sample_id": "frog_28_tts",
+    "audio_positions": 38,
+    "merged_vs_static_l2": 3137.999755859375
+  },
+  {
+    "sample_id": "frog_29_sound",
+    "audio_positions": 20,
+    "merged_vs_static_l2": 2088.212158203125
+  },
+  {
+    "sample_id": "frog_29_tts",
+    "audio_positions": 90,
+    "merged_vs_static_l2": 3433.639404296875
+  },
+  {
+    "sample_id": "frog_30_sound",
+    "audio_positions": 10,
+    "merged_vs_static_l2": 1466.4266357421875
+  },
+  {
+    "sample_id": "frog_30_tts",
+    "audio_positions": 113,
+    "merged_vs_static_l2": 3704.728759765625
+  },
+  {
+    "sample_id": "frog_31_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4489.03173828125
+  },
+  {
+    "sample_id": "frog_31_tts",
+    "audio_positions": 28,
+    "merged_vs_static_l2": 2458.229736328125
+  },
+  {
+    "sample_id": "frog_32_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4412.59765625
+  },
+  {
+    "sample_id": "frog_32_tts",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 3676.240966796875
+  },
+  {
+    "sample_id": "frog_33_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4641.69482421875
+  },
+  {
+    "sample_id": "frog_33_tts",
+    "audio_positions": 104,
+    "merged_vs_static_l2": 3685.4765625
+  },
+  {
+    "sample_id": "frog_34_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4536.36669921875
+  },
+  {
+    "sample_id": "frog_34_tts",
+    "audio_positions": 84,
+    "merged_vs_static_l2": 3545.9404296875
+  },
+  {
+    "sample_id": "frog_35_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4940.056640625
+  },
+  {
+    "sample_id": "frog_35_tts",
+    "audio_positions": 43,
+    "merged_vs_static_l2": 3229.6953125
+  },
+  {
+    "sample_id": "hen_00_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4167.2255859375
+  },
+  {
+    "sample_id": "hen_00_tts",
+    "audio_positions": 87,
+    "merged_vs_static_l2": 3943.10595703125
+  },
+  {
+    "sample_id": "hen_01_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4511.15673828125
+  },
+  {
+    "sample_id": "hen_01_tts",
+    "audio_positions": 107,
+    "merged_vs_static_l2": 4050.706298828125
+  },
+  {
+    "sample_id": "hen_02_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4285.58203125
+  },
+  {
+    "sample_id": "hen_02_tts",
+    "audio_positions": 82,
+    "merged_vs_static_l2": 3877.49267578125
+  },
+  {
+    "sample_id": "hen_03_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4607.26025390625
+  },
+  {
+    "sample_id": "hen_03_tts",
+    "audio_positions": 123,
+    "merged_vs_static_l2": 3912.421875
+  },
+  {
+    "sample_id": "hen_04_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4294.2890625
+  },
+  {
+    "sample_id": "hen_04_tts",
+    "audio_positions": 105,
+    "merged_vs_static_l2": 4112.39501953125
+  },
+  {
+    "sample_id": "hen_05_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4308.6640625
+  },
+  {
+    "sample_id": "hen_05_tts",
+    "audio_positions": 69,
+    "merged_vs_static_l2": 3540.78759765625
+  },
+  {
+    "sample_id": "hen_06_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4321.21826171875
+  },
+  {
+    "sample_id": "hen_06_tts",
+    "audio_positions": 46,
+    "merged_vs_static_l2": 3373.8525390625
+  },
+  {
+    "sample_id": "hen_07_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4328.07470703125
+  },
+  {
+    "sample_id": "hen_07_tts",
+    "audio_positions": 43,
+    "merged_vs_static_l2": 3009.841796875
+  },
+  {
+    "sample_id": "hen_08_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4192.59130859375
+  },
+  {
+    "sample_id": "hen_08_tts",
+    "audio_positions": 93,
+    "merged_vs_static_l2": 4028.45654296875
+  },
+  {
+    "sample_id": "hen_09_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4953.64404296875
+  },
+  {
+    "sample_id": "hen_09_tts",
+    "audio_positions": 96,
+    "merged_vs_static_l2": 3821.82421875
+  },
+  {
+    "sample_id": "hen_10_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4373.279296875
+  },
+  {
+    "sample_id": "hen_10_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3828.533203125
+  },
+  {
+    "sample_id": "hen_11_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4095.002197265625
+  },
+  {
+    "sample_id": "hen_11_tts",
+    "audio_positions": 82,
+    "merged_vs_static_l2": 3675.166015625
+  },
+  {
+    "sample_id": "hen_12_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4354.927734375
+  },
+  {
+    "sample_id": "hen_12_tts",
+    "audio_positions": 56,
+    "merged_vs_static_l2": 3658.583984375
+  },
+  {
+    "sample_id": "hen_13_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4246.62109375
+  },
+  {
+    "sample_id": "hen_13_tts",
+    "audio_positions": 118,
+    "merged_vs_static_l2": 3992.099853515625
+  },
+  {
+    "sample_id": "hen_14_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4349.03662109375
+  },
+  {
+    "sample_id": "hen_14_tts",
+    "audio_positions": 112,
+    "merged_vs_static_l2": 4148.56103515625
+  },
+  {
+    "sample_id": "hen_15_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4345.763671875
+  },
+  {
+    "sample_id": "hen_15_tts",
+    "audio_positions": 93,
+    "merged_vs_static_l2": 3705.360595703125
+  },
+  {
+    "sample_id": "hen_16_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4425.791015625
+  },
+  {
+    "sample_id": "hen_16_tts",
+    "audio_positions": 86,
+    "merged_vs_static_l2": 3842.079345703125
+  },
+  {
+    "sample_id": "hen_17_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4833.982421875
+  },
+  {
+    "sample_id": "hen_17_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3386.07421875
+  },
+  {
+    "sample_id": "hen_18_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4140.85546875
+  },
+  {
+    "sample_id": "hen_18_tts",
+    "audio_positions": 96,
+    "merged_vs_static_l2": 3618.953857421875
+  },
+  {
+    "sample_id": "hen_19_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4086.530029296875
+  },
+  {
+    "sample_id": "hen_19_tts",
+    "audio_positions": 121,
+    "merged_vs_static_l2": 3919.513916015625
+  },
+  {
+    "sample_id": "hen_20_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4426.01220703125
+  },
+  {
+    "sample_id": "hen_20_tts",
+    "audio_positions": 61,
+    "merged_vs_static_l2": 3713.414306640625
+  },
+  {
+    "sample_id": "hen_21_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4345.580078125
+  },
+  {
+    "sample_id": "hen_21_tts",
+    "audio_positions": 74,
+    "merged_vs_static_l2": 3563.666748046875
+  },
+  {
+    "sample_id": "hen_22_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4391.15234375
+  },
+  {
+    "sample_id": "hen_22_tts",
+    "audio_positions": 47,
+    "merged_vs_static_l2": 2951.963134765625
+  },
+  {
+    "sample_id": "hen_23_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4270.02490234375
+  },
+  {
+    "sample_id": "hen_23_tts",
+    "audio_positions": 107,
+    "merged_vs_static_l2": 3937.97119140625
+  },
+  {
+    "sample_id": "hen_24_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4806.42236328125
+  },
+  {
+    "sample_id": "hen_24_tts",
+    "audio_positions": 58,
+    "merged_vs_static_l2": 3288.769287109375
+  },
+  {
+    "sample_id": "hen_25_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4337.00341796875
+  },
+  {
+    "sample_id": "hen_25_tts",
+    "audio_positions": 101,
+    "merged_vs_static_l2": 3623.712158203125
+  },
+  {
+    "sample_id": "hen_26_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4327.15771484375
+  },
+  {
+    "sample_id": "hen_26_tts",
+    "audio_positions": 95,
+    "merged_vs_static_l2": 3566.67138671875
+  },
+  {
+    "sample_id": "hen_27_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4361.720703125
+  },
+  {
+    "sample_id": "hen_27_tts",
+    "audio_positions": 48,
+    "merged_vs_static_l2": 2165.680908203125
+  },
+  {
+    "sample_id": "hen_28_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4439.54345703125
+  },
+  {
+    "sample_id": "hen_28_tts",
+    "audio_positions": 35,
+    "merged_vs_static_l2": 2494.476806640625
+  },
+  {
+    "sample_id": "hen_29_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4353.5986328125
+  },
+  {
+    "sample_id": "hen_29_tts",
+    "audio_positions": 86,
+    "merged_vs_static_l2": 3271.503173828125
+  },
+  {
+    "sample_id": "hen_30_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 3971.238037109375
+  },
+  {
+    "sample_id": "hen_30_tts",
+    "audio_positions": 111,
+    "merged_vs_static_l2": 3739.811279296875
+  },
+  {
+    "sample_id": "hen_31_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5081.20703125
+  },
+  {
+    "sample_id": "hen_31_tts",
+    "audio_positions": 25,
+    "merged_vs_static_l2": 2877.0087890625
+  },
+  {
+    "sample_id": "hen_32_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4944.9228515625
+  },
+  {
+    "sample_id": "hen_32_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3690.6884765625
+  },
+  {
+    "sample_id": "hen_33_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4060.893310546875
+  },
+  {
+    "sample_id": "hen_33_tts",
+    "audio_positions": 102,
+    "merged_vs_static_l2": 3642.072021484375
+  },
+  {
+    "sample_id": "hen_34_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4754.708984375
+  },
+  {
+    "sample_id": "hen_34_tts",
+    "audio_positions": 82,
+    "merged_vs_static_l2": 3463.062744140625
+  },
+  {
+    "sample_id": "hen_35_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4279.4296875
+  },
+  {
+    "sample_id": "hen_35_tts",
+    "audio_positions": 40,
+    "merged_vs_static_l2": 3209.17724609375
+  },
+  {
+    "sample_id": "pig_00_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4174.140625
+  },
+  {
+    "sample_id": "pig_00_tts",
+    "audio_positions": 88,
+    "merged_vs_static_l2": 3932.0908203125
+  },
+  {
+    "sample_id": "pig_01_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4934.3134765625
+  },
+  {
+    "sample_id": "pig_01_tts",
+    "audio_positions": 106,
+    "merged_vs_static_l2": 3599.64892578125
+  },
+  {
+    "sample_id": "pig_02_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4609.5
+  },
+  {
+    "sample_id": "pig_02_tts",
+    "audio_positions": 83,
+    "merged_vs_static_l2": 3798.92236328125
+  },
+  {
+    "sample_id": "pig_03_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4484.7998046875
+  },
+  {
+    "sample_id": "pig_03_tts",
+    "audio_positions": 122,
+    "merged_vs_static_l2": 3715.049072265625
+  },
+  {
+    "sample_id": "pig_04_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4312.005859375
+  },
+  {
+    "sample_id": "pig_04_tts",
+    "audio_positions": 106,
+    "merged_vs_static_l2": 4092.74658203125
+  },
+  {
+    "sample_id": "pig_05_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5033.52490234375
+  },
+  {
+    "sample_id": "pig_05_tts",
+    "audio_positions": 68,
+    "merged_vs_static_l2": 3423.51611328125
+  },
+  {
+    "sample_id": "pig_06_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4528.5166015625
+  },
+  {
+    "sample_id": "pig_06_tts",
+    "audio_positions": 46,
+    "merged_vs_static_l2": 3495.7861328125
+  },
+  {
+    "sample_id": "pig_07_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4339.134765625
+  },
+  {
+    "sample_id": "pig_07_tts",
+    "audio_positions": 42,
+    "merged_vs_static_l2": 3003.377685546875
+  },
+  {
+    "sample_id": "pig_08_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4640.697265625
+  },
+  {
+    "sample_id": "pig_08_tts",
+    "audio_positions": 95,
+    "merged_vs_static_l2": 3933.43603515625
+  },
+  {
+    "sample_id": "pig_09_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4377.51953125
+  },
+  {
+    "sample_id": "pig_09_tts",
+    "audio_positions": 95,
+    "merged_vs_static_l2": 3806.493408203125
+  },
+  {
+    "sample_id": "pig_10_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4308.42578125
+  },
+  {
+    "sample_id": "pig_10_tts",
+    "audio_positions": 99,
+    "merged_vs_static_l2": 3972.98388671875
+  },
+  {
+    "sample_id": "pig_11_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4355.27783203125
+  },
+  {
+    "sample_id": "pig_11_tts",
+    "audio_positions": 80,
+    "merged_vs_static_l2": 3599.739990234375
+  },
+  {
+    "sample_id": "pig_12_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4995.9365234375
+  },
+  {
+    "sample_id": "pig_12_tts",
+    "audio_positions": 55,
+    "merged_vs_static_l2": 3627.169677734375
+  },
+  {
+    "sample_id": "pig_13_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4123.6611328125
+  },
+  {
+    "sample_id": "pig_13_tts",
+    "audio_positions": 117,
+    "merged_vs_static_l2": 3902.62451171875
+  },
+  {
+    "sample_id": "pig_14_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4199.77978515625
+  },
+  {
+    "sample_id": "pig_14_tts",
+    "audio_positions": 113,
+    "merged_vs_static_l2": 4077.641845703125
+  },
+  {
+    "sample_id": "pig_15_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4292.36572265625
+  },
+  {
+    "sample_id": "pig_15_tts",
+    "audio_positions": 92,
+    "merged_vs_static_l2": 3872.786865234375
+  },
+  {
+    "sample_id": "pig_16_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4330.25048828125
+  },
+  {
+    "sample_id": "pig_16_tts",
+    "audio_positions": 88,
+    "merged_vs_static_l2": 3971.629150390625
+  },
+  {
+    "sample_id": "pig_17_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4185.26806640625
+  },
+  {
+    "sample_id": "pig_17_tts",
+    "audio_positions": 96,
+    "merged_vs_static_l2": 3497.19921875
+  },
+  {
+    "sample_id": "pig_18_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4445.162109375
+  },
+  {
+    "sample_id": "pig_18_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3556.533935546875
+  },
+  {
+    "sample_id": "pig_19_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4274.8134765625
+  },
+  {
+    "sample_id": "pig_19_tts",
+    "audio_positions": 120,
+    "merged_vs_static_l2": 3875.18505859375
+  },
+  {
+    "sample_id": "pig_20_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4255.66552734375
+  },
+  {
+    "sample_id": "pig_20_tts",
+    "audio_positions": 61,
+    "merged_vs_static_l2": 3606.01806640625
+  },
+  {
+    "sample_id": "pig_21_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4462.9169921875
+  },
+  {
+    "sample_id": "pig_21_tts",
+    "audio_positions": 73,
+    "merged_vs_static_l2": 3135.309326171875
+  },
+  {
+    "sample_id": "pig_22_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4409.0224609375
+  },
+  {
+    "sample_id": "pig_22_tts",
+    "audio_positions": 47,
+    "merged_vs_static_l2": 3231.402587890625
+  },
+  {
+    "sample_id": "pig_23_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4453.640625
+  },
+  {
+    "sample_id": "pig_23_tts",
+    "audio_positions": 107,
+    "merged_vs_static_l2": 4039.242919921875
+  },
+  {
+    "sample_id": "pig_24_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4369.0029296875
+  },
+  {
+    "sample_id": "pig_24_tts",
+    "audio_positions": 56,
+    "merged_vs_static_l2": 3429.681884765625
+  },
+  {
+    "sample_id": "pig_25_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 5047.45166015625
+  },
+  {
+    "sample_id": "pig_25_tts",
+    "audio_positions": 103,
+    "merged_vs_static_l2": 3583.098876953125
+  },
+  {
+    "sample_id": "pig_26_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4139.2255859375
+  },
+  {
+    "sample_id": "pig_26_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3633.88623046875
+  },
+  {
+    "sample_id": "pig_27_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4228.0498046875
+  },
+  {
+    "sample_id": "pig_27_tts",
+    "audio_positions": 48,
+    "merged_vs_static_l2": 3219.737060546875
+  },
+  {
+    "sample_id": "pig_28_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4295.71630859375
+  },
+  {
+    "sample_id": "pig_28_tts",
+    "audio_positions": 35,
+    "merged_vs_static_l2": 2792.482421875
+  },
+  {
+    "sample_id": "pig_29_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4982.6748046875
+  },
+  {
+    "sample_id": "pig_29_tts",
+    "audio_positions": 89,
+    "merged_vs_static_l2": 3498.360107421875
+  },
+  {
+    "sample_id": "pig_30_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4985.541015625
+  },
+  {
+    "sample_id": "pig_30_tts",
+    "audio_positions": 111,
+    "merged_vs_static_l2": 3707.73046875
+  },
+  {
+    "sample_id": "pig_31_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4079.27685546875
+  },
+  {
+    "sample_id": "pig_31_tts",
+    "audio_positions": 26,
+    "merged_vs_static_l2": 2433.910888671875
+  },
+  {
+    "sample_id": "pig_32_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4125.92919921875
+  },
+  {
+    "sample_id": "pig_32_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3580.8974609375
+  },
+  {
+    "sample_id": "pig_33_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4251.94873046875
+  },
+  {
+    "sample_id": "pig_33_tts",
+    "audio_positions": 102,
+    "merged_vs_static_l2": 3609.22900390625
+  },
+  {
+    "sample_id": "pig_34_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4457.39453125
+  },
+  {
+    "sample_id": "pig_34_tts",
+    "audio_positions": 82,
+    "merged_vs_static_l2": 3477.989990234375
+  },
+  {
+    "sample_id": "pig_35_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4215.560546875
+  },
+  {
+    "sample_id": "pig_35_tts",
+    "audio_positions": 42,
+    "merged_vs_static_l2": 3124.859130859375
+  },
+  {
+    "sample_id": "rooster_00_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4487.18505859375
+  },
+  {
+    "sample_id": "rooster_00_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3979.27734375
+  },
+  {
+    "sample_id": "rooster_01_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4214.8740234375
+  },
+  {
+    "sample_id": "rooster_01_tts",
+    "audio_positions": 111,
+    "merged_vs_static_l2": 4001.209228515625
+  },
+  {
+    "sample_id": "rooster_02_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4360.64599609375
+  },
+  {
+    "sample_id": "rooster_02_tts",
+    "audio_positions": 90,
+    "merged_vs_static_l2": 3828.416015625
+  },
+  {
+    "sample_id": "rooster_03_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4270.11083984375
+  },
+  {
+    "sample_id": "rooster_03_tts",
+    "audio_positions": 130,
+    "merged_vs_static_l2": 3994.40478515625
+  },
+  {
+    "sample_id": "rooster_04_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4347.1103515625
+  },
+  {
+    "sample_id": "rooster_04_tts",
+    "audio_positions": 113,
+    "merged_vs_static_l2": 4019.366455078125
+  },
+  {
+    "sample_id": "rooster_05_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4331.6171875
+  },
+  {
+    "sample_id": "rooster_05_tts",
+    "audio_positions": 78,
+    "merged_vs_static_l2": 3470.17041015625
+  },
+  {
+    "sample_id": "rooster_06_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4953.59130859375
+  },
+  {
+    "sample_id": "rooster_06_tts",
+    "audio_positions": 50,
+    "merged_vs_static_l2": 2693.23388671875
+  },
+  {
+    "sample_id": "rooster_07_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4208.1875
+  },
+  {
+    "sample_id": "rooster_07_tts",
+    "audio_positions": 52,
+    "merged_vs_static_l2": 3376.57373046875
+  },
+  {
+    "sample_id": "rooster_08_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4292.9755859375
+  },
+  {
+    "sample_id": "rooster_08_tts",
+    "audio_positions": 102,
+    "merged_vs_static_l2": 4108.7216796875
+  },
+  {
+    "sample_id": "rooster_09_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4285.36181640625
+  },
+  {
+    "sample_id": "rooster_09_tts",
+    "audio_positions": 103,
+    "merged_vs_static_l2": 3733.319091796875
+  },
+  {
+    "sample_id": "rooster_10_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4378.984375
+  },
+  {
+    "sample_id": "rooster_10_tts",
+    "audio_positions": 107,
+    "merged_vs_static_l2": 4115.15234375
+  },
+  {
+    "sample_id": "rooster_11_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4774.7041015625
+  },
+  {
+    "sample_id": "rooster_11_tts",
+    "audio_positions": 86,
+    "merged_vs_static_l2": 3753.584228515625
+  },
+  {
+    "sample_id": "rooster_12_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4294.12109375
+  },
+  {
+    "sample_id": "rooster_12_tts",
+    "audio_positions": 59,
+    "merged_vs_static_l2": 3254.053955078125
+  },
+  {
+    "sample_id": "rooster_13_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4326.56396484375
+  },
+  {
+    "sample_id": "rooster_13_tts",
+    "audio_positions": 121,
+    "merged_vs_static_l2": 3918.17041015625
+  },
+  {
+    "sample_id": "rooster_14_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4140.67529296875
+  },
+  {
+    "sample_id": "rooster_14_tts",
+    "audio_positions": 120,
+    "merged_vs_static_l2": 4209.56884765625
+  },
+  {
+    "sample_id": "rooster_15_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4431.4716796875
+  },
+  {
+    "sample_id": "rooster_15_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3838.83349609375
+  },
+  {
+    "sample_id": "rooster_16_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4211.90478515625
+  },
+  {
+    "sample_id": "rooster_16_tts",
+    "audio_positions": 95,
+    "merged_vs_static_l2": 4004.003662109375
+  },
+  {
+    "sample_id": "rooster_17_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4145.1962890625
+  },
+  {
+    "sample_id": "rooster_17_tts",
+    "audio_positions": 101,
+    "merged_vs_static_l2": 3556.755859375
+  },
+  {
+    "sample_id": "rooster_18_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4828.25927734375
+  },
+  {
+    "sample_id": "rooster_18_tts",
+    "audio_positions": 106,
+    "merged_vs_static_l2": 4133.28125
+  },
+  {
+    "sample_id": "rooster_19_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4220.81787109375
+  },
+  {
+    "sample_id": "rooster_19_tts",
+    "audio_positions": 129,
+    "merged_vs_static_l2": 3915.64501953125
+  },
+  {
+    "sample_id": "rooster_20_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4115.640625
+  },
+  {
+    "sample_id": "rooster_20_tts",
+    "audio_positions": 65,
+    "merged_vs_static_l2": 3482.99365234375
+  },
+  {
+    "sample_id": "rooster_21_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4419.0849609375
+  },
+  {
+    "sample_id": "rooster_21_tts",
+    "audio_positions": 79,
+    "merged_vs_static_l2": 3655.160888671875
+  },
+  {
+    "sample_id": "rooster_22_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4316.4541015625
+  },
+  {
+    "sample_id": "rooster_22_tts",
+    "audio_positions": 51,
+    "merged_vs_static_l2": 3197.989013671875
+  },
+  {
+    "sample_id": "rooster_23_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4872.072265625
+  },
+  {
+    "sample_id": "rooster_23_tts",
+    "audio_positions": 113,
+    "merged_vs_static_l2": 4024.556884765625
+  },
+  {
+    "sample_id": "rooster_24_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4877.23876953125
+  },
+  {
+    "sample_id": "rooster_24_tts",
+    "audio_positions": 59,
+    "merged_vs_static_l2": 3403.959228515625
+  },
+  {
+    "sample_id": "rooster_25_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4621.3779296875
+  },
+  {
+    "sample_id": "rooster_25_tts",
+    "audio_positions": 100,
+    "merged_vs_static_l2": 3549.806640625
+  },
+  {
+    "sample_id": "rooster_26_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4937.0703125
+  },
+  {
+    "sample_id": "rooster_26_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3525.470458984375
+  },
+  {
+    "sample_id": "rooster_27_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4869.2958984375
+  },
+  {
+    "sample_id": "rooster_27_tts",
+    "audio_positions": 51,
+    "merged_vs_static_l2": 3210.800537109375
+  },
+  {
+    "sample_id": "rooster_28_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4438.8232421875
+  },
+  {
+    "sample_id": "rooster_28_tts",
+    "audio_positions": 37,
+    "merged_vs_static_l2": 3166.08349609375
+  },
+  {
+    "sample_id": "rooster_29_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4940.240234375
+  },
+  {
+    "sample_id": "rooster_29_tts",
+    "audio_positions": 88,
+    "merged_vs_static_l2": 3160.715087890625
+  },
+  {
+    "sample_id": "rooster_30_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4471.02783203125
+  },
+  {
+    "sample_id": "rooster_30_tts",
+    "audio_positions": 112,
+    "merged_vs_static_l2": 3894.808349609375
+  },
+  {
+    "sample_id": "rooster_31_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4155.99267578125
+  },
+  {
+    "sample_id": "rooster_31_tts",
+    "audio_positions": 31,
+    "merged_vs_static_l2": 2643.174072265625
+  },
+  {
+    "sample_id": "rooster_32_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4324.2978515625
+  },
+  {
+    "sample_id": "rooster_32_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3626.590576171875
+  },
+  {
+    "sample_id": "rooster_33_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4174.18017578125
+  },
+  {
+    "sample_id": "rooster_33_tts",
+    "audio_positions": 103,
+    "merged_vs_static_l2": 3669.590087890625
+  },
+  {
+    "sample_id": "rooster_34_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4700.90283203125
+  },
+  {
+    "sample_id": "rooster_34_tts",
+    "audio_positions": 86,
+    "merged_vs_static_l2": 3509.376220703125
+  },
+  {
+    "sample_id": "rooster_35_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4523.39013671875
+  },
+  {
+    "sample_id": "rooster_35_tts",
+    "audio_positions": 46,
+    "merged_vs_static_l2": 2463.0458984375
+  },
+  {
+    "sample_id": "sheep_00_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4680.181640625
+  },
+  {
+    "sample_id": "sheep_00_tts",
+    "audio_positions": 87,
+    "merged_vs_static_l2": 3666.74853515625
+  },
+  {
+    "sample_id": "sheep_01_sound",
+    "audio_positions": 27,
+    "merged_vs_static_l2": 1837.664794921875
+  },
+  {
+    "sample_id": "sheep_01_tts",
+    "audio_positions": 110,
+    "merged_vs_static_l2": 3848.157958984375
+  },
+  {
+    "sample_id": "sheep_02_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4557.29150390625
+  },
+  {
+    "sample_id": "sheep_02_tts",
+    "audio_positions": 81,
+    "merged_vs_static_l2": 3836.780517578125
+  },
+  {
+    "sample_id": "sheep_03_sound",
+    "audio_positions": 82,
+    "merged_vs_static_l2": 4135.74658203125
+  },
+  {
+    "sample_id": "sheep_03_tts",
+    "audio_positions": 124,
+    "merged_vs_static_l2": 3669.151123046875
+  },
+  {
+    "sample_id": "sheep_04_sound",
+    "audio_positions": 32,
+    "merged_vs_static_l2": 3364.38134765625
+  },
+  {
+    "sample_id": "sheep_04_tts",
+    "audio_positions": 105,
+    "merged_vs_static_l2": 3982.473876953125
+  },
+  {
+    "sample_id": "sheep_05_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4431.138671875
+  },
+  {
+    "sample_id": "sheep_05_tts",
+    "audio_positions": 72,
+    "merged_vs_static_l2": 3567.548095703125
+  },
+  {
+    "sample_id": "sheep_06_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4463.47900390625
+  },
+  {
+    "sample_id": "sheep_06_tts",
+    "audio_positions": 48,
+    "merged_vs_static_l2": 3363.961669921875
+  },
+  {
+    "sample_id": "sheep_07_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4467.775390625
+  },
+  {
+    "sample_id": "sheep_07_tts",
+    "audio_positions": 47,
+    "merged_vs_static_l2": 3168.3115234375
+  },
+  {
+    "sample_id": "sheep_08_sound",
+    "audio_positions": 14,
+    "merged_vs_static_l2": 1420.3988037109375
+  },
+  {
+    "sample_id": "sheep_08_tts",
+    "audio_positions": 93,
+    "merged_vs_static_l2": 3906.820556640625
+  },
+  {
+    "sample_id": "sheep_09_sound",
+    "audio_positions": 33,
+    "merged_vs_static_l2": 2077.873291015625
+  },
+  {
+    "sample_id": "sheep_09_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3799.39990234375
+  },
+  {
+    "sample_id": "sheep_10_sound",
+    "audio_positions": 25,
+    "merged_vs_static_l2": 1762.810546875
+  },
+  {
+    "sample_id": "sheep_10_tts",
+    "audio_positions": 98,
+    "merged_vs_static_l2": 3697.833740234375
+  },
+  {
+    "sample_id": "sheep_11_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4464.53955078125
+  },
+  {
+    "sample_id": "sheep_11_tts",
+    "audio_positions": 84,
+    "merged_vs_static_l2": 3240.87646484375
+  },
+  {
+    "sample_id": "sheep_12_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4597.88134765625
+  },
+  {
+    "sample_id": "sheep_12_tts",
+    "audio_positions": 58,
+    "merged_vs_static_l2": 3688.10546875
+  },
+  {
+    "sample_id": "sheep_13_sound",
+    "audio_positions": 33,
+    "merged_vs_static_l2": 2863.837890625
+  },
+  {
+    "sample_id": "sheep_13_tts",
+    "audio_positions": 121,
+    "merged_vs_static_l2": 4001.901123046875
+  },
+  {
+    "sample_id": "sheep_14_sound",
+    "audio_positions": 208,
+    "merged_vs_static_l2": 6046.9775390625
+  },
+  {
+    "sample_id": "sheep_14_tts",
+    "audio_positions": 111,
+    "merged_vs_static_l2": 4067.83984375
+  },
+  {
+    "sample_id": "sheep_15_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4528.15087890625
+  },
+  {
+    "sample_id": "sheep_15_tts",
+    "audio_positions": 97,
+    "merged_vs_static_l2": 3709.130615234375
+  },
+  {
+    "sample_id": "sheep_16_sound",
+    "audio_positions": 49,
+    "merged_vs_static_l2": 3554.308837890625
+  },
+  {
+    "sample_id": "sheep_16_tts",
+    "audio_positions": 86,
+    "merged_vs_static_l2": 3962.5283203125
+  },
+  {
+    "sample_id": "sheep_17_sound",
+    "audio_positions": 28,
+    "merged_vs_static_l2": 2191.27587890625
+  },
+  {
+    "sample_id": "sheep_17_tts",
+    "audio_positions": 101,
+    "merged_vs_static_l2": 3688.251953125
+  },
+  {
+    "sample_id": "sheep_18_sound",
+    "audio_positions": 13,
+    "merged_vs_static_l2": 1341.9764404296875
+  },
+  {
+    "sample_id": "sheep_18_tts",
+    "audio_positions": 96,
+    "merged_vs_static_l2": 3755.27099609375
+  },
+  {
+    "sample_id": "sheep_19_sound",
+    "audio_positions": 19,
+    "merged_vs_static_l2": 1575.4287109375
+  },
+  {
+    "sample_id": "sheep_19_tts",
+    "audio_positions": 123,
+    "merged_vs_static_l2": 3798.741455078125
+  },
+  {
+    "sample_id": "sheep_20_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4482.89501953125
+  },
+  {
+    "sample_id": "sheep_20_tts",
+    "audio_positions": 63,
+    "merged_vs_static_l2": 3628.652587890625
+  },
+  {
+    "sample_id": "sheep_21_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4600.85400390625
+  },
+  {
+    "sample_id": "sheep_21_tts",
+    "audio_positions": 76,
+    "merged_vs_static_l2": 3654.35693359375
+  },
+  {
+    "sample_id": "sheep_22_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4260.982421875
+  },
+  {
+    "sample_id": "sheep_22_tts",
+    "audio_positions": 49,
+    "merged_vs_static_l2": 3411.708984375
+  },
+  {
+    "sample_id": "sheep_23_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4452.154296875
+  },
+  {
+    "sample_id": "sheep_23_tts",
+    "audio_positions": 109,
+    "merged_vs_static_l2": 4029.984619140625
+  },
+  {
+    "sample_id": "sheep_24_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4689.00341796875
+  },
+  {
+    "sample_id": "sheep_24_tts",
+    "audio_positions": 61,
+    "merged_vs_static_l2": 3424.48974609375
+  },
+  {
+    "sample_id": "sheep_25_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4453.994140625
+  },
+  {
+    "sample_id": "sheep_25_tts",
+    "audio_positions": 103,
+    "merged_vs_static_l2": 3494.886962890625
+  },
+  {
+    "sample_id": "sheep_26_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4139.47607421875
+  },
+  {
+    "sample_id": "sheep_26_tts",
+    "audio_positions": 96,
+    "merged_vs_static_l2": 3554.8583984375
+  },
+  {
+    "sample_id": "sheep_27_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4435.59716796875
+  },
+  {
+    "sample_id": "sheep_27_tts",
+    "audio_positions": 50,
+    "merged_vs_static_l2": 3340.856201171875
+  },
+  {
+    "sample_id": "sheep_28_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4369.61474609375
+  },
+  {
+    "sample_id": "sheep_28_tts",
+    "audio_positions": 37,
+    "merged_vs_static_l2": 2264.12109375
+  },
+  {
+    "sample_id": "sheep_29_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4564.45849609375
+  },
+  {
+    "sample_id": "sheep_29_tts",
+    "audio_positions": 88,
+    "merged_vs_static_l2": 3401.39990234375
+  },
+  {
+    "sample_id": "sheep_30_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4371.09765625
+  },
+  {
+    "sample_id": "sheep_30_tts",
+    "audio_positions": 115,
+    "merged_vs_static_l2": 4084.343994140625
+  },
+  {
+    "sample_id": "sheep_31_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4392.18896484375
+  },
+  {
+    "sample_id": "sheep_31_tts",
+    "audio_positions": 29,
+    "merged_vs_static_l2": 2779.0966796875
+  },
+  {
+    "sample_id": "sheep_32_sound",
+    "audio_positions": 31,
+    "merged_vs_static_l2": 1941.2135009765625
+  },
+  {
+    "sample_id": "sheep_32_tts",
+    "audio_positions": 101,
+    "merged_vs_static_l2": 3575.566650390625
+  },
+  {
+    "sample_id": "sheep_33_sound",
+    "audio_positions": 29,
+    "merged_vs_static_l2": 1659.1485595703125
+  },
+  {
+    "sample_id": "sheep_33_tts",
+    "audio_positions": 106,
+    "merged_vs_static_l2": 3568.986328125
+  },
+  {
+    "sample_id": "sheep_34_sound",
+    "audio_positions": 11,
+    "merged_vs_static_l2": 1282.9703369140625
+  },
+  {
+    "sample_id": "sheep_34_tts",
+    "audio_positions": 86,
+    "merged_vs_static_l2": 3592.679443359375
+  },
+  {
+    "sample_id": "sheep_35_sound",
+    "audio_positions": 125,
+    "merged_vs_static_l2": 4591.373046875
+  },
+  {
+    "sample_id": "sheep_35_tts",
+    "audio_positions": 44,
+    "merged_vs_static_l2": 3283.832275390625
+  }
+]

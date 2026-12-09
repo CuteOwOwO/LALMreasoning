@@ -1,0 +1,98 @@
+{
+  "rotations": {
+    "sound": {
+      "correct": 110,
+      "n": 216,
+      "all_rotations_correct": 12,
+      "same_answer_content_all_four": 15,
+      "unparsed": 0,
+      "truncated": 0
+    },
+    "text": {
+      "correct": 132,
+      "n": 216,
+      "all_rotations_correct": 17,
+      "same_answer_content_all_four": 20,
+      "unparsed": 1,
+      "truncated": 7
+    },
+    "tts": {
+      "correct": 101,
+      "n": 216,
+      "all_rotations_correct": 7,
+      "same_answer_content_all_four": 9,
+      "unparsed": 0,
+      "truncated": 0
+    }
+  },
+  "rotation_gaps": {
+    "text_vs_sound": {
+      "mean_accuracy_gap": 0.10185185185185185,
+      "concept_cluster_ci": [
+        0.037037037037037035,
+        0.1712962962962963
+      ],
+      "pairs_a_better": 21,
+      "pairs_b_better": 7
+    },
+    "text_vs_tts": {
+      "mean_accuracy_gap": 0.14351851851851852,
+      "concept_cluster_ci": [
+        0.07395833333333336,
+        0.2175925925925926
+      ],
+      "pairs_a_better": 20,
+      "pairs_b_better": 1
+    },
+    "tts_vs_sound": {
+      "mean_accuracy_gap": -0.041666666666666664,
+      "concept_cluster_ci": [
+        -0.09259259259259259,
+        0.009259259259259259
+      ],
+      "pairs_a_better": 9,
+      "pairs_b_better": 15
+    }
+  },
+  "padding": {
+    "sound": {
+      "original_recognition_correct": 51,
+      "padded_recognition_correct": 42,
+      "original_reasoning_correct": 25,
+      "padded_reasoning_correct": 27,
+      "rescues": 2,
+      "harms": 0,
+      "concept_cluster_gap_ci": [
+        0.0,
+        0.09259259259259259
+      ],
+      "n": 54
+    },
+    "text": {
+      "original_recognition_correct": 54,
+      "padded_recognition_correct": 54,
+      "original_reasoning_correct": 31,
+      "padded_reasoning_correct": 31,
+      "rescues": 0,
+      "harms": 0,
+      "concept_cluster_gap_ci": [
+        0.0,
+        0.0
+      ],
+      "n": 54
+    },
+    "tts": {
+      "original_recognition_correct": 53,
+      "padded_recognition_correct": 53,
+      "original_reasoning_correct": 23,
+      "padded_reasoning_correct": 26,
+      "rescues": 3,
+      "harms": 0,
+      "concept_cluster_gap_ci": [
+        0.0,
+        0.1111111111111111
+      ],
+      "n": 54
+    }
+  }
+}

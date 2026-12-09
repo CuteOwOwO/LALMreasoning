@@ -1,0 +1,1628 @@
+[
+  {
+    "id": "new_0",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog28.wav",
+    "pcm_sha": "ab13460967dc2fcc1ecfa72f14b9e14764caf870f17c0d82cfbac99cc90b458b",
+    "seconds": 5.0,
+    "file_sha": "ef1cf7f106fe0370b4603c39dddb6e10660e265fe46b84881d8f9560fce8c23b"
+  },
+  {
+    "id": "new_1",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog67.wav",
+    "pcm_sha": "f5e61c35e481f0ac97be35b5948c4d01ca617566cb4d95b2dac2dee5014ddbc8",
+    "seconds": 1.4729375,
+    "file_sha": "94c2e91e40f28566f2856350592ab13c13df28ad62bea3639b496d86b75ebfe8"
+  },
+  {
+    "id": "new_2",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog57.wav",
+    "pcm_sha": "141091d9a17cf617ebd27460290668df95aa346d80fdffdcf85c56167f9e6e33",
+    "seconds": 2.8515625,
+    "file_sha": "4205dbbccca206855f7ae4a1d593e195bc2aeccbc12b2f0f6b2a9f7af9947ef2"
+  },
+  {
+    "id": "new_3",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog47.wav",
+    "pcm_sha": "596b856bddf065f909116b12c8f8a0508ea35bffddb305c0bfe408d333a3b3f2",
+    "seconds": 3.6224375,
+    "file_sha": "49a50f35414504489e8d77b0327b59b0576b647ce84dffa53a81802b42cf76cc"
+  },
+  {
+    "id": "new_4",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog17.wav",
+    "pcm_sha": "9236965048c4c1a2dd07cbbc361ea03c3b815ba57af2285f35b88889b0b406c0",
+    "seconds": 5.0,
+    "file_sha": "cdd543ae7e27c78752631a6eacce2a25b17d9b6327dbcd16d52d3492f9fb84d9"
+  },
+  {
+    "id": "new_5",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog63.wav",
+    "pcm_sha": "e1d582028de155e09c0ad5dd1b68414474c8618f7eb6cdc70fc5f093119c08cd",
+    "seconds": 0.6026875,
+    "file_sha": "7241012063ee8f8cf9d94b6e2e2c227ded0319059de112f7351e8a68c70a1e77"
+  },
+  {
+    "id": "new_6",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog44.wav",
+    "pcm_sha": "4d63e8a2185750bf704728a4ed873d241b84e8181f679bb487bdaa264ddc1560",
+    "seconds": 2.5931875,
+    "file_sha": "4def86b066b47b946e2028af1ca500b6a67f419a930d40c5fc5416bf56096ac0"
+  },
+  {
+    "id": "new_7",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog6.wav",
+    "pcm_sha": "196327cd9d83868a526d3807fa872be3a98a92da2020e73f5bf1019e48f9d7a5",
+    "seconds": 5.0,
+    "file_sha": "2015197df2c30cbbdadf5414269c2b5ad4179cf266e61ec89086e7e3f42b4d24"
+  },
+  {
+    "id": "new_8",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog54.wav",
+    "pcm_sha": "a1d09741054f1e48b1dd99184603832640272c066173559e327c8cf80024b579",
+    "seconds": 3.7919375,
+    "file_sha": "4929ece321ed979beaae0cb4eff7d780d30c428fea05b10ec080f316d1ff7758"
+  },
+  {
+    "id": "new_9",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog25.wav",
+    "pcm_sha": "f32f559cb912810e4e20b1ea9377ed2fb29b95a515d5cb04b9dd5b81d9a23b7a",
+    "seconds": 5.0,
+    "file_sha": "b69094867c6eaa45c384b8f64988711bd2dd9e2197ce340e37c6980416a4ccf5"
+  },
+  {
+    "id": "new_10",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog2.wav",
+    "pcm_sha": "c3d28c581a64c677e97b053bb7e8234b5bf1d3c1f665e7edd3370115c1f97863",
+    "seconds": 5.0,
+    "file_sha": "a90ff44e756e6b05ea0598740720dcef7bae2ba01d51df323c22e35cfe4ac49f"
+  },
+  {
+    "id": "new_11",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog49.wav",
+    "pcm_sha": "47463346dc211fa2a7a15ebba9849d6989c17c86f961037eddc0ec8701428dc0",
+    "seconds": 2.760875,
+    "file_sha": "4b05a554538437597e659da6e32e055694cd8205fccf99a357e236c0dd495056"
+  },
+  {
+    "id": "new_12",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog58.wav",
+    "pcm_sha": "78b92198b82e8688a7459edef5a25aa9b00bab517b819934643e5e7e9965c769",
+    "seconds": 0.7836875,
+    "file_sha": "9d97755b67c1152fd58bc686df98057b244867b8cf30e0040be058a4510f9612"
+  },
+  {
+    "id": "new_13",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog15.wav",
+    "pcm_sha": "2bee8d7f091fe3632c2b2b588435f7d7de669c904892c6114857c349b025e953",
+    "seconds": 5.0,
+    "file_sha": "71a584f7be6c0382063636ae61aee62ca8f888fe74be89e7b494d37e95f8caa0"
+  },
+  {
+    "id": "new_14",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog40.wav",
+    "pcm_sha": "8a6807c2c1a97e972d19384d6eb74f45bbe81172c3770d448a54c307abeeaf76",
+    "seconds": 2.0831875,
+    "file_sha": "75916912fdda4c10900311736d9bd7e4c20f91b5420ff7e6ee736f41308f2d95"
+  },
+  {
+    "id": "new_15",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog9.wav",
+    "pcm_sha": "5c6d42b8fdfe6419b57a0120e4b74c0f1744b65a6ebd3779e6238d3d8df57a10",
+    "seconds": 5.0,
+    "file_sha": "e285c93aaef17c4f37ae487d4d63c0a0a6abd531d715c915fbfdf27ef07d8276"
+  },
+  {
+    "id": "new_16",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog24.wav",
+    "pcm_sha": "e4cdc34bd1f2e913eb750bd7a1fa3a25646ab703a9bc6d7639876093d7550ed5",
+    "seconds": 5.0,
+    "file_sha": "4a36145c4f819e64efc858ec083323fb42f3fbf4df1bac1810140f824557f941"
+  },
+  {
+    "id": "new_17",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog5.wav",
+    "pcm_sha": "561f47f4be641466f6c0c21474bd4ef87d9ff79da7e411a8465ac598455af031",
+    "seconds": 5.0,
+    "file_sha": "c46bbbca23de7da7f0ae30c611027be50c74bded03eb02bf9f4b3c27c2ae796b"
+  },
+  {
+    "id": "new_18",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog31.wav",
+    "pcm_sha": "fd0df170ca2cf0bf0d56fc3637a7debcfac48bbc55973c792cef07c61456aa56",
+    "seconds": 5.0,
+    "file_sha": "547b48eb3c9e01a31abbd2820dd6f0d3f8dbe0e35ed9aa825e52a93cfc695565"
+  },
+  {
+    "id": "new_19",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog65.wav",
+    "pcm_sha": "09a1e88a8068d52ad787de517c939fb6ce4cb913c00f26f621ee6d55f8ff491a",
+    "seconds": 6.169375,
+    "file_sha": "900ae587f9615b3192c6ab5998239dcca3f6e123f4299147a7b85d81e465a871"
+  },
+  {
+    "id": "new_20",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog37.wav",
+    "pcm_sha": "bc1d8451228baaec585674f446a9296c990fd967331e44731163773ae93dd106",
+    "seconds": 5.0,
+    "file_sha": "934a6a0227730a3bcb2b38ea2301663d4be049bad71c9d2ebfa02725316c608a"
+  },
+  {
+    "id": "new_21",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog48.wav",
+    "pcm_sha": "2c3fa20d38a911dd6ac05cb456a5914fb9c978e0859b38d3818c8b295d66f689",
+    "seconds": 4.4463125,
+    "file_sha": "15cd08ff6a042277d8b50a51db4f33d2f0552d5f52a451dd17c8f9f38a9fe2fc"
+  },
+  {
+    "id": "new_22",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog56.wav",
+    "pcm_sha": "17a9dcbe3f1b3619dac56893bfa41433b18eaa51ce2f10424bb5493ba5df3cbf",
+    "seconds": 1.794,
+    "file_sha": "87ac38f50dc718ba055bba7450959e67886b66199f3b1aa3e8622696697b9a61"
+  },
+  {
+    "id": "new_23",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog32.wav",
+    "pcm_sha": "307cb1fd582e4698f5a083ca8522434cbc5d067bf084cbeca19f4b4e0dcf2045",
+    "seconds": 5.0,
+    "file_sha": "0b1590f36fa43c2f744b296a99c4d5b5e5fce7bed71fa52dae89b4f3a421697a"
+  },
+  {
+    "id": "new_24",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog61.wav",
+    "pcm_sha": "c053c76070a2e7ab84268b408c1b016a5e7a0a90b1cb49cdb283554f521e708f",
+    "seconds": 7.0675,
+    "file_sha": "f9367b41a35d29d8db4ed7f05621b83e7b6f2e022cb411b9f990e40e07bc4409"
+  },
+  {
+    "id": "new_25",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog1.wav",
+    "pcm_sha": "f3619ddda625c52273acceeb03b0f5de7ce75e3ece85c12ec4c3bd0cd80b837b",
+    "seconds": 5.0,
+    "file_sha": "2a10e321dd6bac2759617939be82edcad1fd760454aae200ece9ad89cafbbe42"
+  },
+  {
+    "id": "new_26",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog33.wav",
+    "pcm_sha": "adcaa2f78fe5698c1526c309478e26e96ec021f7acfb44f452c68d8242cafab1",
+    "seconds": 5.0,
+    "file_sha": "f50a35edfe84bf7a31162cb4865b433831faec80a64c78ab0c287f911abcfa63"
+  },
+  {
+    "id": "new_27",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog4.wav",
+    "pcm_sha": "cc8219e28cf0a795f4fd495414ca80c9b1b0859237727093ec8f182ad8961934",
+    "seconds": 5.0,
+    "file_sha": "1b79239d4ead1b38a1ac850aedd3ae93ceffeeda49bd1a91b68287bdd4b3ef53"
+  },
+  {
+    "id": "new_28",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog29.wav",
+    "pcm_sha": "f366e4fd6d8fabd4ae4b0bb752997a12c5e3b7698478e9e4a90315c1a53061fb",
+    "seconds": 5.0,
+    "file_sha": "4c27391cc2defe9e911dd6fab713c1ccdb0547e4b2a63814ac89c73217e63057"
+  },
+  {
+    "id": "new_29",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog20.wav",
+    "pcm_sha": "774dfc28d3355a5e268d84e092ec1d964d9672ecf40410cb6c936ed4c22f190a",
+    "seconds": 5.0,
+    "file_sha": "ce0e1515395d28f141c8fc78cd499d402b53f673a7f21074f1302e7a60fc84a3"
+  },
+  {
+    "id": "new_30",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog46.wav",
+    "pcm_sha": "58610455333bed392a2bda3fec6d5c517e0fcce79906ff57775e4b309e51474c",
+    "seconds": 2.7550625,
+    "file_sha": "a1b34f7b469fadac83a1d5f56a703ad2785844da8a499cb284289210ac82bd8d"
+  },
+  {
+    "id": "new_31",
+    "kind": "new",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog64.wav",
+    "pcm_sha": "d83b09f3e6fdc3ec5e5a80c5ade9b00b18002a82541755626265d4924311c871",
+    "seconds": 3.26125,
+    "file_sha": "964fd1f77c74f2b85baf3979c816e695b67f9a5bd0ea9b5f8f1a0497c4b31437"
+  },
+  {
+    "id": "new_32",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat14.wav",
+    "pcm_sha": "0ae7d2b93cf0f4a6913b20e4bcbbca4005cd4453d657b81043eb2553a4dc2b02",
+    "seconds": 5.0,
+    "file_sha": "17ce3be59c8df19a3e922da3ad7ae19fcf80119140655aa91b28fbecc9c56192"
+  },
+  {
+    "id": "new_33",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat8.wav",
+    "pcm_sha": "a8cdedff166ca5cc01c5364ee2e04e46da282db4e79419e20af96ab039197696",
+    "seconds": 5.0,
+    "file_sha": "efd9d774c6e8fbfb653f330509e64d609d32a3302f80bd48813051c40e36ca6c"
+  },
+  {
+    "id": "new_34",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat32.wav",
+    "pcm_sha": "49061d829e22aec4f360d50a982fca5aa0f6743f1fdfbbaf3fa9fb11aeb8d5ed",
+    "seconds": 5.0,
+    "file_sha": "c33ddd398061b963d1f94e808c16fa1b5b7082a4d1a7adf529d9562dbd67baec"
+  },
+  {
+    "id": "new_35",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat0.wav",
+    "pcm_sha": "d1b613d63449802c9c2e1e0a7033dfafff94d43b8dfe41e78af63bb3b516d150",
+    "seconds": 5.0,
+    "file_sha": "91fcf95a40632c8b0bc19ddb4efd1d7f121048f78e317949e7080f9b5917bf4b"
+  },
+  {
+    "id": "new_36",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat35.wav",
+    "pcm_sha": "1af64a3b1bed13baadf6c9aea12e3fa4acdc07a93b165b3367557a5bb354716d",
+    "seconds": 5.0,
+    "file_sha": "6612b286d0c3cb7f9df4acfc8742121ab043648f709aac6435b370d1a7291dfb"
+  },
+  {
+    "id": "new_37",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat28.wav",
+    "pcm_sha": "c93b33729d23fccfd00379eabd60940dd8a6f92580c8e837963de1ce0ccde8d7",
+    "seconds": 5.0,
+    "file_sha": "1c865c764b2c9a64cb0f3bda945ef98b8139d8697d7cfb4c19c5b40b58f61e0a"
+  },
+  {
+    "id": "new_38",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat37.wav",
+    "pcm_sha": "d838bb7e5d6e1fdc34b876ee379c7cc0ec0e5325f4d35e9ebdb5213d724bcb58",
+    "seconds": 5.0,
+    "file_sha": "4f95638fbd60141a9b0868800fff6441bf86487e007014e7af1d373ad1a53a3b"
+  },
+  {
+    "id": "new_39",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat34.wav",
+    "pcm_sha": "4676c1f3eb864aadc19e725a8b1c6fe7966f6087052fdb1fd7bee8757f3dd9af",
+    "seconds": 5.0,
+    "file_sha": "98bcae6b3401b6304117da4c595e5688300f6939581248408ca37768311a2076"
+  },
+  {
+    "id": "new_40",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat30.wav",
+    "pcm_sha": "14487386489f6cda83709625948fc7cc2a9f3d73b8d7d39d08909059a5718bd1",
+    "seconds": 5.0,
+    "file_sha": "a123d5c7461628ae7434ceb3b6bfc58967ea9690ec3cbf1805f812abffab73fa"
+  },
+  {
+    "id": "new_41",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat64.wav",
+    "pcm_sha": "d00a29c805d7f56ffee35d850b3c2d4ab23c6136123d5df0a5f60c4638c1c87b",
+    "seconds": 0.7953125,
+    "file_sha": "ca5b5cb79a769009ef5039ea398f49bef51894c8f431e81c5b1110b24ebb455d"
+  },
+  {
+    "id": "new_42",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat47.wav",
+    "pcm_sha": "91ad68752a4161a774116987e21bc7ae69625f4b1bb26be337e9da1bdb8ecc5d",
+    "seconds": 11.1,
+    "file_sha": "66f37ba6a8b62b4c917ed594e28536b6b8d7009c0b173bc03ae1e5f8ff2ccbfa"
+  },
+  {
+    "id": "new_43",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat46.wav",
+    "pcm_sha": "8abfaae61ba6421a61f96f10c41264adf7b37080f19e993ee30165fd7663d85e",
+    "seconds": 1.9853125,
+    "file_sha": "3bb75b211b58b208422d3e7ab4c72bcd17bbbb56dc2c2de722b81445d2d2e7a1"
+  },
+  {
+    "id": "new_44",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat38.wav",
+    "pcm_sha": "ada4087b51dff946435170156a6c15aa3088eb8f02793206ed240278e9f77ae6",
+    "seconds": 5.0,
+    "file_sha": "35a83f51bb929cca77f8d2620cbbe6b65d2acaedab45609ae95f0a2016bd0a26"
+  },
+  {
+    "id": "new_45",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat44.wav",
+    "pcm_sha": "590ade757feafae2f8e2d8a93d73cc616b269cd7b127aa3aec6ade9f06121ad0",
+    "seconds": 2.0943125,
+    "file_sha": "87dbd1182185f5c0a79f80057c76380aefe84d81ba14a5863c904262f9aa9a35"
+  },
+  {
+    "id": "new_46",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat40.wav",
+    "pcm_sha": "1359e48d92a29c2559e07aa915d297631eef1bf8408fec191470ca06c92f00dc",
+    "seconds": 0.9845,
+    "file_sha": "f9a17763d7c8836d31b5eb4cdb7218710ebfe775e476880a5230883f9bc653a0"
+  },
+  {
+    "id": "new_47",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat56.wav",
+    "pcm_sha": "e8b4d69d28c02e1f61b864953d6e137d464992eb5bd493c6553cd1fa5b296e23",
+    "seconds": 2.0033125,
+    "file_sha": "c080d4bff37f074ff5b081e16c6396e1f392f7ffba1bda114acc0073b542702d"
+  },
+  {
+    "id": "new_48",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat65.wav",
+    "pcm_sha": "f6dea8929bb1778ea6f4e62d35edf065e9ad0d9b145104bdf791590337001958",
+    "seconds": 11.5,
+    "file_sha": "d6b9aaaed7beb4ceb54208341af4366c8ed8f81ca89972aed7ef2309ac66d563"
+  },
+  {
+    "id": "new_49",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat41.wav",
+    "pcm_sha": "9f787ad474c99504331fb7e1fd04717adc4f17f21446e7be09af917609cbfa73",
+    "seconds": 10.112,
+    "file_sha": "b28b9558a61b41f8a422e7dd6f6331b8ab4a1933038dea3cedb4ae4d42797491"
+  },
+  {
+    "id": "new_50",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat59.wav",
+    "pcm_sha": "236a01e509a3bc79b17b6610079839b7d7037ed2f6691d2de4b002fc1d53e5f2",
+    "seconds": 15.192,
+    "file_sha": "f92a01850a5b69e59f3274dde0fb7c88a6fa7a59ae55f0e861f135ce22694ea8"
+  },
+  {
+    "id": "new_51",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat23.wav",
+    "pcm_sha": "332cbfe76185c84c55c2d63a5cbfe768a68a8b4df2b03211777770971a01a86b",
+    "seconds": 5.0,
+    "file_sha": "3546253cbbfd765fca17c889fcbcae6d327b42c86373224c9d8175770bb3a194"
+  },
+  {
+    "id": "new_52",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat9.wav",
+    "pcm_sha": "e791f3d717fc7086ec560d1c899fb0b416977dc3468f4e2448a48cb466406198",
+    "seconds": 5.0,
+    "file_sha": "4a7203f5b1cad15e9b7148a4ede2d55964c26e66a35c05d15ac7e7266adfd96b"
+  },
+  {
+    "id": "new_53",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat54.wav",
+    "pcm_sha": "07c63cd31aabd820462ea353524709c2b5222f3055df3d205ccd205a033ec4e6",
+    "seconds": 12.0,
+    "file_sha": "7d8cd7cc59d53e94aee372527b7026ba0d324bbf8742f2b1c9ecf9d057913d53"
+  },
+  {
+    "id": "new_54",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat55.wav",
+    "pcm_sha": "85987a6b60fd31d7e8d4f07517b3a5bc5982f7c4318162a7ddfae233ae9c348d",
+    "seconds": 0.98,
+    "file_sha": "793d81931523a354bfdc44ec7548a556004d68ee392274aba86ff88053d76f6c"
+  },
+  {
+    "id": "new_55",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat48.wav",
+    "pcm_sha": "3b83ec7d3e9ce107b1aa61fe2355037f142c9387cdcbbcc21693fa8ce9f055e1",
+    "seconds": 1.2539375,
+    "file_sha": "90e8b534dd8e561a3485cc689a738934b86b308a52d4eb5ee1ded5e2859d7fe4"
+  },
+  {
+    "id": "new_56",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat5.wav",
+    "pcm_sha": "6327b18bb93cfd3311d2e684fb98dde34b3f11bbd86f4512222d0a898cd57e2e",
+    "seconds": 5.0,
+    "file_sha": "dfa02b6288f12b713eacb3633d54e62ac57c54dd9dedcae9a7ac276c46b13f71"
+  },
+  {
+    "id": "new_57",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat39.wav",
+    "pcm_sha": "2893a8110307ba70f6856e32602a6163d3ccb432023200b7c7aeee7d586e579d",
+    "seconds": 5.0,
+    "file_sha": "9fb174d46967da3976395a297242bed51fef15c4c0fa46f7a879bc3aceeeae7c"
+  },
+  {
+    "id": "new_58",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat17.wav",
+    "pcm_sha": "6a8423c623fd02c797a62a861b466a03177ec3d9b72617232477455cfe02700d",
+    "seconds": 5.0,
+    "file_sha": "f0df9acddf0c3486af6a8c8d35c505d84a2852ae5fcc28aae7041fd02cf512ed"
+  },
+  {
+    "id": "new_59",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat21.wav",
+    "pcm_sha": "2be9aa30c21da89ac3773fb9c9694e71922810522cdcfbddc4aa507bf6f28db9",
+    "seconds": 5.0,
+    "file_sha": "172a9c426069309e3349f8245d25ce380d73c7d0c54ef8f89e1ac6608b4b4c22"
+  },
+  {
+    "id": "new_60",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat62.wav",
+    "pcm_sha": "4e5a2b902a651163b97b8750640b59bba33df35677f6c82914190994ea846468",
+    "seconds": 12.0,
+    "file_sha": "a5e98c6197b936ee07b0a3c50cad2dc0cbb6ea13f716e3968559dc589bfe4b2d"
+  },
+  {
+    "id": "new_61",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat52.wav",
+    "pcm_sha": "6a13f67a4eb5416e3c8ab5553b92d7b0b2ffc4bb4bab36dc24341fc1f0a6a0e9",
+    "seconds": 12.0,
+    "file_sha": "160d351e32b9ed62dc21b84f77f50c86cd1d6bb13895e5c7f6be4515e53c4efc"
+  },
+  {
+    "id": "new_62",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat12.wav",
+    "pcm_sha": "da038c903e3dc6f01a9bc452e87da3018fcaec0620af8b03353788cdfada3b4e",
+    "seconds": 5.0,
+    "file_sha": "a23a3ad654afa2e266ede58b93e3f88b1e430d96a6fab6e6d2451999b9b5ee58"
+  },
+  {
+    "id": "new_63",
+    "kind": "new",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat22.wav",
+    "pcm_sha": "743d7f9f5ae80c1fd1c98ee118784cfc95bb50b636975eb25e240c149fd2a2e4",
+    "seconds": 5.0,
+    "file_sha": "e3fbd46401596dba92944f98cb5b81a30253098bfaa787cb5f0062882fd3af3d"
+  },
+  {
+    "id": "new_64",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog48.wav",
+    "pcm_sha": "8c6b4070fdcf7fd2af025f474ab6c249e85f9b74858deebb6d26ab3b11a9702e",
+    "seconds": 4.0,
+    "file_sha": "692664e4d48ad4cdbbe694642285351ca56d9b7710ad5905db878484dbd1fa79"
+  },
+  {
+    "id": "new_65",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog40.wav",
+    "pcm_sha": "1816ea9dc2f69ee5e915b73b7bce08bfe218e4cccc2eade67b8bd718a32b6fdb",
+    "seconds": 3.196125,
+    "file_sha": "27306f69b0678dc3d64484963c62760cab0e7a8b1538a074f1b250d258730c05"
+  },
+  {
+    "id": "new_66",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog7.wav",
+    "pcm_sha": "74d78fc6cfda98d3ddac06cc3f0e1dc4f96d3bfdc7bd3e08fc0a6354486ffeb1",
+    "seconds": 5.0,
+    "file_sha": "40e5e53e69f34a07f7db483eed852c5b90d65e09416ae1a8fe88020168049845"
+  },
+  {
+    "id": "new_67",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog51.wav",
+    "pcm_sha": "0420b061cd249b8d1a4e97ad54596c40183523f3065f9778a5a07e225169fc60",
+    "seconds": 3.698625,
+    "file_sha": "02b9e405a12c9c781a91f00fbfe6df219135854cef9a9058fae95528eedcc1be"
+  },
+  {
+    "id": "new_68",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog47.wav",
+    "pcm_sha": "f0f92bbb860f2a107d5d52570c216a27e7a7c5f8826a6e89b924520edddda0ee",
+    "seconds": 1.1330625,
+    "file_sha": "f47b8a9926d1fbd1c70304d6cfbc6931eaac388ad4bd39f3daf6aa0a4f525120"
+  },
+  {
+    "id": "new_69",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog42.wav",
+    "pcm_sha": "980d65da7c37557c4e7b109e41eb446a2d388fc6a7a0e938d1a01a5dd9a97517",
+    "seconds": 2.3220625,
+    "file_sha": "2dd2933c1b48d500db444a7a4dfdd6dff4a617c1db87b156ce2014012ccf258f"
+  },
+  {
+    "id": "new_70",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog16.wav",
+    "pcm_sha": "93827401bced016099522b98890ad4078a4635d20f3ab65c3df513b3b3acb461",
+    "seconds": 5.0,
+    "file_sha": "77ccba22a265c59051834615f5ebade445b371226bab63fe80a1d82edf8d8fba"
+  },
+  {
+    "id": "new_71",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog19.wav",
+    "pcm_sha": "23e28073f9d1aadda309e47d554a0b6c9380d338ef80ec4ddab5bb2a75c9be49",
+    "seconds": 5.0,
+    "file_sha": "0de725b5cd118d76932020178cf7a8a0c6b7dfba09cea3fbb85cee194a1f679f"
+  },
+  {
+    "id": "new_72",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog0.wav",
+    "pcm_sha": "33df38547124b205768d3772dd91ca747325ef971ac07640cff96a0395cd9072",
+    "seconds": 5.0,
+    "file_sha": "5971c58401a12e88e7465057b137a4c29fc449ed3020ba65b9f39b82df861219"
+  },
+  {
+    "id": "new_73",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog45.wav",
+    "pcm_sha": "51a67f4dd58ed7ac594c37d9a6b3b45f334162b2473b4e347ddc56249683f3cd",
+    "seconds": 1.69525,
+    "file_sha": "f0ecae022567a03d155e9efd1ecdd275d7e44bee5656677fcca6bb39b39153f2"
+  },
+  {
+    "id": "new_74",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog60.wav",
+    "pcm_sha": "44750d95d1c62e27d76603b84f612b1665e487296aa41f98d06147d06b8aea27",
+    "seconds": 0.4243125,
+    "file_sha": "dbe7891f2d5ed0dbc9565b875c72467248ccb0015967ab049f52f5a820c46192"
+  },
+  {
+    "id": "new_75",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog22.wav",
+    "pcm_sha": "c8c43c97ced8362458f781b1ea1b7c1115da1cc5bc05e8de770691cdb042d9c8",
+    "seconds": 5.0,
+    "file_sha": "0f08676ec8ae01c5e3eb915c30865e74c6b6be627d0ae3ffe57924296ccc39bb"
+  },
+  {
+    "id": "new_76",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog9.wav",
+    "pcm_sha": "01aaa25e4507ced2707bfa628a94a6a8634b8c491e65e9b2cc5c0121ce352ba8",
+    "seconds": 5.0,
+    "file_sha": "4df190c5c8d2b0cfe12985a22939a37b8b92fbad48bd9238cc54db0323cd0e52"
+  },
+  {
+    "id": "new_77",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog55.wav",
+    "pcm_sha": "2ccc7523b3927ae1f2ec40abaeebd513fa8861767ed9db9ab6f5d708c2e83430",
+    "seconds": 0.221875,
+    "file_sha": "dae4ec7ae41a2b566c91b9777dfbefbf98d031313d142c64b37b48cdc170b23c"
+  },
+  {
+    "id": "new_78",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog15.wav",
+    "pcm_sha": "5bf482bef3a963c6121a2460cffd2224abaedd84e75e072fed3b6b873afb6430",
+    "seconds": 5.0,
+    "file_sha": "207c1a8142378a891b6fdc944a046bc0a180a2a9b8b23f6f99fee352c60b2af5"
+  },
+  {
+    "id": "new_79",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog64.wav",
+    "pcm_sha": "bf849e62525d826c373923ef7ad026e568d09a4688e5d5c4069dd807e88b8363",
+    "seconds": 4.404375,
+    "file_sha": "bfecc6836e23e219b7eb48d80f688f4eb34e313701882c401ff14510d0fe6e98"
+  },
+  {
+    "id": "new_80",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog46.wav",
+    "pcm_sha": "293f2c6c3f103f553f6a108e90178e52c5098a33eb2f9b69449d853e248b9c26",
+    "seconds": 0.3715625,
+    "file_sha": "cef2a498c66312039b9d1c81ef22933b98418b61e8701faf8b137a073160de2e"
+  },
+  {
+    "id": "new_81",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog32.wav",
+    "pcm_sha": "4d6dc40615356f85078ca4d06a1e44d58747803a14639df8853561a830b18fb2",
+    "seconds": 5.0,
+    "file_sha": "2d67adeb1721991bce02e6993c3e75501dc836433a8508d3cbbb03bfe902842c"
+  },
+  {
+    "id": "new_82",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog49.wav",
+    "pcm_sha": "3de49c87b548677b67d7c791df039c1bae13785f98af8e10169a5e6de46ba387",
+    "seconds": 0.4390625,
+    "file_sha": "73562ec0e22e64472b3fa4bf536d73f852eabab5817150c3956167c8c4130648"
+  },
+  {
+    "id": "new_83",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog54.wav",
+    "pcm_sha": "53525c7ba8783ac4d6427847bdc140707398dd2307fb0318132139e1be0da86b",
+    "seconds": 0.2218125,
+    "file_sha": "54eaff5426a364c79828f9cb6a1ea0c0310175a4e1ac4d20f0e43531634fbca2"
+  },
+  {
+    "id": "new_84",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog17.wav",
+    "pcm_sha": "89e3409db9b07656ded8f2af1ce8c284e1551ecdff27007619d54db76f0004bf",
+    "seconds": 5.0,
+    "file_sha": "a84086ade129e7d2031cb4ff0ac35aa1a84f2363bda7ea4caab9d03b033f5a64"
+  },
+  {
+    "id": "new_85",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog21.wav",
+    "pcm_sha": "a8e90e1e237f88a264999003d0000a8e076f63f8ba39e35cac410a164a945b96",
+    "seconds": 5.0,
+    "file_sha": "88109b52c566b6f89896b1738b1bf8f40320762417ab324ee0eb3d7ff581c440"
+  },
+  {
+    "id": "new_86",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog1.wav",
+    "pcm_sha": "ef7e880f0b1fb06fd5d05d4ef50f93f7b7c8cf018c265d8bc36281530450b4a4",
+    "seconds": 5.0,
+    "file_sha": "b0fd9664bcf7aa9c7355166aa39804b11ad09f1430cd503fc49e7278d5622389"
+  },
+  {
+    "id": "new_87",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog4.wav",
+    "pcm_sha": "9bf55eaa684251879e09954fd953e8a9b8e31c64e6cb02de3fe4cd9bf89b030c",
+    "seconds": 5.0,
+    "file_sha": "68f1d1cbe783308f8551c691527dc947fbf5d8a5ff9d365cadfd30203ba161f8"
+  },
+  {
+    "id": "new_88",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog50.wav",
+    "pcm_sha": "98c15304297af75f347be35a6fd9094621e72baef6f4ca509c104499c8cbe8cf",
+    "seconds": 0.391125,
+    "file_sha": "27eb3405c2d82e0f65b85357bfc543b84afc4f3fb11fa33c6b6244186dcfa760"
+  },
+  {
+    "id": "new_89",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog3.wav",
+    "pcm_sha": "5d4bcefebcc0e1b522d48fe8363653c258064272101d5a57caf522ee18f627fc",
+    "seconds": 5.0,
+    "file_sha": "b484f8a6d8d2dd6ce8abebfafe151847275aa7a95a2bffc9e9ee338ddb280f92"
+  },
+  {
+    "id": "new_90",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog5.wav",
+    "pcm_sha": "eaaffc237b0a0eab7f852aef077115891f659dd44b4b84ab816678914fed08ba",
+    "seconds": 5.0,
+    "file_sha": "948ac57786e8a79d3874a20ed2e1a81eca897f5fb8a8ac15e9e2b24d90dfeb94"
+  },
+  {
+    "id": "new_91",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog53.wav",
+    "pcm_sha": "293d8015220684423114ce84db1c72e0e30a999aa32af3652a0b82560f77b15b",
+    "seconds": 0.322625,
+    "file_sha": "184a16d03364b4707e2318ebd846e1fffc543cd37e451500330ede33fe241e90"
+  },
+  {
+    "id": "new_92",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog38.wav",
+    "pcm_sha": "ce3a3d327a9df70d1b6cf6ab3609aca2a1fafb4df9c3e610a97712849af591bd",
+    "seconds": 5.0,
+    "file_sha": "ecc1f85d6bc5ff1093b31d661e12d7211991cfd3b15a2cf38697cc7557442a0e"
+  },
+  {
+    "id": "new_93",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog62.wav",
+    "pcm_sha": "5c473cda1219539781a4587b3ba418b7fec4a560ee17c3ecf417bdddf0308559",
+    "seconds": 0.4035,
+    "file_sha": "5bae1ac14dcef67f7fba6c1c565c1b259c84661aa1661460ee1375cdc6eaaddc"
+  },
+  {
+    "id": "new_94",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog58.wav",
+    "pcm_sha": "4df3c8cd4b374f846e2f9a8d170145f5e20c9d798b2fe9e8af0783beab75a321",
+    "seconds": 2.8098125,
+    "file_sha": "1a6a61f1a29e2ace8977e63fbe07bb33bfc8f17e63200009602762e93f7afd41"
+  },
+  {
+    "id": "new_95",
+    "kind": "new",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog11.wav",
+    "pcm_sha": "d759213b4ce087cfa4c165008d51c4317e2cbba166c56587ffaa817d56f21c41",
+    "seconds": 5.0,
+    "file_sha": "ee7b016821a63a54c18d81e34b8aa54b5ddab4e096847884df05ee4ff2bc50df"
+  },
+  {
+    "id": "new_96",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow14.wav",
+    "pcm_sha": "31dcd6ca32b054a0b0e52b5765467600d759a3b13e9dc82ab13f771e6fa94e5b",
+    "seconds": 5.0,
+    "file_sha": "823ec234a94aeda6d5867368602af0642335dc3187389abee00f3112b70b8084"
+  },
+  {
+    "id": "new_97",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow47.wav",
+    "pcm_sha": "d837956729ab8408e3633c33d37ac554ce4fe7a8e27a893a4702dc787fb99071",
+    "seconds": 0.98125,
+    "file_sha": "9bc34c4f994fc0b9a5c29bab677a1950a3ef7861b063da3e8bd24d518294dd00"
+  },
+  {
+    "id": "new_98",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow0.wav",
+    "pcm_sha": "61e217a9af336964b5f392913f0dd8bf54dc4c6d2ea2c0a70882a96b528b7b1c",
+    "seconds": 5.0,
+    "file_sha": "a3975798a11ec7b5f59090d9647f3832f960bac10d2e777af51d62ccb9d581bc"
+  },
+  {
+    "id": "new_99",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow32.wav",
+    "pcm_sha": "4c2a7b7be9ebcc6690f201f36a9849d062b74f421bcca92350aadba13957de45",
+    "seconds": 5.0,
+    "file_sha": "18682d4879dca501b762aae91c7c9b3c66ead33d87a785ad7f2891cc68230276"
+  },
+  {
+    "id": "new_100",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow53.wav",
+    "pcm_sha": "2101b477eda08c4ec0edf1b7e3ea2afaf7e3750fd345643b6420554ed1cbefc6",
+    "seconds": 2.2256875,
+    "file_sha": "d49fa2767acfe39f1952e87afe8f9bbcd798560eb0a54775455385119a14f69c"
+  },
+  {
+    "id": "new_101",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow60.wav",
+    "pcm_sha": "7a01677d579c65a7df52b6f01e0d49c411dc6660c5647f4b62e5e688daef49f0",
+    "seconds": 1.2425,
+    "file_sha": "169291c1a68d6aa3acd90a825af9dac219c543a2d5f9c1195fe18c695216b4c0"
+  },
+  {
+    "id": "new_102",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow39.wav",
+    "pcm_sha": "5964e24b6d66b3efe3c8639ab3a9d559bac6cdd981f8eaeb7f4988bf5dacdcce",
+    "seconds": 5.0,
+    "file_sha": "0d7b30fa7a31dd30f764e3896efab7399c8f345b915df4bdbd662b601d4bce44"
+  },
+  {
+    "id": "new_103",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow25.wav",
+    "pcm_sha": "d8bd3fd87b9916782dd4339573a8c0c2bf6e50968cbc56221042d01b8c975bc5",
+    "seconds": 5.0,
+    "file_sha": "e750d5a790fdaa6dc0d045f35c8073080125a1a9168d6714606c65a09cd4d4f9"
+  },
+  {
+    "id": "new_104",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow64.wav",
+    "pcm_sha": "44f1da4767e7aa5699136d863bbf39077dcf9dae53b0f51c50dd4390a585b590",
+    "seconds": 8.1038125,
+    "file_sha": "e6ba1f3d52d6f077c07035109166a74055b8c436d6ff7572e38d595d87c73eda"
+  },
+  {
+    "id": "new_105",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow27.wav",
+    "pcm_sha": "991a79bf3c2ab396284b70c8bf3bf9b02f8c1225b62766c55fbbbc5bdbafd2fb",
+    "seconds": 5.0,
+    "file_sha": "2e1f791b54d810c98de14735bdd7d5c87289f3fa27b2607b2e592494bcc5c153"
+  },
+  {
+    "id": "new_106",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow65.wav",
+    "pcm_sha": "246579459a63d7b693ea8bb6b50f602d70db368a441f7f11e8fd1d5d8fcd73a4",
+    "seconds": 1.9621875,
+    "file_sha": "3a8d2223b3e61bea7a4a63e07ae46afb9977d3c30e195999644527ee2855a194"
+  },
+  {
+    "id": "new_107",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow37.wav",
+    "pcm_sha": "ac5f41b52e0268b404684aa1467d1af71712365be27d912aa197523a047fe67d",
+    "seconds": 5.0,
+    "file_sha": "6e38d7aa7a54661fac18eb05f13d4eef0755e7c8c4fd7f4d8b33337ca4393eac"
+  },
+  {
+    "id": "new_108",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow16.wav",
+    "pcm_sha": "fbac15cf171b9b80cd52c76048f6d914f00072b76c6a04a7b1e639ffda08bd91",
+    "seconds": 5.0,
+    "file_sha": "510dedad953d7c932c6703a80876991b8f154d038fad91d21b39e2120557544b"
+  },
+  {
+    "id": "new_109",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow6.wav",
+    "pcm_sha": "54e37bd1b8f7fc5cfb8530b4231a5f8b26a1f0be0ff8f9671c96b4d9ea0a19ad",
+    "seconds": 5.0,
+    "file_sha": "7f503af5a2d11e0344a1e4f7c2c52d05e0946a9961357380bce1ae5c83fb2f95"
+  },
+  {
+    "id": "new_110",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow59.wav",
+    "pcm_sha": "4a58896998dbb2cbe8074fcf941428fb224493a2438c41356cae9b6b1ca79db7",
+    "seconds": 5.7005,
+    "file_sha": "6d9405e2066d607147389be761382de67751f437011b516d81e138315d896468"
+  },
+  {
+    "id": "new_111",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow29.wav",
+    "pcm_sha": "655b11fec7e11882b2aafa92648ad53852d695352ca69004e75aa4234eaf5488",
+    "seconds": 5.0,
+    "file_sha": "4ae073a7bbdb1d56287e0dddf27f13e0d0d0490eaeda81654695fe3e722f87a3"
+  },
+  {
+    "id": "new_112",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow2.wav",
+    "pcm_sha": "d228d92300a6c8e9b81355c2a67dc0fe01330a1357e87d264693db5950599023",
+    "seconds": 5.0,
+    "file_sha": "1db247788aa288ac1f61898fd82e86e099f1996d71d36401adf5d4fc0734c8fc"
+  },
+  {
+    "id": "new_113",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow67.wav",
+    "pcm_sha": "73d3e3932b4446b4b5d22b313411a0f21da315f1d81574501cde4a886c00d4ad",
+    "seconds": 2.054,
+    "file_sha": "ecf8d8ba8051378c1ad209934a10b509cea1f7b2ec2a933f301053a6d35296f9"
+  },
+  {
+    "id": "new_114",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow30.wav",
+    "pcm_sha": "72d0ecef36fdcd55a8e9e42402183edb101e255dc91d600fdc06da3eaac792c3",
+    "seconds": 5.0,
+    "file_sha": "b712fbfac8d458fb5ad9edcd8fa553354702925bd1cccbab1b04f6b323dee51b"
+  },
+  {
+    "id": "new_115",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow42.wav",
+    "pcm_sha": "5ceba43537b88a39fa184a9e8c90efa3af3dd2c9e905397685aa73b2fdf20974",
+    "seconds": 4.645375,
+    "file_sha": "71164e52d80bcd9187789c89f5dcbf15e0dbdfae2eae53a36a5b758581dd3ca6"
+  },
+  {
+    "id": "new_116",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow35.wav",
+    "pcm_sha": "e7767a825e4440a9954142ace0c9f613131a176ee0bd66f701a8277f05acb5b4",
+    "seconds": 5.0,
+    "file_sha": "0501e4fe0036c8d48f0af4d769c58a7689c11684ec611dfe46c87b2231215b37"
+  },
+  {
+    "id": "new_117",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow5.wav",
+    "pcm_sha": "9ba4ac932e55d41bdacdcd3b0e64d9c7cfa102f1d453716213723427b2f3e973",
+    "seconds": 5.0,
+    "file_sha": "af7aca58f206788e5bb8ed72869ff1342b0a3778bc507850c502dd6e801eb072"
+  },
+  {
+    "id": "new_118",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow17.wav",
+    "pcm_sha": "82240e279dedc91b957703bf48e12d131b038d3f9c6fae1671e1db7904f149f4",
+    "seconds": 5.0,
+    "file_sha": "ff8e4d4386111065141b1377c1fe8728e4b5ec86038f9f993c56d8ab7ef19cd6"
+  },
+  {
+    "id": "new_119",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow48.wav",
+    "pcm_sha": "53e4e715badee847162ba97d96e0788b38c75441b0e588eb34bd2c1af2027780",
+    "seconds": 0.767625,
+    "file_sha": "8d84326faa7b8b99c29309b87938e04a0faf2081736a410b990a6f950387d35b"
+  },
+  {
+    "id": "new_120",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow1.wav",
+    "pcm_sha": "67cc7b0dbc47716ad747b4fed2df47d217928faf9f87fa6b359bfe9b531a21f0",
+    "seconds": 5.0,
+    "file_sha": "af48d767b89f94e53c8ac8a64277c41f087944bd4e13ce16189d25876b990d05"
+  },
+  {
+    "id": "new_121",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow18.wav",
+    "pcm_sha": "48118a30220d3a5b3a17315d12f50206d5ec52a79ed03432c4cc35743f362b16",
+    "seconds": 5.0,
+    "file_sha": "9aaa8857ad0538dd1ef275d71d95d2940001eb05a1cdbcaf06996ceb86421a5b"
+  },
+  {
+    "id": "new_122",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow22.wav",
+    "pcm_sha": "e265274a145da839061522aaa61ecbfa3c34e69b3d3900037abad678857d4f7c",
+    "seconds": 5.0,
+    "file_sha": "28d06851bb9fda3f1db22a792dc5508e1872ae659966b75edc700a8adf0b949d"
+  },
+  {
+    "id": "new_123",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow26.wav",
+    "pcm_sha": "000d09390083390500a1d4bf8b9714a3193e21bb03b97c5e1c3d1c6b62548752",
+    "seconds": 5.0,
+    "file_sha": "d1707c79e8faddc5085453fcab274606dd52ac01a45efa58f0848aa3445205f6"
+  },
+  {
+    "id": "new_124",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow33.wav",
+    "pcm_sha": "df5fa0e841218085cfba92b8b60c60fef40b424ff8be0f21557aabddd37ef0c2",
+    "seconds": 5.0,
+    "file_sha": "ccc76d7803ba862789365f00fd5ca1d012aebdb9766448b0fa048b6eb00a9fd6"
+  },
+  {
+    "id": "new_125",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow12.wav",
+    "pcm_sha": "0e24bc349a1c92b05bb2fa65387ef5b96a0202cc569cd0bd4d19ecfe7a5ee5af",
+    "seconds": 5.0,
+    "file_sha": "acdfb8af9f2ecf2848f041aa1bcc9b8e3b82ff9af233f008214a9d076a0ec92c"
+  },
+  {
+    "id": "new_126",
+    "kind": "new",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow19.wav",
+    "pcm_sha": "4fea36040c8ed22b00dccd87409cfba1ca4ca42e7d4a9f9371341a5a480644bd",
+    "seconds": 5.0,
+    "file_sha": "a3f4b560d0f3c8518d99e07cc2fcbc8914ba74e0f8b8256a23e0eaf3372df394"
+  },
+  {
+    "id": "new_127",
+    "kind": "new",
+    "gold": "pig",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/pig30.wav",
+    "pcm_sha": "a49df61ff3ba07adb7024ad0b43f2e8728b35961dcc26e2755e2cab38bcbbb4e",
+    "seconds": 5.0,
+    "file_sha": "daa785a604a41a97b73419b9f5681d3150c56cafbea8c5a903e06ce93670c900"
+  },
+  {
+    "id": "new_128",
+    "kind": "new",
+    "gold": "pig",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/pig39.wav",
+    "pcm_sha": "035168207631dea9252ae440ba1097ddac574daffa91f8c6972cd778e71fdf62",
+    "seconds": 5.0,
+    "file_sha": "af2a0ac56036dd20212c4628700cecbc668949c6615fe5d2bde577e8544047ae"
+  },
+  {
+    "id": "new_129",
+    "kind": "new",
+    "gold": "pig",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/pig20.wav",
+    "pcm_sha": "61d96bebe64d3e82155013ebac1e6b350aed169441c1206927500b59c4a0a33d",
+    "seconds": 5.0,
+    "file_sha": "1503a1f7e72325afaf54cb9fb264a73d82dd2cc6308fa34fa35052dc9681f8af"
+  },
+  {
+    "id": "new_130",
+    "kind": "new",
+    "gold": "pig",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/pig15.wav",
+    "pcm_sha": "0ea0d45fdf05fc563ce9e5866a5fa6d3fbead9f2f2280df7c027f6d5e395c0ba",
+    "seconds": 5.0,
+    "file_sha": "779afdc238d04ff96e93566999c30dd0782c166ababad157e0cec26dfc6f7ce6"
+  },
+  {
+    "id": "new_131",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep40.wav",
+    "pcm_sha": "6be479417329e45cda2623a6ff7ed53a6e6dcc50196f1f89572da05b990c658c",
+    "seconds": 1.019375,
+    "file_sha": "6e7ab854e650792e9c7905945333df39b4eec08ceec14e121d00d615b0946113"
+  },
+  {
+    "id": "new_132",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep61.wav",
+    "pcm_sha": "c46a99868735a4c53313734c9b234fe5a814bd0c9fff7a769298dd3b58b4b9a1",
+    "seconds": 3.1345625,
+    "file_sha": "e52d083803d39bd1c587497bb73afa77169bd4bd0b090870bb8aec4a61ce65ae"
+  },
+  {
+    "id": "new_133",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep53.wav",
+    "pcm_sha": "86b89bb088a4d5e17aaef4af933a4e81600c9115d57826d80ecde0653cd9f1a7",
+    "seconds": 5.682375,
+    "file_sha": "21f7cb571a6a550e056368249e6c15f8c51aac7aabd5aabee143b2fcfa494e57"
+  },
+  {
+    "id": "new_134",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep46.wav",
+    "pcm_sha": "e07535545adb07154486a9c194640db49b87d7f740658d107700c1f8da5434ab",
+    "seconds": 3.2170625,
+    "file_sha": "e5027f398c71e14202593bfe42489e7fe39f1f42638b5306d6572303f53ab363"
+  },
+  {
+    "id": "new_135",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep18.wav",
+    "pcm_sha": "92e151831c3cddac1959176c23555827b52621ec2ff63a3428516627fdd2639b",
+    "seconds": 5.0,
+    "file_sha": "7e3b1f84d5ca20716a6b587dfd21f707bee5dfc06ed68270e280c7e62ccf2746"
+  },
+  {
+    "id": "new_136",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep39.wav",
+    "pcm_sha": "a96f7c05f06e32475268da14f26a07a5809862c6fd5f1ffdb176feecb0b06442",
+    "seconds": 5.0,
+    "file_sha": "dfe91f99093b8980df257fd14e1a00e337a57d06183986b1b7fbd53f49a4b71a"
+  },
+  {
+    "id": "new_137",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep14.wav",
+    "pcm_sha": "40c8d3f3b91a3cc04778287b6c3974faa7d00c7051dc950aab86ee109052198f",
+    "seconds": 5.0,
+    "file_sha": "8ad14585503004473dc3d340cb4f07dcd71c73c91ba3cd8b22dbcd07cf3ee7a1"
+  },
+  {
+    "id": "new_138",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep0.wav",
+    "pcm_sha": "5fbc081d80f2abd1f11b729781bd1a2ce6cad6408dbdbbe6062e97727780c4de",
+    "seconds": 5.0,
+    "file_sha": "0a3db783a87d246205a250746f0a0d0c69b0ed2ec762cba98a8e35342cd6cff6"
+  },
+  {
+    "id": "new_139",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep63.wav",
+    "pcm_sha": "e46799978b65196327f47c6e79b9743e4eb0ccac9f020b395aa9d8df9942fa40",
+    "seconds": 2.189375,
+    "file_sha": "a4bb1eec62545d2a0dbfde5d946d348b9d54b9b601a2dffe48bffe7c87a3c1dc"
+  },
+  {
+    "id": "new_140",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep13.wav",
+    "pcm_sha": "349ce5de86c1ab2c6ed0ed5de51ef616c8670992fa024d8813061e3d669103b8",
+    "seconds": 5.0,
+    "file_sha": "33b76dc7699932222580e6549a537c9850c122d5bd1ccef7c771799b6c986f14"
+  },
+  {
+    "id": "new_141",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep17.wav",
+    "pcm_sha": "f1a151d2119ff48530784ff0fc7b598138e4c4e385d6d20dba756a56cf2817eb",
+    "seconds": 5.0,
+    "file_sha": "6d2a8bd43b7544c88c19f7edc3db9d8064ea3e2a1b5ede11b79cad07f612b406"
+  },
+  {
+    "id": "new_142",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep28.wav",
+    "pcm_sha": "9fe6c906a4111cdfe30deaefd9a52cc634dd796af674c462832bd9c7eec19f9a",
+    "seconds": 5.0,
+    "file_sha": "429717b102b1bb7c44fab8ec32eb30991cfb88f47a7ff1c700752a8a407ddd7c"
+  },
+  {
+    "id": "new_143",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep49.wav",
+    "pcm_sha": "93cb96bf8bd8dab3d3344f49f5d3c7b049f06e267a2644494a7b7dddaa9e4177",
+    "seconds": 1.2455,
+    "file_sha": "1b1bd3f1b2e46a294378a540241ccaf59a017959bbb549c96e2075fd31ececc5"
+  },
+  {
+    "id": "new_144",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep22.wav",
+    "pcm_sha": "725edbb239229a61c094c7654d777af604fa82d8231e7f9f07270c86d34a361d",
+    "seconds": 5.0,
+    "file_sha": "80fc9f7229c2cc652d81651234cea95adb898afaf9321e0592db2817cdea6637"
+  },
+  {
+    "id": "new_145",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep45.wav",
+    "pcm_sha": "8b7ee17b3e225f87a476a33624891a1fefe97e74937679cd385ce58679dacc36",
+    "seconds": 1.053625,
+    "file_sha": "806e33d98b8c6b7ee7baaee2d871a090b0dda1027e5749a9292b033bfcf82dd8"
+  },
+  {
+    "id": "new_146",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep24.wav",
+    "pcm_sha": "5d2dd204c817747411556ed24fdcd263090f4e62e6fa26180800444cbff01ec5",
+    "seconds": 5.0,
+    "file_sha": "9385e948f5a450845c6a9c71d42246ac3fa981e2cba204d7b89c9b7190c28089"
+  },
+  {
+    "id": "new_147",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep12.wav",
+    "pcm_sha": "9637de8539b59a554c6bd730b54eee1f0d06f81f61c7338bce113476a3f4e90b",
+    "seconds": 5.0,
+    "file_sha": "962e588d7e1d4588be4a61d4011921956b5b747c3aeb1d59accc9aff2a5b118d"
+  },
+  {
+    "id": "new_148",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep35.wav",
+    "pcm_sha": "f4564f961fa9eaa5f7f537feb29e622aa54ca7f6f8567ce4d63fa2c0408fda66",
+    "seconds": 5.0,
+    "file_sha": "5e704f08dad95e65228ea893ee201e3cb5aa7be2567e161612b02eabeed5b022"
+  },
+  {
+    "id": "new_149",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep59.wav",
+    "pcm_sha": "c03c9281bf1c0932141b1c537728e12dcd21cfd49d209084885b68ee523c4165",
+    "seconds": 1.1355625,
+    "file_sha": "b56d32707093961fba4350c8b91dc1071e9fd525b174dadba8cf3ec5cb26d800"
+  },
+  {
+    "id": "new_150",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep32.wav",
+    "pcm_sha": "a5cb41ded5cdb32c60c39a3da111ccc0be51c0eede0a33058598bba329fea56b",
+    "seconds": 5.0,
+    "file_sha": "3aae2524394c6af0312f15fc100d05f0cba1860290d277edac63ed112ea10cf4"
+  },
+  {
+    "id": "new_151",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep65.wav",
+    "pcm_sha": "596f24d2201cf6dee7f3694b3e6886bf171926aa04ab2a47802ed482de0a875e",
+    "seconds": 2.222125,
+    "file_sha": "fdb58c48c99f6a2f7e6dc49e45b7d5ea176a8735027b4f0a4afe1e4f075fd1ff"
+  },
+  {
+    "id": "new_152",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep10.wav",
+    "pcm_sha": "b2d20d2d1613103d62eddf96be16a529d33ea406192348378ad9581ba2730140",
+    "seconds": 5.0,
+    "file_sha": "177cabffcc1ef9b81e24c0fd057d21029349be6eb20a6bd180c21bf0308a7715"
+  },
+  {
+    "id": "new_153",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep6.wav",
+    "pcm_sha": "aad78d7c7d7dfaf6aef644e90057f604faf523f671e256fc100cc97c09e79808",
+    "seconds": 5.0,
+    "file_sha": "bd3c3fa2b8ae436ac89da97d9e0546536386bf6211c4785a357e24ddac78ed08"
+  },
+  {
+    "id": "new_154",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep31.wav",
+    "pcm_sha": "569e6777374368e0eb69a01f08224f6da148360aa9c803d5a1169a3faa242685",
+    "seconds": 5.0,
+    "file_sha": "5a719c9cfdb3ffe3e642ad05881f414cf36f2ebc8f5e6b5149a2171d2e4bb5ec"
+  },
+  {
+    "id": "new_155",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep34.wav",
+    "pcm_sha": "7c65f21f5009c7071278cc25434b11b31806239cfe6498006090fb13559995e1",
+    "seconds": 5.0,
+    "file_sha": "0965c6170e61b2cd80def0438820ef6c7854da3aac51ef35b47b9bab63f5aab6"
+  },
+  {
+    "id": "new_156",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep19.wav",
+    "pcm_sha": "c96e4f6bf2c675cb42510123a627340e9d004796d2a23ac83a8b1f59ca4ddea1",
+    "seconds": 5.0,
+    "file_sha": "737d28e3bde5ef5d743ac0a16ce14240a0fc67e3c2f2398987cc332d6314b4bd"
+  },
+  {
+    "id": "new_157",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep20.wav",
+    "pcm_sha": "600427b82bb5ef67bc0a5546bbe430b61b0d6fdd85ecac588153e04aa3aa2685",
+    "seconds": 5.0,
+    "file_sha": "fccb03aafe7d8794cbd7fcfd61a4a10675710bc4f5995fc945d10bdec00abd50"
+  },
+  {
+    "id": "new_158",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep44.wav",
+    "pcm_sha": "377f2753454360b82d133dc794b611d2ca60ce64f621376c7dfa314767083a56",
+    "seconds": 0.70825,
+    "file_sha": "5d4f238fa4176bafab13217b654ff9ffa7b361545986a5376c1b21cbfd14309d"
+  },
+  {
+    "id": "new_159",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep7.wav",
+    "pcm_sha": "ba2e3bd6e0ecd6c3a22bfffb1a34fb0ff4645874939cbab4f72a083f04285cad",
+    "seconds": 5.0,
+    "file_sha": "9c291cff206bc038b996ce47835ee49efbc5a833d0257d4fcad55f55b9ba722f"
+  },
+  {
+    "id": "new_160",
+    "kind": "new",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep48.wav",
+    "pcm_sha": "4cc65dbbb18c27bf07476d37c06ac5d9f08e4a57284faa32a0a8637469fe1ed8",
+    "seconds": 4.280125,
+    "file_sha": "6b1f6af1cda26e9598667670f1f2967bb4a0f94ece8f3689f4c505a1bd2d27d1"
+  },
+  {
+    "id": "new_161",
+    "kind": "new",
+    "gold": "hen",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/hen25.wav",
+    "pcm_sha": "f5039d32896eaa662760c6ffeabf0493e57586fe879fde1478a8f248a90884e2",
+    "seconds": 5.0,
+    "file_sha": "d0484b58b06ef5277ddb4387cc88f248d2fb3de1fc47f0e25250adb3340855ed"
+  },
+  {
+    "id": "new_162",
+    "kind": "new",
+    "gold": "hen",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/hen32.wav",
+    "pcm_sha": "72f3d6ea1d0469c7a2f86ffc69cffd930233e84e993bf4ab62cc3a99230dc797",
+    "seconds": 5.0,
+    "file_sha": "aae50a03edbaf1d1bcfde804e68a9a796ebe5e8024760cdac35b6d1378c89e2b"
+  },
+  {
+    "id": "new_163",
+    "kind": "new",
+    "gold": "hen",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/hen6.wav",
+    "pcm_sha": "28aeb6ff8b2dd58c861f2f8e147e4f68b0a41ebc9d83563d08de374cdb7b8007",
+    "seconds": 5.0,
+    "file_sha": "c1ea699582b01a06778b074e7e3bf5d3ebefd8215a59ec843eab82e1eec92d88"
+  },
+  {
+    "id": "new_164",
+    "kind": "new",
+    "gold": "hen",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/hen2.wav",
+    "pcm_sha": "376ee386bff38506c0ad5dba998af0aae42fb11a2859f9c715d44aadc56b7b3f",
+    "seconds": 5.0,
+    "file_sha": "10a2d344094508bb1697ae2538f05fa77f8105f3a9182b76c2749e75562ed056"
+  },
+  {
+    "id": "new_165",
+    "kind": "new",
+    "gold": "rooster",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/rooster29.wav",
+    "pcm_sha": "b660c50530ff6d184064f2da7037bedb6e18bc6b3ae3820f917bdfb47eaaf65a",
+    "seconds": 5.0,
+    "file_sha": "1c48d1ca899d8f0be11a5cbf5c46b5eb96b533e738f8f81c1cdf0bf30f7f54af"
+  },
+  {
+    "id": "new_166",
+    "kind": "new",
+    "gold": "rooster",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/rooster23.wav",
+    "pcm_sha": "76562f56cd94c51eb103d2ad2798ac2ac52d5704a6eec62ce2386edc6ee06511",
+    "seconds": 5.0,
+    "file_sha": "6bb61ff01fff6429e85576ba5cd806ce379d0b5f9d3037851e78a29a02e88b3f"
+  },
+  {
+    "id": "new_167",
+    "kind": "new",
+    "gold": "rooster",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/rooster36.wav",
+    "pcm_sha": "0f3884a013ab364d87a205b4cc5b978eee875191f1a12f64db2a3bacf7876bad",
+    "seconds": 5.0,
+    "file_sha": "22b0df7c572c42decd3ad881ec1c85aafe055a2931bd933f35d1c8c0c63cf18b"
+  },
+  {
+    "id": "new_168",
+    "kind": "new",
+    "gold": "rooster",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/rooster32.wav",
+    "pcm_sha": "6232f82c251af4517170dbc027cff52e5ccdf8a96d7a2cd9f8b272bfe0472b8d",
+    "seconds": 5.0,
+    "file_sha": "d675ccb2991605452ce14dc9440a69b11b5f9fae34cf75a1969af5fec6ca1796"
+  },
+  {
+    "id": "new_169",
+    "kind": "new",
+    "gold": "crow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/crow13.wav",
+    "pcm_sha": "b13f14687b1754ee0add4a635d48f168205ab4712a6b0ef180aa6a8e876efae6",
+    "seconds": 5.0,
+    "file_sha": "a5a025ed5a92efc1c68e589526ab59b6594e6fdeb03a0145b39338b2cb3ae724"
+  },
+  {
+    "id": "new_170",
+    "kind": "new",
+    "gold": "crow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/crow35.wav",
+    "pcm_sha": "abb4e303801fc9d8cf871671a6fcf40d5ca7e6d5df1c6cda7e69585a121bfeef",
+    "seconds": 5.0,
+    "file_sha": "222dcfa622de67ff79e4e7564621e921cf198d952cfe82b34d5a0a71cafd0f54"
+  },
+  {
+    "id": "new_171",
+    "kind": "new",
+    "gold": "crow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/crow8.wav",
+    "pcm_sha": "c88467b2e800f82cf5402e7719faf8d8617a76f8d21c1f44467819fa196fbe45",
+    "seconds": 5.0,
+    "file_sha": "a8835235af62a3e811f7b221101ade32b571a3b03040191f7c5f9265545b0ca5"
+  },
+  {
+    "id": "new_172",
+    "kind": "new",
+    "gold": "crow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/crow16.wav",
+    "pcm_sha": "db0913efa7d7a9094c0baf18c945f406dfae9ec7632bbc45f2b83fb019f837f9",
+    "seconds": 5.0,
+    "file_sha": "7f608a1d52437c4b77d0f7c6109e1f44c721d3d52bfad451dc5ee41192c39471"
+  },
+  {
+    "id": "cat_30_sound",
+    "kind": "parity",
+    "gold": "cat",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cat6.wav"
+  },
+  {
+    "id": "cow_30_sound",
+    "kind": "parity",
+    "gold": "cow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/cow3.wav"
+  },
+  {
+    "id": "crow_30_sound",
+    "kind": "parity",
+    "gold": "crow",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/crow27.wav"
+  },
+  {
+    "id": "dog_30_sound",
+    "kind": "parity",
+    "gold": "dog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/dog7.wav"
+  },
+  {
+    "id": "frog_30_sound",
+    "kind": "parity",
+    "gold": "frog",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/frog66.wav"
+  },
+  {
+    "id": "hen_30_sound",
+    "kind": "parity",
+    "gold": "hen",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/hen31.wav"
+  },
+  {
+    "id": "pig_30_sound",
+    "kind": "parity",
+    "gold": "pig",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/pig32.wav"
+  },
+  {
+    "id": "rooster_30_sound",
+    "kind": "parity",
+    "gold": "rooster",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/rooster24.wav"
+  },
+  {
+    "id": "sheep_30_sound",
+    "kind": "parity",
+    "gold": "sheep",
+    "path": "/mnt/local/i_Angus/mai-sakura/data/Animal/audio/sheep38.wav"
+  },
+  {
+    "id": "silence",
+    "kind": "synthetic",
+    "gold": null
+  },
+  {
+    "id": "tone",
+    "kind": "synthetic",
+    "gold": null
+  },
+  {
+    "id": "noise",
+    "kind": "synthetic",
+    "gold": null
+  }
+]

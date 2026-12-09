@@ -1,0 +1,21 @@
+{
+  "case_id": "cat_35_sound_recognition",
+  "sample_id": "cat_35_sound",
+  "pair_id": "cat_35",
+  "concept": "cat",
+  "modality": "sound",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "a",
+  "prediction": "a",
+  "correct": true,
+  "response": "(A) cat",
+  "output_token_ids": [
+    4346,
+    8,
+    8251,
+    151645
+  ],
+  "input_tokens": 231,
+  "hit_token_limit": false
+}

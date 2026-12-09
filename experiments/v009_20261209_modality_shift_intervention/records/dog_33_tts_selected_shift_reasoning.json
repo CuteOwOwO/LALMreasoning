@@ -1,0 +1,1 @@
+{"sample_id": "dog_33_tts", "pair_id": "dog_33", "concept": "dog", "split": "test", "modality": "tts", "condition": "selected_shift", "alpha": 1.0, "task": "reasoning", "response": "(d) Viviparous", "prediction": "d", "gold": "d", "correct": true, "generated_tokens": [1500, 8, 41036, 573, 277, 782, 151645], "hit_token_limit": false, "patched_positions": 102, "seconds": 0.432}

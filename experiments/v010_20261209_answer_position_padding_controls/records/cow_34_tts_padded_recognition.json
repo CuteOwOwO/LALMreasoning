@@ -1,0 +1,1 @@
+{"case_id": "cow_34_tts_padded_recognition", "sample_id": "cow_34_tts", "pair_id": "cow_34", "concept": "cow", "modality": "tts", "variant": "padded", "task": "recognition", "gold": "b", "prediction": "b", "correct": true, "response": "(b)", "output_token_ids": [1883, 8, 151645], "input_tokens": 527, "hit_token_limit": false, "copied_from_v007": false}

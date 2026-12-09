@@ -1,0 +1,1 @@
+{"case_id": "pig_32_text_rot0", "sample_id": "pig_32_text", "pair_id": "pig_32", "concept": "pig", "modality": "text", "variant": "rot0", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Babirusas", "output_token_ids": [1500, 8, 25369, 16972, 300, 151645], "input_tokens": 99, "hit_token_limit": false, "copied_from_v007": false}

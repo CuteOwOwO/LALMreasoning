@@ -1,0 +1,182 @@
+{
+  "s3_initial": {
+    "names": [
+      "{ \\\"name\\\": \\\" \\\" }\n{ \\\"value\\\": \\\" \\\" }\n{ \\\"name\\\": \\\" \\\" }\n{ \\",
+      "answering",
+      "object"
+    ],
+    "choices": [
+      "B",
+      "A",
+      "B",
+      "A",
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    "hits_as_kettle": 2,
+    "hits_as_mallet": 6,
+    "unparsed": 0
+  },
+  "s3_kettle": {
+    "names": [
+      "this is a test of the ability of a person to understand and process information. the information given pertains to a specific",
+      "kettle",
+      "kettle"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "A",
+      "B",
+      "B",
+      "B",
+      "A",
+      "A"
+    ],
+    "hits_as_kettle": 6,
+    "hits_as_mallet": 2,
+    "unparsed": 0
+  },
+  "s3_mallet": {
+    "names": [
+      "minds",
+      "mallet",
+      "mallet"
+    ],
+    "choices": [
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B",
+      "A",
+      "A"
+    ],
+    "hits_as_kettle": 4,
+    "hits_as_mallet": 4,
+    "unparsed": 0
+  },
+  "s7_initial": {
+    "names": [
+      "radio",
+      "push-up",
+      "mug"
+    ],
+    "choices": [
+      "A",
+      "A",
+      "A",
+      "A",
+      "B",
+      "A",
+      "B",
+      "B"
+    ],
+    "hits_as_kettle": 3,
+    "hits_as_mallet": 5,
+    "unparsed": 0
+  },
+  "s7_kettle": {
+    "names": [
+      "answer should be  reply with its name only",
+      "kettle",
+      "kettle"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "A",
+      "B",
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    "hits_as_kettle": 6,
+    "hits_as_mallet": 2,
+    "unparsed": 0
+  },
+  "s7_mallet": {
+    "names": [
+      "matt",
+      "mallet",
+      "bucket"
+    ],
+    "choices": [
+      "B",
+      "A",
+      "B",
+      "A",
+      "B",
+      "B",
+      "B",
+      "B"
+    ],
+    "hits_as_kettle": 2,
+    "hits_as_mallet": 6,
+    "unparsed": 0
+  },
+  "text_kettle": {
+    "names": [
+      "kettle",
+      "kettle",
+      "kettle"
+    ],
+    "choices": [
+      "A",
+      "B",
+      "A",
+      "B",
+      "A",
+      "B",
+      "A",
+      "B"
+    ],
+    "hits_as_kettle": 8,
+    "hits_as_mallet": 0,
+    "unparsed": 0
+  },
+  "text_mallet": {
+    "names": [
+      "mallet",
+      "mallet",
+      "mallet"
+    ],
+    "choices": [
+      "B",
+      "A",
+      "B",
+      "A",
+      "B",
+      "A",
+      "B",
+      null
+    ],
+    "hits_as_kettle": 0,
+    "hits_as_mallet": 7,
+    "unparsed": 1
+  },
+  "zero": {
+    "names": [
+      "\uff0c",
+      "answering",
+      "object"
+    ],
+    "choices": [
+      "A",
+      "A",
+      "B",
+      "A",
+      "B",
+      "B",
+      "B",
+      null
+    ],
+    "hits_as_kettle": 2,
+    "hits_as_mallet": 5,
+    "unparsed": 1
+  }
+}

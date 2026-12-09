@@ -1,0 +1,22 @@
+{
+  "case_id": "sheep_32_tts_recognition",
+  "sample_id": "sheep_32_tts",
+  "pair_id": "sheep_32",
+  "concept": "sheep",
+  "modality": "tts",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "i",
+  "prediction": null,
+  "correct": false,
+  "response": "(sheep)",
+  "output_token_ids": [
+    1141,
+    383,
+    747,
+    8,
+    151645
+  ],
+  "input_tokens": 207,
+  "hit_token_limit": false
+}

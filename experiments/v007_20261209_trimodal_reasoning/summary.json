@@ -1,0 +1,1070 @@
+{
+  "all": {
+    "all_pairs": {
+      "n": 324,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 324,
+            "correct": 289,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 324,
+            "correct": 167,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 324,
+            "correct": 202,
+            "unparsed": 1,
+            "truncated": 11
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 324,
+            "correct": 323,
+            "unparsed": 1,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 324,
+            "correct": 217,
+            "unparsed": 1,
+            "truncated": 9
+          },
+          "self_recoded_reasoning": {
+            "n": 324,
+            "correct": 216,
+            "unparsed": 2,
+            "truncated": 9
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 324,
+            "correct": 316,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 324,
+            "correct": 179,
+            "unparsed": 0,
+            "truncated": 1
+          },
+          "self_recoded_reasoning": {
+            "n": 324,
+            "correct": 212,
+            "unparsed": 1,
+            "truncated": 11
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 324,
+          "a_only_correct": 60,
+          "b_only_correct": 10,
+          "a_accuracy": 0.6697530864197531,
+          "b_accuracy": 0.5154320987654321,
+          "concept_cluster_gap_ci": [
+            0.08024691358024691,
+            0.23148148148148148
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 8.004823399455647e-10
+        },
+        "text_vs_tts": {
+          "n": 324,
+          "a_only_correct": 43,
+          "b_only_correct": 5,
+          "a_accuracy": 0.6697530864197531,
+          "b_accuracy": 0.5524691358024691,
+          "concept_cluster_gap_ci": [
+            0.046296296296296294,
+            0.19753086419753085
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 1.3680484300948594e-08
+        },
+        "tts_vs_sound": {
+          "n": 324,
+          "a_only_correct": 35,
+          "b_only_correct": 23,
+          "a_accuracy": 0.5524691358024691,
+          "b_accuracy": 0.5154320987654321,
+          "concept_cluster_gap_ci": [
+            -0.0030864197530864196,
+            0.08333333333333333
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.14800580076020603
+        }
+      }
+    },
+    "all_modalities_native_recognition_correct": {
+      "n": 282,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 282,
+            "correct": 282,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 282,
+            "correct": 150,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 282,
+            "correct": 188,
+            "unparsed": 0,
+            "truncated": 7
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 282,
+            "correct": 282,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 282,
+            "correct": 188,
+            "unparsed": 0,
+            "truncated": 7
+          },
+          "self_recoded_reasoning": {
+            "n": 282,
+            "correct": 188,
+            "unparsed": 0,
+            "truncated": 7
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 282,
+            "correct": 282,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 282,
+            "correct": 152,
+            "unparsed": 0,
+            "truncated": 1
+          },
+          "self_recoded_reasoning": {
+            "n": 282,
+            "correct": 188,
+            "unparsed": 0,
+            "truncated": 7
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 282,
+          "a_only_correct": 47,
+          "b_only_correct": 9,
+          "a_accuracy": 0.6666666666666666,
+          "b_accuracy": 0.5319148936170213,
+          "concept_cluster_gap_ci": [
+            0.06713222641112877,
+            0.2078853046594982
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 2.571572048082338e-07
+        },
+        "text_vs_tts": {
+          "n": 282,
+          "a_only_correct": 40,
+          "b_only_correct": 4,
+          "a_accuracy": 0.6666666666666666,
+          "b_accuracy": 0.5390070921985816,
+          "concept_cluster_gap_ci": [
+            0.04981764720728907,
+            0.21107266435986158
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 1.7051434042514302e-08
+        },
+        "tts_vs_sound": {
+          "n": 282,
+          "a_only_correct": 24,
+          "b_only_correct": 22,
+          "a_accuracy": 0.5390070921985816,
+          "b_accuracy": 0.5319148936170213,
+          "concept_cluster_gap_ci": [
+            -0.01718213058419244,
+            0.034249189584858265
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.8829959121223965
+        }
+      }
+    }
+  },
+  "train": {
+    "all_pairs": {
+      "n": 216,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 216,
+            "correct": 187,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 216,
+            "correct": 114,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 216,
+            "correct": 134,
+            "unparsed": 0,
+            "truncated": 7
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 216,
+            "correct": 216,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 216,
+            "correct": 147,
+            "unparsed": 1,
+            "truncated": 6
+          },
+          "self_recoded_reasoning": {
+            "n": 216,
+            "correct": 147,
+            "unparsed": 1,
+            "truncated": 6
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 216,
+            "correct": 214,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 216,
+            "correct": 125,
+            "unparsed": 0,
+            "truncated": 1
+          },
+          "self_recoded_reasoning": {
+            "n": 216,
+            "correct": 145,
+            "unparsed": 1,
+            "truncated": 7
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 216,
+          "a_only_correct": 41,
+          "b_only_correct": 8,
+          "a_accuracy": 0.6805555555555556,
+          "b_accuracy": 0.5277777777777778,
+          "concept_cluster_gap_ci": [
+            0.06944444444444445,
+            0.24074074074074073
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 1.9646537765538596e-06
+        },
+        "text_vs_tts": {
+          "n": 216,
+          "a_only_correct": 27,
+          "b_only_correct": 5,
+          "a_accuracy": 0.6805555555555556,
+          "b_accuracy": 0.5787037037037037,
+          "concept_cluster_gap_ci": [
+            0.023148148148148147,
+            0.18981481481481483
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.00011307420209050179
+        },
+        "tts_vs_sound": {
+          "n": 216,
+          "a_only_correct": 28,
+          "b_only_correct": 17,
+          "a_accuracy": 0.5787037037037037,
+          "b_accuracy": 0.5277777777777778,
+          "concept_cluster_gap_ci": [
+            -0.013888888888888888,
+            0.125
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.1351564508456704
+        }
+      }
+    },
+    "all_modalities_native_recognition_correct": {
+      "n": 186,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 186,
+            "correct": 186,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 186,
+            "correct": 106,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 186,
+            "correct": 128,
+            "unparsed": 0,
+            "truncated": 5
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 186,
+            "correct": 186,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 186,
+            "correct": 128,
+            "unparsed": 0,
+            "truncated": 5
+          },
+          "self_recoded_reasoning": {
+            "n": 186,
+            "correct": 128,
+            "unparsed": 0,
+            "truncated": 5
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 186,
+            "correct": 186,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 186,
+            "correct": 107,
+            "unparsed": 0,
+            "truncated": 1
+          },
+          "self_recoded_reasoning": {
+            "n": 186,
+            "correct": 128,
+            "unparsed": 0,
+            "truncated": 5
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 186,
+          "a_only_correct": 29,
+          "b_only_correct": 7,
+          "a_accuracy": 0.6881720430107527,
+          "b_accuracy": 0.5698924731182796,
+          "concept_cluster_gap_ci": [
+            0.03845628415300547,
+            0.19372128432524838
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.00031255115754902363
+        },
+        "text_vs_tts": {
+          "n": 186,
+          "a_only_correct": 25,
+          "b_only_correct": 4,
+          "a_accuracy": 0.6881720430107527,
+          "b_accuracy": 0.5752688172043011,
+          "concept_cluster_gap_ci": [
+            0.022219152854511974,
+            0.20212765957446807
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.00010371580719947815
+        },
+        "tts_vs_sound": {
+          "n": 186,
+          "a_only_correct": 17,
+          "b_only_correct": 16,
+          "a_accuracy": 0.5752688172043011,
+          "b_accuracy": 0.5698924731182796,
+          "concept_cluster_gap_ci": [
+            -0.043255058337025545,
+            0.05113636363636364
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 1.0
+        }
+      }
+    }
+  },
+  "validation": {
+    "all_pairs": {
+      "n": 54,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 54,
+            "correct": 51,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 54,
+            "correct": 28,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 54,
+            "correct": 37,
+            "unparsed": 1,
+            "truncated": 3
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 54,
+            "correct": 53,
+            "unparsed": 1,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 54,
+            "correct": 39,
+            "unparsed": 0,
+            "truncated": 2
+          },
+          "self_recoded_reasoning": {
+            "n": 54,
+            "correct": 38,
+            "unparsed": 1,
+            "truncated": 2
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 54,
+            "correct": 49,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 54,
+            "correct": 31,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 54,
+            "correct": 37,
+            "unparsed": 0,
+            "truncated": 2
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 54,
+          "a_only_correct": 12,
+          "b_only_correct": 1,
+          "a_accuracy": 0.7222222222222222,
+          "b_accuracy": 0.5185185185185185,
+          "concept_cluster_gap_ci": [
+            0.07407407407407407,
+            0.35185185185185186
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.00341796875
+        },
+        "text_vs_tts": {
+          "n": 54,
+          "a_only_correct": 8,
+          "b_only_correct": 0,
+          "a_accuracy": 0.7222222222222222,
+          "b_accuracy": 0.5740740740740741,
+          "concept_cluster_gap_ci": [
+            0.05555555555555555,
+            0.24074074074074073
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.0078125
+        },
+        "tts_vs_sound": {
+          "n": 54,
+          "a_only_correct": 7,
+          "b_only_correct": 4,
+          "a_accuracy": 0.5740740740740741,
+          "b_accuracy": 0.5185185185185185,
+          "concept_cluster_gap_ci": [
+            -0.05555555555555555,
+            0.16666666666666666
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.548828125
+        }
+      }
+    },
+    "all_modalities_native_recognition_correct": {
+      "n": 46,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 46,
+            "correct": 46,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 46,
+            "correct": 22,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 46,
+            "correct": 32,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 46,
+            "correct": 46,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 46,
+            "correct": 32,
+            "unparsed": 0,
+            "truncated": 1
+          },
+          "self_recoded_reasoning": {
+            "n": 46,
+            "correct": 32,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 46,
+            "correct": 46,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 46,
+            "correct": 25,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 46,
+            "correct": 32,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 46,
+          "a_only_correct": 11,
+          "b_only_correct": 1,
+          "a_accuracy": 0.6956521739130435,
+          "b_accuracy": 0.4782608695652174,
+          "concept_cluster_gap_ci": [
+            0.06521739130434782,
+            0.4
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.00634765625
+        },
+        "text_vs_tts": {
+          "n": 46,
+          "a_only_correct": 7,
+          "b_only_correct": 0,
+          "a_accuracy": 0.6956521739130435,
+          "b_accuracy": 0.5434782608695652,
+          "concept_cluster_gap_ci": [
+            0.044444444444444446,
+            0.2641509433962264
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.015625
+        },
+        "tts_vs_sound": {
+          "n": 46,
+          "a_only_correct": 7,
+          "b_only_correct": 4,
+          "a_accuracy": 0.5434782608695652,
+          "b_accuracy": 0.4782608695652174,
+          "concept_cluster_gap_ci": [
+            -0.07142857142857142,
+            0.19148936170212766
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.548828125
+        }
+      }
+    }
+  },
+  "test": {
+    "all_pairs": {
+      "n": 54,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 54,
+            "correct": 51,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 54,
+            "correct": 25,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 54,
+            "correct": 31,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 54,
+            "correct": 54,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 54,
+            "correct": 31,
+            "unparsed": 0,
+            "truncated": 1
+          },
+          "self_recoded_reasoning": {
+            "n": 54,
+            "correct": 31,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 54,
+            "correct": 53,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 54,
+            "correct": 23,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 54,
+            "correct": 30,
+            "unparsed": 0,
+            "truncated": 2
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 54,
+          "a_only_correct": 7,
+          "b_only_correct": 1,
+          "a_accuracy": 0.5740740740740741,
+          "b_accuracy": 0.46296296296296297,
+          "concept_cluster_gap_ci": [
+            0.037037037037037035,
+            0.2037037037037037
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.0703125
+        },
+        "text_vs_tts": {
+          "n": 54,
+          "a_only_correct": 8,
+          "b_only_correct": 0,
+          "a_accuracy": 0.5740740740740741,
+          "b_accuracy": 0.42592592592592593,
+          "concept_cluster_gap_ci": [
+            0.05555555555555555,
+            0.25925925925925924
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.0078125
+        },
+        "tts_vs_sound": {
+          "n": 54,
+          "a_only_correct": 0,
+          "b_only_correct": 2,
+          "a_accuracy": 0.42592592592592593,
+          "b_accuracy": 0.46296296296296297,
+          "concept_cluster_gap_ci": [
+            -0.09259259259259259,
+            0.0
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.5
+        }
+      }
+    },
+    "all_modalities_native_recognition_correct": {
+      "n": 50,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 50,
+            "correct": 50,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 50,
+            "correct": 22,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 50,
+            "correct": 28,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 50,
+            "correct": 50,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 50,
+            "correct": 28,
+            "unparsed": 0,
+            "truncated": 1
+          },
+          "self_recoded_reasoning": {
+            "n": 50,
+            "correct": 28,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 50,
+            "correct": 50,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 50,
+            "correct": 20,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 50,
+            "correct": 28,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 50,
+          "a_only_correct": 7,
+          "b_only_correct": 1,
+          "a_accuracy": 0.56,
+          "b_accuracy": 0.44,
+          "concept_cluster_gap_ci": [
+            0.038461538461538464,
+            0.21739130434782608
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.0703125
+        },
+        "text_vs_tts": {
+          "n": 50,
+          "a_only_correct": 8,
+          "b_only_correct": 0,
+          "a_accuracy": 0.56,
+          "b_accuracy": 0.4,
+          "concept_cluster_gap_ci": [
+            0.057692307692307696,
+            0.28
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.0078125
+        },
+        "tts_vs_sound": {
+          "n": 50,
+          "a_only_correct": 0,
+          "b_only_correct": 2,
+          "a_accuracy": 0.4,
+          "b_accuracy": 0.44,
+          "concept_cluster_gap_ci": [
+            -0.09615384615384616,
+            0.0
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.5
+        }
+      }
+    },
+    "all_modalities_prefix_probe_correct_anchor": {
+      "n": 53,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 53,
+            "correct": 51,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 53,
+            "correct": 24,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 53,
+            "correct": 30,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 53,
+            "correct": 53,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 53,
+            "correct": 30,
+            "unparsed": 0,
+            "truncated": 1
+          },
+          "self_recoded_reasoning": {
+            "n": 53,
+            "correct": 30,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 53,
+            "correct": 52,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 53,
+            "correct": 22,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 53,
+            "correct": 29,
+            "unparsed": 0,
+            "truncated": 2
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 53,
+          "a_only_correct": 7,
+          "b_only_correct": 1,
+          "a_accuracy": 0.5660377358490566,
+          "b_accuracy": 0.4528301886792453,
+          "concept_cluster_gap_ci": [
+            0.037037037037037035,
+            0.20754716981132076
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.0703125
+        },
+        "text_vs_tts": {
+          "n": 53,
+          "a_only_correct": 8,
+          "b_only_correct": 0,
+          "a_accuracy": 0.5660377358490566,
+          "b_accuracy": 0.41509433962264153,
+          "concept_cluster_gap_ci": [
+            0.05555555555555555,
+            0.2641509433962264
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.0078125
+        },
+        "tts_vs_sound": {
+          "n": 53,
+          "a_only_correct": 0,
+          "b_only_correct": 2,
+          "a_accuracy": 0.41509433962264153,
+          "b_accuracy": 0.4528301886792453,
+          "concept_cluster_gap_ci": [
+            -0.09259259259259259,
+            0.0
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.5
+        }
+      }
+    },
+    "all_modalities_prefix_probe_correct_content_mean": {
+      "n": 53,
+      "modes": {
+        "sound": {
+          "recognition": {
+            "n": 53,
+            "correct": 50,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 53,
+            "correct": 25,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 53,
+            "correct": 31,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "text": {
+          "recognition": {
+            "n": 53,
+            "correct": 53,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 53,
+            "correct": 31,
+            "unparsed": 0,
+            "truncated": 1
+          },
+          "self_recoded_reasoning": {
+            "n": 53,
+            "correct": 31,
+            "unparsed": 0,
+            "truncated": 1
+          }
+        },
+        "tts": {
+          "recognition": {
+            "n": 53,
+            "correct": 52,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "direct_reasoning": {
+            "n": 53,
+            "correct": 23,
+            "unparsed": 0,
+            "truncated": 0
+          },
+          "self_recoded_reasoning": {
+            "n": 53,
+            "correct": 30,
+            "unparsed": 0,
+            "truncated": 2
+          }
+        }
+      },
+      "paired": {
+        "text_vs_sound": {
+          "n": 53,
+          "a_only_correct": 7,
+          "b_only_correct": 1,
+          "a_accuracy": 0.5849056603773585,
+          "b_accuracy": 0.4716981132075472,
+          "concept_cluster_gap_ci": [
+            0.037037037037037035,
+            0.2037037037037037
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.0703125
+        },
+        "text_vs_tts": {
+          "n": 53,
+          "a_only_correct": 8,
+          "b_only_correct": 0,
+          "a_accuracy": 0.5849056603773585,
+          "b_accuracy": 0.4339622641509434,
+          "concept_cluster_gap_ci": [
+            0.05555555555555555,
+            0.2641509433962264
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.0078125
+        },
+        "tts_vs_sound": {
+          "n": 53,
+          "a_only_correct": 0,
+          "b_only_correct": 2,
+          "a_accuracy": 0.4339622641509434,
+          "b_accuracy": 0.4716981132075472,
+          "concept_cluster_gap_ci": [
+            -0.09259259259259259,
+            0.0
+          ],
+          "n_concept_clusters": 9,
+          "fixed_item_mcnemar_p": 0.5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,488 @@
+[
+  {
+    "pair": "cat_30",
+    "concept": "cat",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 4.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "cat_31",
+    "concept": "cat",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 3.6666666666666665,
+    "all_recognized": true
+  },
+  {
+    "pair": "cat_32",
+    "concept": "cat",
+    "local": 3,
+    "group": 3,
+    "text": 3,
+    "average": 3.0,
+    "all_recognized": false
+  },
+  {
+    "pair": "cat_33",
+    "concept": "cat",
+    "local": 2,
+    "group": 2,
+    "text": 4,
+    "average": 3.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "cat_34",
+    "concept": "cat",
+    "local": 3,
+    "group": 3,
+    "text": 3,
+    "average": 3.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "cat_35",
+    "concept": "cat",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 0.6666666666666666,
+    "all_recognized": true
+  },
+  {
+    "pair": "cow_30",
+    "concept": "cow",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 4.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "cow_31",
+    "concept": "cow",
+    "local": 1,
+    "group": 0,
+    "text": 0,
+    "average": 0.6666666666666666,
+    "all_recognized": true
+  },
+  {
+    "pair": "cow_32",
+    "concept": "cow",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 2.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "cow_33",
+    "concept": "cow",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 1.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "cow_34",
+    "concept": "cow",
+    "local": 3,
+    "group": 4,
+    "text": 4,
+    "average": 3.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "cow_35",
+    "concept": "cow",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 4.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "crow_30",
+    "concept": "crow",
+    "local": 2,
+    "group": 3,
+    "text": 3,
+    "average": 2.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "crow_31",
+    "concept": "crow",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 3.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "crow_32",
+    "concept": "crow",
+    "local": 3,
+    "group": 3,
+    "text": 3,
+    "average": 2.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "crow_33",
+    "concept": "crow",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 1.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "crow_34",
+    "concept": "crow",
+    "local": 2,
+    "group": 2,
+    "text": 2,
+    "average": 1.6666666666666667,
+    "all_recognized": true
+  },
+  {
+    "pair": "crow_35",
+    "concept": "crow",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 2.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "dog_30",
+    "concept": "dog",
+    "local": 2,
+    "group": 2,
+    "text": 2,
+    "average": 1.6666666666666667,
+    "all_recognized": true
+  },
+  {
+    "pair": "dog_31",
+    "concept": "dog",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 1.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "dog_32",
+    "concept": "dog",
+    "local": 1,
+    "group": 0,
+    "text": 0,
+    "average": 1.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "dog_33",
+    "concept": "dog",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 1.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "dog_34",
+    "concept": "dog",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 3.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "dog_35",
+    "concept": "dog",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 1.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "frog_30",
+    "concept": "frog",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 0.6666666666666666,
+    "all_recognized": true
+  },
+  {
+    "pair": "frog_31",
+    "concept": "frog",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 4.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "frog_32",
+    "concept": "frog",
+    "local": 3,
+    "group": 3,
+    "text": 3,
+    "average": 2.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "frog_33",
+    "concept": "frog",
+    "local": 0,
+    "group": 0,
+    "text": 0,
+    "average": 0.3333333333333333,
+    "all_recognized": true
+  },
+  {
+    "pair": "frog_34",
+    "concept": "frog",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 1.6666666666666667,
+    "all_recognized": true
+  },
+  {
+    "pair": "frog_35",
+    "concept": "frog",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 2.6666666666666665,
+    "all_recognized": true
+  },
+  {
+    "pair": "hen_30",
+    "concept": "hen",
+    "local": 3,
+    "group": 4,
+    "text": 4,
+    "average": 3.3333333333333335,
+    "all_recognized": false
+  },
+  {
+    "pair": "hen_31",
+    "concept": "hen",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 3.3333333333333335,
+    "all_recognized": false
+  },
+  {
+    "pair": "hen_32",
+    "concept": "hen",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 1.3333333333333333,
+    "all_recognized": true
+  },
+  {
+    "pair": "hen_33",
+    "concept": "hen",
+    "local": 2,
+    "group": 3,
+    "text": 3,
+    "average": 2.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "hen_34",
+    "concept": "hen",
+    "local": 2,
+    "group": 2,
+    "text": 2,
+    "average": 1.6666666666666667,
+    "all_recognized": true
+  },
+  {
+    "pair": "hen_35",
+    "concept": "hen",
+    "local": 0,
+    "group": 4,
+    "text": 4,
+    "average": 1.3333333333333333,
+    "all_recognized": true
+  },
+  {
+    "pair": "pig_30",
+    "concept": "pig",
+    "local": 0,
+    "group": 0,
+    "text": 1,
+    "average": 1.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "pig_31",
+    "concept": "pig",
+    "local": 2,
+    "group": 1,
+    "text": 0,
+    "average": 1.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "pig_32",
+    "concept": "pig",
+    "local": 3,
+    "group": 1,
+    "text": 2,
+    "average": 2.0,
+    "all_recognized": false
+  },
+  {
+    "pair": "pig_33",
+    "concept": "pig",
+    "local": 0,
+    "group": 0,
+    "text": 0,
+    "average": 0.3333333333333333,
+    "all_recognized": true
+  },
+  {
+    "pair": "pig_34",
+    "concept": "pig",
+    "local": 2,
+    "group": 2,
+    "text": 2,
+    "average": 2.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "pig_35",
+    "concept": "pig",
+    "local": 1,
+    "group": 1,
+    "text": 0,
+    "average": 0.6666666666666666,
+    "all_recognized": true
+  },
+  {
+    "pair": "rooster_30",
+    "concept": "rooster",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 0.6666666666666666,
+    "all_recognized": true
+  },
+  {
+    "pair": "rooster_31",
+    "concept": "rooster",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 4.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "rooster_32",
+    "concept": "rooster",
+    "local": 0,
+    "group": 0,
+    "text": 0,
+    "average": 0.3333333333333333,
+    "all_recognized": true
+  },
+  {
+    "pair": "rooster_33",
+    "concept": "rooster",
+    "local": 2,
+    "group": 2,
+    "text": 2,
+    "average": 2.3333333333333335,
+    "all_recognized": true
+  },
+  {
+    "pair": "rooster_34",
+    "concept": "rooster",
+    "local": 3,
+    "group": 3,
+    "text": 3,
+    "average": 2.6666666666666665,
+    "all_recognized": true
+  },
+  {
+    "pair": "rooster_35",
+    "concept": "rooster",
+    "local": 1,
+    "group": 1,
+    "text": 1,
+    "average": 1.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "sheep_30",
+    "concept": "sheep",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 4.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "sheep_31",
+    "concept": "sheep",
+    "local": 2,
+    "group": 2,
+    "text": 2,
+    "average": 2.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "sheep_32",
+    "concept": "sheep",
+    "local": 2,
+    "group": 2,
+    "text": 2,
+    "average": 2.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "sheep_33",
+    "concept": "sheep",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 4.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "sheep_34",
+    "concept": "sheep",
+    "local": 4,
+    "group": 4,
+    "text": 4,
+    "average": 4.0,
+    "all_recognized": true
+  },
+  {
+    "pair": "sheep_35",
+    "concept": "sheep",
+    "local": 2,
+    "group": 0,
+    "text": 0,
+    "average": 0.6666666666666666,
+    "all_recognized": true
+  }
+]

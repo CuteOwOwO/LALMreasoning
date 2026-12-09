@@ -1,0 +1,139 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:00, 19.46it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 35.30it/s]
+dev 1 / 486 pair1
+dev 28 / 486 pair2
+dev 55 / 486 pair1
+dev 82 / 486 pair2
+dev 109 / 486 pair1
+dev 136 / 486 pair2
+dev 163 / 486 pair1
+dev 190 / 486 pair2
+dev 217 / 486 pair1
+dev 244 / 486 pair2
+dev 271 / 486 pair1
+dev 298 / 486 pair2
+dev 325 / 486 pair1
+dev 352 / 486 pair2
+dev 379 / 486 pair1
+dev 406 / 486 pair2
+dev 433 / 486 pair1
+dev 460 / 486 pair2
+held_concepts 1 / 243 pair1
+held_concepts 28 / 243 pair1
+held_concepts 55 / 243 pair1
+held_concepts 82 / 243 pair1
+held_concepts 109 / 243 pair1
+held_concepts 136 / 243 pair1
+held_concepts 163 / 243 pair1
+held_concepts 190 / 243 pair1
+held_concepts 217 / 243 pair1
+{
+  "selected_style": "direct",
+  "dev": {
+    "direct": {
+      "pair1": {
+        "n": 81,
+        "correct": 54,
+        "unparsed": 0,
+        "per_truth_accuracy": {
+          "yes": 0.0,
+          "no": 1.0
+        },
+        "balanced_accuracy": 0.5,
+        "bag_of_names_oracle_accuracy": 0.7037037037037037
+      },
+      "pair2": {
+        "n": 81,
+        "correct": 54,
+        "unparsed": 0,
+        "per_truth_accuracy": {
+          "yes": 0.0,
+          "no": 1.0
+        },
+        "balanced_accuracy": 0.5,
+        "bag_of_names_oracle_accuracy": 0.7037037037037037
+      },
+      "composition": {
+        "n": 81,
+        "correct": 0,
+        "unparsed": 81,
+        "per_truth_accuracy": {
+          "yes": 0.0,
+          "no": 0.0
+        },
+        "balanced_accuracy": 0.0,
+        "bag_of_names_oracle_accuracy": 0.8518518518518519
+      }
+    },
+    "reasoned": {
+      "pair1": {
+        "n": 81,
+        "correct": 0,
+        "unparsed": 81,
+        "per_truth_accuracy": {
+          "yes": 0.0,
+          "no": 0.0
+        },
+        "balanced_accuracy": 0.0,
+        "bag_of_names_oracle_accuracy": 0.7037037037037037
+      },
+      "pair2": {
+        "n": 81,
+        "correct": 0,
+        "unparsed": 81,
+        "per_truth_accuracy": {
+          "yes": 0.0,
+          "no": 0.0
+        },
+        "balanced_accuracy": 0.0,
+        "bag_of_names_oracle_accuracy": 0.7037037037037037
+      },
+      "composition": {
+        "n": 81,
+        "correct": 4,
+        "unparsed": 73,
+        "per_truth_accuracy": {
+          "yes": 0.0,
+          "no": 0.1111111111111111
+        },
+        "balanced_accuracy": 0.05555555555555555,
+        "bag_of_names_oracle_accuracy": 0.8518518518518519
+      }
+    }
+  },
+  "held_concepts": {
+    "pair1": {
+      "n": 81,
+      "correct": 54,
+      "unparsed": 0,
+      "per_truth_accuracy": {
+        "yes": 0.0,
+        "no": 1.0
+      },
+      "balanced_accuracy": 0.5,
+      "bag_of_names_oracle_accuracy": 0.7037037037037037
+    },
+    "pair2": {
+      "n": 81,
+      "correct": 54,
+      "unparsed": 0,
+      "per_truth_accuracy": {
+        "yes": 0.0,
+        "no": 1.0
+      },
+      "balanced_accuracy": 0.5,
+      "bag_of_names_oracle_accuracy": 0.7037037037037037
+    },
+    "composition": {
+      "n": 81,
+      "correct": 0,
+      "unparsed": 81,
+      "per_truth_accuracy": {
+        "yes": 0.0,
+        "no": 0.0
+      },
+      "balanced_accuracy": 0.0,
+      "bag_of_names_oracle_accuracy": 0.8518518518518519
+    }
+  },
+  "passes_audio_extension_gate": false
+}

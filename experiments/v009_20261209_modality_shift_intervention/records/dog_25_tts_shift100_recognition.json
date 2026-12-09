@@ -1,0 +1,1 @@
+{"sample_id": "dog_25_tts", "pair_id": "dog_25", "concept": "dog", "split": "validation", "modality": "tts", "condition": "shift100", "alpha": 1.0, "task": "recognition", "response": "(d)", "prediction": "d", "gold": "d", "correct": true, "generated_tokens": [1500, 8, 151645], "hit_token_limit": false, "patched_positions": 102, "seconds": 0.207}

@@ -1,0 +1,1 @@
+{"case_id": "dog_31_sound_padded_reasoning", "sample_id": "dog_31_sound", "pair_id": "dog_31", "concept": "dog", "modality": "sound", "variant": "padded", "task": "reasoning", "gold": "c", "prediction": "d", "correct": false, "response": "(d)", "output_token_ids": [1500, 8, 151645], "input_tokens": 532, "hit_token_limit": false, "copied_from_v007": false}

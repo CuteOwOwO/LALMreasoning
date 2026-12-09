@@ -1,0 +1,1 @@
+{"sample_id": "crow_26_tts", "pair_id": "crow_26", "concept": "crow", "split": "validation", "modality": "tts", "condition": "shift025", "alpha": 0.25, "task": "recognition", "response": "(e)", "prediction": "e", "gold": "c", "correct": false, "generated_tokens": [2026, 8, 151645], "hit_token_limit": false, "patched_positions": 97, "seconds": 0.202}

@@ -1,0 +1,1 @@
+{"case_id": "hen_33_text_rot1", "sample_id": "hen_33_text", "pair_id": "hen_33", "concept": "hen", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "b", "prediction": "c", "correct": false, "response": "(c) Climbing", "output_token_ids": [1337, 8, 61830, 7132, 151645], "input_tokens": 93, "hit_token_limit": false, "copied_from_v007": false}

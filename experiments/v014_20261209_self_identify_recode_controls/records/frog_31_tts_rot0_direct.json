@@ -1,0 +1,32 @@
+{
+  "case_id": "frog_31_tts_rot0_direct",
+  "sample_id": "frog_31_tts",
+  "pair_id": "frog_31",
+  "concept": "frog",
+  "modality": "tts",
+  "variant": "rot0",
+  "task": "reasoning",
+  "gold": "c",
+  "prediction": "c",
+  "correct": true,
+  "response": "(c)",
+  "output_token_ids": [
+    1337,
+    8,
+    151645
+  ],
+  "input_tokens": 116,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": true,
+  "inferred_concept": "frog",
+  "rotated_concept": "hen",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/frog_31_tts.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 130
+}

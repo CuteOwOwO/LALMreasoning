@@ -1,0 +1,1 @@
+{"case_id": "frog_35_sound_rot1", "sample_id": "frog_35_sound", "pair_id": "frog_35", "concept": "frog", "modality": "sound", "variant": "rot1", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Running", "output_token_ids": [1500, 8, 28025, 151645], "input_tokens": 213, "hit_token_limit": false, "copied_from_v007": false}

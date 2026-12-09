@@ -1,0 +1,1 @@
+{"case_id": "sheep_35_text_padded_reasoning", "sample_id": "sheep_35_text", "pair_id": "sheep_35", "concept": "sheep", "modality": "text", "variant": "padded", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Viviparous", "output_token_ids": [1337, 8, 41036, 573, 277, 782, 151645], "hit_token_limit": false, "copied_from_v007": true}

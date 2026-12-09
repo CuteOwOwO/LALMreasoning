@@ -1,0 +1,8 @@
+START /home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/analyze.py
+DONE /home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/analyze.py
+START /home/i_Angus/angus_LALM/experiments/v008_20261209_matched_audio_length/run.py extract
+DONE /home/i_Angus/angus_LALM/experiments/v008_20261209_matched_audio_length/run.py
+START /home/i_Angus/angus_LALM/experiments/v008_20261209_matched_audio_length/analyze.py
+DONE /home/i_Angus/angus_LALM/experiments/v008_20261209_matched_audio_length/analyze.py
+START /home/i_Angus/angus_LALM/experiments/v008_20261209_matched_audio_length/compare.py
+DONE /home/i_Angus/angus_LALM/experiments/v008_20261209_matched_audio_length/compare.py

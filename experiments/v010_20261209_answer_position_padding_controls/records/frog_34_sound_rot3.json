@@ -1,0 +1,1 @@
+{"case_id": "frog_34_sound_rot3", "sample_id": "frog_34_sound", "pair_id": "frog_34", "concept": "frog", "modality": "sound", "variant": "rot3", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d) Feathers", "output_token_ids": [1500, 8, 3841, 19030, 151645], "input_tokens": 216, "hit_token_limit": false, "copied_from_v007": false}

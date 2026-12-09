@@ -1,0 +1,1 @@
+{"case_id": "cow_30_text_rot0", "sample_id": "cow_30_text", "pair_id": "cow_30", "concept": "cow", "modality": "text", "variant": "rot0", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Chewing cud", "output_token_ids": [1500, 8, 910, 78410, 78587, 151645], "hit_token_limit": false, "copied_from_v007": true}

@@ -1,0 +1,1 @@
+{"case_id": "crow_35_text_rot2", "sample_id": "crow_35_text", "pair_id": "crow_35", "concept": "crow", "modality": "text", "variant": "rot2", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Perch", "output_token_ids": [1500, 8, 3616, 331, 151645], "input_tokens": 92, "hit_token_limit": false, "copied_from_v007": false}

@@ -1,0 +1,1 @@
+{"sample_id": "cow_29_tts", "pair_id": "cow_29", "concept": "cow", "split": "validation", "modality": "tts", "condition": "shift100", "alpha": 1.0, "task": "recognition", "response": "(d)", "prediction": "d", "gold": "b", "correct": false, "generated_tokens": [1500, 8, 151645], "hit_token_limit": false, "patched_positions": 89, "seconds": 0.202}

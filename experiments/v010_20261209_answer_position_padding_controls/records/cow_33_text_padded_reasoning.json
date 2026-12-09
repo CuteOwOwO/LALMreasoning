@@ -1,0 +1,1 @@
+{"case_id": "cow_33_text_padded_reasoning", "sample_id": "cow_33_text", "pair_id": "cow_33", "concept": "cow", "modality": "text", "variant": "padded", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Viviparous", "output_token_ids": [1337, 8, 41036, 573, 277, 782, 151645], "hit_token_limit": false, "copied_from_v007": true}

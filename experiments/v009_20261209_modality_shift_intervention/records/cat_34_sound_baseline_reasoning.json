@@ -1,0 +1,1 @@
+{"sample_id": "cat_34_sound", "pair_id": "cat_34", "concept": "cat", "split": "test", "modality": "sound", "condition": "baseline", "alpha": 0.0, "task": "reasoning", "response": "(c) Walking", "prediction": "c", "gold": "c", "correct": true, "generated_tokens": [1337, 8, 39055, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.252}

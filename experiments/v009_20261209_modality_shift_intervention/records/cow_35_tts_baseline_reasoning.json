@@ -1,0 +1,1 @@
+{"sample_id": "cow_35_tts", "pair_id": "cow_35", "concept": "cow", "split": "test", "modality": "tts", "condition": "baseline", "alpha": 0.0, "task": "reasoning", "response": "(c) Birdcage", "prediction": "c", "gold": "a", "correct": false, "generated_tokens": [1337, 8, 23331, 66, 424, 151645], "hit_token_limit": false, "patched_positions": 43, "seconds": 0.3}

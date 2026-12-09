@@ -1,0 +1,1 @@
+{"case_id": "frog_34_tts_rot3", "sample_id": "frog_34_tts", "pair_id": "frog_34", "concept": "frog", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "b", "prediction": "c", "correct": false, "response": "(c) Wings", "output_token_ids": [1337, 8, 45097, 151645], "input_tokens": 175, "hit_token_limit": false, "copied_from_v007": false}

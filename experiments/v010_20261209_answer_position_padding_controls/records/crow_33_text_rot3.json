@@ -1,0 +1,1 @@
+{"case_id": "crow_33_text_rot3", "sample_id": "crow_33_text", "pair_id": "crow_33", "concept": "crow", "modality": "text", "variant": "rot3", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d) Carnivore", "output_token_ids": [1500, 8, 31649, 344, 460, 151645], "input_tokens": 103, "hit_token_limit": false, "copied_from_v007": false}

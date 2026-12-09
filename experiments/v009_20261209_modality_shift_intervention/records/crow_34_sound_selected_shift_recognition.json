@@ -1,0 +1,1 @@
+{"sample_id": "crow_34_sound", "pair_id": "crow_34", "concept": "crow", "split": "test", "modality": "sound", "condition": "selected_shift", "alpha": 1.0, "task": "recognition", "response": "(c) crow", "prediction": "c", "gold": "c", "correct": true, "generated_tokens": [1337, 8, 9276, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.247}

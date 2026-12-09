@@ -1,0 +1,32 @@
+{
+  "case_id": "dog_35_tts_rot2_direct",
+  "sample_id": "dog_35_tts",
+  "pair_id": "dog_35",
+  "concept": "dog",
+  "modality": "tts",
+  "variant": "rot2",
+  "task": "reasoning",
+  "gold": "a",
+  "prediction": "c",
+  "correct": false,
+  "response": "(c)",
+  "output_token_ids": [
+    1337,
+    8,
+    151645
+  ],
+  "input_tokens": 132,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": true,
+  "inferred_concept": "dog",
+  "rotated_concept": "frog",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/dog_35_tts.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 142
+}

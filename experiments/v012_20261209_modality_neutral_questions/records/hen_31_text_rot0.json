@@ -1,0 +1,1 @@
+{"case_id": "hen_31_text_rot0", "sample_id": "hen_31_text", "pair_id": "hen_31", "concept": "hen", "modality": "text", "variant": "rot0", "task": "reasoning", "gold": "a", "prediction": "a", "correct": true, "response": "(a) Oviparous", "output_token_ids": [2877, 8, 506, 64197, 277, 782, 151645], "input_tokens": 92, "hit_token_limit": false, "copied_from_v007": false}

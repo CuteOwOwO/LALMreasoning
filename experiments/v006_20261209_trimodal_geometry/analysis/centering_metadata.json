@@ -1,0 +1,7 @@
+{
+  "status": "complete",
+  "n_train": 648,
+  "normalization": "subtract per-modality training mean, no test statistics",
+  "elapsed_seconds": 29.3,
+  "note": "Does not erase all modality information; diagnostic coordinate centering only."
+}

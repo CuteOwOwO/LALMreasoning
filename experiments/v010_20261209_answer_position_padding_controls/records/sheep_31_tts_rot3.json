@@ -1,0 +1,1 @@
+{"case_id": "sheep_31_tts_rot3", "sample_id": "sheep_31_tts", "pair_id": "sheep_31", "concept": "sheep", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Swimming", "output_token_ids": [1500, 8, 74700, 151645], "input_tokens": 140, "hit_token_limit": false, "copied_from_v007": false}

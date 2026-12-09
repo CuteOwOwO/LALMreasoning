@@ -1,0 +1,16 @@
+{
+  "sound": {
+    "matched_rotation_conditions": 188,
+    "all_rotation_conditions": 216,
+    "self_correct": 113,
+    "generic_correct": 93,
+    "note": "Post hoc descriptive subset by equal actual input token count, not selected by correctness. Not a new primary test."
+  },
+  "tts": {
+    "matched_rotation_conditions": 192,
+    "all_rotation_conditions": 216,
+    "self_correct": 121,
+    "generic_correct": 94,
+    "note": "Post hoc descriptive subset by equal actual input token count, not selected by correctness. Not a new primary test."
+  }
+}

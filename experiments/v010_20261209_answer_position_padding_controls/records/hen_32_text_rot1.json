@@ -1,0 +1,1 @@
+{"case_id": "hen_32_text_rot1", "sample_id": "hen_32_text", "pair_id": "hen_32", "concept": "hen", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "b", "prediction": "c", "correct": false, "response": "(c) Fins", "output_token_ids": [1337, 8, 434, 1330, 151645], "input_tokens": 95, "hit_token_limit": false, "copied_from_v007": false}

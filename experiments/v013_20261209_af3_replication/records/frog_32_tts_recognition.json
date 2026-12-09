@@ -1,0 +1,19 @@
+{
+  "case_id": "frog_32_tts_recognition",
+  "sample_id": "frog_32_tts",
+  "pair_id": "frog_32",
+  "concept": "frog",
+  "modality": "tts",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "e",
+  "prediction": null,
+  "correct": false,
+  "response": "(e",
+  "output_token_ids": [
+    2026,
+    151645
+  ],
+  "input_tokens": 205,
+  "hit_token_limit": false
+}

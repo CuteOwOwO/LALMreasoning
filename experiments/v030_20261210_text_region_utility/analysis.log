@@ -1,0 +1,152 @@
+{
+  "all": {
+    "n": 54,
+    "inside": {
+      "sound": 0,
+      "text": 54,
+      "tts": 0
+    },
+    "hits": {
+      "sound": 112,
+      "text": 128,
+      "tts": 103,
+      "question_only": 80
+    },
+    "four_right_outside": {
+      "sound": 12,
+      "text": 0,
+      "tts": 8
+    },
+    "four_right_outside_blank_zero": {
+      "sound": [
+        "cat_31"
+      ],
+      "text": [],
+      "tts": []
+    },
+    "text_comparison": {
+      "sound": {
+        "win": 10,
+        "tie": 26,
+        "loss": 18,
+        "win_by_four": [],
+        "loss_by_four": [
+          "hen_35"
+        ]
+      },
+      "tts": {
+        "win": 6,
+        "tie": 29,
+        "loss": 19,
+        "win_by_four": [],
+        "loss_by_four": [
+          "frog_34",
+          "hen_35"
+        ]
+      }
+    },
+    "choice": {
+      "relative": {
+        "selected": {
+          "sound": 32,
+          "tts": 22
+        },
+        "near_hits": 107,
+        "far_hits": 108,
+        "gain_vs_random_pp": -0.23148148148148148,
+        "interval_pp": [
+          -3.009259259259259,
+          2.5462962962962963
+        ]
+      },
+      "raw": {
+        "selected": {
+          "sound": 6,
+          "tts": 48
+        },
+        "near_hits": 103,
+        "far_hits": 112,
+        "gain_vs_random_pp": -2.0833333333333335,
+        "interval_pp": [
+          -4.62962962962963,
+          0.6944444444444444
+        ]
+      }
+    }
+  },
+  "recognized": {
+    "n": 50,
+    "inside": {
+      "sound": 0,
+      "text": 50,
+      "tts": 0
+    },
+    "hits": {
+      "sound": 101,
+      "text": 115,
+      "tts": 92,
+      "question_only": 73
+    },
+    "four_right_outside": {
+      "sound": 11,
+      "text": 0,
+      "tts": 8
+    },
+    "four_right_outside_blank_zero": {
+      "sound": [
+        "cat_31"
+      ],
+      "text": [],
+      "tts": []
+    },
+    "text_comparison": {
+      "sound": {
+        "win": 10,
+        "tie": 24,
+        "loss": 16,
+        "win_by_four": [],
+        "loss_by_four": [
+          "hen_35"
+        ]
+      },
+      "tts": {
+        "win": 5,
+        "tie": 28,
+        "loss": 17,
+        "win_by_four": [],
+        "loss_by_four": [
+          "frog_34",
+          "hen_35"
+        ]
+      }
+    },
+    "choice": {
+      "relative": {
+        "selected": {
+          "sound": 30,
+          "tts": 20
+        },
+        "near_hits": 98,
+        "far_hits": 95,
+        "gain_vs_random_pp": 0.75,
+        "interval_pp": [
+          -2.5521033885252202,
+          4.0
+        ]
+      },
+      "raw": {
+        "selected": {
+          "sound": 6,
+          "tts": 44
+        },
+        "near_hits": 92,
+        "far_hits": 101,
+        "gain_vs_random_pp": -2.25,
+        "interval_pp": [
+          -5.637254901960785,
+          1.3888888888888888
+        ]
+      }
+    }
+  }
+}

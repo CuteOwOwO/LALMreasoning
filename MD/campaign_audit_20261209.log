@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-09",
+  "checks": {
+    "paired_source_hashes_and_splits": true,
+    "v006_features": {
+      "n": 972,
+      "shapes": [
+        [
+          34,
+          2,
+          4096
+        ]
+      ],
+      "sha_verified": true,
+      "finite": true
+    },
+    "v008_features": {
+      "n": 972,
+      "shapes": [
+        [
+          34,
+          2,
+          4096
+        ]
+      ],
+      "sha_verified": true,
+      "finite": true
+    },
+    "v013_features": {
+      "n": 972,
+      "shapes": [
+        [
+          30,
+          2,
+          3584
+        ]
+      ],
+      "sha_verified": true,
+      "finite": true
+    },
+    "padding_text_exact_audio_lengths_equal": true,
+    "v007_predictions": {
+      "n": 972,
+      "parser_recomputed": true
+    },
+    "v009_predictions": {
+      "n": 1512,
+      "parser_recomputed": true
+    },
+    "v010_predictions": {
+      "n": 972,
+      "parser_recomputed": true
+    },
+    "v011_predictions": {
+      "n": 729,
+      "parser_recomputed": true
+    },
+    "v012_predictions": {
+      "n": 864,
+      "parser_recomputed": true
+    },
+    "v013_predictions": {
+      "n": 162,
+      "parser_recomputed": true
+    },
+    "rotation_gold_content_preserved": true
+  },
+  "code": {
+    "v006": {
+      "recorded_engine": "v006_20261209_trimodal_geometry/run.py",
+      "script_sha256": "92ce1a2cf5a63cefe0ec5cac387272bcdf448b6b844b4ecd9a7a4ef8349984ae",
+      "wrapper_sha256": "92ce1a2cf5a63cefe0ec5cac387272bcdf448b6b844b4ecd9a7a4ef8349984ae"
+    },
+    "v007": {
+      "recorded_engine": "v007_20261209_trimodal_reasoning/run.py",
+      "script_sha256": "b4fa14e7eb91ca00f307c9a6abce38f041905c20e1572be89fcae3f998da6f06",
+      "wrapper_sha256": "b4fa14e7eb91ca00f307c9a6abce38f041905c20e1572be89fcae3f998da6f06"
+    },
+    "v008": {
+      "recorded_engine": "v006_20261209_trimodal_geometry/run.py",
+      "script_sha256": "92ce1a2cf5a63cefe0ec5cac387272bcdf448b6b844b4ecd9a7a4ef8349984ae",
+      "wrapper_sha256": "8973ac93de63eab91acfe48a80c45a8f6dcbd76edc19263b5557c20857e91312"
+    },
+    "v009": {
+      "recorded_engine": "v009_20261209_modality_shift_intervention/run.py",
+      "script_sha256": "c49d0489643572c4269a94c1b5c9d121b1d90ad590b51521b07d8097ad3f6193",
+      "wrapper_sha256": "c49d0489643572c4269a94c1b5c9d121b1d90ad590b51521b07d8097ad3f6193"
+    },
+    "v010": {
+      "recorded_engine": "v010_20261209_answer_position_padding_controls/run.py",
+      "script_sha256": "b4791bd0005266690be9f7dff4854d55997b1cbde551ce95ba80f5deaf68b854",
+      "wrapper_sha256": "b4791bd0005266690be9f7dff4854d55997b1cbde551ce95ba80f5deaf68b854"
+    },
+    "v011": {
+      "recorded_engine": "v011_20261209_relation_text_preflight/run.py",
+      "script_sha256": "497410fb480334f1fa016828d20dea528a54e41753ae847210f4a82498610abb",
+      "wrapper_sha256": "497410fb480334f1fa016828d20dea528a54e41753ae847210f4a82498610abb"
+    },
+    "v012": {
+      "recorded_engine": "v010_20261209_answer_position_padding_controls/run.py",
+      "script_sha256": "b4791bd0005266690be9f7dff4854d55997b1cbde551ce95ba80f5deaf68b854",
+      "wrapper_sha256": "01b8d5c869dc50e907a69b52ec1c4113400cad2d740a83a6c868249a67043c86"
+    },
+    "v013": {
+      "recorded_engine": "v013_20261209_af3_replication/run.py",
+      "script_sha256": "7ac1892c8652c35450358caf56f6d404812297f4d06bb3791b551f6eccf02884",
+      "wrapper_sha256": "7ac1892c8652c35450358caf56f6d404812297f4d06bb3791b551f6eccf02884"
+    }
+  },
+  "status": "passed",
+  "elapsed_seconds": 9.5,
+  "script_sha256": "0e9d5da1802ecbb9ec5e5c36205bb2039c16db7ff69f9c9923165fef040a0cab"
+}

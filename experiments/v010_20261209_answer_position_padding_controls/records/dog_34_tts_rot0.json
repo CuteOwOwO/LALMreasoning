@@ -1,0 +1,1 @@
+{"case_id": "dog_34_tts_rot0", "sample_id": "dog_34_tts", "pair_id": "dog_34", "concept": "dog", "modality": "tts", "variant": "rot0", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d) Swimming", "output_token_ids": [1500, 8, 74700, 151645], "hit_token_limit": false, "copied_from_v007": true}

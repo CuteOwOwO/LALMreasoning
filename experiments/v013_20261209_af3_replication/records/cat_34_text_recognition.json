@@ -1,0 +1,21 @@
+{
+  "case_id": "cat_34_text_recognition",
+  "sample_id": "cat_34_text",
+  "pair_id": "cat_34",
+  "concept": "cat",
+  "modality": "text",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "a",
+  "prediction": "a",
+  "correct": true,
+  "response": "(A) cat",
+  "output_token_ids": [
+    4346,
+    8,
+    8251,
+    151645
+  ],
+  "input_tokens": 116,
+  "hit_token_limit": false
+}

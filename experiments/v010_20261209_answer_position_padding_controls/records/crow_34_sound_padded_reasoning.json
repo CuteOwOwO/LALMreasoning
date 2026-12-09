@@ -1,0 +1,1 @@
+{"case_id": "crow_34_sound_padded_reasoning", "sample_id": "crow_34_sound", "pair_id": "crow_34", "concept": "crow", "modality": "sound", "variant": "padded", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d)", "output_token_ids": [1500, 8, 151645], "input_tokens": 528, "hit_token_limit": false, "copied_from_v007": false}

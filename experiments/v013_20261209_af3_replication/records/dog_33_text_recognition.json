@@ -1,0 +1,21 @@
+{
+  "case_id": "dog_33_text_recognition",
+  "sample_id": "dog_33_text",
+  "pair_id": "dog_33",
+  "concept": "dog",
+  "modality": "text",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "d",
+  "prediction": "d",
+  "correct": true,
+  "response": "(D) dog",
+  "output_token_ids": [
+    5432,
+    8,
+    5562,
+    151645
+  ],
+  "input_tokens": 118,
+  "hit_token_limit": false
+}

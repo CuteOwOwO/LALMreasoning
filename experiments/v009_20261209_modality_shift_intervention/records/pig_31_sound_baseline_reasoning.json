@@ -1,0 +1,1 @@
+{"sample_id": "pig_31_sound", "pair_id": "pig_31", "concept": "pig", "split": "test", "modality": "sound", "condition": "baseline", "alpha": 0.0, "task": "reasoning", "response": "(d) Mooing", "prediction": "d", "gold": "a", "correct": false, "generated_tokens": [1500, 8, 81996, 287, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.323}

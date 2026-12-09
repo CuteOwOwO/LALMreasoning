@@ -1,0 +1,2 @@
+sound [('raw', 46, 52), ('centered', 47, 52)] {'unknown_reject': 19, 'known_accept': 370, 'known_accept_correct': 362}
+tts [('raw', 37, 54), ('centered', 46, 54)] {'unknown_reject': 7, 'known_accept': 393, 'known_accept_correct': 341}

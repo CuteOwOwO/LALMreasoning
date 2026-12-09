@@ -1,0 +1,1 @@
+{"sample_id": "cat_35_tts", "pair_id": "cat_35", "concept": "cat", "split": "test", "modality": "tts", "condition": "baseline", "alpha": 0.0, "task": "reasoning", "response": "(d)", "prediction": "d", "gold": "c", "correct": false, "generated_tokens": [1500, 8, 151645], "hit_token_limit": false, "patched_positions": 43, "seconds": 0.182}

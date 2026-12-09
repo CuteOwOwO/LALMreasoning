@@ -1,0 +1,1 @@
+{"sample_id": "cat_31_tts", "pair_id": "cat_31", "concept": "cat", "split": "test", "modality": "tts", "condition": "random1", "alpha": 1.0, "task": "reasoning", "response": "(d) Purring", "prediction": "d", "gold": "d", "correct": true, "generated_tokens": [1500, 8, 393, 20449, 151645], "hit_token_limit": false, "patched_positions": 27, "seconds": 0.237}

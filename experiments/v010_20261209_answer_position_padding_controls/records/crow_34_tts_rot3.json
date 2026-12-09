@@ -1,0 +1,1 @@
+{"case_id": "crow_34_tts_rot3", "sample_id": "crow_34_tts", "pair_id": "crow_34", "concept": "crow", "modality": "tts", "variant": "rot3", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Perch", "output_token_ids": [1337, 8, 3616, 331, 151645], "input_tokens": 187, "hit_token_limit": false, "copied_from_v007": false}

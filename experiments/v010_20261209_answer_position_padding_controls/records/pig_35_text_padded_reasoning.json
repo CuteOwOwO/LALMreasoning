@@ -1,0 +1,1 @@
+{"case_id": "pig_35_text_padded_reasoning", "sample_id": "pig_35_text", "pair_id": "pig_35", "concept": "pig", "modality": "text", "variant": "padded", "task": "reasoning", "gold": "b", "prediction": "d", "correct": false, "response": "(d) Herbivore", "output_token_ids": [1500, 8, 73856, 344, 460, 151645], "hit_token_limit": false, "copied_from_v007": true}

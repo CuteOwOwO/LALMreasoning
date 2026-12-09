@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-09",
+  "selection": "v007 all three native recognition correct; fixed before v012 outcomes, post hoc supplementary subset",
+  "pair_ids": [
+    "cat_30",
+    "cat_31",
+    "cat_33",
+    "cat_34",
+    "cat_35",
+    "cow_30",
+    "cow_31",
+    "cow_32",
+    "cow_33",
+    "cow_34",
+    "cow_35",
+    "crow_30",
+    "crow_31",
+    "crow_32",
+    "crow_33",
+    "crow_34",
+    "crow_35",
+    "dog_30",
+    "dog_31",
+    "dog_32",
+    "dog_33",
+    "dog_34",
+    "dog_35",
+    "frog_30",
+    "frog_31",
+    "frog_32",
+    "frog_33",
+    "frog_34",
+    "frog_35",
+    "hen_32",
+    "hen_33",
+    "hen_34",
+    "hen_35",
+    "pig_30",
+    "pig_31",
+    "pig_33",
+    "pig_34",
+    "pig_35",
+    "rooster_30",
+    "rooster_31",
+    "rooster_32",
+    "rooster_33",
+    "rooster_34",
+    "rooster_35",
+    "sheep_30",
+    "sheep_31",
+    "sheep_32",
+    "sheep_33",
+    "sheep_34",
+    "sheep_35"
+  ],
+  "n_pairs": 50,
+  "by_modality": {
+    "sound": {
+      "correct": 101,
+      "n": 200,
+      "accuracy": 0.505,
+      "concept_cluster_ci": [
+        0.4,
+        0.6078431372549019
+      ]
+    },
+    "text": {
+      "correct": 115,
+      "n": 200,
+      "accuracy": 0.575,
+      "concept_cluster_ci": [
+        0.44387755102040816,
+        0.6875
+      ]
+    },
+    "tts": {
+      "correct": 92,
+      "n": 200,
+      "accuracy": 0.46,
+      "concept_cluster_ci": [
+        0.36763955582232893,
+        0.5561344820947245
+      ]
+    }
+  },
+  "gaps": {
+    "text_vs_sound": {
+      "gap": 0.07,
+      "concept_cluster_ci": [
+        -0.034330882352941176,
+        0.17708333333333334
+      ]
+    },
+    "text_vs_tts": {
+      "gap": 0.115,
+      "concept_cluster_ci": [
+        0.029411764705882353,
+        0.20918367346938777
+      ]
+    },
+    "tts_vs_sound": {
+      "gap": -0.045,
+      "concept_cluster_ci": [
+        -0.11057692307692307,
+        0.025
+      ]
+    }
+  }
+}

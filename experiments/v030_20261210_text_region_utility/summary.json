@@ -1,0 +1,166 @@
+{
+  "scopes": {
+    "all": {
+      "n": 54,
+      "inside": {
+        "sound": 0,
+        "text": 54,
+        "tts": 0
+      },
+      "hits": {
+        "sound": 112,
+        "text": 128,
+        "tts": 103,
+        "question_only": 80
+      },
+      "four_right_outside": {
+        "sound": 12,
+        "text": 0,
+        "tts": 8
+      },
+      "four_right_outside_blank_zero": {
+        "sound": [
+          "cat_31"
+        ],
+        "text": [],
+        "tts": []
+      },
+      "text_comparison": {
+        "sound": {
+          "win": 10,
+          "tie": 26,
+          "loss": 18,
+          "win_by_four": [],
+          "loss_by_four": [
+            "hen_35"
+          ]
+        },
+        "tts": {
+          "win": 6,
+          "tie": 29,
+          "loss": 19,
+          "win_by_four": [],
+          "loss_by_four": [
+            "frog_34",
+            "hen_35"
+          ]
+        }
+      },
+      "choice": {
+        "relative": {
+          "selected": {
+            "sound": 32,
+            "tts": 22
+          },
+          "near_hits": 107,
+          "far_hits": 108,
+          "gain_vs_random_pp": -0.23148148148148148,
+          "interval_pp": [
+            -3.009259259259259,
+            2.5462962962962963
+          ]
+        },
+        "raw": {
+          "selected": {
+            "sound": 6,
+            "tts": 48
+          },
+          "near_hits": 103,
+          "far_hits": 112,
+          "gain_vs_random_pp": -2.0833333333333335,
+          "interval_pp": [
+            -4.62962962962963,
+            0.6944444444444444
+          ]
+        }
+      }
+    },
+    "recognized": {
+      "n": 50,
+      "inside": {
+        "sound": 0,
+        "text": 50,
+        "tts": 0
+      },
+      "hits": {
+        "sound": 101,
+        "text": 115,
+        "tts": 92,
+        "question_only": 73
+      },
+      "four_right_outside": {
+        "sound": 11,
+        "text": 0,
+        "tts": 8
+      },
+      "four_right_outside_blank_zero": {
+        "sound": [
+          "cat_31"
+        ],
+        "text": [],
+        "tts": []
+      },
+      "text_comparison": {
+        "sound": {
+          "win": 10,
+          "tie": 24,
+          "loss": 16,
+          "win_by_four": [],
+          "loss_by_four": [
+            "hen_35"
+          ]
+        },
+        "tts": {
+          "win": 5,
+          "tie": 28,
+          "loss": 17,
+          "win_by_four": [],
+          "loss_by_four": [
+            "frog_34",
+            "hen_35"
+          ]
+        }
+      },
+      "choice": {
+        "relative": {
+          "selected": {
+            "sound": 30,
+            "tts": 20
+          },
+          "near_hits": 98,
+          "far_hits": 95,
+          "gain_vs_random_pp": 0.75,
+          "interval_pp": [
+            -2.5521033885252202,
+            4.0
+          ]
+        },
+        "raw": {
+          "selected": {
+            "sound": 6,
+            "tts": 44
+          },
+          "near_hits": 92,
+          "far_hits": 101,
+          "gain_vs_random_pp": -2.25,
+          "interval_pp": [
+            -5.637254901960785,
+            1.3888888888888888
+          ]
+        }
+      }
+    }
+  },
+  "seed": 20261210,
+  "numpy": "2.2.6",
+  "model": "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/features_index.jsonl": "2a50b815e41f2661df57e6e5bfdd5eda81ebe47ba7ca26f5b2bc6ec06fd9e987",
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/manifest.jsonl": "eded87259fc2ecc11e08151267ac4c95e5403344a24237a18073e17511f73d87",
+    "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/predictions.jsonl": "c66e2114784e37fd624b3037e629b0aaa067860d67653a90cac4049a2063dfab",
+    "/home/i_Angus/angus_LALM/experiments/v012_20261209_modality_neutral_questions/predictions.jsonl": "62e8c9c9c007846ed7f69229d61f2797cdde501e4035a8f3ea183c1089136c9d",
+    "/home/i_Angus/angus_LALM/experiments/v030_20261210_text_region_utility/selected.json": "02a61b0cb51eec7d20e5b52ef37fbe6e0e8e24bfd038afea286a12510ccc980d",
+    "/home/i_Angus/angus_LALM/experiments/v030_20261210_text_region_utility/analyze.py": "57d697e479946039277e39738806fa8de9d65b615b1e56617df2213a1a16c517",
+    "/home/i_Angus/angus_LALM/experiments/v030_20261210_text_region_utility/protocol.md": "b4bab40e29475842561332118c01a58c562d676be0989c62160da5586d6999da"
+  }
+}

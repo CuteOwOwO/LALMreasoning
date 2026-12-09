@@ -1,0 +1,1 @@
+{"sample_id": "sheep_30_sound", "pair_id": "sheep_30", "concept": "sheep", "split": "test", "modality": "sound", "condition": "random1", "alpha": 1.0, "task": "reasoning", "response": "(b) Grazing", "prediction": "b", "gold": "b", "correct": true, "generated_tokens": [1883, 8, 92930, 287, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.284}

@@ -1,0 +1,1 @@
+{"case_id": "cat_34_tts_rot2", "sample_id": "cat_34_tts", "pair_id": "cat_34", "concept": "cat", "modality": "tts", "variant": "rot2", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Swimming", "output_token_ids": [1500, 8, 74700, 151645], "input_tokens": 197, "hit_token_limit": false, "copied_from_v007": false}

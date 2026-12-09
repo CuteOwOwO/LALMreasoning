@@ -1,0 +1,1 @@
+{"case_id": "frog_34_text_rot2", "sample_id": "frog_34_text", "pair_id": "frog_34", "concept": "frog", "modality": "text", "variant": "rot2", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Webbed feet.", "output_token_ids": [1337, 8, 4895, 2721, 7541, 13, 151645], "input_tokens": 94, "hit_token_limit": false, "copied_from_v007": false}

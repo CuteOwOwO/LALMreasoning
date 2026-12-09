@@ -1,0 +1,1 @@
+{"case_id": "hen_35_question_only_rot2", "sample_id": "hen_35_question_only", "pair_id": "hen_35", "concept": "hen", "modality": "text", "variant": "rot2", "task": "reasoning", "gold": "d", "prediction": "c", "correct": false, "response": "(c) Croaking", "output_token_ids": [1337, 8, 24592, 1765, 151645], "input_tokens": 80, "hit_token_limit": false, "copied_from_v007": false}

@@ -1,0 +1,21 @@
+{
+  "case_id": "cow_33_text_recognition",
+  "sample_id": "cow_33_text",
+  "pair_id": "cow_33",
+  "concept": "cow",
+  "modality": "text",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "b",
+  "prediction": "b",
+  "correct": true,
+  "response": "(B) cow",
+  "output_token_ids": [
+    5349,
+    8,
+    19362,
+    151645
+  ],
+  "input_tokens": 118,
+  "hit_token_limit": false
+}

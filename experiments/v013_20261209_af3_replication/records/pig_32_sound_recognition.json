@@ -1,0 +1,21 @@
+{
+  "case_id": "pig_32_sound_recognition",
+  "sample_id": "pig_32_sound",
+  "pair_id": "pig_32",
+  "concept": "pig",
+  "modality": "sound",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "g",
+  "prediction": "d",
+  "correct": false,
+  "response": "(D) dog",
+  "output_token_ids": [
+    5432,
+    8,
+    5562,
+    151645
+  ],
+  "input_tokens": 231,
+  "hit_token_limit": false
+}

@@ -1,0 +1,1 @@
+{"case_id": "cow_33_text_padded_recognition", "sample_id": "cow_33_text", "pair_id": "cow_33", "concept": "cow", "modality": "text", "variant": "padded", "task": "recognition", "gold": "b", "prediction": "b", "correct": true, "response": "(b) cow", "output_token_ids": [1883, 8, 19362, 151645], "hit_token_limit": false, "copied_from_v007": true}

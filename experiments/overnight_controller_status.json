@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "stages": [
+    "v007_analysis",
+    "v008_extract",
+    "v008_analysis",
+    "v008_compare"
+  ]
+}

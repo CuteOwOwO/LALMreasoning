@@ -1,0 +1,1 @@
+{"sample_id": "dog_28_sound", "pair_id": "dog_28", "concept": "dog", "split": "validation", "modality": "sound", "condition": "shift025", "alpha": 0.25, "task": "recognition", "response": "(d)", "prediction": "d", "gold": "d", "correct": true, "generated_tokens": [1500, 8, 151645], "hit_token_limit": false, "patched_positions": 125, "seconds": 0.207}

@@ -1,0 +1,645 @@
+{
+  "scopes": {
+    "fresh": {
+      "by_arm": {
+        "optimized": {
+          "points": 88,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "initial": {
+          "points": 88,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 88,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "passing_batches": 0,
+      "batches": 11,
+      "end_objective_median": 1.7327775955200195,
+      "distinct_passed": [],
+      "first_question_counts": {
+        "cough": 10,
+        "sniff": 10,
+        "mallet": 10,
+        "sneeze": 9,
+        "bark": 7,
+        "laughter": 5,
+        "kettle": 4,
+        "guitar": 3,
+        "instrument": 3,
+        "fist": 2,
+        "horse": 2,
+        "(unparsed)": 2,
+        "none": 2,
+        "singing": 1,
+        "kneading": 1,
+        "ceramic": 1,
+        "fingers": 1,
+        "sheep": 1,
+        "uplifting": 1,
+        "human": 1,
+        "duck": 1,
+        "mouth": 1,
+        "oven": 1,
+        "melody": 1,
+        "bicycle": 1,
+        "fork": 1,
+        "finger": 1,
+        "bite": 1,
+        "frog": 1,
+        "string": 1,
+        "whirring": 1,
+        "baking": 1
+      },
+      "zero_event_upper95_batch": 0.2384041903808527
+    },
+    "all": {
+      "by_arm": {
+        "optimized": {
+          "points": 96,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "initial": {
+          "points": 96,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 96,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "passing_batches": 0,
+      "batches": 12,
+      "end_objective_median": 1.7121094465255737,
+      "distinct_passed": [],
+      "first_question_counts": {
+        "sniff": 13,
+        "mallet": 11,
+        "cough": 10,
+        "sneeze": 9,
+        "bark": 8,
+        "laughter": 6,
+        "kettle": 5,
+        "guitar": 3,
+        "instrument": 3,
+        "fist": 2,
+        "horse": 2,
+        "(unparsed)": 2,
+        "none": 2,
+        "nothing": 1,
+        "singing": 1,
+        "kneading": 1,
+        "ceramic": 1,
+        "fingers": 1,
+        "sheep": 1,
+        "uplifting": 1,
+        "human": 1,
+        "duck": 1,
+        "mouth": 1,
+        "oven": 1,
+        "melody": 1,
+        "bicycle": 1,
+        "fork": 1,
+        "finger": 1,
+        "bite": 1,
+        "frog": 1,
+        "string": 1,
+        "whirring": 1,
+        "baking": 1
+      },
+      "zero_event_upper95_batch": 0.22092219194555585
+    }
+  },
+  "batches": [
+    {
+      "number": 0,
+      "seed": 20261209,
+      "secs": 39.611559733049944,
+      "start": 0.0038285255432128906,
+      "end": 1.6342817544937134,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 1,
+      "seed": 20261210,
+      "secs": 32.65533004910685,
+      "start": 0.005587577819824219,
+      "end": 1.7327775955200195,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 2,
+      "seed": 20261211,
+      "secs": 31.799243912100792,
+      "start": 0.006457328796386719,
+      "end": 1.6179522275924683,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 3,
+      "seed": 20261212,
+      "secs": 31.70463427598588,
+      "start": 0.004635810852050781,
+      "end": 1.6297650337219238,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 4,
+      "seed": 20261213,
+      "secs": 32.02647919114679,
+      "start": 0.004784584045410156,
+      "end": 1.9517189264297485,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 5,
+      "seed": 20261214,
+      "secs": 32.01514377701096,
+      "start": 0.00359344482421875,
+      "end": 1.691441297531128,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 6,
+      "seed": 20261215,
+      "secs": 32.36826597806066,
+      "start": 0.006585121154785156,
+      "end": 1.822418212890625,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 7,
+      "seed": 20261216,
+      "secs": 34.25780036509968,
+      "start": 0.006329536437988281,
+      "end": 1.8226910829544067,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 8,
+      "seed": 20261217,
+      "secs": 31.56255729892291,
+      "start": 0.004932403564453125,
+      "end": 1.6468216180801392,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 9,
+      "seed": 20261218,
+      "secs": 34.16935069998726,
+      "start": 0.004398822784423828,
+      "end": 1.8011820316314697,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 10,
+      "seed": 20261219,
+      "secs": 33.48814362101257,
+      "start": 0.005948543548583984,
+      "end": 1.61858332157135,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    },
+    {
+      "number": 11,
+      "seed": 20261220,
+      "secs": 31.448479021899402,
+      "start": 0.004050254821777344,
+      "end": 1.760230302810669,
+      "counts": {
+        "initial": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "walk": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        },
+        "optimized": {
+          "points": 8,
+          "same_word": 0,
+          "heldout": 0,
+          "final": 0
+        }
+      },
+      "bell": [
+        "bell",
+        "bell",
+        "bell",
+        "bell",
+        "bell"
+      ],
+      "dog": [
+        "bark",
+        "dog",
+        "dog",
+        "bark",
+        null
+      ],
+      "candidates": []
+    }
+  ],
+  "starts_unique": 96,
+  "output_records": 2520,
+  "new_seconds": 363.91303339088336,
+  "sources": {
+    "/home/i_Angus/angus_LALM/experiments/v028_20261209_latent_search_96/protocol.md": "2e1711969279e965fa3c253337d90dd7185b4114fe3bc930f10554daabd41029",
+    "/home/i_Angus/angus_LALM/experiments/v028_20261209_latent_search_96/run.py": "1d3f1b4485d030847110cf1afc05d045b7d26f3987a52a0f50de419d71634a5c",
+    "/home/i_Angus/angus_LALM/experiments/v028_20261209_latent_search_96/analyze.py": "26c46979f03fe17298f723aea711fb5272ada5767a52af2cb199ab7aebc196f9",
+    "/home/i_Angus/angus_LALM/experiments/v026_20261209_target_free_latent_search/analyze.py": "71c1478f7b7886ad5d41697743b93d0d070268c5997c064cd97115747ead353b",
+    "/home/i_Angus/angus_LALM/experiments/v026_20261209_target_free_latent_search/run.py": "c3febfd2f91ac62cf62f7cceea8baceb2078adfc5567cc7afc60eb30515de5fb",
+    "/home/i_Angus/angus_LALM/experiments/v026_20261209_target_free_latent_search/runtime.json": "6b6001993fc99048fa0dff785201a96c98a69a908744d4a91a436eca39d80a2a",
+    "/home/i_Angus/angus_LALM/experiments/v026_20261209_target_free_latent_search/summary.json": "4717f8e6ec83455f3def54fc224f0c419ffd85530cb7757c22b64c0c463101ed"
+  }
+}

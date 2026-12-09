@@ -1,0 +1,571 @@
+[
+  {
+    "sample_id": "cat_30_sound",
+    "task": "recognition",
+    "response": "(a)",
+    "output_token_ids": [
+      2877,
+      8,
+      151645
+    ],
+    "old_response": "(a)",
+    "prediction": "a",
+    "gold": "a",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "cat_30_sound",
+    "task": "reasoning",
+    "response": "(b)",
+    "output_token_ids": [
+      1883,
+      8,
+      151645
+    ],
+    "old_response": "(b)",
+    "prediction": "b",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "cat_30_tts",
+    "task": "recognition",
+    "response": "(a)",
+    "output_token_ids": [
+      2877,
+      8,
+      151645
+    ],
+    "old_response": "(a)",
+    "prediction": "a",
+    "gold": "a",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "cat_30_tts",
+    "task": "reasoning",
+    "response": "(b)",
+    "output_token_ids": [
+      1883,
+      8,
+      151645
+    ],
+    "old_response": "(b)",
+    "prediction": "b",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "cow_30_sound",
+    "task": "recognition",
+    "response": "(b)",
+    "output_token_ids": [
+      1883,
+      8,
+      151645
+    ],
+    "old_response": "(b)",
+    "prediction": "b",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "cow_30_sound",
+    "task": "reasoning",
+    "response": "(d) Chewing cud",
+    "output_token_ids": [
+      1500,
+      8,
+      910,
+      78410,
+      78587,
+      151645
+    ],
+    "old_response": "(d) Chewing cud",
+    "prediction": "d",
+    "gold": "d",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "cow_30_tts",
+    "task": "recognition",
+    "response": "(b)",
+    "output_token_ids": [
+      1883,
+      8,
+      151645
+    ],
+    "old_response": "(b)",
+    "prediction": "b",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "cow_30_tts",
+    "task": "reasoning",
+    "response": "(d) Chewing cud",
+    "output_token_ids": [
+      1500,
+      8,
+      910,
+      78410,
+      78587,
+      151645
+    ],
+    "old_response": "(d) Chewing cud",
+    "prediction": "d",
+    "gold": "d",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "crow_30_sound",
+    "task": "recognition",
+    "response": "(c)",
+    "output_token_ids": [
+      1337,
+      8,
+      151645
+    ],
+    "old_response": "(c)",
+    "prediction": "c",
+    "gold": "c",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "crow_30_sound",
+    "task": "reasoning",
+    "response": "(c) Hooves",
+    "output_token_ids": [
+      1337,
+      8,
+      17275,
+      10088,
+      151645
+    ],
+    "old_response": "(c) Hooves",
+    "prediction": "c",
+    "gold": "a",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "crow_30_tts",
+    "task": "recognition",
+    "response": "(c)",
+    "output_token_ids": [
+      1337,
+      8,
+      151645
+    ],
+    "old_response": "(c)",
+    "prediction": "c",
+    "gold": "c",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "crow_30_tts",
+    "task": "reasoning",
+    "response": "(c) Hooves",
+    "output_token_ids": [
+      1337,
+      8,
+      17275,
+      10088,
+      151645
+    ],
+    "old_response": "(c) Hooves",
+    "prediction": "c",
+    "gold": "a",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "dog_30_sound",
+    "task": "recognition",
+    "response": "(d)",
+    "output_token_ids": [
+      1500,
+      8,
+      151645
+    ],
+    "old_response": "(d)",
+    "prediction": "d",
+    "gold": "d",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "dog_30_sound",
+    "task": "reasoning",
+    "response": "(d) Oviparous",
+    "output_token_ids": [
+      1500,
+      8,
+      506,
+      64197,
+      277,
+      782,
+      151645
+    ],
+    "old_response": "(d) Oviparous",
+    "prediction": "d",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "dog_30_tts",
+    "task": "recognition",
+    "response": "(d)",
+    "output_token_ids": [
+      1500,
+      8,
+      151645
+    ],
+    "old_response": "(d)",
+    "prediction": "d",
+    "gold": "d",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "dog_30_tts",
+    "task": "reasoning",
+    "response": "(d)",
+    "output_token_ids": [
+      1500,
+      8,
+      151645
+    ],
+    "old_response": "(d)",
+    "prediction": "d",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "frog_30_sound",
+    "task": "recognition",
+    "response": "(e) Frog",
+    "output_token_ids": [
+      2026,
+      8,
+      71419,
+      151645
+    ],
+    "old_response": "(e) Frog",
+    "prediction": "e",
+    "gold": "e",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "frog_30_sound",
+    "task": "reasoning",
+    "response": "(d)",
+    "output_token_ids": [
+      1500,
+      8,
+      151645
+    ],
+    "old_response": "(d)",
+    "prediction": "d",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "frog_30_tts",
+    "task": "recognition",
+    "response": "(e)",
+    "output_token_ids": [
+      2026,
+      8,
+      151645
+    ],
+    "old_response": "(e)",
+    "prediction": "e",
+    "gold": "e",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "frog_30_tts",
+    "task": "reasoning",
+    "response": "(d)",
+    "output_token_ids": [
+      1500,
+      8,
+      151645
+    ],
+    "old_response": "(d)",
+    "prediction": "d",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "hen_30_sound",
+    "task": "recognition",
+    "response": "(c) crow",
+    "output_token_ids": [
+      1337,
+      8,
+      9276,
+      151645
+    ],
+    "old_response": "(c) crow",
+    "prediction": "c",
+    "gold": "f",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "hen_30_sound",
+    "task": "reasoning",
+    "response": "(d)",
+    "output_token_ids": [
+      1500,
+      8,
+      151645
+    ],
+    "old_response": "(d)",
+    "prediction": "d",
+    "gold": "d",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "hen_30_tts",
+    "task": "recognition",
+    "response": "(f)",
+    "output_token_ids": [
+      955,
+      8,
+      151645
+    ],
+    "old_response": "(f)",
+    "prediction": "f",
+    "gold": "f",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "hen_30_tts",
+    "task": "reasoning",
+    "response": "(d)",
+    "output_token_ids": [
+      1500,
+      8,
+      151645
+    ],
+    "old_response": "(d)",
+    "prediction": "d",
+    "gold": "d",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "pig_30_sound",
+    "task": "recognition",
+    "response": "(g)",
+    "output_token_ids": [
+      3268,
+      8,
+      151645
+    ],
+    "old_response": "(g)",
+    "prediction": "g",
+    "gold": "g",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "pig_30_sound",
+    "task": "reasoning",
+    "response": "(c) Oviparous",
+    "output_token_ids": [
+      1337,
+      8,
+      506,
+      64197,
+      277,
+      782,
+      151645
+    ],
+    "old_response": "(c) Oviparous",
+    "prediction": "c",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "pig_30_tts",
+    "task": "recognition",
+    "response": "(g)",
+    "output_token_ids": [
+      3268,
+      8,
+      151645
+    ],
+    "old_response": "(g)",
+    "prediction": "g",
+    "gold": "g",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "pig_30_tts",
+    "task": "reasoning",
+    "response": "(c) Oviparous",
+    "output_token_ids": [
+      1337,
+      8,
+      506,
+      64197,
+      277,
+      782,
+      151645
+    ],
+    "old_response": "(c) Oviparous",
+    "prediction": "c",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "rooster_30_sound",
+    "task": "recognition",
+    "response": "(h)",
+    "output_token_ids": [
+      3203,
+      8,
+      151645
+    ],
+    "old_response": "(h)",
+    "prediction": "h",
+    "gold": "h",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "rooster_30_sound",
+    "task": "reasoning",
+    "response": "(d)",
+    "output_token_ids": [
+      1500,
+      8,
+      151645
+    ],
+    "old_response": "(d)",
+    "prediction": "d",
+    "gold": "d",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "rooster_30_tts",
+    "task": "recognition",
+    "response": "(h)",
+    "output_token_ids": [
+      3203,
+      8,
+      151645
+    ],
+    "old_response": "(h)",
+    "prediction": "h",
+    "gold": "h",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "rooster_30_tts",
+    "task": "reasoning",
+    "response": "(c)",
+    "output_token_ids": [
+      1337,
+      8,
+      151645
+    ],
+    "old_response": "(c)",
+    "prediction": "c",
+    "gold": "d",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "sheep_30_sound",
+    "task": "recognition",
+    "response": "(i) sheep",
+    "output_token_ids": [
+      1956,
+      8,
+      31912,
+      151645
+    ],
+    "old_response": "(i) sheep",
+    "prediction": "i",
+    "gold": "i",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "sheep_30_sound",
+    "task": "reasoning",
+    "response": "(b) Grazing",
+    "output_token_ids": [
+      1883,
+      8,
+      92930,
+      287,
+      151645
+    ],
+    "old_response": "(b) Grazing",
+    "prediction": "b",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "sheep_30_tts",
+    "task": "recognition",
+    "response": "(i)",
+    "output_token_ids": [
+      1956,
+      8,
+      151645
+    ],
+    "old_response": "(i)",
+    "prediction": "i",
+    "gold": "i",
+    "response_equal": true,
+    "correctness_equal": true
+  },
+  {
+    "sample_id": "sheep_30_tts",
+    "task": "reasoning",
+    "response": "(b) Grazing",
+    "output_token_ids": [
+      1883,
+      8,
+      92930,
+      287,
+      151645
+    ],
+    "old_response": "(b) Grazing",
+    "prediction": "b",
+    "gold": "b",
+    "response_equal": true,
+    "correctness_equal": true
+  }
+]

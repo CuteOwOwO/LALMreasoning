@@ -1,0 +1,1 @@
+{"case_id": "frog_33_tts_padded_reasoning", "sample_id": "frog_33_tts", "pair_id": "frog_33", "concept": "frog", "modality": "tts", "variant": "padded", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d)", "output_token_ids": [1500, 8, 151645], "input_tokens": 532, "hit_token_limit": false, "copied_from_v007": false}

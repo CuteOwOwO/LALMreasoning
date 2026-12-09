@@ -1,0 +1,1 @@
+{"sample_id": "cow_34_sound", "pair_id": "cow_34", "concept": "cow", "split": "test", "modality": "sound", "condition": "baseline", "alpha": 0.0, "task": "reasoning", "response": "(c)", "prediction": "c", "gold": "a", "correct": false, "generated_tokens": [1337, 8, 151645], "hit_token_limit": false, "patched_positions": 40, "seconds": 0.241}

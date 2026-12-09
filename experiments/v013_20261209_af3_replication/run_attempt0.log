@@ -1,0 +1,26 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights:   2%|▏         | 16/830 [00:00<00:05, 158.50it/s]Loading weights:   4%|▍         | 33/830 [00:00<00:04, 159.51it/s]Loading weights:   6%|▌         | 49/830 [00:00<00:05, 145.03it/s]Loading weights:   8%|▊         | 64/830 [00:00<00:05, 134.16it/s]Loading weights:  10%|▉         | 82/830 [00:00<00:05, 145.56it/s]Loading weights:  15%|█▌        | 126/830 [00:00<00:03, 228.94it/s]Loading weights:  18%|█▊        | 150/830 [00:01<00:05, 122.43it/s]Loading weights:  21%|██        | 174/830 [00:01<00:04, 131.72it/s]Loading weights:  27%|██▋       | 228/830 [00:01<00:03, 188.49it/s]Loading weights:  30%|███       | 251/830 [00:01<00:04, 127.74it/s]Loading weights:  32%|███▏      | 269/830 [00:01<00:04, 127.44it/s]Loading weights:  35%|███▍      | 290/830 [00:02<00:04, 128.59it/s]Loading weights:  37%|███▋      | 306/830 [00:02<00:07, 66.32it/s] Loading weights:  38%|███▊      | 318/830 [00:02<00:07, 69.52it/s]Loading weights:  40%|███▉      | 331/830 [00:02<00:06, 75.97it/s]Loading weights:  42%|████▏     | 350/830 [00:03<00:05, 93.70it/s]Loading weights:  44%|████▍     | 365/830 [00:03<00:04, 96.49it/s]Loading weights:  46%|████▌     | 378/830 [00:03<00:05, 76.54it/s]Loading weights:  47%|████▋     | 388/830 [00:03<00:06, 73.10it/s]Loading weights:  48%|████▊     | 397/830 [00:03<00:06, 66.41it/s]Loading weights:  49%|████▉     | 406/830 [00:03<00:06, 69.62it/s]Loading weights:  50%|████▉     | 414/830 [00:04<00:06, 65.35it/s]Loading weights:  51%|█████     | 422/830 [00:04<00:05, 68.08it/s]Loading weights:  55%|█████▍    | 453/830 [00:04<00:03, 104.86it/s]Loading weights:  56%|█████▌    | 464/830 [00:04<00:05, 68.26it/s] Loading weights:  58%|█████▊    | 485/830 [00:04<00:03, 89.88it/s]Loading weights:  60%|█████▉    | 497/830 [00:04<00:03, 90.15it/s]Loading weights:  61%|██████    | 508/830 [00:05<00:05, 63.77it/s]Loading weights:  62%|██████▏   | 517/830 [00:05<00:05, 60.91it/s]Loading weights:  65%|██████▍   | 536/830 [00:05<00:03, 82.59it/s]Loading weights:  66%|██████▌   | 547/830 [00:05<00:03, 82.38it/s]Loading weights:  67%|██████▋   | 557/830 [00:06<00:04, 55.73it/s]Loading weights:  68%|██████▊   | 565/830 [00:06<00:04, 55.93it/s]Loading weights:  70%|██████▉   | 577/830 [00:06<00:03, 66.44it/s]Loading weights:  71%|███████   | 586/830 [00:06<00:05, 45.93it/s]Loading weights:  71%|███████▏  | 593/830 [00:06<00:05, 47.35it/s]Loading weights:  79%|███████▉  | 654/830 [00:06<00:01, 135.93it/s]Loading weights:  81%|████████  | 672/830 [00:07<00:01, 85.81it/s] Loading weights:  88%|████████▊ | 734/830 [00:07<00:00, 158.22it/s]Loading weights:  92%|█████████▏| 761/830 [00:07<00:00, 167.68it/s]Loading weights:  95%|█████████▌| 792/830 [00:07<00:00, 186.46it/s]Loading weights: 100%|██████████| 830/830 [00:07<00:00, 105.38it/s]
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v013_20261209_af3_replication/run.py", line 114, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/i_Angus/angus_LALM/experiments/v013_20261209_af3_replication/run.py", line 33, in main
+    save(ROOT/'loading_info.json',info)
+  File "/home/i_Angus/angus_LALM/experiments/v013_20261209_af3_replication/run.py", line 14, in save
+    p=Path(p);tmp=p.with_suffix('.tmp');tmp.write_text(json.dumps(v,indent=2)+'\n');os.replace(tmp,p)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/local/i_Angus/audio_model_setup/venvs/modern-omni/lib/python3.11/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/mnt/local/i_Angus/audio_model_setup/venvs/modern-omni/lib/python3.11/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/mnt/local/i_Angus/audio_model_setup/venvs/modern-omni/lib/python3.11/json/encoder.py", line 432, in _iterencode
+    yield from _iterencode_dict(o, _current_indent_level)
+  File "/mnt/local/i_Angus/audio_model_setup/venvs/modern-omni/lib/python3.11/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/mnt/local/i_Angus/audio_model_setup/venvs/modern-omni/lib/python3.11/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/mnt/local/i_Angus/audio_model_setup/venvs/modern-omni/lib/python3.11/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type set is not JSON serializable

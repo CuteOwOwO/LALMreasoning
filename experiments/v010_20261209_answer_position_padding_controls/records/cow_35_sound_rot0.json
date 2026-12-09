@@ -1,0 +1,1 @@
+{"case_id": "cow_35_sound_rot0", "sample_id": "cow_35_sound", "pair_id": "cow_35", "concept": "cow", "modality": "sound", "variant": "rot0", "task": "reasoning", "gold": "a", "prediction": "d", "correct": false, "response": "(d) Insect trap", "output_token_ids": [1500, 8, 758, 9687, 22862, 151645], "hit_token_limit": false, "copied_from_v007": true}

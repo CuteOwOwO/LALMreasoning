@@ -1,0 +1,32 @@
+{
+  "case_id": "rooster_35_sound_rot1_direct",
+  "sample_id": "rooster_35_sound",
+  "pair_id": "rooster_35",
+  "concept": "rooster",
+  "modality": "sound",
+  "variant": "rot1",
+  "task": "reasoning",
+  "gold": "d",
+  "prediction": "d",
+  "correct": true,
+  "response": "(d)",
+  "output_token_ids": [
+    1500,
+    8,
+    151645
+  ],
+  "input_tokens": 217,
+  "hit_token_limit": false,
+  "copied_from_v007": false,
+  "copied_from_v012": true,
+  "cache_reused": false,
+  "condition": "direct",
+  "stage1_correct": true,
+  "inferred_concept": "rooster",
+  "rotated_concept": "sheep",
+  "stage2_text": "",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/rooster_35_sound.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 227
+}

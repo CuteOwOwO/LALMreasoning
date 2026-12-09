@@ -1,0 +1,1 @@
+{"sample_id": "frog_29_sound", "pair_id": "frog_29", "concept": "frog", "split": "validation", "modality": "sound", "condition": "shift050", "alpha": 0.5, "task": "recognition", "response": "(e) frog", "prediction": "e", "gold": "e", "correct": true, "generated_tokens": [2026, 8, 59881, 151645], "hit_token_limit": false, "patched_positions": 20, "seconds": 0.199}

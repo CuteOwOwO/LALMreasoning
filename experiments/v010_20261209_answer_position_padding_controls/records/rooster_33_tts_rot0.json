@@ -1,0 +1,1 @@
+{"case_id": "rooster_33_tts_rot0", "sample_id": "rooster_33_tts", "pair_id": "rooster_33", "concept": "rooster", "modality": "tts", "variant": "rot0", "task": "reasoning", "gold": "b", "prediction": "c", "correct": false, "response": "(c)", "output_token_ids": [1337, 8, 151645], "hit_token_limit": false, "copied_from_v007": true}

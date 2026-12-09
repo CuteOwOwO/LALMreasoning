@@ -1,0 +1,1 @@
+{"case_id": "crow_30_question_only_rot1", "sample_id": "crow_30_question_only", "pair_id": "crow_30", "concept": "crow", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "d", "prediction": "d", "correct": true, "response": "(d) Wings", "output_token_ids": [1500, 8, 45097, 151645], "input_tokens": 80, "hit_token_limit": false, "copied_from_v007": false}

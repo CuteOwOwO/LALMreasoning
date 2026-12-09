@@ -1,0 +1,8 @@
+{
+  "rendered_example": "<|im_start|>user\nFirst animal: cat. Second animal: cat. Third animal: cat. Fourth animal: cat.\nCompare the first pair (first and second animals) and the second pair (third and fourth animals). A pair matches when its two animal names are exactly equal. Answer YES if both pairs match or if neither pair matches. Otherwise answer NO. Answer only YES or NO.<|im_end|>\n<|im_start|>assistant\n",
+  "input_tokens": 82,
+  "full_task_in_tokenized_input": true,
+  "detected_information_request_count": 219,
+  "n": 729,
+  "note": "Heuristic refusal detection, not a replacement for answer scoring"
+}

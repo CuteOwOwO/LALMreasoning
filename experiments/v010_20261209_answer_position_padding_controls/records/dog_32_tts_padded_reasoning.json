@@ -1,0 +1,1 @@
+{"case_id": "dog_32_tts_padded_reasoning", "sample_id": "dog_32_tts", "pair_id": "dog_32", "concept": "dog", "modality": "tts", "variant": "padded", "task": "reasoning", "gold": "c", "prediction": "d", "correct": false, "response": "(d)", "output_token_ids": [1500, 8, 151645], "input_tokens": 545, "hit_token_limit": false, "copied_from_v007": false}

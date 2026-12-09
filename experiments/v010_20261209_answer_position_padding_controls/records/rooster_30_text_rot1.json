@@ -1,0 +1,1 @@
+{"case_id": "rooster_30_text_rot1", "sample_id": "rooster_30_text", "pair_id": "rooster_30", "concept": "rooster", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Omnivore", "output_token_ids": [1337, 8, 89834, 344, 460, 151645], "input_tokens": 109, "hit_token_limit": false, "copied_from_v007": false}

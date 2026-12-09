@@ -1,0 +1,1730 @@
+[
+  {
+    "pair": "cat_30",
+    "c": "cat",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 4,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 1.9715499569763186,
+        "z": -0.9027955822894737
+      },
+      "text": {
+        "scaled": 0.9280453112261463,
+        "z": -0.831193817826104
+      },
+      "tts": {
+        "scaled": 2.0355353836399126,
+        "z": 0.8721668845422017
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "sound"
+  },
+  {
+    "pair": "cat_31",
+    "c": "cat",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 3,
+      "question_only": 0
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1903120206887614,
+        "z": 1.5800088261682106
+      },
+      "text": {
+        "scaled": 1.3348752432070274,
+        "z": 2.4153497623640754
+      },
+      "tts": {
+        "scaled": 2.102415865150099,
+        "z": 1.4080664398493323
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "cat_32",
+    "c": "cat",
+    "all_recognized": false,
+    "hits": {
+      "sound": 3,
+      "text": 3,
+      "tts": 3,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0576443259685053,
+        "z": 0.07431843487467178
+      },
+      "text": {
+        "scaled": 1.0344396174197452,
+        "z": 0.01784339548751565
+      },
+      "tts": {
+        "scaled": 1.9178347533287223,
+        "z": -0.07094408025444245
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "cat_33",
+    "c": "cat",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 2,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.058737486677626,
+        "z": 0.08672508428041699
+      },
+      "text": {
+        "scaled": 0.9683670300253201,
+        "z": -0.509422465673374
+      },
+      "tts": {
+        "scaled": 1.9229812834619215,
+        "z": -0.02970599183942191
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "cat_34",
+    "c": "cat",
+    "all_recognized": true,
+    "hits": {
+      "sound": 3,
+      "text": 3,
+      "tts": 3,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0131199164957576,
+        "z": -0.43100409795817923
+      },
+      "text": {
+        "scaled": 1.1815279183705814,
+        "z": 1.1916227603634006
+      },
+      "tts": {
+        "scaled": 1.9880946280552785,
+        "z": 0.492033858475881
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "cat_35",
+    "c": "cat",
+    "all_recognized": true,
+    "hits": {
+      "sound": 0,
+      "text": 1,
+      "tts": 1,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1889496827313772,
+        "z": 1.5645471934289585
+      },
+      "text": {
+        "scaled": 0.9715215811096635,
+        "z": -0.48424883225512727
+      },
+      "tts": {
+        "scaled": 1.9570382287944648,
+        "z": 0.2431853128688051
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "cow_30",
+    "c": "cow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 4,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0429171919835403,
+        "z": -0.8592644666847811
+      },
+      "text": {
+        "scaled": 0.9151338688088908,
+        "z": -0.8146947113276648
+      },
+      "tts": {
+        "scaled": 2.008045581115309,
+        "z": 0.1842332993230097
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "cow_31",
+    "c": "cow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 0,
+      "tts": 1,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1481711277083555,
+        "z": 0.4756616795785045
+      },
+      "text": {
+        "scaled": 1.31330967732678,
+        "z": 1.9692889412663341
+      },
+      "tts": {
+        "scaled": 2.1074618844402324,
+        "z": 0.8785257429994945
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "cow_32",
+    "c": "cow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 4,
+      "tts": 2,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1781707895285303,
+        "z": 0.8561446768842856
+      },
+      "text": {
+        "scaled": 1.0348749349176338,
+        "z": 0.02251629813008536
+      },
+      "tts": {
+        "scaled": 1.952268037948352,
+        "z": -0.2052996590800875
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "cow_33",
+    "c": "cow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 1,
+      "tts": 1,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0998021949815673,
+        "z": -0.13779711908014164
+      },
+      "text": {
+        "scaled": 0.97628497662651,
+        "z": -0.38713562596797163
+      },
+      "tts": {
+        "scaled": 2.018053692576782,
+        "z": 0.25412682715277257
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "cow_34",
+    "c": "cow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 3,
+      "text": 4,
+      "tts": 3,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0810061799170017,
+        "z": -0.3761852779880237
+      },
+      "text": {
+        "scaled": 1.3299120420081028,
+        "z": 2.0853701066170154
+      },
+      "tts": {
+        "scaled": 2.083660049665987,
+        "z": 0.7123011553140669
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "sound"
+  },
+  {
+    "pair": "cow_35",
+    "c": "cow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 4,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1198922881916595,
+        "z": 0.11700371589420042
+      },
+      "text": {
+        "scaled": 0.9116200879323355,
+        "z": -0.839262523610233
+      },
+      "tts": {
+        "scaled": 2.0161724361556317,
+        "z": 0.24098871927570226
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "crow_30",
+    "c": "crow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 3,
+      "tts": 2,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 1.955817100238676,
+        "z": -1.8544312542375212
+      },
+      "text": {
+        "scaled": 0.9300716286950816,
+        "z": -0.6810392076110579
+      },
+      "tts": {
+        "scaled": 1.9344707759070494,
+        "z": -0.08907349570098996
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "crow_31",
+    "c": "crow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 2,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.070440480968714,
+        "z": 0.8380968790900729
+      },
+      "text": {
+        "scaled": 1.3130290085072445,
+        "z": 2.3518102700201657
+      },
+      "tts": {
+        "scaled": 2.0136192078669417,
+        "z": 0.5708644907932532
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "crow_32",
+    "c": "crow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 3,
+      "tts": 2,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.017555052403774,
+        "z": -0.4041933355874943
+      },
+      "text": {
+        "scaled": 1.0041602284006355,
+        "z": -0.09429096156438069
+      },
+      "tts": {
+        "scaled": 1.8136705026027748,
+        "z": -1.0963036727027897
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "crow_33",
+    "c": "crow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 1,
+      "tts": 1,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0579130797877663,
+        "z": 0.5438255017990412
+      },
+      "text": {
+        "scaled": 0.994138844341887,
+        "z": -0.17365579694795438
+      },
+      "tts": {
+        "scaled": 1.9563768196015912,
+        "z": 0.09357864294348182
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "crow_34",
+    "c": "crow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 2,
+      "tts": 1,
+      "question_only": 0
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0544610581460305,
+        "z": 0.4627367629393831
+      },
+      "text": {
+        "scaled": 1.159425832361502,
+        "z": 1.1353424929411355
+      },
+      "tts": {
+        "scaled": 1.9009959075135203,
+        "z": -0.36818625509185116
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "crow_35",
+    "c": "crow",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 4,
+      "tts": 1,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0613776863536026,
+        "z": 0.6252098632618792
+      },
+      "text": {
+        "scaled": 0.8610752024758302,
+        "z": -1.2274597396298321
+      },
+      "tts": {
+        "scaled": 1.9272483106140212,
+        "z": -0.14929426173487526
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "dog_30",
+    "c": "dog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 2,
+      "tts": 2,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.127314453438297,
+        "z": -0.34904777244727714
+      },
+      "text": {
+        "scaled": 0.9306643732959001,
+        "z": -0.8239893525786057
+      },
+      "tts": {
+        "scaled": 1.9701515805707839,
+        "z": 0.13685481631323415
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "dog_31",
+    "c": "dog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 1,
+      "tts": 1,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.163028780089486,
+        "z": 0.023319653660939355
+      },
+      "text": {
+        "scaled": 1.2196847468921357,
+        "z": 1.5712109290745049
+      },
+      "tts": {
+        "scaled": 1.9920985746237803,
+        "z": 0.2947380955564411
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "dog_32",
+    "c": "dog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 0,
+      "tts": 2,
+      "question_only": 0
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.219394019946756,
+        "z": 0.6109992000965436
+      },
+      "text": {
+        "scaled": 1.0298099112180392,
+        "z": -0.00233993942163035
+      },
+      "tts": {
+        "scaled": 1.8783776027802066,
+        "z": -0.5233529792409525
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "dog_33",
+    "c": "dog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 1,
+      "tts": 1,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.157724372873015,
+        "z": -0.03198555988874326
+      },
+      "text": {
+        "scaled": 0.9724727582204261,
+        "z": -0.4775104725582575
+      },
+      "tts": {
+        "scaled": 1.8954668262849181,
+        "z": -0.40041574965366966
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "dog_34",
+    "c": "dog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 4,
+      "tts": 3,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1943562928499536,
+        "z": 0.34994894747121935
+      },
+      "text": {
+        "scaled": 1.0366541573683985,
+        "z": 0.054380422894229875
+      },
+      "tts": {
+        "scaled": 1.9772258823956708,
+        "z": 0.18774624899746795
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "dog_35",
+    "c": "dog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 1,
+      "tts": 1,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1464543553984714,
+        "z": -0.1494898723787205
+      },
+      "text": {
+        "scaled": 0.9585901843493263,
+        "z": -0.5925596105563321
+      },
+      "tts": {
+        "scaled": 1.9538123177509843,
+        "z": 0.019312687847838877
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "frog_30",
+    "c": "frog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 0,
+      "text": 1,
+      "tts": 1,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.153591833997052,
+        "z": -0.318465373390179
+      },
+      "text": {
+        "scaled": 0.8935330671420892,
+        "z": -0.8715743285348233
+      },
+      "tts": {
+        "scaled": 2.0348924743046592,
+        "z": -0.19912226288685791
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "frog_31",
+    "c": "frog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 4,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.104728608109392,
+        "z": -0.9012416378801791
+      },
+      "text": {
+        "scaled": 1.2334186347423737,
+        "z": 1.2074794000990143
+      },
+      "tts": {
+        "scaled": 2.1756529823165596,
+        "z": 1.0052362016603702
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "sound"
+  },
+  {
+    "pair": "frog_32",
+    "c": "frog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 3,
+      "tts": 2,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1560302933282123,
+        "z": -0.2893826389961874
+      },
+      "text": {
+        "scaled": 0.9989674316675827,
+        "z": -0.2266404755309307
+      },
+      "tts": {
+        "scaled": 1.9992123146657685,
+        "z": -0.5044046384936682
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "frog_33",
+    "c": "frog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 0,
+      "tts": 0,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1835436653996774,
+        "z": 0.0387606611656877
+      },
+      "text": {
+        "scaled": 1.0180945307614535,
+        "z": -0.10964148975514376
+      },
+      "tts": {
+        "scaled": 2.0126383597344724,
+        "z": -0.3895302944587706
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "frog_34",
+    "c": "frog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 4,
+      "tts": 0,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0987522042771736,
+        "z": -0.9725203190796431
+      },
+      "text": {
+        "scaled": 1.2698652275770081,
+        "z": 1.4304203895144847
+      },
+      "tts": {
+        "scaled": 2.029164346513477,
+        "z": -0.24813259461097378
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "frog_35",
+    "c": "frog",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 4,
+      "tts": 2,
+      "question_only": 0
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.127956178039232,
+        "z": -0.6242137464344981
+      },
+      "text": {
+        "scaled": 0.8562282984104411,
+        "z": -1.0997647135368935
+      },
+      "tts": {
+        "scaled": 2.003224735846483,
+        "z": -0.470074033407235
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "hen_30",
+    "c": "hen",
+    "all_recognized": false,
+    "hits": {
+      "sound": 3,
+      "text": 4,
+      "tts": 3,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1015084140865388,
+        "z": -0.042352190089997035
+      },
+      "text": {
+        "scaled": 0.9604136107956176,
+        "z": -0.5242312943978393
+      },
+      "tts": {
+        "scaled": 2.015729419187688,
+        "z": 0.18271883093266308
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "hen_31",
+    "c": "hen",
+    "all_recognized": false,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 2,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.2227697699038718,
+        "z": 2.03818859242429
+      },
+      "text": {
+        "scaled": 1.2719330305699548,
+        "z": 1.6933918751398245
+      },
+      "tts": {
+        "scaled": 2.076913471555423,
+        "z": 0.7021430406819633
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "hen_32",
+    "c": "hen",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 1,
+      "tts": 2,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.160918255723161,
+        "z": 0.9769717121918207
+      },
+      "text": {
+        "scaled": 1.0141427067470967,
+        "z": -0.1417482756935011
+      },
+      "tts": {
+        "scaled": 1.9046254585060642,
+        "z": -0.760502233115439
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "hen_33",
+    "c": "hen",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 3,
+      "tts": 2,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0221163376002815,
+        "z": -1.4045211335658978
+      },
+      "text": {
+        "scaled": 0.9744903949397801,
+        "z": -0.42402244483947626
+      },
+      "tts": {
+        "scaled": 2.053184401674862,
+        "z": 0.5006942497990639
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "sound"
+  },
+  {
+    "pair": "hen_34",
+    "c": "hen",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 2,
+      "tts": 2,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.0772757042528855,
+        "z": -0.45812472322659215
+      },
+      "text": {
+        "scaled": 1.0916528602167637,
+        "z": 0.41002571108802427
+      },
+      "tts": {
+        "scaled": 2.0112338922062647,
+        "z": 0.14455389318552148
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "hen_35",
+    "c": "hen",
+    "all_recognized": true,
+    "hits": {
+      "sound": 0,
+      "text": 4,
+      "tts": 0,
+      "question_only": 0
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.083702078471965,
+        "z": -0.34786425684491695
+      },
+      "text": {
+        "scaled": 0.9419563268845835,
+        "z": -0.6556237465200675
+      },
+      "tts": {
+        "scaled": 2.1018382783739122,
+        "z": 0.9137430832393776
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "sound"
+  },
+  {
+    "pair": "pig_30",
+    "c": "pig",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 1,
+      "tts": 0,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.050836995956018,
+        "z": -1.717984598422244
+      },
+      "text": {
+        "scaled": 0.8993036282119796,
+        "z": -1.0111577706745232
+      },
+      "tts": {
+        "scaled": 1.9910285614484833,
+        "z": -0.07998558012195926
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "pig_31",
+    "c": "pig",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 0,
+      "tts": 1,
+      "question_only": 0
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.2121348435974935,
+        "z": 0.14326920451148084
+      },
+      "text": {
+        "scaled": 1.24602523608087,
+        "z": 1.6022588399591813
+      },
+      "tts": {
+        "scaled": 2.069675777049063,
+        "z": 0.5100353110399067
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "pig_32",
+    "c": "pig",
+    "all_recognized": false,
+    "hits": {
+      "sound": 1,
+      "text": 2,
+      "tts": 3,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1351521285721975,
+        "z": -0.745052451332808
+      },
+      "text": {
+        "scaled": 1.0296609055844346,
+        "z": -0.028588855814785853
+      },
+      "tts": {
+        "scaled": 1.9606704151852399,
+        "z": -0.3077360526018662
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "pig_33",
+    "c": "pig",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 0,
+      "tts": 0,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.135066705883445,
+        "z": -0.7460381638306617
+      },
+      "text": {
+        "scaled": 0.9698959614777374,
+        "z": -0.47906755145206353
+      },
+      "tts": {
+        "scaled": 1.9249865938220603,
+        "z": -0.5754403816106717
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "pig_34",
+    "c": "pig",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 2,
+      "tts": 2,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.2044709095986375,
+        "z": 0.05483326745849383
+      },
+      "text": {
+        "scaled": 1.1683468388207,
+        "z": 1.0167573624628699
+      },
+      "tts": {
+        "scaled": 2.0295686668166772,
+        "z": 0.20914693577408214
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "pig_35",
+    "c": "pig",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 0,
+      "tts": 1,
+      "question_only": 0
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.257968711655148,
+        "z": 0.6721569886503712
+      },
+      "text": {
+        "scaled": 0.9316296401670027,
+        "z": -0.7675002232892827
+      },
+      "tts": {
+        "scaled": 1.9627682665231612,
+        "z": -0.29199771900069155
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "rooster_30",
+    "c": "rooster",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 1,
+      "tts": 0,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.2046344753201823,
+        "z": -0.32808771710766405
+      },
+      "text": {
+        "scaled": 0.9212997313743119,
+        "z": -0.9144121868220296
+      },
+      "tts": {
+        "scaled": 2.191610292974034,
+        "z": 0.7825532325912413
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "rooster_31",
+    "c": "rooster",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 4,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1723211994824716,
+        "z": -1.2637268590705828
+      },
+      "text": {
+        "scaled": 1.1983478859537005,
+        "z": 1.235667327015361
+      },
+      "tts": {
+        "scaled": 2.0989589573778256,
+        "z": 0.14228803628777112
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "rooster_32",
+    "c": "rooster",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 0,
+      "tts": 0,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.273346152128529,
+        "z": 1.6614764067737962
+      },
+      "text": {
+        "scaled": 1.072968279581474,
+        "z": 0.2626374812718016
+      },
+      "tts": {
+        "scaled": 2.081866001319903,
+        "z": 0.024167506287767836
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "rooster_33",
+    "c": "rooster",
+    "all_recognized": true,
+    "hits": {
+      "sound": 3,
+      "text": 2,
+      "tts": 2,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.221812507081345,
+        "z": 0.16930657303944516
+      },
+      "text": {
+        "scaled": 1.0238008543882646,
+        "z": -0.11893471803248648
+      },
+      "tts": {
+        "scaled": 2.151347393357996,
+        "z": 0.5043172723590112
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "rooster_34",
+    "c": "rooster",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 3,
+      "tts": 3,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.2538084946536614,
+        "z": 1.0957585523674385
+      },
+      "text": {
+        "scaled": 1.1650792354837742,
+        "z": 0.9774802839108817
+      },
+      "tts": {
+        "scaled": 2.10724906074732,
+        "z": 0.1995766293457066
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "rooster_35",
+    "c": "rooster",
+    "all_recognized": true,
+    "hits": {
+      "sound": 1,
+      "text": 1,
+      "tts": 1,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.192223391834887,
+        "z": -0.687453804326215
+      },
+      "text": {
+        "scaled": 0.891904375717746,
+        "z": -1.1425398641028965
+      },
+      "tts": {
+        "scaled": 1.9947261348478154,
+        "z": -0.578010793178565
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "sheep_30",
+    "c": "sheep",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 4,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 1.9673054404357622,
+        "z": -0.4350964053976092
+      },
+      "text": {
+        "scaled": 0.8700088498520226,
+        "z": -1.0494291944162621
+      },
+      "tts": {
+        "scaled": 2.028319856992709,
+        "z": 0.9927658575628513
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "sound"
+  },
+  {
+    "pair": "sheep_31",
+    "c": "sheep",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 2,
+      "tts": 2,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 1.966519153411678,
+        "z": -0.4448088267935005
+      },
+      "text": {
+        "scaled": 1.211158281036368,
+        "z": 1.4557878435262652
+      },
+      "tts": {
+        "scaled": 1.8971920225109349,
+        "z": 0.0016991164914664967
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "sheep_32",
+    "c": "sheep",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 2,
+      "tts": 2,
+      "question_only": 3
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.020947196404828,
+        "z": 0.22750048661382677
+      },
+      "text": {
+        "scaled": 1.0477040947687892,
+        "z": 0.25546864340631414
+      },
+      "tts": {
+        "scaled": 1.89011168258007,
+        "z": -0.051814231370121845
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "sheep_33",
+    "c": "sheep",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 4,
+      "question_only": 2
+    },
+    "dist": {
+      "sound": {
+        "scaled": 2.1033796694312157,
+        "z": 1.2457277881137816
+      },
+      "text": {
+        "scaled": 0.9643342926174469,
+        "z": -0.35675412382609006
+      },
+      "tts": {
+        "scaled": 1.8962290717918049,
+        "z": -0.005578883902516668
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "tts",
+    "raw": "tts"
+  },
+  {
+    "pair": "sheep_34",
+    "c": "sheep",
+    "all_recognized": true,
+    "hits": {
+      "sound": 4,
+      "text": 4,
+      "tts": 4,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 1.8921192796175905,
+        "z": -1.3638153777802746
+      },
+      "text": {
+        "scaled": 1.189205941920265,
+        "z": 1.2945817298726983
+      },
+      "tts": {
+        "scaled": 1.8763397598718188,
+        "z": -0.15590269291373512
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  },
+  {
+    "pair": "sheep_35",
+    "c": "sheep",
+    "all_recognized": true,
+    "hits": {
+      "sound": 2,
+      "text": 0,
+      "tts": 0,
+      "question_only": 1
+    },
+    "dist": {
+      "sound": {
+        "scaled": 1.9270744490161293,
+        "z": -0.9320400530395692
+      },
+      "text": {
+        "scaled": 0.8866380755708285,
+        "z": -0.9273131485125157
+      },
+      "tts": {
+        "scaled": 1.8978938341884557,
+        "z": 0.007003422894719654
+      }
+    },
+    "inside": {
+      "sound": false,
+      "text": true,
+      "tts": false
+    },
+    "relative": "sound",
+    "raw": "tts"
+  }
+]

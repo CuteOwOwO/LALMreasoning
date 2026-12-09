@@ -1,0 +1,1 @@
+{"sample_id": "cat_32_sound", "pair_id": "cat_32", "concept": "cat", "split": "test", "modality": "sound", "condition": "baseline", "alpha": 0.0, "task": "reasoning", "response": "(c) Purring", "prediction": "c", "gold": "c", "correct": true, "generated_tokens": [1337, 8, 393, 20449, 151645], "hit_token_limit": false, "patched_positions": 151, "seconds": 0.317}

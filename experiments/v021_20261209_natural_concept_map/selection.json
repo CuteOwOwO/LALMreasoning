@@ -1,0 +1,2108 @@
+{
+  "cat_30": {
+    "options": {
+      "text": {
+        "local": 1.0,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_03_text",
+          "cat_17_text",
+          "cat_15_text",
+          "cat_20_text",
+          "cat_04_text"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_16_tts",
+          "cat_14_tts",
+          "cat_08_tts",
+          "cat_00_tts",
+          "cat_02_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cat_12_sound",
+          "cat_18_sound",
+          "cat_06_sound",
+          "cat_05_sound",
+          "cat_11_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "cat_31": {
+    "options": {
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cat_16_sound",
+          "cat_21_sound",
+          "cat_15_sound",
+          "cat_06_sound",
+          "cat_13_sound"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_11_text",
+          "cat_07_text",
+          "cat_20_text",
+          "cat_18_text",
+          "cat_17_text"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_22_tts",
+          "cat_12_tts",
+          "cat_06_tts",
+          "cat_00_tts",
+          "cat_02_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "cat_32": {
+    "options": {
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cat_06_sound",
+          "cat_21_sound",
+          "cat_13_sound",
+          "cat_18_sound",
+          "cat_11_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_19_tts",
+          "cat_10_tts",
+          "cat_06_tts",
+          "cat_03_tts",
+          "cat_22_tts"
+        ]
+      },
+      "text": {
+        "local": 0.4,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_09_text",
+          "cat_02_text",
+          "cat_19_text",
+          "cat_03_text",
+          "cat_10_text"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "tts"
+  },
+  "cat_33": {
+    "options": {
+      "tts": {
+        "local": 0.6,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_10_tts",
+          "cat_04_tts",
+          "cat_00_tts",
+          "cat_03_tts",
+          "cat_20_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cat_13_sound",
+          "cat_06_sound",
+          "cat_21_sound",
+          "cat_22_sound",
+          "cat_05_sound"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_10_text",
+          "cat_02_text",
+          "cat_04_text",
+          "cat_00_text",
+          "cat_03_text"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "tts"
+  },
+  "cat_34": {
+    "options": {
+      "text": {
+        "local": 0.4,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_18_text",
+          "cat_00_text",
+          "cat_03_text",
+          "cat_02_text",
+          "cat_09_text"
+        ]
+      },
+      "tts": {
+        "local": 0.4,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_18_tts",
+          "cat_03_tts",
+          "cat_10_tts",
+          "cat_20_tts",
+          "cat_00_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cat_15_sound",
+          "cat_12_sound",
+          "cat_16_sound",
+          "cat_05_sound",
+          "cat_06_sound"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "text"
+  },
+  "cat_35": {
+    "options": {
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cat_04_sound",
+          "cat_18_sound",
+          "cat_10_sound",
+          "cat_05_sound",
+          "cat_20_sound"
+        ]
+      },
+      "text": {
+        "local": 1.0,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_07_text",
+          "cat_17_text",
+          "cat_12_text",
+          "cat_15_text",
+          "cat_21_text"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "cat_20_tts",
+          "cat_22_tts",
+          "cat_12_tts",
+          "cat_06_tts",
+          "cat_00_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "cow_30": {
+    "options": {
+      "tts": {
+        "local": 0.8,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "cow_20_tts",
+          "cow_16_tts",
+          "cow_10_tts",
+          "cow_14_tts",
+          "cow_15_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.2,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cow_23_sound",
+          "cow_08_sound",
+          "cow_13_sound",
+          "cow_16_sound",
+          "cow_05_sound"
+        ]
+      },
+      "text": {
+        "local": 1.0,
+        "group": 0.875,
+        "nearest": [
+          "cow_03_text",
+          "cow_15_text",
+          "cow_17_text",
+          "cow_20_text",
+          "cow_04_text"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "cow_31": {
+    "options": {
+      "tts": {
+        "local": 0.8,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "cow_22_tts",
+          "cow_06_tts",
+          "cow_12_tts",
+          "cow_20_tts",
+          "cow_02_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cow_14_sound",
+          "cow_17_sound",
+          "cow_06_sound",
+          "cow_12_sound",
+          "cow_15_sound"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.875,
+        "nearest": [
+          "cow_11_text",
+          "cow_07_text",
+          "cow_20_text",
+          "cow_18_text",
+          "cow_21_text"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "text"
+  },
+  "cow_32": {
+    "options": {
+      "text": {
+        "local": 1.0,
+        "group": 0.875,
+        "nearest": [
+          "cow_09_text",
+          "cow_02_text",
+          "cow_08_text",
+          "cow_19_text",
+          "cow_03_text"
+        ]
+      },
+      "sound": {
+        "local": 0.2,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cow_11_sound",
+          "cow_07_sound",
+          "cow_13_sound",
+          "cow_02_sound",
+          "cow_06_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "cow_19_tts",
+          "cow_23_tts",
+          "cow_03_tts",
+          "cow_06_tts",
+          "cow_09_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "cow_33": {
+    "options": {
+      "tts": {
+        "local": 1.0,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "cow_10_tts",
+          "cow_02_tts",
+          "cow_20_tts",
+          "cow_04_tts",
+          "cow_03_tts"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.875,
+        "nearest": [
+          "cow_10_text",
+          "cow_02_text",
+          "cow_04_text",
+          "cow_00_text",
+          "cow_03_text"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cow_12_sound",
+          "cow_19_sound",
+          "cow_17_sound",
+          "cow_23_sound",
+          "cow_16_sound"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "text"
+  },
+  "cow_34": {
+    "options": {
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cow_19_sound",
+          "cow_12_sound",
+          "cow_22_sound",
+          "cow_01_sound",
+          "cow_16_sound"
+        ]
+      },
+      "tts": {
+        "local": 1.0,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "cow_18_tts",
+          "cow_02_tts",
+          "cow_22_tts",
+          "cow_03_tts",
+          "cow_20_tts"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.875,
+        "nearest": [
+          "cow_18_text",
+          "cow_00_text",
+          "cow_03_text",
+          "cow_02_text",
+          "cow_20_text"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "text"
+  },
+  "cow_35": {
+    "options": {
+      "sound": {
+        "local": 0.8,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "cow_06_sound",
+          "cow_21_sound",
+          "cow_16_sound",
+          "cow_15_sound",
+          "cow_17_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "cow_22_tts",
+          "cow_20_tts",
+          "cow_12_tts",
+          "cow_06_tts",
+          "cow_21_tts"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.875,
+        "nearest": [
+          "cow_07_text",
+          "cow_17_text",
+          "cow_21_text",
+          "cow_15_text",
+          "cow_12_text"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "text"
+  },
+  "crow_30": {
+    "options": {
+      "sound": {
+        "local": 1.0,
+        "group": 0.7916666666666666,
+        "nearest": [
+          "crow_04_sound",
+          "crow_12_sound",
+          "crow_02_sound",
+          "crow_13_sound",
+          "crow_14_sound"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.9166666666666666,
+        "nearest": [
+          "crow_03_text",
+          "crow_20_text",
+          "crow_17_text",
+          "crow_15_text",
+          "crow_02_text"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.8333333333333334,
+        "nearest": [
+          "crow_14_tts",
+          "crow_15_tts",
+          "crow_16_tts",
+          "crow_20_tts",
+          "crow_02_tts"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "text"
+  },
+  "crow_31": {
+    "options": {
+      "tts": {
+        "local": 0.8,
+        "group": 0.8333333333333334,
+        "nearest": [
+          "crow_22_tts",
+          "crow_20_tts",
+          "crow_12_tts",
+          "crow_07_tts",
+          "crow_06_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.8,
+        "group": 0.7916666666666666,
+        "nearest": [
+          "crow_05_sound",
+          "crow_17_sound",
+          "crow_04_sound",
+          "crow_14_sound",
+          "crow_00_sound"
+        ]
+      },
+      "text": {
+        "local": 1.0,
+        "group": 0.9166666666666666,
+        "nearest": [
+          "crow_11_text",
+          "crow_21_text",
+          "crow_07_text",
+          "crow_06_text",
+          "crow_22_text"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "crow_32": {
+    "options": {
+      "text": {
+        "local": 1.0,
+        "group": 0.9166666666666666,
+        "nearest": [
+          "crow_09_text",
+          "crow_02_text",
+          "crow_04_text",
+          "crow_19_text",
+          "crow_08_text"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.8333333333333334,
+        "nearest": [
+          "crow_23_tts",
+          "crow_19_tts",
+          "crow_09_tts",
+          "crow_10_tts",
+          "crow_03_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.7916666666666666,
+        "nearest": [
+          "crow_10_sound",
+          "crow_13_sound",
+          "crow_05_sound",
+          "crow_07_sound",
+          "crow_04_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "crow_33": {
+    "options": {
+      "sound": {
+        "local": 0.6,
+        "group": 0.7916666666666666,
+        "nearest": [
+          "crow_10_sound",
+          "crow_05_sound",
+          "crow_13_sound",
+          "crow_04_sound",
+          "crow_00_sound"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.9166666666666666,
+        "nearest": [
+          "crow_10_text",
+          "crow_02_text",
+          "crow_00_text",
+          "crow_04_text",
+          "crow_03_text"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.8333333333333334,
+        "nearest": [
+          "crow_18_tts",
+          "crow_20_tts",
+          "crow_10_tts",
+          "crow_02_tts",
+          "crow_00_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "crow_34": {
+    "options": {
+      "sound": {
+        "local": 0.8,
+        "group": 0.7916666666666666,
+        "nearest": [
+          "crow_06_sound",
+          "crow_02_sound",
+          "crow_17_sound",
+          "crow_05_sound",
+          "crow_04_sound"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.9166666666666666,
+        "nearest": [
+          "crow_18_text",
+          "crow_00_text",
+          "crow_03_text",
+          "crow_02_text",
+          "crow_04_text"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.8333333333333334,
+        "nearest": [
+          "crow_18_tts",
+          "crow_10_tts",
+          "crow_02_tts",
+          "crow_23_tts",
+          "crow_00_tts"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "text"
+  },
+  "crow_35": {
+    "options": {
+      "text": {
+        "local": 1.0,
+        "group": 0.9166666666666666,
+        "nearest": [
+          "crow_07_text",
+          "crow_17_text",
+          "crow_21_text",
+          "crow_15_text",
+          "crow_12_text"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.7916666666666666,
+        "nearest": [
+          "crow_03_sound",
+          "crow_10_sound",
+          "crow_22_sound",
+          "crow_00_sound",
+          "crow_05_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.8333333333333334,
+        "nearest": [
+          "crow_21_tts",
+          "crow_05_tts",
+          "crow_20_tts",
+          "crow_12_tts",
+          "crow_07_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "dog_30": {
+    "options": {
+      "text": {
+        "local": 0.8,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "dog_03_text",
+          "dog_15_text",
+          "dog_20_text",
+          "dog_17_text",
+          "dog_04_text"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_00_tts",
+          "dog_20_tts",
+          "dog_14_tts",
+          "dog_04_tts",
+          "dog_10_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.8,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_08_sound",
+          "dog_20_sound",
+          "dog_02_sound",
+          "dog_17_sound",
+          "dog_23_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "dog_31": {
+    "options": {
+      "text": {
+        "local": 0.4,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "dog_11_text",
+          "dog_07_text",
+          "dog_22_text",
+          "dog_21_text",
+          "dog_12_text"
+        ]
+      },
+      "tts": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_22_tts",
+          "dog_12_tts",
+          "dog_05_tts",
+          "dog_20_tts",
+          "dog_07_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.8,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_23_sound",
+          "dog_20_sound",
+          "dog_17_sound",
+          "dog_16_sound",
+          "dog_02_sound"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "text"
+  },
+  "dog_32": {
+    "options": {
+      "text": {
+        "local": 0.4,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "dog_09_text",
+          "dog_02_text",
+          "dog_19_text",
+          "dog_10_text",
+          "dog_04_text"
+        ]
+      },
+      "tts": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_19_tts",
+          "dog_03_tts",
+          "dog_18_tts",
+          "dog_00_tts",
+          "dog_23_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.8,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_02_sound",
+          "dog_20_sound",
+          "dog_04_sound",
+          "dog_05_sound",
+          "dog_11_sound"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "text"
+  },
+  "dog_33": {
+    "options": {
+      "text": {
+        "local": 0.6,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "dog_10_text",
+          "dog_02_text",
+          "dog_04_text",
+          "dog_00_text",
+          "dog_03_text"
+        ]
+      },
+      "tts": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_18_tts",
+          "dog_04_tts",
+          "dog_10_tts",
+          "dog_00_tts",
+          "dog_03_tts"
+        ]
+      },
+      "sound": {
+        "local": 1.0,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_20_sound",
+          "dog_17_sound",
+          "dog_12_sound",
+          "dog_23_sound",
+          "dog_11_sound"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "text"
+  },
+  "dog_34": {
+    "options": {
+      "tts": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_18_tts",
+          "dog_00_tts",
+          "dog_03_tts",
+          "dog_10_tts",
+          "dog_04_tts"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "dog_18_text",
+          "dog_00_text",
+          "dog_02_text",
+          "dog_03_text",
+          "dog_09_text"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_13_sound",
+          "dog_18_sound",
+          "dog_09_sound",
+          "dog_23_sound",
+          "dog_03_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "dog_35": {
+    "options": {
+      "tts": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_12_tts",
+          "dog_05_tts",
+          "dog_22_tts",
+          "dog_20_tts",
+          "dog_07_tts"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "dog_07_text",
+          "dog_17_text",
+          "dog_12_text",
+          "dog_15_text",
+          "dog_21_text"
+        ]
+      },
+      "sound": {
+        "local": 0.8,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "dog_08_sound",
+          "dog_20_sound",
+          "dog_23_sound",
+          "dog_17_sound",
+          "dog_02_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "frog_30": {
+    "options": {
+      "text": {
+        "local": 0.6,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "frog_03_text",
+          "frog_15_text",
+          "frog_20_text",
+          "frog_17_text",
+          "frog_04_text"
+        ]
+      },
+      "tts": {
+        "local": 0.2,
+        "group": 0.3333333333333333,
+        "nearest": [
+          "frog_14_tts",
+          "frog_03_tts",
+          "frog_15_tts",
+          "frog_11_tts",
+          "frog_20_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "frog_13_sound",
+          "frog_20_sound",
+          "frog_09_sound",
+          "frog_21_sound",
+          "frog_08_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "frog_31": {
+    "options": {
+      "tts": {
+        "local": 0.2,
+        "group": 0.3333333333333333,
+        "nearest": [
+          "frog_06_tts",
+          "frog_12_tts",
+          "frog_22_tts",
+          "frog_20_tts",
+          "frog_02_tts"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "frog_11_text",
+          "frog_07_text",
+          "frog_21_text",
+          "frog_20_text",
+          "frog_06_text"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "frog_03_sound",
+          "frog_00_sound",
+          "frog_08_sound",
+          "frog_12_sound",
+          "frog_14_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "frog_32": {
+    "options": {
+      "text": {
+        "local": 0.6,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "frog_09_text",
+          "frog_02_text",
+          "frog_19_text",
+          "frog_04_text",
+          "frog_03_text"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "frog_17_sound",
+          "frog_03_sound",
+          "frog_01_sound",
+          "frog_02_sound",
+          "frog_12_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.2,
+        "group": 0.3333333333333333,
+        "nearest": [
+          "frog_19_tts",
+          "frog_02_tts",
+          "frog_06_tts",
+          "frog_09_tts",
+          "frog_23_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "frog_33": {
+    "options": {
+      "text": {
+        "local": 0.8,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "frog_10_text",
+          "frog_02_text",
+          "frog_04_text",
+          "frog_00_text",
+          "frog_09_text"
+        ]
+      },
+      "tts": {
+        "local": 0.4,
+        "group": 0.3333333333333333,
+        "nearest": [
+          "frog_04_tts",
+          "frog_03_tts",
+          "frog_09_tts",
+          "frog_18_tts",
+          "frog_19_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "frog_01_sound",
+          "frog_06_sound",
+          "frog_02_sound",
+          "frog_03_sound",
+          "frog_10_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "frog_34": {
+    "options": {
+      "text": {
+        "local": 0.6,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "frog_18_text",
+          "frog_00_text",
+          "frog_03_text",
+          "frog_11_text",
+          "frog_02_text"
+        ]
+      },
+      "tts": {
+        "local": 0.2,
+        "group": 0.3333333333333333,
+        "nearest": [
+          "frog_18_tts",
+          "frog_09_tts",
+          "frog_02_tts",
+          "frog_03_tts",
+          "frog_23_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "frog_03_sound",
+          "frog_14_sound",
+          "frog_12_sound",
+          "frog_02_sound",
+          "frog_10_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "frog_35": {
+    "options": {
+      "text": {
+        "local": 0.8,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "frog_07_text",
+          "frog_17_text",
+          "frog_21_text",
+          "frog_15_text",
+          "frog_12_text"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "frog_16_sound",
+          "frog_12_sound",
+          "frog_10_sound",
+          "frog_17_sound",
+          "frog_03_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.3333333333333333,
+        "nearest": [
+          "frog_21_tts",
+          "frog_05_tts",
+          "frog_07_tts",
+          "frog_15_tts",
+          "frog_12_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "hen_30": {
+    "options": {
+      "tts": {
+        "local": 1.0,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_16_tts",
+          "hen_14_tts",
+          "hen_20_tts",
+          "hen_03_tts",
+          "hen_08_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_08_sound",
+          "hen_16_sound",
+          "hen_12_sound",
+          "hen_22_sound",
+          "hen_17_sound"
+        ]
+      },
+      "text": {
+        "local": 0.4,
+        "group": 0.625,
+        "nearest": [
+          "hen_03_text",
+          "hen_20_text",
+          "hen_15_text",
+          "hen_17_text",
+          "hen_02_text"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "text"
+  },
+  "hen_31": {
+    "options": {
+      "sound": {
+        "local": 0.4,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_18_sound",
+          "hen_06_sound",
+          "hen_01_sound",
+          "hen_23_sound",
+          "hen_07_sound"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.625,
+        "nearest": [
+          "hen_11_text",
+          "hen_07_text",
+          "hen_21_text",
+          "hen_06_text",
+          "hen_18_text"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_22_tts",
+          "hen_06_tts",
+          "hen_12_tts",
+          "hen_20_tts",
+          "hen_02_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "hen_32": {
+    "options": {
+      "sound": {
+        "local": 0.8,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_03_sound",
+          "hen_21_sound",
+          "hen_09_sound",
+          "hen_00_sound",
+          "hen_14_sound"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.625,
+        "nearest": [
+          "hen_02_text",
+          "hen_09_text",
+          "hen_08_text",
+          "hen_19_text",
+          "hen_04_text"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_19_tts",
+          "hen_09_tts",
+          "hen_23_tts",
+          "hen_10_tts",
+          "hen_05_tts"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "text"
+  },
+  "hen_33": {
+    "options": {
+      "tts": {
+        "local": 0.8,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_02_tts",
+          "hen_20_tts",
+          "hen_04_tts",
+          "hen_10_tts",
+          "hen_00_tts"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.625,
+        "nearest": [
+          "hen_10_text",
+          "hen_02_text",
+          "hen_04_text",
+          "hen_00_text",
+          "hen_03_text"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_22_sound",
+          "hen_19_sound",
+          "hen_16_sound",
+          "hen_21_sound",
+          "hen_08_sound"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "text"
+  },
+  "hen_34": {
+    "options": {
+      "text": {
+        "local": 0.8,
+        "group": 0.625,
+        "nearest": [
+          "hen_18_text",
+          "hen_00_text",
+          "hen_03_text",
+          "hen_02_text",
+          "hen_04_text"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_18_tts",
+          "hen_20_tts",
+          "hen_10_tts",
+          "hen_02_tts",
+          "hen_22_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_19_sound",
+          "hen_22_sound",
+          "hen_02_sound",
+          "hen_21_sound",
+          "hen_00_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "hen_35": {
+    "options": {
+      "sound": {
+        "local": 0.8,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_20_sound",
+          "hen_12_sound",
+          "hen_16_sound",
+          "hen_14_sound",
+          "hen_13_sound"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.625,
+        "nearest": [
+          "hen_07_text",
+          "hen_17_text",
+          "hen_21_text",
+          "hen_15_text",
+          "hen_12_text"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.5833333333333334,
+        "nearest": [
+          "hen_22_tts",
+          "hen_20_tts",
+          "hen_12_tts",
+          "hen_06_tts",
+          "hen_00_tts"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "text"
+  },
+  "pig_30": {
+    "options": {
+      "tts": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_16_tts",
+          "pig_15_tts",
+          "pig_14_tts",
+          "pig_20_tts",
+          "pig_03_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_06_sound",
+          "pig_14_sound",
+          "pig_07_sound",
+          "pig_20_sound",
+          "pig_21_sound"
+        ]
+      },
+      "text": {
+        "local": 0.2,
+        "group": 0.4166666666666667,
+        "nearest": [
+          "pig_03_text",
+          "pig_15_text",
+          "pig_20_text",
+          "pig_17_text",
+          "pig_02_text"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "tts"
+  },
+  "pig_31": {
+    "options": {
+      "text": {
+        "local": 0.4,
+        "group": 0.4166666666666667,
+        "nearest": [
+          "pig_11_text",
+          "pig_07_text",
+          "pig_15_text",
+          "pig_20_text",
+          "pig_17_text"
+        ]
+      },
+      "tts": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_22_tts",
+          "pig_20_tts",
+          "pig_12_tts",
+          "pig_06_tts",
+          "pig_07_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_20_sound",
+          "pig_01_sound",
+          "pig_23_sound",
+          "pig_00_sound",
+          "pig_05_sound"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "tts"
+  },
+  "pig_32": {
+    "options": {
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_11_sound",
+          "pig_19_sound",
+          "pig_02_sound",
+          "pig_16_sound",
+          "pig_07_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_19_tts",
+          "pig_03_tts",
+          "pig_23_tts",
+          "pig_00_tts",
+          "pig_02_tts"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.4166666666666667,
+        "nearest": [
+          "pig_02_text",
+          "pig_09_text",
+          "pig_19_text",
+          "pig_08_text",
+          "pig_03_text"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "sound"
+  },
+  "pig_33": {
+    "options": {
+      "tts": {
+        "local": 1.0,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_03_tts",
+          "pig_04_tts",
+          "pig_19_tts",
+          "pig_23_tts",
+          "pig_09_tts"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.4166666666666667,
+        "nearest": [
+          "pig_10_text",
+          "pig_02_text",
+          "pig_04_text",
+          "pig_00_text",
+          "pig_03_text"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_14_sound",
+          "pig_22_sound",
+          "pig_20_sound",
+          "pig_00_sound",
+          "pig_17_sound"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "tts"
+  },
+  "pig_34": {
+    "options": {
+      "text": {
+        "local": 0.4,
+        "group": 0.4166666666666667,
+        "nearest": [
+          "pig_18_text",
+          "pig_00_text",
+          "pig_03_text",
+          "pig_02_text",
+          "pig_20_text"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_00_sound",
+          "pig_01_sound",
+          "pig_20_sound",
+          "pig_23_sound",
+          "pig_04_sound"
+        ]
+      },
+      "tts": {
+        "local": 1.0,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_03_tts",
+          "pig_09_tts",
+          "pig_19_tts",
+          "pig_23_tts",
+          "pig_20_tts"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "sound"
+  },
+  "pig_35": {
+    "options": {
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_01_sound",
+          "pig_20_sound",
+          "pig_04_sound",
+          "pig_23_sound",
+          "pig_13_sound"
+        ]
+      },
+      "text": {
+        "local": 0.4,
+        "group": 0.4166666666666667,
+        "nearest": [
+          "pig_17_text",
+          "pig_07_text",
+          "pig_15_text",
+          "pig_12_text",
+          "pig_21_text"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "pig_21_tts",
+          "pig_05_tts",
+          "pig_07_tts",
+          "pig_20_tts",
+          "pig_22_tts"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "sound"
+  },
+  "rooster_30": {
+    "options": {
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_04_sound",
+          "rooster_05_sound",
+          "rooster_12_sound",
+          "rooster_22_sound",
+          "rooster_01_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.2,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_16_tts",
+          "rooster_02_tts",
+          "rooster_00_tts",
+          "rooster_14_tts",
+          "rooster_04_tts"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "rooster_03_text",
+          "rooster_15_text",
+          "rooster_20_text",
+          "rooster_17_text",
+          "rooster_04_text"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "rooster_31": {
+    "options": {
+      "text": {
+        "local": 0.8,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "rooster_11_text",
+          "rooster_07_text",
+          "rooster_18_text",
+          "rooster_21_text",
+          "rooster_20_text"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_03_sound",
+          "rooster_08_sound",
+          "rooster_18_sound",
+          "rooster_14_sound",
+          "rooster_12_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_22_tts",
+          "rooster_12_tts",
+          "rooster_06_tts",
+          "rooster_20_tts",
+          "rooster_05_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "rooster_32": {
+    "options": {
+      "text": {
+        "local": 0.8,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "rooster_02_text",
+          "rooster_09_text",
+          "rooster_19_text",
+          "rooster_08_text",
+          "rooster_04_text"
+        ]
+      },
+      "tts": {
+        "local": 0.2,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_02_tts",
+          "rooster_19_tts",
+          "rooster_06_tts",
+          "rooster_00_tts",
+          "rooster_20_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_06_sound",
+          "rooster_08_sound",
+          "rooster_07_sound",
+          "rooster_03_sound",
+          "rooster_05_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "rooster_33": {
+    "options": {
+      "text": {
+        "local": 1.0,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "rooster_10_text",
+          "rooster_02_text",
+          "rooster_04_text",
+          "rooster_00_text",
+          "rooster_03_text"
+        ]
+      },
+      "tts": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_02_tts",
+          "rooster_04_tts",
+          "rooster_20_tts",
+          "rooster_00_tts",
+          "rooster_14_tts"
+        ]
+      },
+      "sound": {
+        "local": 0.8,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_20_sound",
+          "rooster_01_sound",
+          "rooster_05_sound",
+          "rooster_12_sound",
+          "rooster_16_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "rooster_34": {
+    "options": {
+      "tts": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_02_tts",
+          "rooster_00_tts",
+          "rooster_20_tts",
+          "rooster_03_tts",
+          "rooster_12_tts"
+        ]
+      },
+      "text": {
+        "local": 1.0,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "rooster_18_text",
+          "rooster_00_text",
+          "rooster_03_text",
+          "rooster_02_text",
+          "rooster_04_text"
+        ]
+      },
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_11_sound",
+          "rooster_13_sound",
+          "rooster_18_sound",
+          "rooster_01_sound",
+          "rooster_22_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "text"
+  },
+  "rooster_35": {
+    "options": {
+      "sound": {
+        "local": 0.4,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_18_sound",
+          "rooster_06_sound",
+          "rooster_07_sound",
+          "rooster_02_sound",
+          "rooster_05_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.4583333333333333,
+        "nearest": [
+          "rooster_22_tts",
+          "rooster_12_tts",
+          "rooster_20_tts",
+          "rooster_21_tts",
+          "rooster_05_tts"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "rooster_17_text",
+          "rooster_07_text",
+          "rooster_21_text",
+          "rooster_15_text",
+          "rooster_12_text"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "text"
+  },
+  "sheep_30": {
+    "options": {
+      "sound": {
+        "local": 0.6,
+        "group": 0.625,
+        "nearest": [
+          "sheep_23_sound",
+          "sheep_12_sound",
+          "sheep_15_sound",
+          "sheep_05_sound",
+          "sheep_21_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "sheep_14_tts",
+          "sheep_16_tts",
+          "sheep_08_tts",
+          "sheep_02_tts",
+          "sheep_00_tts"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "sheep_03_text",
+          "sheep_15_text",
+          "sheep_17_text",
+          "sheep_20_text",
+          "sheep_04_text"
+        ]
+      }
+    },
+    "local": "tts",
+    "group": "tts"
+  },
+  "sheep_31": {
+    "options": {
+      "sound": {
+        "local": 0.8,
+        "group": 0.625,
+        "nearest": [
+          "sheep_06_sound",
+          "sheep_21_sound",
+          "sheep_03_sound",
+          "sheep_02_sound",
+          "sheep_20_sound"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "sheep_06_tts",
+          "sheep_12_tts",
+          "sheep_20_tts",
+          "sheep_21_tts",
+          "sheep_05_tts"
+        ]
+      },
+      "text": {
+        "local": 1.0,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "sheep_11_text",
+          "sheep_07_text",
+          "sheep_18_text",
+          "sheep_20_text",
+          "sheep_21_text"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "tts"
+  },
+  "sheep_32": {
+    "options": {
+      "tts": {
+        "local": 0.4,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "sheep_19_tts",
+          "sheep_23_tts",
+          "sheep_03_tts",
+          "sheep_06_tts",
+          "sheep_20_tts"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "sheep_09_text",
+          "sheep_02_text",
+          "sheep_08_text",
+          "sheep_19_text",
+          "sheep_03_text"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.625,
+        "nearest": [
+          "sheep_01_sound",
+          "sheep_17_sound",
+          "sheep_10_sound",
+          "sheep_04_sound",
+          "sheep_09_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "tts"
+  },
+  "sheep_33": {
+    "options": {
+      "tts": {
+        "local": 0.6,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "sheep_04_tts",
+          "sheep_18_tts",
+          "sheep_03_tts",
+          "sheep_20_tts",
+          "sheep_23_tts"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "sheep_10_text",
+          "sheep_02_text",
+          "sheep_04_text",
+          "sheep_00_text",
+          "sheep_03_text"
+        ]
+      },
+      "sound": {
+        "local": 0.6,
+        "group": 0.625,
+        "nearest": [
+          "sheep_10_sound",
+          "sheep_01_sound",
+          "sheep_17_sound",
+          "sheep_04_sound",
+          "sheep_09_sound"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "tts"
+  },
+  "sheep_34": {
+    "options": {
+      "sound": {
+        "local": 0.4,
+        "group": 0.625,
+        "nearest": [
+          "sheep_18_sound",
+          "sheep_08_sound",
+          "sheep_19_sound",
+          "sheep_09_sound",
+          "sheep_01_sound"
+        ]
+      },
+      "text": {
+        "local": 0.8,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "sheep_18_text",
+          "sheep_00_text",
+          "sheep_03_text",
+          "sheep_02_text",
+          "sheep_11_text"
+        ]
+      },
+      "tts": {
+        "local": 0.6,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "sheep_18_tts",
+          "sheep_03_tts",
+          "sheep_20_tts",
+          "sheep_00_tts",
+          "sheep_23_tts"
+        ]
+      }
+    },
+    "local": "text",
+    "group": "tts"
+  },
+  "sheep_35": {
+    "options": {
+      "sound": {
+        "local": 0.8,
+        "group": 0.625,
+        "nearest": [
+          "sheep_12_sound",
+          "sheep_15_sound",
+          "sheep_05_sound",
+          "sheep_21_sound",
+          "sheep_20_sound"
+        ]
+      },
+      "text": {
+        "local": 0.6,
+        "group": 0.6666666666666666,
+        "nearest": [
+          "sheep_17_text",
+          "sheep_21_text",
+          "sheep_07_text",
+          "sheep_15_text",
+          "sheep_12_text"
+        ]
+      },
+      "tts": {
+        "local": 0.8,
+        "group": 0.7083333333333334,
+        "nearest": [
+          "sheep_20_tts",
+          "sheep_06_tts",
+          "sheep_12_tts",
+          "sheep_21_tts",
+          "sheep_05_tts"
+        ]
+      }
+    },
+    "local": "sound",
+    "group": "tts"
+  }
+}

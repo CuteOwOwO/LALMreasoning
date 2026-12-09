@@ -1,0 +1,1 @@
+{"case_id": "cat_33_text_padded_recognition", "sample_id": "cat_33_text", "pair_id": "cat_33", "concept": "cat", "modality": "text", "variant": "padded", "task": "recognition", "gold": "a", "prediction": "a", "correct": true, "response": "(a) cat", "output_token_ids": [2877, 8, 8251, 151645], "hit_token_limit": false, "copied_from_v007": true}

@@ -1,0 +1,1 @@
+{"case_id": "cat_35_tts_rot2", "sample_id": "cat_35_tts", "pair_id": "cat_35", "concept": "cat", "modality": "tts", "variant": "rot2", "task": "reasoning", "gold": "a", "prediction": "b", "correct": false, "response": "(b)", "output_token_ids": [1883, 8, 151645], "input_tokens": 163, "hit_token_limit": false, "copied_from_v007": false}

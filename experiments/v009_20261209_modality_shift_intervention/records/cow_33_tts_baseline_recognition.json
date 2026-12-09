@@ -1,0 +1,1 @@
+{"sample_id": "cow_33_tts", "pair_id": "cow_33", "concept": "cow", "split": "test", "modality": "tts", "condition": "baseline", "alpha": 0.0, "task": "recognition", "response": "(b)", "prediction": "b", "gold": "b", "correct": true, "generated_tokens": [1883, 8, 151645], "hit_token_limit": false, "patched_positions": 104, "seconds": 0.214}

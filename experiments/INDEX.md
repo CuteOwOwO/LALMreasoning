@@ -1,0 +1,43 @@
+# 研究與實驗版本
+
+| 版本 | 資料夾 | 父版本 | 狀態 | 做了什麼／主要發現 |
+|---|---|---|---|---|
+| v001 | [audio_access_smoke](audio_access_smoke/REPORT.md) | 原始 brief | 已完成探索 | 三概念 × 三題型、跨模態及末 token patch；事後加入換音／靜音。兩步題有選項偏好風險。首輪與加入對照後結果分檔，但當時程式曾直接修訂；不可視為完全不可變的程式快照。 |
+| v002 | [audio_access_balanced](audio_access_balanced/REPORT.md) | v001 | 已完成探索 | 三概念各三段不同 hash 音檔，81 筆配對；規則題全未通過嚴格文字控制。另重算既有 T1 動物題，固定辨識成功455筆有100筆文字對／音訊錯、26筆反向。 |
+| v003 | [representation_computation_review](v003_20261209_representation_computation_review/README.md) | v001/v002、使用者澄清 | 文獻與設計研究完成；未跑新實驗 | 從 CV、world model、usable information 重新界定核心問題，建立可區分資訊、介面與計算結構的研究框架。 |
+| v004 | [method_design](v004_20261209_method_design/README.md) | v003 | 方法設計完成；未執行模型 | 提出讀出／推理成本曲線、問題無關表示編譯器、語意變數交換、運算一致性四種方法，列出控制及事前判準。 |
+| v005 | [semantic_equivalence_design](v005_20261209_semantic_equivalence_design/README.md) | v004、使用者修正 | 方法設計完成；未執行模型 | 優先定位語意可比的層／表示，再分析關係形成與因果使用；不以訓練 adapter 為主線。 |
+| v006 | [trimodal_geometry](v006_20261209_trimodal_geometry/README.md) | v005、使用者澄清 | 已完成；見REPORT | 九概念×36配對×真實聲音／文字／TTS，先量模態可分性與概念可讀出性；保留推理支線。 |
+| v007 | [trimodal_reasoning](v007_20261209_trimodal_reasoning/README.md) | v006 | 已完成；見REPORT | 同972輸入的九選一辨識、SAKURA知識題與模型自辨識後文字重編碼；完整生成評分，前綴一致性已通過。 |
+| v008 | [matched_audio_length](v008_20261209_matched_audio_length/README.md) | v006/v007 | 已完成；見REPORT | 原配對兩種audio僅補零到共同17秒，控制token長度／位置，重測modality與concept分類。 |
+| v009 | [modality_shift_intervention](v009_20261209_modality_shift_intervention/README.md) | v006/v007 | 已完成；見REPORT | 不訓練adapter，對audio中間狀態施加training均值方向；以辨識保留選α，再test知識題及等norm隨機對照。 |
+| v010 | [answer_position_padding_controls](v010_20261209_answer_position_padding_controls/README.md) | v007/v008 | 已完成；見REPORT | 固定test54配對，完整四選項循環平衡及原聲末尾padding的行為控制；972條件紀錄。 |
+| v011 | [relation_text_preflight](v011_20261209_relation_text_preflight/README.md) | v004/v005支線 | 已完成；見REPORT | 保留關係推理想法，先跑486開發與243新概念文字truth-table控制，未過關不擴大audio。 |
+| v012 | [modality_neutral_questions](v012_20261209_modality_neutral_questions/README.md) | v007/v010 | 已完成；見REPORT | 模態中性target-animal題幹，648三模態排列及216 question-only對照，檢查指涉歧義與先驗。 |
+| v013 | [af3_replication](v013_20261209_af3_replication/README.md) | v006/v012 | 已完成；見REPORT | AF3同972輸入；content_mean概念97.53%／模態100%，文字smoke未過，未做知識差距複核。 |
+| v014 | [self_identify_recode_controls](v014_20261209_self_identify_recode_controls/README.md) | v007/v012 | 已完成；分析／稽核通過 | audio＋自辨識名稱：sound60.6%、TTS63.0%，原直接51.9%／47.7%；generic無同幅增益。純文字重編碼sound增益仍不確定。 |
+| v015 | [semantic_candidate_search](v015_20261209_semantic_candidate_search/README.md) | v005/v006/v014、使用者澄清 | 文獻／方法設計完成；未跑模型 | 先建立內容可核對的自然落點，再考慮保留事實讀取的latent搜尋；先封存候選再測推理，區分自然落點與人工怪點。 |
+| v016 | [language_alignment_hypothesis](v016_20261209_language_alignment_hypothesis/README.md) | v003/v005/v015、使用者新動機 | 研究問題／文獻核對；未跑模型 | 語言對齊是否等於更適合推理？區分文字tokens、語言訓練latent與其他表示；分開既有LLM相容性和等預算可用性。 |
+| v017 | [reversible_alignment](v017_20261209_reversible_alignment/README.md) | v006/v009/v012/v015/v016 | 完成並稽核 | 無損翻轉可提高類別文字對齊。真聲未過辨識門檻；TTS QA 原表示 102/216、朝文字與隨機翻轉均 94/216。 |
+| v018 | [pitch_read_budget](v018_20261209_pitch_read_budget/README.md) | v016/v017 | 有限世界窮舉完成 | 同一對音級的兩種可逆表示；一次欄位讀取時依問題出現雙向優勢，兩次讀取均滿分。 |
+| v019 | [alignment_operation_design](v019_20261209_alignment_operation_design/README.md) | v016/v017/v018 | 設計完成，未訓練 | 用同波形、兩種對齊載體 × 兩種音級座標，測留出操作能否事先預測勝負。 |
+| v020 | [full_sign](v020_20261209_full_sign/README.md) | v017 | 完成並稽核 | 全反號後真聲與 TTS 辨識均 0/54，大量輸出未解析；數值逐位可逆。 |
+| v021 | [natural_concept_map](v021_20261209_natural_concept_map/README.md) | v006/v007/v012/v015/v020 | CPU 完成 | 以自然輸入畫概念地圖，測跨來源近鄰與 QA 選點。 |
+| v022 | [cross_source_shape](v022_20261209_cross_source_shape/README.md) | v021 | CPU 完成 | 九個類中心的 36 個距離在三來源間排名部分一致，ρ 約 .48–.68。 |
+| v023 | [human_similarity_reference](v023_20261209_human_similarity_reference/README.md) | v021/v022 | 文獻及外部比較完成 | 對人類行為學出的 42 維 VICE，以八動物做雙重置換對照；真聲整體相關 .557，主要類內檢驗未過。 |
+| v024 | [audio_point_description](v024_20261209_audio_point_description/README.md) | v006/v021/v022 | 完成 | 216 組 audio/text 四點檢查，173 個新增音訊點盲讀動物與來源。 |
+| v025 | [acoustic_point_readout](v025_20261209_acoustic_point_readout/README.md) | v024 | 完成 | 從單一 anchor 讀時長及頻譜中點；時長可估，頻譜較粗，新資料區間覆蓋不足。 |
+| v026 | [target_free_latent_search](v026_20261209_target_free_latent_search/README.md) | v020/v024/v025 | 完成 | 無音波、無指定答案，以隨機點及梯度搜尋；首 token 目標明顯提升，0/8 得到跨問法穩定命名。 |
+| v027 | [latent_name_transfer](v027_20261209_latent_name_transfer/README.md) | v026 | 完成 | 兩個自發詞再給名稱監督；水壺在兩起點均命名 2/3、屬性 6/8，木槌跨起點未過。 |
+| v028 | [latent_search_96](v028_20261209_latent_search_96/README.md) | v026 | 完成並核對 | 96 個起點均跑 32 步；新增 0/88、累計 0/96 通過嚴格命名，human/person 近義例僅 1/3 留出問法一致。 |
+| v029 | [event_source_transfer](v029_20261210_event_source_transfer/README.md) | v026/v028 | 完成 | 事件／典型來源重評為 1/96 個人類候選；新規則及知識題的文字對照均未過。 |
+| v030 | [text_region_utility](v030_20261210_text_region_utility/README.md) | v006/v012/v021/v029 | CPU 完成 | 50 組皆辨識正確時原聲全在文字區外，11 組四次全對；用相對距離挑表示僅比隨機多 0.75 個百分點。 |
+| v031 | [dog_confidence_knowledge](v031_20261210_dog_confidence_knowledge/README.md) | v006/v029/v030 | 完成 | 96 個狗輸入，95 個通過雙辨識；同組嚴格匹配僅 5 對，狗文字知識正對照未過。 |
+| v032 | [dog_knowledge_cloze](v032_20261210_dog_knowledge_cloze/README.md) | v031 | 完成 | 直接比較答案詞，四個文字方向對照全過；同來源配對無穩定留題優勢。 |
+| v033 | [cross_example_dog_matching](v033_20261210_cross_example_dog_matching/README.md) | v031/v032 | CPU 完成 | 真聲配文字 14 對，開發偏好真聲，留題原始正確率都是 5/8。 |
+| v034 | [dog_vector_distances](v034_20261210_dog_vector_distances/README.md) | v006/v031/v033 | CPU 完成 | 32/32 段狗叫都比起同組狗文字更靠近同編號牛叫，兩種全維距離一致。 |
+| v035 | [free_answer_audit](v035_20261210_free_answer_audit/README.md) | v032/v033/v034 | 停止，無結果 | 依使用者指示暫停自由答題。 |
+| v036 | [semantic_transfer_text_region](v036_20261210_semantic_transfer_text_region/README.md) | v006/v021/v030/v034 | CPU 完成 | 54 個文字、0 個原聲、0 個朗讀進入校正區。二選一真聲跨模態仍達 409/432。 |
+| v037 | [cross_template_retrieval](v037_20261210_cross_template_retrieval/README.md) | v036 | CPU 完成 | 九類新句型庫，中心化真聲 47/54、朗讀 46/54；缺席類拒判失敗。 |
+
+下一個實驗版本從 v038 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

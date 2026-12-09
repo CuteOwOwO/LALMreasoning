@@ -1,0 +1,21 @@
+{
+  "case_id": "pig_35_tts_recognition",
+  "sample_id": "pig_35_tts",
+  "pair_id": "pig_35",
+  "concept": "pig",
+  "modality": "tts",
+  "variant": "native",
+  "task": "recognition",
+  "gold": "g",
+  "prediction": "g",
+  "correct": true,
+  "response": "(g) pig",
+  "output_token_ids": [
+    3268,
+    8,
+    23694,
+    151645
+  ],
+  "input_tokens": 148,
+  "hit_token_limit": false
+}

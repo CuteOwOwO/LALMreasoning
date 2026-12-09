@@ -1,0 +1,11 @@
+{
+  "status": "complete",
+  "model": "Qwen/Qwen2-Audio-7B-Instruct",
+  "revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "count": 729,
+  "script_sha256": "497410fb480334f1fa016828d20dea528a54e41753ae847210f4a82498610abb",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "elapsed_seconds": 505.4,
+  "peak_allocated_bytes": 16905544192
+}

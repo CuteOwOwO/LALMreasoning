@@ -1,0 +1,1 @@
+{"sample_id": "rooster_31_tts", "pair_id": "rooster_31", "concept": "rooster", "split": "test", "modality": "tts", "condition": "random2", "alpha": 1.0, "task": "reasoning", "response": "(c) Chicken coop", "prediction": "c", "gold": "c", "correct": true, "generated_tokens": [1337, 8, 33519, 82070, 151645], "hit_token_limit": false, "patched_positions": 31, "seconds": 0.405}

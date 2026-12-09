@@ -1,0 +1,33 @@
+{
+  "response": "(d)",
+  "prediction": "d",
+  "output_token_ids": [
+    1500,
+    8,
+    151645
+  ],
+  "input_tokens": 224,
+  "hit_token_limit": false,
+  "seconds": 0.2314,
+  "rendered_prompt_sha256": "861ef98b652dec7ea35ccd848fe011328690f96511cd871c9062459a1a1d1cc8",
+  "generated_key": "f2f2cf3df6704fb83ed8fff0ba0a049f27dfcc5c62a1e0226dd2e229ec8cf96a",
+  "cache_reused": false,
+  "copied_from_v012": false,
+  "case_id": "dog_35_sound_rot0_audio_generic",
+  "sample_id": "dog_35_sound",
+  "pair_id": "dog_35",
+  "concept": "dog",
+  "modality": "sound",
+  "variant": "rot0",
+  "condition": "audio_generic",
+  "gold": "c",
+  "correct": false,
+  "stage1_correct": true,
+  "inferred_concept": "dog",
+  "rotated_concept": "frog",
+  "stage2_text": "The target animal is an animal.",
+  "attach_audio": true,
+  "stage1_source": "/home/i_Angus/angus_LALM/experiments/v007_20261209_trimodal_reasoning/records/dog_35_sound.json",
+  "stage1_output_tokens": 3,
+  "stage1_input_tokens": 227
+}

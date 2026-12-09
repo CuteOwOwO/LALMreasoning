@@ -1,0 +1,1 @@
+{"sample_id": "pig_25_tts", "pair_id": "pig_25", "concept": "pig", "split": "validation", "modality": "tts", "condition": "shift100", "alpha": 1.0, "task": "recognition", "response": "(g)", "prediction": "g", "gold": "g", "correct": true, "generated_tokens": [3268, 8, 151645], "hit_token_limit": false, "patched_positions": 103, "seconds": 0.208}

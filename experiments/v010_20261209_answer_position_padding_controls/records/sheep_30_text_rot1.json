@@ -1,0 +1,1 @@
+{"case_id": "sheep_30_text_rot1", "sample_id": "sheep_30_text", "pair_id": "sheep_30", "concept": "sheep", "modality": "text", "variant": "rot1", "task": "reasoning", "gold": "a", "prediction": "a", "correct": true, "response": "(a) Grazing", "output_token_ids": [2877, 8, 92930, 287, 151645], "input_tokens": 117, "hit_token_limit": false, "copied_from_v007": false}

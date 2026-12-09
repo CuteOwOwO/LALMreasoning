@@ -1,0 +1,79 @@
+{
+  "overlap": [
+    "cat",
+    "cow",
+    "crow",
+    "dog",
+    "frog",
+    "pig",
+    "rooster",
+    "sheep"
+  ],
+  "excluded": [
+    "hen"
+  ],
+  "official_row_ids": [
+    284,
+    426,
+    446,
+    495,
+    644,
+    1170,
+    1330,
+    1414
+  ],
+  "shape": [
+    1854,
+    42
+  ],
+  "reference_urls": "https://raw.githubusercontent.com/ViCCo-Group/VICE/5f80103ef4c9eb29477c4cadb1c9c54476d59e97/",
+  "hashes": {
+    "data/files/things_concepts.tsv": "f6eb4ec6fcad61e50a746bee820f98d1595fe655e9e210a9a407e9a17fd8cee4",
+    "data/files/item_names.tsv": "03dbe77972f9466ff8baa0da604d9f5104f677bf77cc602faebfa03a290fb51c",
+    "embeddings/things/final_embedding.npy": "6c596ec9fe6e135e3fd32207d4d1d5eb004e3cef3810d5cb40474b1996d5392f"
+  },
+  "permutations": 40320,
+  "conditional_permutations": 240,
+  "python": "3.10.12",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "input_sha": "37a90296c9f9abec3834e58b2cc834ddab1105d4f4f7e2303faf1f05da38b322",
+  "run_sha": "e9e9586ec73294dd57663952f7480d708330351d6188421bb50a90f77245e1d8",
+  "protocol_sha": "4bbe636ca7ff1a9fdca836284a87197b21dfd9add7296e8aff380f3148b206c0",
+  "summary": {
+    "negative_dot": {
+      "sound": {
+        "rho": 0.5569239189928845,
+        "p": 0.0009672619047619048,
+        "p_within_taxon": 0.058333333333333334
+      },
+      "text": {
+        "rho": 0.4904214559386974,
+        "p": 0.0888640873015873,
+        "p_within_taxon": 0.7083333333333334
+      },
+      "tts": {
+        "rho": 0.5465243568691845,
+        "p": 0.06019345238095238,
+        "p_within_taxon": 0.38333333333333336
+      }
+    },
+    "euclidean": {
+      "sound": {
+        "rho": 0.5566502463054189,
+        "p": 0.001736111111111111,
+        "p_within_taxon": 0.0125
+      },
+      "text": {
+        "rho": 0.6223316912972086,
+        "p": 0.03390376984126984,
+        "p_within_taxon": 0.058333333333333334
+      },
+      "tts": {
+        "rho": 0.5815544608648058,
+        "p": 0.0484375,
+        "p_within_taxon": 0.0125
+      }
+    }
+  }
+}

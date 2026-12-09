@@ -1,0 +1,1 @@
+{"case_id": "crow_32_text_rot3", "sample_id": "crow_32_text", "pair_id": "crow_32", "concept": "crow", "modality": "text", "variant": "rot3", "task": "reasoning", "gold": "b", "prediction": "b", "correct": true, "response": "(b) Flying", "output_token_ids": [1883, 8, 46052, 151645], "input_tokens": 92, "hit_token_limit": false, "copied_from_v007": false}

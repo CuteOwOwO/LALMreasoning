@@ -1,0 +1,1 @@
+{"case_id": "rooster_31_text_padded_reasoning", "sample_id": "rooster_31_text", "pair_id": "rooster_31", "concept": "rooster", "modality": "text", "variant": "padded", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Chicken coop", "output_token_ids": [1337, 8, 33519, 82070, 151645], "hit_token_limit": false, "copied_from_v007": true}

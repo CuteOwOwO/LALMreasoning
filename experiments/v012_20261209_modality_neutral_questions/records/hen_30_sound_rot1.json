@@ -1,0 +1,1 @@
+{"case_id": "hen_30_sound_rot1", "sample_id": "hen_30_sound", "pair_id": "hen_30", "concept": "hen", "modality": "sound", "variant": "rot1", "task": "reasoning", "gold": "c", "prediction": "c", "correct": true, "response": "(c) Oviparous", "output_token_ids": [1337, 8, 506, 64197, 277, 782, 151645], "input_tokens": 220, "hit_token_limit": false, "copied_from_v007": false}

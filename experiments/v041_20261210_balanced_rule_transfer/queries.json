@@ -1,0 +1,386 @@
+[
+  {
+    "id": "example_0_0_0_1",
+    "group": 0,
+    "step": 1,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its tag. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. For a sheep, the tag is circle.\nCurrent rules:\nAnimal to tag:\ndog -> white\ncow -> yellow\nFor the animal represented in the input, what is its tag?",
+    "stem": "The tag is",
+    "labels": [
+      "white",
+      "yellow"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_0_0_0_2",
+    "group": 0,
+    "step": 2,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> white\ncow -> yellow\nTag to destination:\nwhite -> bank\nyellow -> church\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "bank",
+      "church"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_0_0_1_2",
+    "group": 0,
+    "step": 2,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 1,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> white\ncow -> yellow\nTag to destination:\nwhite -> church\nyellow -> bank\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "bank",
+      "church"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_0_1_0_1",
+    "group": 0,
+    "step": 1,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its tag. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. For a sheep, the tag is circle.\nCurrent rules:\nAnimal to tag:\ndog -> yellow\ncow -> white\nFor the animal represented in the input, what is its tag?",
+    "stem": "The tag is",
+    "labels": [
+      "white",
+      "yellow"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_0_1_0_2",
+    "group": 0,
+    "step": 2,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> yellow\ncow -> white\nTag to destination:\nwhite -> bank\nyellow -> church\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "bank",
+      "church"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_0_1_1_2",
+    "group": 0,
+    "step": 2,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 1,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> yellow\ncow -> white\nTag to destination:\nwhite -> church\nyellow -> bank\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "bank",
+      "church"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_1_0_0_1",
+    "group": 1,
+    "step": 1,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its tag. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. For a sheep, the tag is circle.\nCurrent rules:\nAnimal to tag:\ndog -> pink\ncow -> orange\nFor the animal represented in the input, what is its tag?",
+    "stem": "The tag is",
+    "labels": [
+      "pink",
+      "orange"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_1_0_0_2",
+    "group": 1,
+    "step": 2,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> pink\ncow -> orange\nTag to destination:\npink -> farm\norange -> station\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "farm",
+      "station"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_1_0_1_2",
+    "group": 1,
+    "step": 2,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 1,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> pink\ncow -> orange\nTag to destination:\npink -> station\norange -> farm\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "farm",
+      "station"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_1_1_0_1",
+    "group": 1,
+    "step": 1,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its tag. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. For a sheep, the tag is circle.\nCurrent rules:\nAnimal to tag:\ndog -> orange\ncow -> pink\nFor the animal represented in the input, what is its tag?",
+    "stem": "The tag is",
+    "labels": [
+      "pink",
+      "orange"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_1_1_0_2",
+    "group": 1,
+    "step": 2,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> orange\ncow -> pink\nTag to destination:\npink -> farm\norange -> station\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "farm",
+      "station"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_1_1_1_2",
+    "group": 1,
+    "step": 2,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 1,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> orange\ncow -> pink\nTag to destination:\npink -> station\norange -> farm\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "farm",
+      "station"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_2_0_0_1",
+    "group": 2,
+    "step": 1,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its tag. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. For a sheep, the tag is circle.\nCurrent rules:\nAnimal to tag:\ndog -> purple\ncow -> brown\nFor the animal represented in the input, what is its tag?",
+    "stem": "The tag is",
+    "labels": [
+      "purple",
+      "brown"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_2_0_0_2",
+    "group": 2,
+    "step": 2,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> purple\ncow -> brown\nTag to destination:\npurple -> market\nbrown -> hospital\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "market",
+      "hospital"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_2_0_1_2",
+    "group": 2,
+    "step": 2,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 1,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> purple\ncow -> brown\nTag to destination:\npurple -> hospital\nbrown -> market\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "market",
+      "hospital"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_2_1_0_1",
+    "group": 2,
+    "step": 1,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its tag. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. For a sheep, the tag is circle.\nCurrent rules:\nAnimal to tag:\ndog -> brown\ncow -> purple\nFor the animal represented in the input, what is its tag?",
+    "stem": "The tag is",
+    "labels": [
+      "purple",
+      "brown"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_2_1_0_2",
+    "group": 2,
+    "step": 2,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> brown\ncow -> purple\nTag to destination:\npurple -> market\nbrown -> hospital\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "market",
+      "hospital"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_2_1_1_2",
+    "group": 2,
+    "step": 2,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 1,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> brown\ncow -> purple\nTag to destination:\npurple -> hospital\nbrown -> market\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "market",
+      "hospital"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_3_0_0_1",
+    "group": 3,
+    "step": 1,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its tag. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. For a sheep, the tag is circle.\nCurrent rules:\nAnimal to tag:\ndog -> silver\ncow -> gold\nFor the animal represented in the input, what is its tag?",
+    "stem": "The tag is",
+    "labels": [
+      "silver",
+      "gold"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_3_0_0_2",
+    "group": 3,
+    "step": 2,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> silver\ncow -> gold\nTag to destination:\nsilver -> airport\ngold -> museum\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "airport",
+      "museum"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "example_3_0_1_2",
+    "group": 3,
+    "step": 2,
+    "style": "example",
+    "swap1": 0,
+    "swap2": 1,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> silver\ncow -> gold\nTag to destination:\nsilver -> museum\ngold -> airport\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "airport",
+      "museum"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_3_1_0_1",
+    "group": 3,
+    "step": 1,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its tag. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. For a sheep, the tag is circle.\nCurrent rules:\nAnimal to tag:\ndog -> gold\ncow -> silver\nFor the animal represented in the input, what is its tag?",
+    "stem": "The tag is",
+    "labels": [
+      "silver",
+      "gold"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_3_1_0_2",
+    "group": 3,
+    "step": 2,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 0,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> gold\ncow -> silver\nTag to destination:\nsilver -> airport\ngold -> museum\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "airport",
+      "museum"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "example_3_1_1_2",
+    "group": 3,
+    "step": 2,
+    "style": "example",
+    "swap1": 1,
+    "swap2": 1,
+    "prompt": " Use the input animal to look up its destination. Only the current rules apply.\nWorked example (separate rules): sheep -> circle, horse -> square. circle -> river, square -> forest. For a sheep, the destination is river.\nCurrent rules:\nAnimal to tag:\ndog -> gold\ncow -> silver\nTag to destination:\nsilver -> museum\ngold -> airport\nFor the animal represented in the input, what is its destination?",
+    "stem": "The destination is",
+    "labels": [
+      "airport",
+      "museum"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "rec0",
+    "step": 0,
+    "prompt": " Identify the animal seen or heard in the input.",
+    "stem": "The animal is a",
+    "labels": [
+      "dog",
+      "cat",
+      "cow",
+      "pig"
+    ]
+  },
+  {
+    "id": "rec1",
+    "step": 0,
+    "prompt": " What species does the input name or depict?",
+    "stem": "The most likely animal is a",
+    "labels": [
+      "dog",
+      "cat",
+      "cow",
+      "pig"
+    ]
+  }
+]

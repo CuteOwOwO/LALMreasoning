@@ -1,0 +1,45 @@
+{
+  "sound": {
+    "baseline": {
+      "other_recognition": 0,
+      "other_rule": 0.125
+    },
+    "semantic": {
+      "other_recognition": 0,
+      "other_rule": 0.125
+    },
+    "random": {
+      "other_recognition": 0,
+      "other_rule": 0.125
+    }
+  },
+  "text": {
+    "baseline": {
+      "other_recognition": 0,
+      "other_rule": 0.0
+    },
+    "semantic": {
+      "other_recognition": 0,
+      "other_rule": 0.0
+    },
+    "random": {
+      "other_recognition": 0,
+      "other_rule": 0.0
+    }
+  },
+  "tts": {
+    "baseline": {
+      "other_recognition": 0,
+      "other_rule": 0.041666666666666664
+    },
+    "semantic": {
+      "other_recognition": 0,
+      "other_rule": 0.041666666666666664
+    },
+    "random": {
+      "other_recognition": 0,
+      "other_rule": 0.041666666666666664
+    }
+  },
+  "baseline_max_diff": 0.024573594331741333
+}

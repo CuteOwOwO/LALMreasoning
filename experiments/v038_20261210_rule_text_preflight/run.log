@@ -1,0 +1,7 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:00<00:00, 36.28it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 45.06it/s]
+compact dog [0.625, 0.5625]
+compact cow [1.0, 0.625]
+compact blank [0.1875, 0.5]
+explicit dog [0.5625, 0.5625]
+explicit cow [1.0, 0.71875]
+explicit blank [0.0, 0.5]

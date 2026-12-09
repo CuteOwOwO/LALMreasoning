@@ -1,0 +1,449 @@
+{
+  "model": "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "numpy": "2.2.6",
+  "source": {
+    "sound": [
+      {
+        "held": "cat",
+        "thresholds": {
+          "same_source": 9276.974964457506,
+          "text": 10150.625947537872
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 46,
+            "reject_unknown": 6,
+            "accept_correct": 41
+          },
+          "text": {
+            "accept_known": 48,
+            "reject_unknown": 3,
+            "accept_correct": 41
+          },
+          "both": {
+            "accept_known": 46,
+            "reject_unknown": 6,
+            "accept_correct": 41
+          }
+        }
+      },
+      {
+        "held": "cow",
+        "thresholds": {
+          "same_source": 7272.4148301402665,
+          "text": 9742.426441443567
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 43,
+            "reject_unknown": 6,
+            "accept_correct": 39
+          },
+          "text": {
+            "accept_known": 47,
+            "reject_unknown": 4,
+            "accept_correct": 40
+          },
+          "both": {
+            "accept_known": 43,
+            "reject_unknown": 6,
+            "accept_correct": 39
+          }
+        }
+      },
+      {
+        "held": "crow",
+        "thresholds": {
+          "same_source": 7528.197085335345,
+          "text": 9968.259663864967
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 44,
+            "reject_unknown": 6,
+            "accept_correct": 39
+          },
+          "text": {
+            "accept_known": 48,
+            "reject_unknown": 1,
+            "accept_correct": 41
+          },
+          "both": {
+            "accept_known": 44,
+            "reject_unknown": 6,
+            "accept_correct": 39
+          }
+        }
+      },
+      {
+        "held": "dog",
+        "thresholds": {
+          "same_source": 7163.6995784274495,
+          "text": 9750.507269313406
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 42,
+            "reject_unknown": 6,
+            "accept_correct": 38
+          },
+          "text": {
+            "accept_known": 47,
+            "reject_unknown": 3,
+            "accept_correct": 41
+          },
+          "both": {
+            "accept_known": 42,
+            "reject_unknown": 6,
+            "accept_correct": 38
+          }
+        }
+      },
+      {
+        "held": "frog",
+        "thresholds": {
+          "same_source": 7111.866200766,
+          "text": 8949.442381806542
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 43,
+            "reject_unknown": 6,
+            "accept_correct": 41
+          },
+          "text": {
+            "accept_known": 46,
+            "reject_unknown": 5,
+            "accept_correct": 42
+          },
+          "both": {
+            "accept_known": 43,
+            "reject_unknown": 6,
+            "accept_correct": 41
+          }
+        }
+      },
+      {
+        "held": "hen",
+        "thresholds": {
+          "same_source": 8693.562991227494,
+          "text": 9937.132065905178
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 46,
+            "reject_unknown": 2,
+            "accept_correct": 45
+          },
+          "text": {
+            "accept_known": 48,
+            "reject_unknown": 0,
+            "accept_correct": 46
+          },
+          "both": {
+            "accept_known": 46,
+            "reject_unknown": 2,
+            "accept_correct": 45
+          }
+        }
+      },
+      {
+        "held": "pig",
+        "thresholds": {
+          "same_source": 9345.402337778218,
+          "text": 9932.04937911356
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 45,
+            "reject_unknown": 5,
+            "accept_correct": 40
+          },
+          "text": {
+            "accept_known": 48,
+            "reject_unknown": 4,
+            "accept_correct": 41
+          },
+          "both": {
+            "accept_known": 45,
+            "reject_unknown": 5,
+            "accept_correct": 40
+          }
+        }
+      },
+      {
+        "held": "rooster",
+        "thresholds": {
+          "same_source": 8501.099667959039,
+          "text": 10114.33315537025
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 45,
+            "reject_unknown": 0,
+            "accept_correct": 45
+          },
+          "text": {
+            "accept_known": 48,
+            "reject_unknown": 0,
+            "accept_correct": 46
+          },
+          "both": {
+            "accept_known": 45,
+            "reject_unknown": 0,
+            "accept_correct": 45
+          }
+        }
+      },
+      {
+        "held": "sheep",
+        "thresholds": {
+          "same_source": 9025.783295947756,
+          "text": 10115.559910222873
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 45,
+            "reject_unknown": 6,
+            "accept_correct": 40
+          },
+          "text": {
+            "accept_known": 48,
+            "reject_unknown": 2,
+            "accept_correct": 41
+          },
+          "both": {
+            "accept_known": 45,
+            "reject_unknown": 6,
+            "accept_correct": 40
+          }
+        }
+      }
+    ],
+    "tts": [
+      {
+        "held": "cat",
+        "thresholds": {
+          "same_source": 9072.539592428453,
+          "text": 8343.897189427193
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 47,
+            "reject_unknown": 0,
+            "accept_correct": 40
+          },
+          "text": {
+            "accept_known": 45,
+            "reject_unknown": 0,
+            "accept_correct": 40
+          },
+          "both": {
+            "accept_known": 45,
+            "reject_unknown": 0,
+            "accept_correct": 40
+          }
+        }
+      },
+      {
+        "held": "cow",
+        "thresholds": {
+          "same_source": 8722.672608402841,
+          "text": 8199.891095637911
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 47,
+            "reject_unknown": 3,
+            "accept_correct": 41
+          },
+          "text": {
+            "accept_known": 46,
+            "reject_unknown": 1,
+            "accept_correct": 41
+          },
+          "both": {
+            "accept_known": 46,
+            "reject_unknown": 3,
+            "accept_correct": 41
+          }
+        }
+      },
+      {
+        "held": "crow",
+        "thresholds": {
+          "same_source": 8897.32493119879,
+          "text": 8226.52798751546
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 48,
+            "reject_unknown": 3,
+            "accept_correct": 42
+          },
+          "text": {
+            "accept_known": 46,
+            "reject_unknown": 1,
+            "accept_correct": 42
+          },
+          "both": {
+            "accept_known": 46,
+            "reject_unknown": 3,
+            "accept_correct": 42
+          }
+        }
+      },
+      {
+        "held": "dog",
+        "thresholds": {
+          "same_source": 9212.338530988145,
+          "text": 8547.142315128678
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 47,
+            "reject_unknown": 1,
+            "accept_correct": 40
+          },
+          "text": {
+            "accept_known": 46,
+            "reject_unknown": 0,
+            "accept_correct": 40
+          },
+          "both": {
+            "accept_known": 46,
+            "reject_unknown": 1,
+            "accept_correct": 40
+          }
+        }
+      },
+      {
+        "held": "frog",
+        "thresholds": {
+          "same_source": 9129.885472966205,
+          "text": 8218.198176122063
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 47,
+            "reject_unknown": 6,
+            "accept_correct": 39
+          },
+          "text": {
+            "accept_known": 44,
+            "reject_unknown": 5,
+            "accept_correct": 39
+          },
+          "both": {
+            "accept_known": 44,
+            "reject_unknown": 6,
+            "accept_correct": 39
+          }
+        }
+      },
+      {
+        "held": "hen",
+        "thresholds": {
+          "same_source": 8759.541677998539,
+          "text": 8305.536200664581
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 47,
+            "reject_unknown": 3,
+            "accept_correct": 43
+          },
+          "text": {
+            "accept_known": 45,
+            "reject_unknown": 0,
+            "accept_correct": 43
+          },
+          "both": {
+            "accept_known": 45,
+            "reject_unknown": 3,
+            "accept_correct": 43
+          }
+        }
+      },
+      {
+        "held": "pig",
+        "thresholds": {
+          "same_source": 9129.420440700234,
+          "text": 8363.710430996956
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 47,
+            "reject_unknown": 2,
+            "accept_correct": 39
+          },
+          "text": {
+            "accept_known": 46,
+            "reject_unknown": 2,
+            "accept_correct": 39
+          },
+          "both": {
+            "accept_known": 46,
+            "reject_unknown": 2,
+            "accept_correct": 39
+          }
+        }
+      },
+      {
+        "held": "rooster",
+        "thresholds": {
+          "same_source": 8932.689644806303,
+          "text": 8226.951180611744
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 47,
+            "reject_unknown": 1,
+            "accept_correct": 41
+          },
+          "text": {
+            "accept_known": 44,
+            "reject_unknown": 1,
+            "accept_correct": 40
+          },
+          "both": {
+            "accept_known": 44,
+            "reject_unknown": 1,
+            "accept_correct": 40
+          }
+        }
+      },
+      {
+        "held": "sheep",
+        "thresholds": {
+          "same_source": 9071.061454707935,
+          "text": 8379.994373939064
+        },
+        "methods": {
+          "same_source": {
+            "accept_known": 47,
+            "reject_unknown": 1,
+            "accept_correct": 39
+          },
+          "text": {
+            "accept_known": 46,
+            "reject_unknown": 1,
+            "accept_correct": 39
+          },
+          "both": {
+            "accept_known": 46,
+            "reject_unknown": 1,
+            "accept_correct": 39
+          }
+        }
+      }
+    ]
+  },
+  "hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v042_20261210_open_set_absolute_support/run.py": "d3be812b25cfe9443be6f6a9310767d1fb2954bca9207a8a3bbe02e46ee04801",
+    "/home/i_Angus/angus_LALM/experiments/v042_20261210_open_set_absolute_support/run_helper.py": "1f979ad705a726984388faf57cd5ec2b61adf37964bfec44be7a616c494d7052",
+    "/home/i_Angus/angus_LALM/experiments/v042_20261210_open_set_absolute_support/protocol.md": "b9cf167847c8945493dcb88a488a5ff77f752bb7111d32591843efd38148e1ee",
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/features_index.jsonl": "2a50b815e41f2661df57e6e5bfdd5eda81ebe47ba7ca26f5b2bc6ec06fd9e987",
+    "/home/i_Angus/angus_LALM/experiments/v036_20261210_semantic_transfer_text_region/analyze.py": "7e09020541ebf8adea8490e00612a88adcd31a81e9b219813d70779b23f914b2"
+  }
+}

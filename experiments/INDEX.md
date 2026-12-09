@@ -39,5 +39,12 @@
 | v035 | [free_answer_audit](v035_20261210_free_answer_audit/README.md) | v032/v033/v034 | 停止，無結果 | 依使用者指示暫停自由答題。 |
 | v036 | [semantic_transfer_text_region](v036_20261210_semantic_transfer_text_region/README.md) | v006/v021/v030/v034 | CPU 完成 | 54 個文字、0 個原聲、0 個朗讀進入校正區。二選一真聲跨模態仍達 409/432。 |
 | v037 | [cross_template_retrieval](v037_20261210_cross_template_retrieval/README.md) | v036 | CPU 完成 | 九類新句型庫，中心化真聲 47/54、朗讀 46/54；缺席類拒判失敗。 |
+| v038 | [rule_text_preflight](v038_20261210_rule_text_preflight/README.md) | v029/v032/v037 | 完成，未過控制 | 文字狗兩步最高 56.25%。 |
+| v039 | [rule_transfer_modalities](v039_20261210_rule_transfer_modalities/README.md) | v038 | 未執行 | 前版格式控制未過。 |
+| v040 | [rule_table_preflight](v040_20261210_rule_table_preflight/README.md) | v038 | 完成 | 規則表加異物種示例，在開發詞上兩種動物都 100%。 |
+| v041 | [balanced_rule_transfer](v041_20261210_balanced_rule_transfer/README.md) | v040 | 完成 | 20 個辨識通過組的一步，真聲 90.94%、文字 100%、朗讀 96.25%；兩步控制未過。 |
+| v042 | [open_set_absolute_support](v042_20261210_open_set_absolute_support/README.md) | v037 | CPU 完成 | 真聲缺席類拒 43/54，保留已知 399/432；朗讀未過。 |
+| v043 | [concept_direction_intervention](v043_20261210_concept_direction_intervention/README.md) | v041 | 完成 | block 24 單 token 方向替換 0/36 翻辨識，規則未改。 |
+| v044 | [rule_confidence_matching](v044_20261210_rule_confidence_matching/README.md) | v041/v033 | CPU 完成 | 真聲／文字嚴配只有 4 對，一步 96.9%／100%。 |
 
-下一個實驗版本從 v038 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v045 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

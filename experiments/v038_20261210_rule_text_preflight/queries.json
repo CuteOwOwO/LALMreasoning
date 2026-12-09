@@ -1,0 +1,482 @@
+[
+  {
+    "id": "compact_0_0_0_1",
+    "style": "compact",
+    "group": 0,
+    "swap1": 0,
+    "swap2": 0,
+    "step": 1,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the red tag. A cow gets the blue tag.\nWhat is the target animal's tag color?",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "compact_0_0_0_2",
+    "style": "compact",
+    "group": 0,
+    "swap1": 0,
+    "swap2": 0,
+    "step": 2,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the red tag. A cow gets the blue tag. The red tag goes to the park. The blue tag goes to the school.\nWhat is the target animal's destination?",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "park",
+      "school"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "compact_0_0_1_1",
+    "style": "compact",
+    "group": 0,
+    "swap1": 0,
+    "swap2": 1,
+    "step": 1,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the red tag. A cow gets the blue tag.\nWhat is the target animal's tag color?",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "compact_0_0_1_2",
+    "style": "compact",
+    "group": 0,
+    "swap1": 0,
+    "swap2": 1,
+    "step": 2,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the red tag. A cow gets the blue tag. The red tag goes to the school. The blue tag goes to the park.\nWhat is the target animal's destination?",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "park",
+      "school"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "compact_0_1_0_1",
+    "style": "compact",
+    "group": 0,
+    "swap1": 1,
+    "swap2": 0,
+    "step": 1,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the blue tag. A cow gets the red tag.\nWhat is the target animal's tag color?",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "compact_0_1_0_2",
+    "style": "compact",
+    "group": 0,
+    "swap1": 1,
+    "swap2": 0,
+    "step": 2,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the blue tag. A cow gets the red tag. The red tag goes to the park. The blue tag goes to the school.\nWhat is the target animal's destination?",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "park",
+      "school"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "compact_0_1_1_1",
+    "style": "compact",
+    "group": 0,
+    "swap1": 1,
+    "swap2": 1,
+    "step": 1,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the blue tag. A cow gets the red tag.\nWhat is the target animal's tag color?",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "compact_0_1_1_2",
+    "style": "compact",
+    "group": 0,
+    "swap1": 1,
+    "swap2": 1,
+    "step": 2,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the blue tag. A cow gets the red tag. The red tag goes to the school. The blue tag goes to the park.\nWhat is the target animal's destination?",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "park",
+      "school"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "compact_1_0_0_1",
+    "style": "compact",
+    "group": 1,
+    "swap1": 0,
+    "swap2": 0,
+    "step": 1,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the green tag. A cow gets the black tag.\nWhat is the target animal's tag color?",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "green",
+      "black"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "compact_1_0_0_2",
+    "style": "compact",
+    "group": 1,
+    "swap1": 0,
+    "swap2": 0,
+    "step": 2,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the green tag. A cow gets the black tag. The green tag goes to the hotel. The black tag goes to the beach.\nWhat is the target animal's destination?",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "hotel",
+      "beach"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "compact_1_0_1_1",
+    "style": "compact",
+    "group": 1,
+    "swap1": 0,
+    "swap2": 1,
+    "step": 1,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the green tag. A cow gets the black tag.\nWhat is the target animal's tag color?",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "green",
+      "black"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "compact_1_0_1_2",
+    "style": "compact",
+    "group": 1,
+    "swap1": 0,
+    "swap2": 1,
+    "step": 2,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the green tag. A cow gets the black tag. The green tag goes to the beach. The black tag goes to the hotel.\nWhat is the target animal's destination?",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "hotel",
+      "beach"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "compact_1_1_0_1",
+    "style": "compact",
+    "group": 1,
+    "swap1": 1,
+    "swap2": 0,
+    "step": 1,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the black tag. A cow gets the green tag.\nWhat is the target animal's tag color?",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "green",
+      "black"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "compact_1_1_0_2",
+    "style": "compact",
+    "group": 1,
+    "swap1": 1,
+    "swap2": 0,
+    "step": 2,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the black tag. A cow gets the green tag. The green tag goes to the hotel. The black tag goes to the beach.\nWhat is the target animal's destination?",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "hotel",
+      "beach"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "compact_1_1_1_1",
+    "style": "compact",
+    "group": 1,
+    "swap1": 1,
+    "swap2": 1,
+    "step": 1,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the black tag. A cow gets the green tag.\nWhat is the target animal's tag color?",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "green",
+      "black"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "compact_1_1_1_2",
+    "style": "compact",
+    "group": 1,
+    "swap1": 1,
+    "swap2": 1,
+    "step": 2,
+    "prompt": " Identify one target animal from the input. Follow the rules below.\nA dog gets the black tag. A cow gets the green tag. The green tag goes to the beach. The black tag goes to the hotel.\nWhat is the target animal's destination?",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "hotel",
+      "beach"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "explicit_0_0_0_1",
+    "style": "explicit",
+    "group": 0,
+    "swap1": 0,
+    "swap2": 0,
+    "step": 1,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the red tag. A cow gets the blue tag.\nWhat is the target animal's tag color? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "explicit_0_0_0_2",
+    "style": "explicit",
+    "group": 0,
+    "swap1": 0,
+    "swap2": 0,
+    "step": 2,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the red tag. A cow gets the blue tag.\nThe red tag goes to the park. The blue tag goes to the school.\nWhat is the target animal's destination? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "park",
+      "school"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "explicit_0_0_1_1",
+    "style": "explicit",
+    "group": 0,
+    "swap1": 0,
+    "swap2": 1,
+    "step": 1,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the red tag. A cow gets the blue tag.\nWhat is the target animal's tag color? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "explicit_0_0_1_2",
+    "style": "explicit",
+    "group": 0,
+    "swap1": 0,
+    "swap2": 1,
+    "step": 2,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the red tag. A cow gets the blue tag.\nThe red tag goes to the school. The blue tag goes to the park.\nWhat is the target animal's destination? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "park",
+      "school"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "explicit_0_1_0_1",
+    "style": "explicit",
+    "group": 0,
+    "swap1": 1,
+    "swap2": 0,
+    "step": 1,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the blue tag. A cow gets the red tag.\nWhat is the target animal's tag color? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "explicit_0_1_0_2",
+    "style": "explicit",
+    "group": 0,
+    "swap1": 1,
+    "swap2": 0,
+    "step": 2,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the blue tag. A cow gets the red tag.\nThe red tag goes to the park. The blue tag goes to the school.\nWhat is the target animal's destination? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "park",
+      "school"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "explicit_0_1_1_1",
+    "style": "explicit",
+    "group": 0,
+    "swap1": 1,
+    "swap2": 1,
+    "step": 1,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the blue tag. A cow gets the red tag.\nWhat is the target animal's tag color? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "explicit_0_1_1_2",
+    "style": "explicit",
+    "group": 0,
+    "swap1": 1,
+    "swap2": 1,
+    "step": 2,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the blue tag. A cow gets the red tag.\nThe red tag goes to the school. The blue tag goes to the park.\nWhat is the target animal's destination? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "park",
+      "school"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "explicit_1_0_0_1",
+    "style": "explicit",
+    "group": 1,
+    "swap1": 0,
+    "swap2": 0,
+    "step": 1,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the green tag. A cow gets the black tag.\nWhat is the target animal's tag color? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "green",
+      "black"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "explicit_1_0_0_2",
+    "style": "explicit",
+    "group": 1,
+    "swap1": 0,
+    "swap2": 0,
+    "step": 2,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the green tag. A cow gets the black tag.\nThe green tag goes to the hotel. The black tag goes to the beach.\nWhat is the target animal's destination? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "hotel",
+      "beach"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "explicit_1_0_1_1",
+    "style": "explicit",
+    "group": 1,
+    "swap1": 0,
+    "swap2": 1,
+    "step": 1,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the green tag. A cow gets the black tag.\nWhat is the target animal's tag color? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "green",
+      "black"
+    ],
+    "dog": 0
+  },
+  {
+    "id": "explicit_1_0_1_2",
+    "style": "explicit",
+    "group": 1,
+    "swap1": 0,
+    "swap2": 1,
+    "step": 2,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the green tag. A cow gets the black tag.\nThe green tag goes to the beach. The black tag goes to the hotel.\nWhat is the target animal's destination? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "hotel",
+      "beach"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "explicit_1_1_0_1",
+    "style": "explicit",
+    "group": 1,
+    "swap1": 1,
+    "swap2": 0,
+    "step": 1,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the black tag. A cow gets the green tag.\nWhat is the target animal's tag color? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "green",
+      "black"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "explicit_1_1_0_2",
+    "style": "explicit",
+    "group": 1,
+    "swap1": 1,
+    "swap2": 0,
+    "step": 2,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the black tag. A cow gets the green tag.\nThe green tag goes to the hotel. The black tag goes to the beach.\nWhat is the target animal's destination? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "hotel",
+      "beach"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "explicit_1_1_1_1",
+    "style": "explicit",
+    "group": 1,
+    "swap1": 1,
+    "swap2": 1,
+    "step": 1,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the black tag. A cow gets the green tag.\nWhat is the target animal's tag color? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's tag color is",
+    "labels": [
+      "green",
+      "black"
+    ],
+    "dog": 1
+  },
+  {
+    "id": "explicit_1_1_1_2",
+    "style": "explicit",
+    "group": 1,
+    "swap1": 1,
+    "swap2": 1,
+    "step": 2,
+    "prompt": " Use the animal from the input as your target.\nRules:\nA dog gets the black tag. A cow gets the green tag.\nThe green tag goes to the beach. The black tag goes to the hotel.\nWhat is the target animal's destination? First identify the animal, then follow the rules. Give only one word.",
+    "stem": "The target animal's destination is",
+    "labels": [
+      "hotel",
+      "beach"
+    ],
+    "dog": 0
+  }
+]

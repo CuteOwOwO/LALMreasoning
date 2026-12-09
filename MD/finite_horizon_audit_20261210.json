@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "v046": {
+      "records": 457,
+      "natural": 432,
+      "unique_query_templates": 128,
+      "complete_sha": "e310481b23aa3001fac90b9c75f0be7431bfd0d18f389cfc7aef0b3a74e27538"
+    },
+    "v051": {
+      "records": 312,
+      "natural": 288,
+      "unique_query_templates": 192,
+      "complete_sha": "b93ff8ebaa3242387c2a51d3b28e93e48d5d43f385196714939cb7ee6bea54ae"
+    },
+    "v050": 96,
+    "v054": {
+      "block_12": 24,
+      "block_24": 24
+    },
+    "v056": {
+      "block_12": 24,
+      "block_24": 24
+    }
+  },
+  "all_hashes_verified": true,
+  "exact_transport_invariance": true,
+  "balanced_counterfactual_rules": true,
+  "eight_class_reward_basis": true
+}

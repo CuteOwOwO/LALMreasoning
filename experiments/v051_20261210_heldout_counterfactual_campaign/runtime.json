@@ -1,0 +1,17 @@
+{
+  "model": "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "seed": 20261210,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "python": "3.10.12",
+  "gpu": "1",
+  "host": "RLG00",
+  "snapshot": "Thu Dec 10 01:49:06 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 560.28.03              Driver Version: 560.28.03      CUDA Version: 12.6     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 3090        Off |   00000000:1A:00.0 Off |                  N/A |\n| 32%   29C    P8             28W /  350W |       2MiB /  24576MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  NVIDIA GeForce RTX 3090        Off |   00000000:DA:00.0 Off |                  N/A |\n| 42%   27C    P8             26W /  350W |       2MiB /  24576MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|  No running processes found                                                             |\n+-----------------------------------------------------------------------------------------+\n",
+  "hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v051_20261210_heldout_counterfactual_campaign/run.py": "e09b34e853da1309b28329716626adbd72dd19c3230b69bf38a11b5a2b8f4eb1",
+    "/home/i_Angus/angus_LALM/experiments/v051_20261210_heldout_counterfactual_campaign/tasks.py": "1f42945c6b20ccfa4d49a767ce270057853df742ca33d09d885d20c33c9effcf",
+    "/home/i_Angus/angus_LALM/experiments/v051_20261210_heldout_counterfactual_campaign/protocol.md": "4099b610702c7f87e7e813e5d2d696cf986543c87f40ac99c09101d98dc54d3d",
+    "/home/i_Angus/angus_LALM/experiments/v038_20261210_rule_text_preflight/engine.py": "44718b4a88ae6f43fbc56df0f13aa70b34b2bc966181d7902e77aa162a58bb4a",
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/manifest.jsonl": "eded87259fc2ecc11e08151267ac4c95e5403344a24237a18073e17511f73d87"
+  }
+}

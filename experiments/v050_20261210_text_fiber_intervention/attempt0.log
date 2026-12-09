@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v050_20261210_text_fiber_intervention/run.py", line 83, in <module>
+    main()
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v050_20261210_text_fiber_intervention/run.py", line 57, in main
+    tasks={str(i):[q for q in qbank[str(i)] if q["depth"]<2] for i in range(4)}
+  File "/home/i_Angus/angus_LALM/experiments/v050_20261210_text_fiber_intervention/run.py", line 57, in <dictcomp>
+    tasks={str(i):[q for q in qbank[str(i)] if q["depth"]<2] for i in range(4)}
+  File "/home/i_Angus/angus_LALM/experiments/v050_20261210_text_fiber_intervention/run.py", line 57, in <listcomp>
+    tasks={str(i):[q for q in qbank[str(i)] if q["depth"]<2] for i in range(4)}
+KeyError: 'depth'

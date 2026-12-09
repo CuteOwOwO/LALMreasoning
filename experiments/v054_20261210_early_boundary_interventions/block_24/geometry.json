@@ -1,0 +1,448 @@
+{
+  "seed": 20261210,
+  "numpy": "2.2.6",
+  "sklearn": "1.7.2",
+  "revision": "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "radius": 122.03225053157811,
+  "layer": 24,
+  "points": [
+    {
+      "id": "dog_33_sound",
+      "source": "sound",
+      "species": "dog",
+      "radius": 122.03225053157811,
+      "original_text_dist": 163.60125010736957,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 118.74978150572898,
+      "sham_dist": 169.69499258687046,
+      "max_margin_delta": 3.608224830031759e-16,
+      "min_whitened_delta": 44.53618957412458,
+      "actual_whitened_delta": 47.030533912826606,
+      "raw_norms": [
+        18.25813669894072,
+        17.503757327103436
+      ]
+    },
+    {
+      "id": "dog_34_sound",
+      "source": "sound",
+      "species": "dog",
+      "radius": 122.03225053157811,
+      "original_text_dist": 170.89377724602014,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 118.512087622484,
+      "sham_dist": 177.67308183292988,
+      "max_margin_delta": 5.551115123125783e-16,
+      "min_whitened_delta": 51.774137975885736,
+      "actual_whitened_delta": 54.234053836152306,
+      "raw_norms": [
+        19.343862039864458,
+        20.375661805251994
+      ]
+    },
+    {
+      "id": "dog_35_sound",
+      "source": "sound",
+      "species": "dog",
+      "radius": 122.03225053157811,
+      "original_text_dist": 161.732992743669,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 119.55594059203142,
+      "sham_dist": 168.3128583043755,
+      "max_margin_delta": 4.787836793695988e-16,
+      "min_whitened_delta": 41.42806304661816,
+      "actual_whitened_delta": 43.89507137298574,
+      "raw_norms": [
+        15.904858091969961,
+        16.168797570140818
+      ]
+    },
+    {
+      "id": "cow_33_sound",
+      "source": "sound",
+      "species": "cow",
+      "radius": 122.03225053157811,
+      "original_text_dist": 161.35841596900877,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 118.76575399982099,
+      "sham_dist": 167.16361337144158,
+      "max_margin_delta": 7.632783294297951e-16,
+      "min_whitened_delta": 41.99399671555882,
+      "actual_whitened_delta": 44.50939284913919,
+      "raw_norms": [
+        14.853489392834307,
+        16.740143465085204
+      ]
+    },
+    {
+      "id": "cow_34_sound",
+      "source": "sound",
+      "species": "cow",
+      "radius": 122.03225053157811,
+      "original_text_dist": 159.57140541215495,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 118.65921847049428,
+      "sham_dist": 165.40830939583248,
+      "max_margin_delta": 3.7470027081099033e-16,
+      "min_whitened_delta": 40.752314872954514,
+      "actual_whitened_delta": 43.27894821447001,
+      "raw_norms": [
+        14.575089358421168,
+        16.05485880609713
+      ]
+    },
+    {
+      "id": "cow_35_sound",
+      "source": "sound",
+      "species": "cow",
+      "radius": 122.03225053157811,
+      "original_text_dist": 163.01278313277723,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 117.46477111095882,
+      "sham_dist": 171.18203884948667,
+      "max_margin_delta": 1.124100812432971e-15,
+      "min_whitened_delta": 46.080829130696735,
+      "actual_whitened_delta": 48.64525731972318,
+      "raw_norms": [
+        16.710178830792064,
+        18.43802432851687
+      ]
+    },
+    {
+      "id": "dog_33_tts",
+      "source": "tts",
+      "species": "dog",
+      "radius": 122.03225053157811,
+      "original_text_dist": 162.91821272634445,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 114.92712911985326,
+      "sham_dist": 170.6390076172375,
+      "max_margin_delta": 5.273559366969494e-16,
+      "min_whitened_delta": 46.925251889482205,
+      "actual_whitened_delta": 49.376231014617034,
+      "raw_norms": [
+        16.720735522275902,
+        18.47090094308109
+      ]
+    },
+    {
+      "id": "dog_34_tts",
+      "source": "tts",
+      "species": "dog",
+      "radius": 122.03225053157811,
+      "original_text_dist": 169.01240572498247,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 114.52883854738856,
+      "sham_dist": 179.06552118471478,
+      "max_margin_delta": 4.579669976578771e-16,
+      "min_whitened_delta": 53.52987028035733,
+      "actual_whitened_delta": 55.97930155974412,
+      "raw_norms": [
+        19.05658302954277,
+        20.70888871269279
+      ]
+    },
+    {
+      "id": "dog_35_tts",
+      "source": "tts",
+      "species": "dog",
+      "radius": 122.03225053157811,
+      "original_text_dist": 156.60020296440103,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 115.12958960516085,
+      "sham_dist": 161.38571640898914,
+      "max_margin_delta": 3.2612801348363973e-16,
+      "min_whitened_delta": 40.180174637672934,
+      "actual_whitened_delta": 42.63002928701605,
+      "raw_norms": [
+        14.05294302155861,
+        15.882708879150991
+      ]
+    },
+    {
+      "id": "cow_33_tts",
+      "source": "tts",
+      "species": "cow",
+      "radius": 122.03225053157811,
+      "original_text_dist": 169.24202568686718,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 110.55427996923544,
+      "sham_dist": 180.65411018090063,
+      "max_margin_delta": 9.71445146547012e-16,
+      "min_whitened_delta": 58.18531869092565,
+      "actual_whitened_delta": 60.675206583037884,
+      "raw_norms": [
+        21.4256895241263,
+        22.606868285863808
+      ]
+    },
+    {
+      "id": "cow_34_tts",
+      "source": "tts",
+      "species": "cow",
+      "radius": 122.03225053157811,
+      "original_text_dist": 165.7797661519489,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 111.00509139121122,
+      "sham_dist": 175.0103639472758,
+      "max_margin_delta": 8.326672684688674e-16,
+      "min_whitened_delta": 53.95822859954321,
+      "actual_whitened_delta": 56.431929821371625,
+      "raw_norms": [
+        19.674942646876072,
+        21.24392605937607
+      ]
+    },
+    {
+      "id": "cow_35_tts",
+      "source": "tts",
+      "species": "cow",
+      "radius": 122.03225053157811,
+      "original_text_dist": 151.99451544657458,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 112.75005758665318,
+      "sham_dist": 156.66492228892994,
+      "max_margin_delta": 2.7755575615628914e-16,
+      "min_whitened_delta": 38.069519812839694,
+      "actual_whitened_delta": 40.53850738629589,
+      "raw_norms": [
+        13.836058025927175,
+        15.157871045209065
+      ]
+    },
+    {
+      "id": "cat_33_sound",
+      "source": "sound",
+      "species": "cat",
+      "radius": 122.03225053157811,
+      "original_text_dist": 158.09803402824306,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 116.79694992523461,
+      "sham_dist": 164.98610594952927,
+      "max_margin_delta": 7.494005416219807e-16,
+      "min_whitened_delta": 40.855092511039246,
+      "actual_whitened_delta": 43.37361600714781,
+      "raw_norms": [
+        14.472162788942889,
+        16.225883893892618
+      ]
+    },
+    {
+      "id": "cat_34_sound",
+      "source": "sound",
+      "species": "cat",
+      "radius": 122.03225053157811,
+      "original_text_dist": 154.21244613230607,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 114.23305573091353,
+      "sham_dist": 158.71673333069808,
+      "max_margin_delta": 9.159339953157541e-16,
+      "min_whitened_delta": 39.06035297279192,
+      "actual_whitened_delta": 41.55405890709695,
+      "raw_norms": [
+        13.746431316455245,
+        15.430762928493635
+      ]
+    },
+    {
+      "id": "cat_35_sound",
+      "source": "sound",
+      "species": "cat",
+      "radius": 122.03225053157811,
+      "original_text_dist": 158.92844519100828,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 114.55236291161557,
+      "sham_dist": 165.20468091353706,
+      "max_margin_delta": 1.1379786002407855e-15,
+      "min_whitened_delta": 43.96003709698952,
+      "actual_whitened_delta": 46.4760596982997,
+      "raw_norms": [
+        15.868241218150109,
+        17.256606898763746
+      ]
+    },
+    {
+      "id": "sheep_33_sound",
+      "source": "sound",
+      "species": "sheep",
+      "radius": 122.03225053157811,
+      "original_text_dist": 166.40143349120737,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 118.99851694574313,
+      "sham_dist": 174.7860357089463,
+      "max_margin_delta": 1.124100812432971e-15,
+      "min_whitened_delta": 48.4555908187908,
+      "actual_whitened_delta": 51.0371263614986,
+      "raw_norms": [
+        16.433611018107097,
+        19.002022808142133
+      ]
+    },
+    {
+      "id": "sheep_34_sound",
+      "source": "sound",
+      "species": "sheep",
+      "radius": 122.03225053157811,
+      "original_text_dist": 153.40416264775695,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 117.88481188281541,
+      "sham_dist": 157.8776942156644,
+      "max_margin_delta": 4.85722573273506e-16,
+      "min_whitened_delta": 34.51185290006463,
+      "actual_whitened_delta": 36.986525670895766,
+      "raw_norms": [
+        11.862000247635011,
+        13.718782814401308
+      ]
+    },
+    {
+      "id": "sheep_35_sound",
+      "source": "sound",
+      "species": "sheep",
+      "radius": 122.03225053157811,
+      "original_text_dist": 154.2096260777651,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 117.72266415464325,
+      "sham_dist": 158.3891898646012,
+      "max_margin_delta": 1.9220736113823023e-15,
+      "min_whitened_delta": 35.98619570803005,
+      "actual_whitened_delta": 38.49378617390856,
+      "raw_norms": [
+        12.523940730171491,
+        14.358553765521538
+      ]
+    },
+    {
+      "id": "cat_33_tts",
+      "source": "tts",
+      "species": "cat",
+      "radius": 122.03225053157811,
+      "original_text_dist": 160.02454205611562,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 109.38499594425657,
+      "sham_dist": 168.62118117805542,
+      "max_margin_delta": 1.096345236817342e-15,
+      "min_whitened_delta": 49.56869405778344,
+      "actual_whitened_delta": 52.03461290199207,
+      "raw_norms": [
+        17.40892673131606,
+        19.267202448835068
+      ]
+    },
+    {
+      "id": "cat_34_tts",
+      "source": "tts",
+      "species": "cat",
+      "radius": 122.03225053157811,
+      "original_text_dist": 162.17833203823008,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 109.52216047119916,
+      "sham_dist": 171.24136300652103,
+      "max_margin_delta": 1.1622647289044608e-15,
+      "min_whitened_delta": 51.62990467017913,
+      "actual_whitened_delta": 54.101187074924255,
+      "raw_norms": [
+        17.96054675180528,
+        20.479288457017308
+      ]
+    },
+    {
+      "id": "cat_35_tts",
+      "source": "tts",
+      "species": "cat",
+      "radius": 122.03225053157811,
+      "original_text_dist": 159.68070992897105,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 110.22740810800109,
+      "sham_dist": 168.00569040690874,
+      "max_margin_delta": 7.494005416219807e-16,
+      "min_whitened_delta": 48.39302555429065,
+      "actual_whitened_delta": 50.86493023733031,
+      "raw_norms": [
+        16.99778302985947,
+        19.166693498761077
+      ]
+    },
+    {
+      "id": "sheep_33_tts",
+      "source": "tts",
+      "species": "sheep",
+      "radius": 122.03225053157811,
+      "original_text_dist": 163.18864811032546,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 111.48883945006456,
+      "sham_dist": 169.99475092342513,
+      "max_margin_delta": 5.412337245047638e-16,
+      "min_whitened_delta": 50.596643632115196,
+      "actual_whitened_delta": 53.046841674509935,
+      "raw_norms": [
+        17.721646308323198,
+        19.402590875354377
+      ]
+    },
+    {
+      "id": "sheep_34_tts",
+      "source": "tts",
+      "species": "sheep",
+      "radius": 122.03225053157811,
+      "original_text_dist": 155.49950020259885,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 111.98000669077524,
+      "sham_dist": 161.71522287107533,
+      "max_margin_delta": 6.106226635438361e-16,
+      "min_whitened_delta": 42.250716439407725,
+      "actual_whitened_delta": 44.69763834962848,
+      "raw_norms": [
+        14.797158375705708,
+        16.5665703053286
+      ]
+    },
+    {
+      "id": "sheep_35_tts",
+      "source": "tts",
+      "species": "sheep",
+      "radius": 122.03225053157811,
+      "original_text_dist": 154.73816650545325,
+      "feasible": true,
+      "cross": true,
+      "target_dist": 112.73261201070567,
+      "sham_dist": 160.1809401063293,
+      "max_margin_delta": 5.655198531684391e-16,
+      "min_whitened_delta": 40.778128667949396,
+      "actual_whitened_delta": 43.22965812764046,
+      "raw_norms": [
+        14.38467048536367,
+        16.23179079877697
+      ]
+    }
+  ],
+  "hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v054_20261210_early_boundary_interventions/geometry.py": "805b4dc77ab68d62b0c31d6d234e719bb6eb846718e9cc80c5f3254e7c2e1c76",
+    "/home/i_Angus/angus_LALM/experiments/v054_20261210_early_boundary_interventions/protocol.md": "7a0a0554c4570f3314fc2c0fd6cef8e723c10b01ff75d02e6a9d74cb234ee51c",
+    "/home/i_Angus/angus_LALM/experiments/v054_20261210_early_boundary_interventions/block_24/deltas.npz": "5e8760b70919fefc2c4bfa9099c645711df92835651b92e4897e05a163bb1bd6",
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/features_index.jsonl": "2a50b815e41f2661df57e6e5bfdd5eda81ebe47ba7ca26f5b2bc6ec06fd9e987"
+  }
+}

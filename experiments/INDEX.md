@@ -46,5 +46,19 @@
 | v042 | [open_set_absolute_support](v042_20261210_open_set_absolute_support/README.md) | v037 | CPU 完成 | 真聲缺席類拒 43/54，保留已知 399/432；朗讀未過。 |
 | v043 | [concept_direction_intervention](v043_20261210_concept_direction_intervention/README.md) | v041 | 完成 | block 24 單 token 方向替換 0/36 翻辨識，規則未改。 |
 | v044 | [rule_confidence_matching](v044_20261210_rule_confidence_matching/README.md) | v041/v033 | CPU 完成 | 真聲／文字嚴配只有 4 對，一步 96.9%／100%。 |
+| v045 | [decision_chain_preflight](v045_20261210_decision_chain_preflight/README.md) | v041/v044 | 完成，控制未過 | 九類轉移表與 SWAP/KEEP 失敗，保存有限步價值推導。 |
+| v046 | [finite_horizon_campaign](v046_20261210_finite_horizon_campaign/README.md) | v045/v040 | 完成 | 432 個自然輸入，外部精確傳遞不隨深度下降；單次直接作答後段控制失敗。 |
+| v047 | [counterfactual_scoring](v047_20261210_counterfactual_scoring/README.md) | v046 | 完成 | 對調映射並扣空白後，0/1 步文字控制八種都 100%。 |
+| v048 | [calibrated_value_reader](v048_20261210_calibrated_value_reader/README.md) | v045/v046/v036 | CPU 完成 | 獨立讀取器真聲 96/96、朗讀 93/96；精確價值不隨深度變。 |
+| v049 | [semantic_fiber_projection](v049_20261210_semantic_fiber_projection/README.md) | v036/v048 | CPU 完成 | 封閉解使 96/96 個三讀出等分向量跨進文字區。 |
+| v050 | [text_fiber_intervention](v050_20261210_text_fiber_intervention/README.md) | v049/v046 | 完成 | 晚層實際跨入 99.77–100%，一步查表無優勢。 |
+| v051 | [heldout_counterfactual_campaign](v051_20261210_heldout_counterfactual_campaign/README.md) | v047/v046 | 完成 | 三個新程式，對比策略深度零真聲 95.66%，一步 63.54%，文字 99.65%。 |
+| v052 | [out_of_domain_value_prediction](v052_20261210_out_of_domain_value_prediction/README.md) | v036/v046 | CPU 完成 | 跨物種及規則留出，文字距離未改善預測。 |
+| v053 | [transition_kernel_budget](v053_20261210_transition_kernel_budget/README.md) | v045/v046/v051 | 完成 | 逐步對比 kernel 新規則 100%；推得真聲四步約 95.66%，含外部計算。 |
+| v054 | [early_boundary_interventions](v054_20261210_early_boundary_interventions/README.md) | v049/v050 | 完成 | 離線套入 block12 未達跨界，block24 朗讀跨界無明顯效果。 |
+| v055 | [multireader_matched_value](v055_20261210_multireader_matched_value/README.md) | v046/v048/v051 | CPU 完成 | 93 個二類讀取器配對，原生信心嚴配下無真聲／文字重疊。 |
+| v056 | [live_fiber_intervention](v056_20261210_live_fiber_intervention/README.md) | v054/v049 | 完成 | block12/24 實際皆跨界，與等幅隨機相比無明顯改善。 |
+| v057 | [reward_fingerprint](v057_20261210_reward_fingerprint/README.md) | v045/v048 | CPU 完成 | pooled 八類重建真聲 95/96、文字 96/96、朗讀 92/96。 |
+| v058 | [payoff_equivalent_match](v058_20261210_payoff_equivalent_match/README.md) | v055/v057/v051 | CPU 完成 | 兩個八類讀取器有 81 對；零步差 2.06 點、一步 35.60 點，原模型嚴配重疊零。 |
 
-下一個實驗版本從 v045 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v059 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

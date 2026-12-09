@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "switch_0_0_0",
+    "style": "switch",
+    "ep": 0,
+    "swap": 0,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: frog -> pink; cat -> brown; rooster -> brown; dog -> pink; cow -> brown; pig -> brown; sheep -> pink; crow -> brown; hen -> brown.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": []
+  },
+  {
+    "id": "switch_0_0_1",
+    "style": "switch",
+    "ep": 0,
+    "swap": 0,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: frog -> pink; cat -> brown; rooster -> brown; dog -> pink; cow -> brown; pig -> brown; sheep -> pink; crow -> brown; hen -> brown.\nGates in travel order: gate 1 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0
+    ]
+  },
+  {
+    "id": "switch_0_0_2",
+    "style": "switch",
+    "ep": 0,
+    "swap": 0,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: frog -> pink; cat -> brown; rooster -> brown; dog -> pink; cow -> brown; pig -> brown; sheep -> pink; crow -> brown; hen -> brown.\nGates in travel order: gate 1 KEEP, gate 2 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "switch_0_0_4",
+    "style": "switch",
+    "ep": 0,
+    "swap": 0,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: frog -> pink; cat -> brown; rooster -> brown; dog -> pink; cow -> brown; pig -> brown; sheep -> pink; crow -> brown; hen -> brown.\nGates in travel order: gate 1 KEEP, gate 2 KEEP, gate 3 SWAP, gate 4 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "switch_0_1_0",
+    "style": "switch",
+    "ep": 0,
+    "swap": 1,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: frog -> brown; cat -> pink; rooster -> pink; dog -> brown; cow -> pink; pig -> pink; sheep -> brown; crow -> pink; hen -> pink.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": []
+  },
+  {
+    "id": "switch_0_1_1",
+    "style": "switch",
+    "ep": 0,
+    "swap": 1,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: frog -> brown; cat -> pink; rooster -> pink; dog -> brown; cow -> pink; pig -> pink; sheep -> brown; crow -> pink; hen -> pink.\nGates in travel order: gate 1 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0
+    ]
+  },
+  {
+    "id": "switch_0_1_2",
+    "style": "switch",
+    "ep": 0,
+    "swap": 1,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: frog -> brown; cat -> pink; rooster -> pink; dog -> brown; cow -> pink; pig -> pink; sheep -> brown; crow -> pink; hen -> pink.\nGates in travel order: gate 1 KEEP, gate 2 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "switch_0_1_4",
+    "style": "switch",
+    "ep": 0,
+    "swap": 1,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: frog -> brown; cat -> pink; rooster -> pink; dog -> brown; cow -> pink; pig -> pink; sheep -> brown; crow -> pink; hen -> pink.\nGates in travel order: gate 1 KEEP, gate 2 KEEP, gate 3 SWAP, gate 4 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "route_0_0_0",
+    "style": "route",
+    "ep": 0,
+    "swap": 0,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: frog -> pink; cat -> brown; rooster -> brown; dog -> pink; cow -> brown; pig -> brown; sheep -> pink; crow -> brown; hen -> brown.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": []
+  },
+  {
+    "id": "route_0_0_1",
+    "style": "route",
+    "ep": 0,
+    "swap": 0,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: frog -> pink; cat -> brown; rooster -> brown; dog -> pink; cow -> brown; pig -> brown; sheep -> pink; crow -> brown; hen -> brown.\nGate 1: pink -> red; brown -> blue.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0
+    ]
+  },
+  {
+    "id": "route_0_0_2",
+    "style": "route",
+    "ep": 0,
+    "swap": 0,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: frog -> pink; cat -> brown; rooster -> brown; dog -> pink; cow -> brown; pig -> brown; sheep -> pink; crow -> brown; hen -> brown.\nGate 1: pink -> red; brown -> blue.\nGate 2: red -> white; blue -> black.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "route_0_0_4",
+    "style": "route",
+    "ep": 0,
+    "swap": 0,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: frog -> pink; cat -> brown; rooster -> brown; dog -> pink; cow -> brown; pig -> brown; sheep -> pink; crow -> brown; hen -> brown.\nGate 1: pink -> red; brown -> blue.\nGate 2: red -> white; blue -> black.\nGate 3: white -> silver; black -> gold.\nGate 4: gold -> green; silver -> yellow.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "green",
+      "yellow"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "route_0_1_0",
+    "style": "route",
+    "ep": 0,
+    "swap": 1,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: frog -> brown; cat -> pink; rooster -> pink; dog -> brown; cow -> pink; pig -> pink; sheep -> brown; crow -> pink; hen -> pink.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": []
+  },
+  {
+    "id": "route_0_1_1",
+    "style": "route",
+    "ep": 0,
+    "swap": 1,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: frog -> brown; cat -> pink; rooster -> pink; dog -> brown; cow -> pink; pig -> pink; sheep -> brown; crow -> pink; hen -> pink.\nGate 1: pink -> red; brown -> blue.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0
+    ]
+  },
+  {
+    "id": "route_0_1_2",
+    "style": "route",
+    "ep": 0,
+    "swap": 1,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: frog -> brown; cat -> pink; rooster -> pink; dog -> brown; cow -> pink; pig -> pink; sheep -> brown; crow -> pink; hen -> pink.\nGate 1: pink -> red; brown -> blue.\nGate 2: red -> white; blue -> black.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "route_0_1_4",
+    "style": "route",
+    "ep": 0,
+    "swap": 1,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: frog -> brown; cat -> pink; rooster -> pink; dog -> brown; cow -> pink; pig -> pink; sheep -> brown; crow -> pink; hen -> pink.\nGate 1: pink -> red; brown -> blue.\nGate 2: red -> white; blue -> black.\nGate 3: white -> silver; black -> gold.\nGate 4: gold -> green; silver -> yellow.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "green",
+      "yellow"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "switch_1_0_0",
+    "style": "switch",
+    "ep": 1,
+    "swap": 0,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: dog -> brown; crow -> brown; rooster -> brown; cat -> brown; sheep -> pink; cow -> brown; frog -> brown; pig -> brown; hen -> brown.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": []
+  },
+  {
+    "id": "switch_1_0_1",
+    "style": "switch",
+    "ep": 1,
+    "swap": 0,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: dog -> brown; crow -> brown; rooster -> brown; cat -> brown; sheep -> pink; cow -> brown; frog -> brown; pig -> brown; hen -> brown.\nGates in travel order: gate 1 SWAP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      1
+    ]
+  },
+  {
+    "id": "switch_1_0_2",
+    "style": "switch",
+    "ep": 1,
+    "swap": 0,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: dog -> brown; crow -> brown; rooster -> brown; cat -> brown; sheep -> pink; cow -> brown; frog -> brown; pig -> brown; hen -> brown.\nGates in travel order: gate 1 SWAP, gate 2 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "switch_1_0_4",
+    "style": "switch",
+    "ep": 1,
+    "swap": 0,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: dog -> brown; crow -> brown; rooster -> brown; cat -> brown; sheep -> pink; cow -> brown; frog -> brown; pig -> brown; hen -> brown.\nGates in travel order: gate 1 SWAP, gate 2 KEEP, gate 3 SWAP, gate 4 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "switch_1_1_0",
+    "style": "switch",
+    "ep": 1,
+    "swap": 1,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: dog -> pink; crow -> pink; rooster -> pink; cat -> pink; sheep -> brown; cow -> pink; frog -> pink; pig -> pink; hen -> pink.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": []
+  },
+  {
+    "id": "switch_1_1_1",
+    "style": "switch",
+    "ep": 1,
+    "swap": 1,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: dog -> pink; crow -> pink; rooster -> pink; cat -> pink; sheep -> brown; cow -> pink; frog -> pink; pig -> pink; hen -> pink.\nGates in travel order: gate 1 SWAP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      1
+    ]
+  },
+  {
+    "id": "switch_1_1_2",
+    "style": "switch",
+    "ep": 1,
+    "swap": 1,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: dog -> pink; crow -> pink; rooster -> pink; cat -> pink; sheep -> brown; cow -> pink; frog -> pink; pig -> pink; hen -> pink.\nGates in travel order: gate 1 SWAP, gate 2 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "switch_1_1_4",
+    "style": "switch",
+    "ep": 1,
+    "swap": 1,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are pink and brown. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: dog -> pink; crow -> pink; rooster -> pink; cat -> pink; sheep -> brown; cow -> pink; frog -> pink; pig -> pink; hen -> pink.\nGates in travel order: gate 1 SWAP, gate 2 KEEP, gate 3 SWAP, gate 4 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "route_1_0_0",
+    "style": "route",
+    "ep": 1,
+    "swap": 0,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: dog -> brown; crow -> brown; rooster -> brown; cat -> brown; sheep -> pink; cow -> brown; frog -> brown; pig -> brown; hen -> brown.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": []
+  },
+  {
+    "id": "route_1_0_1",
+    "style": "route",
+    "ep": 1,
+    "swap": 0,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: dog -> brown; crow -> brown; rooster -> brown; cat -> brown; sheep -> pink; cow -> brown; frog -> brown; pig -> brown; hen -> brown.\nGate 1: pink -> yellow; brown -> green.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "green",
+      "yellow"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      1
+    ]
+  },
+  {
+    "id": "route_1_0_2",
+    "style": "route",
+    "ep": 1,
+    "swap": 0,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: dog -> brown; crow -> brown; rooster -> brown; cat -> brown; sheep -> pink; cow -> brown; frog -> brown; pig -> brown; hen -> brown.\nGate 1: pink -> yellow; brown -> green.\nGate 2: green -> white; yellow -> black.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "route_1_0_4",
+    "style": "route",
+    "ep": 1,
+    "swap": 0,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: dog -> brown; crow -> brown; rooster -> brown; cat -> brown; sheep -> pink; cow -> brown; frog -> brown; pig -> brown; hen -> brown.\nGate 1: pink -> yellow; brown -> green.\nGate 2: green -> white; yellow -> black.\nGate 3: white -> blue; black -> red.\nGate 4: red -> gold; blue -> silver.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "gold",
+      "silver"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "route_1_1_0",
+    "style": "route",
+    "ep": 1,
+    "swap": 1,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: dog -> pink; crow -> pink; rooster -> pink; cat -> pink; sheep -> brown; cow -> pink; frog -> pink; pig -> pink; hen -> pink.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": []
+  },
+  {
+    "id": "route_1_1_1",
+    "style": "route",
+    "ep": 1,
+    "swap": 1,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: dog -> pink; crow -> pink; rooster -> pink; cat -> pink; sheep -> brown; cow -> pink; frog -> pink; pig -> pink; hen -> pink.\nGate 1: pink -> yellow; brown -> green.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "green",
+      "yellow"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      1
+    ]
+  },
+  {
+    "id": "route_1_1_2",
+    "style": "route",
+    "ep": 1,
+    "swap": 1,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: dog -> pink; crow -> pink; rooster -> pink; cat -> pink; sheep -> brown; cow -> pink; frog -> pink; pig -> pink; hen -> pink.\nGate 1: pink -> yellow; brown -> green.\nGate 2: green -> white; yellow -> black.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      1,
+      0
+    ]
+  },
+  {
+    "id": "route_1_1_4",
+    "style": "route",
+    "ep": 1,
+    "swap": 1,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: dog -> pink; crow -> pink; rooster -> pink; cat -> pink; sheep -> brown; cow -> pink; frog -> pink; pig -> pink; hen -> pink.\nGate 1: pink -> yellow; brown -> green.\nGate 2: green -> white; yellow -> black.\nGate 3: white -> blue; black -> red.\nGate 4: red -> gold; blue -> silver.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "gold",
+      "silver"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      1,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "switch_2_0_0",
+    "style": "switch",
+    "ep": 2,
+    "swap": 0,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> black; pig -> white; rooster -> white; hen -> white; crow -> black; cat -> black; dog -> white; cow -> black; frog -> white.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": []
+  },
+  {
+    "id": "switch_2_0_1",
+    "style": "switch",
+    "ep": 2,
+    "swap": 0,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> black; pig -> white; rooster -> white; hen -> white; crow -> black; cat -> black; dog -> white; cow -> black; frog -> white.\nGates in travel order: gate 1 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0
+    ]
+  },
+  {
+    "id": "switch_2_0_2",
+    "style": "switch",
+    "ep": 2,
+    "swap": 0,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> black; pig -> white; rooster -> white; hen -> white; crow -> black; cat -> black; dog -> white; cow -> black; frog -> white.\nGates in travel order: gate 1 KEEP, gate 2 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "switch_2_0_4",
+    "style": "switch",
+    "ep": 2,
+    "swap": 0,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> black; pig -> white; rooster -> white; hen -> white; crow -> black; cat -> black; dog -> white; cow -> black; frog -> white.\nGates in travel order: gate 1 KEEP, gate 2 KEEP, gate 3 SWAP, gate 4 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "switch_2_1_0",
+    "style": "switch",
+    "ep": 2,
+    "swap": 1,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> white; pig -> black; rooster -> black; hen -> black; crow -> white; cat -> white; dog -> black; cow -> white; frog -> black.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": []
+  },
+  {
+    "id": "switch_2_1_1",
+    "style": "switch",
+    "ep": 2,
+    "swap": 1,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> white; pig -> black; rooster -> black; hen -> black; crow -> white; cat -> white; dog -> black; cow -> white; frog -> black.\nGates in travel order: gate 1 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0
+    ]
+  },
+  {
+    "id": "switch_2_1_2",
+    "style": "switch",
+    "ep": 2,
+    "swap": 1,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> white; pig -> black; rooster -> black; hen -> black; crow -> white; cat -> white; dog -> black; cow -> white; frog -> black.\nGates in travel order: gate 1 KEEP, gate 2 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "switch_2_1_4",
+    "style": "switch",
+    "ep": 2,
+    "swap": 1,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> white; pig -> black; rooster -> black; hen -> black; crow -> white; cat -> white; dog -> black; cow -> white; frog -> black.\nGates in travel order: gate 1 KEEP, gate 2 KEEP, gate 3 SWAP, gate 4 KEEP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "route_2_0_0",
+    "style": "route",
+    "ep": 2,
+    "swap": 0,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> black; pig -> white; rooster -> white; hen -> white; crow -> black; cat -> black; dog -> white; cow -> black; frog -> white.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": []
+  },
+  {
+    "id": "route_2_0_1",
+    "style": "route",
+    "ep": 2,
+    "swap": 0,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> black; pig -> white; rooster -> white; hen -> white; crow -> black; cat -> black; dog -> white; cow -> black; frog -> white.\nGate 1: white -> green; black -> yellow.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "green",
+      "yellow"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0
+    ]
+  },
+  {
+    "id": "route_2_0_2",
+    "style": "route",
+    "ep": 2,
+    "swap": 0,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> black; pig -> white; rooster -> white; hen -> white; crow -> black; cat -> black; dog -> white; cow -> black; frog -> white.\nGate 1: white -> green; black -> yellow.\nGate 2: green -> pink; yellow -> brown.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "route_2_0_4",
+    "style": "route",
+    "ep": 2,
+    "swap": 0,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> black; pig -> white; rooster -> white; hen -> white; crow -> black; cat -> black; dog -> white; cow -> black; frog -> white.\nGate 1: white -> green; black -> yellow.\nGate 2: green -> pink; yellow -> brown.\nGate 3: pink -> blue; brown -> red.\nGate 4: red -> gold; blue -> silver.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "gold",
+      "silver"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "route_2_1_0",
+    "style": "route",
+    "ep": 2,
+    "swap": 1,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> white; pig -> black; rooster -> black; hen -> black; crow -> white; cat -> white; dog -> black; cow -> white; frog -> black.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": []
+  },
+  {
+    "id": "route_2_1_1",
+    "style": "route",
+    "ep": 2,
+    "swap": 1,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> white; pig -> black; rooster -> black; hen -> black; crow -> white; cat -> white; dog -> black; cow -> white; frog -> black.\nGate 1: white -> green; black -> yellow.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "green",
+      "yellow"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0
+    ]
+  },
+  {
+    "id": "route_2_1_2",
+    "style": "route",
+    "ep": 2,
+    "swap": 1,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> white; pig -> black; rooster -> black; hen -> black; crow -> white; cat -> white; dog -> black; cow -> white; frog -> black.\nGate 1: white -> green; black -> yellow.\nGate 2: green -> pink; yellow -> brown.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 1,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 0
+    },
+    "flips": [
+      0,
+      0
+    ]
+  },
+  {
+    "id": "route_2_1_4",
+    "style": "route",
+    "ep": 2,
+    "swap": 1,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> white; pig -> black; rooster -> black; hen -> black; crow -> white; cat -> white; dog -> black; cow -> white; frog -> black.\nGate 1: white -> green; black -> yellow.\nGate 2: green -> pink; yellow -> brown.\nGate 3: pink -> blue; brown -> red.\nGate 4: red -> gold; blue -> silver.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "gold",
+      "silver"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 0,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 1
+    },
+    "flips": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "switch_3_0_0",
+    "style": "switch",
+    "ep": 3,
+    "swap": 0,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> white; hen -> black; pig -> white; dog -> white; cat -> white; crow -> black; cow -> white; rooster -> white; frog -> white.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 0
+    },
+    "flips": []
+  },
+  {
+    "id": "switch_3_0_1",
+    "style": "switch",
+    "ep": 3,
+    "swap": 0,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> white; hen -> black; pig -> white; dog -> white; cat -> white; crow -> black; cow -> white; rooster -> white; frog -> white.\nGates in travel order: gate 1 SWAP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 1
+    },
+    "flips": [
+      1
+    ]
+  },
+  {
+    "id": "switch_3_0_2",
+    "style": "switch",
+    "ep": 3,
+    "swap": 0,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> white; hen -> black; pig -> white; dog -> white; cat -> white; crow -> black; cow -> white; rooster -> white; frog -> white.\nGates in travel order: gate 1 SWAP, gate 2 SWAP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 0
+    },
+    "flips": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "switch_3_0_4",
+    "style": "switch",
+    "ep": 3,
+    "swap": 0,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> white; hen -> black; pig -> white; dog -> white; cat -> white; crow -> black; cow -> white; rooster -> white; frog -> white.\nGates in travel order: gate 1 SWAP, gate 2 SWAP, gate 3 KEEP, gate 4 SWAP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 1
+    },
+    "flips": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "switch_3_1_0",
+    "style": "switch",
+    "ep": 3,
+    "swap": 1,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> black; hen -> white; pig -> black; dog -> black; cat -> black; crow -> white; cow -> black; rooster -> black; frog -> black.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 1
+    },
+    "flips": []
+  },
+  {
+    "id": "switch_3_1_1",
+    "style": "switch",
+    "ep": 3,
+    "swap": 1,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> black; hen -> white; pig -> black; dog -> black; cat -> black; crow -> white; cow -> black; rooster -> black; frog -> black.\nGates in travel order: gate 1 SWAP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 0
+    },
+    "flips": [
+      1
+    ]
+  },
+  {
+    "id": "switch_3_1_2",
+    "style": "switch",
+    "ep": 3,
+    "swap": 1,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> black; hen -> white; pig -> black; dog -> black; cat -> black; crow -> white; cow -> black; rooster -> black; frog -> black.\nGates in travel order: gate 1 SWAP, gate 2 SWAP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 1
+    },
+    "flips": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "switch_3_1_4",
+    "style": "switch",
+    "ep": 3,
+    "swap": 1,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nStates are white and black. SWAP changes to the other state. KEEP leaves it unchanged.\nExample with separate labels: tea starts at hot. SWAP, then KEEP, gives cold. KEEP, then KEEP, gives hot.\nCurrent assignment: sheep -> black; hen -> white; pig -> black; dog -> black; cat -> black; crow -> white; cow -> black; rooster -> black; frog -> black.\nGates in travel order: gate 1 SWAP, gate 2 SWAP, gate 3 KEEP, gate 4 SWAP.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 0
+    },
+    "flips": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "route_3_0_0",
+    "style": "route",
+    "ep": 3,
+    "swap": 0,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> white; hen -> black; pig -> white; dog -> white; cat -> white; crow -> black; cow -> white; rooster -> white; frog -> white.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 0
+    },
+    "flips": []
+  },
+  {
+    "id": "route_3_0_1",
+    "style": "route",
+    "ep": 3,
+    "swap": 0,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> white; hen -> black; pig -> white; dog -> white; cat -> white; crow -> black; cow -> white; rooster -> white; frog -> white.\nGate 1: white -> silver; black -> gold.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "gold",
+      "silver"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 1
+    },
+    "flips": [
+      1
+    ]
+  },
+  {
+    "id": "route_3_0_2",
+    "style": "route",
+    "ep": 3,
+    "swap": 0,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> white; hen -> black; pig -> white; dog -> white; cat -> white; crow -> black; cow -> white; rooster -> white; frog -> white.\nGate 1: white -> silver; black -> gold.\nGate 2: gold -> blue; silver -> red.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 0
+    },
+    "flips": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "route_3_0_4",
+    "style": "route",
+    "ep": 3,
+    "swap": 0,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> white; hen -> black; pig -> white; dog -> white; cat -> white; crow -> black; cow -> white; rooster -> white; frog -> white.\nGate 1: white -> silver; black -> gold.\nGate 2: gold -> blue; silver -> red.\nGate 3: red -> green; blue -> yellow.\nGate 4: green -> brown; yellow -> pink.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 1
+    },
+    "flips": [
+      1,
+      1,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "route_3_1_0",
+    "style": "route",
+    "ep": 3,
+    "swap": 1,
+    "depth": 0,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> black; hen -> white; pig -> black; dog -> black; cat -> black; crow -> white; cow -> black; rooster -> black; frog -> black.\nThere are zero gates.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "white",
+      "black"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 1
+    },
+    "flips": []
+  },
+  {
+    "id": "route_3_1_1",
+    "style": "route",
+    "ep": 3,
+    "swap": 1,
+    "depth": 1,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> black; hen -> white; pig -> black; dog -> black; cat -> black; crow -> white; cow -> black; rooster -> black; frog -> black.\nGate 1: white -> silver; black -> gold.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "gold",
+      "silver"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 0
+    },
+    "flips": [
+      1
+    ]
+  },
+  {
+    "id": "route_3_1_2",
+    "style": "route",
+    "ep": 3,
+    "swap": 1,
+    "depth": 2,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> black; hen -> white; pig -> black; dog -> black; cat -> black; crow -> white; cow -> black; rooster -> black; frog -> black.\nGate 1: white -> silver; black -> gold.\nGate 2: gold -> blue; silver -> red.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "red",
+      "blue"
+    ],
+    "gold": {
+      "cat": 1,
+      "cow": 1,
+      "crow": 0,
+      "dog": 1,
+      "frog": 1,
+      "hen": 0,
+      "pig": 1,
+      "rooster": 1,
+      "sheep": 1
+    },
+    "flips": [
+      1,
+      1
+    ]
+  },
+  {
+    "id": "route_3_1_4",
+    "style": "route",
+    "ep": 3,
+    "swap": 1,
+    "depth": 4,
+    "prompt": " Use the species in the input. Compute its final state.\nEach row maps the current label to a label in the next column. Apply the columns in order.\nSeparate example: square -> hill, hill -> rain. Starting at square ends at rain.\nCurrent assignment: sheep -> black; hen -> white; pig -> black; dog -> black; cat -> black; crow -> white; cow -> black; rooster -> black; frog -> black.\nGate 1: white -> silver; black -> gold.\nGate 2: gold -> blue; silver -> red.\nGate 3: red -> green; blue -> yellow.\nGate 4: green -> brown; yellow -> pink.\nWhat is the final state of the input animal?",
+    "stem": "The final state is",
+    "labels": [
+      "pink",
+      "brown"
+    ],
+    "gold": {
+      "cat": 0,
+      "cow": 0,
+      "crow": 1,
+      "dog": 0,
+      "frog": 0,
+      "hen": 1,
+      "pig": 0,
+      "rooster": 0,
+      "sheep": 0
+    },
+    "flips": [
+      1,
+      1,
+      0,
+      1
+    ]
+  }
+]

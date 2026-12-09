@@ -1,0 +1,2578 @@
+[
+  {
+    "id": "dev_0_0_0_0",
+    "ep": 0,
+    "step": 0,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> high; beach -> low. Which is the next label for the current label in the input? (A) high; (B) low.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_0_0_1_0",
+    "ep": 0,
+    "step": 0,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> low; beach -> high. Which is the next label for the current label in the input? (A) high; (B) low.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_0_0_0_1",
+    "ep": 0,
+    "step": 0,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> high; beach -> low. Which is the next label for the current label in the input? (A) low; (B) high.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_0_0_1_1",
+    "ep": 0,
+    "step": 0,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> low; beach -> high. Which is the next label for the current label in the input? (A) low; (B) high.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_0_1_0_0",
+    "ep": 0,
+    "step": 1,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: high -> south; low -> north. Which is the next label for the current label in the input? (A) north; (B) south.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "high",
+      "low"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_1_1_0",
+    "ep": 0,
+    "step": 1,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: high -> north; low -> south. Which is the next label for the current label in the input? (A) north; (B) south.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "high",
+      "low"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_1_0_1",
+    "ep": 0,
+    "step": 1,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: high -> south; low -> north. Which is the next label for the current label in the input? (A) south; (B) north.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "high",
+      "low"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_1_1_1",
+    "ep": 0,
+    "step": 1,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: high -> north; low -> south. Which is the next label for the current label in the input? (A) south; (B) north.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "high",
+      "low"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_2_0_0",
+    "ep": 0,
+    "step": 2,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> purple; south -> green. Which is the next label for the current label in the input? (A) green; (B) purple.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_2_1_0",
+    "ep": 0,
+    "step": 2,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> green; south -> purple. Which is the next label for the current label in the input? (A) green; (B) purple.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_2_0_1",
+    "ep": 0,
+    "step": 2,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> purple; south -> green. Which is the next label for the current label in the input? (A) purple; (B) green.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_2_1_1",
+    "ep": 0,
+    "step": 2,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> green; south -> purple. Which is the next label for the current label in the input? (A) purple; (B) green.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_3_0_0",
+    "ep": 0,
+    "step": 3,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> museum; purple -> church. Which is the next label for the current label in the input? (A) church; (B) museum.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_3_1_0",
+    "ep": 0,
+    "step": 3,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> church; purple -> museum. Which is the next label for the current label in the input? (A) church; (B) museum.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_3_0_1",
+    "ep": 0,
+    "step": 3,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> museum; purple -> church. Which is the next label for the current label in the input? (A) museum; (B) church.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_0_3_1_1",
+    "ep": 0,
+    "step": 3,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> church; purple -> museum. Which is the next label for the current label in the input? (A) museum; (B) church.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_1_0_0_0",
+    "ep": 1,
+    "step": 0,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> north; museum -> south. Which is the next label for the current label in the input? (A) north; (B) south.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_0_1_0",
+    "ep": 1,
+    "step": 0,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> south; museum -> north. Which is the next label for the current label in the input? (A) north; (B) south.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_0_0_1",
+    "ep": 1,
+    "step": 0,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> north; museum -> south. Which is the next label for the current label in the input? (A) south; (B) north.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_0_1_1",
+    "ep": 1,
+    "step": 0,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> south; museum -> north. Which is the next label for the current label in the input? (A) south; (B) north.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_1_0_0",
+    "ep": 1,
+    "step": 1,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> park; south -> beach. Which is the next label for the current label in the input? (A) park; (B) beach.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_1_1_0",
+    "ep": 1,
+    "step": 1,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> beach; south -> park. Which is the next label for the current label in the input? (A) park; (B) beach.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_1_0_1",
+    "ep": 1,
+    "step": 1,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> park; south -> beach. Which is the next label for the current label in the input? (A) beach; (B) park.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_1_1_1",
+    "ep": 1,
+    "step": 1,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> beach; south -> park. Which is the next label for the current label in the input? (A) beach; (B) park.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_2_0_0",
+    "ep": 1,
+    "step": 2,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> green; beach -> purple. Which is the next label for the current label in the input? (A) green; (B) purple.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_2_1_0",
+    "ep": 1,
+    "step": 2,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> purple; beach -> green. Which is the next label for the current label in the input? (A) green; (B) purple.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_2_0_1",
+    "ep": 1,
+    "step": 2,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> green; beach -> purple. Which is the next label for the current label in the input? (A) purple; (B) green.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_2_1_1",
+    "ep": 1,
+    "step": 2,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> purple; beach -> green. Which is the next label for the current label in the input? (A) purple; (B) green.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_3_0_0",
+    "ep": 1,
+    "step": 3,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> high; purple -> low. Which is the next label for the current label in the input? (A) high; (B) low.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_3_1_0",
+    "ep": 1,
+    "step": 3,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> low; purple -> high. Which is the next label for the current label in the input? (A) high; (B) low.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_3_0_1",
+    "ep": 1,
+    "step": 3,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> high; purple -> low. Which is the next label for the current label in the input? (A) low; (B) high.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_1_3_1_1",
+    "ep": 1,
+    "step": 3,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> low; purple -> high. Which is the next label for the current label in the input? (A) low; (B) high.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_2_0_0_0",
+    "ep": 2,
+    "step": 0,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> museum; south -> church. Which is the next label for the current label in the input? (A) church; (B) museum.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_2_0_1_0",
+    "ep": 2,
+    "step": 0,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> church; south -> museum. Which is the next label for the current label in the input? (A) church; (B) museum.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_2_0_0_1",
+    "ep": 2,
+    "step": 0,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> museum; south -> church. Which is the next label for the current label in the input? (A) museum; (B) church.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_2_0_1_1",
+    "ep": 2,
+    "step": 0,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> church; south -> museum. Which is the next label for the current label in the input? (A) museum; (B) church.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_2_1_0_0",
+    "ep": 2,
+    "step": 1,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> park; museum -> beach. Which is the next label for the current label in the input? (A) park; (B) beach.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_2_1_1_0",
+    "ep": 2,
+    "step": 1,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> beach; museum -> park. Which is the next label for the current label in the input? (A) park; (B) beach.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_2_1_0_1",
+    "ep": 2,
+    "step": 1,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> park; museum -> beach. Which is the next label for the current label in the input? (A) beach; (B) park.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_2_1_1_1",
+    "ep": 2,
+    "step": 1,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> beach; museum -> park. Which is the next label for the current label in the input? (A) beach; (B) park.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_2_2_0_0",
+    "ep": 2,
+    "step": 2,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> purple; beach -> green. Which is the next label for the current label in the input? (A) green; (B) purple.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_2_2_1_0",
+    "ep": 2,
+    "step": 2,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> green; beach -> purple. Which is the next label for the current label in the input? (A) green; (B) purple.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_2_2_0_1",
+    "ep": 2,
+    "step": 2,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> purple; beach -> green. Which is the next label for the current label in the input? (A) purple; (B) green.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_2_2_1_1",
+    "ep": 2,
+    "step": 2,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: park -> green; beach -> purple. Which is the next label for the current label in the input? (A) purple; (B) green.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "park",
+      "beach"
+    ],
+    "dest": [
+      "green",
+      "purple"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_2_3_0_0",
+    "ep": 2,
+    "step": 3,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> high; purple -> low. Which is the next label for the current label in the input? (A) high; (B) low.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_2_3_1_0",
+    "ep": 2,
+    "step": 3,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> low; purple -> high. Which is the next label for the current label in the input? (A) high; (B) low.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_2_3_0_1",
+    "ep": 2,
+    "step": 3,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> high; purple -> low. Which is the next label for the current label in the input? (A) low; (B) high.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_2_3_1_1",
+    "ep": 2,
+    "step": 3,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> low; purple -> high. Which is the next label for the current label in the input? (A) low; (B) high.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_3_0_0_0",
+    "ep": 3,
+    "step": 0,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> church; purple -> museum. Which is the next label for the current label in the input? (A) church; (B) museum.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_3_0_1_0",
+    "ep": 3,
+    "step": 0,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> museum; purple -> church. Which is the next label for the current label in the input? (A) church; (B) museum.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_3_0_0_1",
+    "ep": 3,
+    "step": 0,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> church; purple -> museum. Which is the next label for the current label in the input? (A) museum; (B) church.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_3_0_1_1",
+    "ep": 3,
+    "step": 0,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: green -> museum; purple -> church. Which is the next label for the current label in the input? (A) museum; (B) church.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "green",
+      "purple"
+    ],
+    "dest": [
+      "church",
+      "museum"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_3_1_0_0",
+    "ep": 3,
+    "step": 1,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> south; museum -> north. Which is the next label for the current label in the input? (A) north; (B) south.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_3_1_1_0",
+    "ep": 3,
+    "step": 1,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> north; museum -> south. Which is the next label for the current label in the input? (A) north; (B) south.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_3_1_0_1",
+    "ep": 3,
+    "step": 1,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> south; museum -> north. Which is the next label for the current label in the input? (A) south; (B) north.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_3_1_1_1",
+    "ep": 3,
+    "step": 1,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: church -> north; museum -> south. Which is the next label for the current label in the input? (A) south; (B) north.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "church",
+      "museum"
+    ],
+    "dest": [
+      "north",
+      "south"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_3_2_0_0",
+    "ep": 3,
+    "step": 2,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> high; south -> low. Which is the next label for the current label in the input? (A) high; (B) low.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_3_2_1_0",
+    "ep": 3,
+    "step": 2,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> low; south -> high. Which is the next label for the current label in the input? (A) high; (B) low.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_3_2_0_1",
+    "ep": 3,
+    "step": 2,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> high; south -> low. Which is the next label for the current label in the input? (A) low; (B) high.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_3_2_1_1",
+    "ep": 3,
+    "step": 2,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: north -> low; south -> high. Which is the next label for the current label in the input? (A) low; (B) high.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "north",
+      "south"
+    ],
+    "dest": [
+      "high",
+      "low"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "dev_3_3_0_0",
+    "ep": 3,
+    "step": 3,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: high -> beach; low -> park. Which is the next label for the current label in the input? (A) park; (B) beach.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "high",
+      "low"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_3_3_1_0",
+    "ep": 3,
+    "step": 3,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: high -> park; low -> beach. Which is the next label for the current label in the input? (A) park; (B) beach.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "high",
+      "low"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_3_3_0_1",
+    "ep": 3,
+    "step": 3,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: high -> beach; low -> park. Which is the next label for the current label in the input? (A) beach; (B) park.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "high",
+      "low"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "dev_3_3_1_1",
+    "ep": 3,
+    "step": 3,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "dev",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: high -> park; low -> beach. Which is the next label for the current label in the input? (A) beach; (B) park.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "high",
+      "low"
+    ],
+    "dest": [
+      "park",
+      "beach"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_0_0_0_0",
+    "ep": 0,
+    "step": 0,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: yellow -> west; orange -> east. Which is the next label for the current label in the input? (A) east; (B) west.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "yellow",
+      "orange"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_0_0_1_0",
+    "ep": 0,
+    "step": 0,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: yellow -> east; orange -> west. Which is the next label for the current label in the input? (A) east; (B) west.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "yellow",
+      "orange"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_0_0_0_1",
+    "ep": 0,
+    "step": 0,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: yellow -> west; orange -> east. Which is the next label for the current label in the input? (A) west; (B) east.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "yellow",
+      "orange"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_0_0_1_1",
+    "ep": 0,
+    "step": 0,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: yellow -> east; orange -> west. Which is the next label for the current label in the input? (A) west; (B) east.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "yellow",
+      "orange"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_0_1_0_0",
+    "ep": 0,
+    "step": 1,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> fast; west -> slow. Which is the next label for the current label in the input? (A) fast; (B) slow.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_0_1_1_0",
+    "ep": 0,
+    "step": 1,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> slow; west -> fast. Which is the next label for the current label in the input? (A) fast; (B) slow.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_0_1_0_1",
+    "ep": 0,
+    "step": 1,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> fast; west -> slow. Which is the next label for the current label in the input? (A) slow; (B) fast.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_0_1_1_1",
+    "ep": 0,
+    "step": 1,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> slow; west -> fast. Which is the next label for the current label in the input? (A) slow; (B) fast.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_0_2_0_0",
+    "ep": 0,
+    "step": 2,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> farm; slow -> station. Which is the next label for the current label in the input? (A) farm; (B) station.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "farm",
+      "station"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_0_2_1_0",
+    "ep": 0,
+    "step": 2,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> station; slow -> farm. Which is the next label for the current label in the input? (A) farm; (B) station.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "farm",
+      "station"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_0_2_0_1",
+    "ep": 0,
+    "step": 2,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> farm; slow -> station. Which is the next label for the current label in the input? (A) station; (B) farm.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "farm",
+      "station"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_0_2_1_1",
+    "ep": 0,
+    "step": 2,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> station; slow -> farm. Which is the next label for the current label in the input? (A) station; (B) farm.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "farm",
+      "station"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_0_3_0_0",
+    "ep": 0,
+    "step": 3,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: farm -> school; station -> bank. Which is the next label for the current label in the input? (A) bank; (B) school.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "farm",
+      "station"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_0_3_1_0",
+    "ep": 0,
+    "step": 3,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: farm -> bank; station -> school. Which is the next label for the current label in the input? (A) bank; (B) school.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "farm",
+      "station"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_0_3_0_1",
+    "ep": 0,
+    "step": 3,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: farm -> school; station -> bank. Which is the next label for the current label in the input? (A) school; (B) bank.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "farm",
+      "station"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_0_3_1_1",
+    "ep": 0,
+    "step": 3,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: farm -> bank; station -> school. Which is the next label for the current label in the input? (A) school; (B) bank.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "farm",
+      "station"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_1_0_0_0",
+    "ep": 1,
+    "step": 0,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: yellow -> west; orange -> east. Which is the next label for the current label in the input? (A) east; (B) west.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "yellow",
+      "orange"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_1_0_1_0",
+    "ep": 1,
+    "step": 0,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: yellow -> east; orange -> west. Which is the next label for the current label in the input? (A) east; (B) west.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "yellow",
+      "orange"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_1_0_0_1",
+    "ep": 1,
+    "step": 0,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: yellow -> west; orange -> east. Which is the next label for the current label in the input? (A) west; (B) east.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "yellow",
+      "orange"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_1_0_1_1",
+    "ep": 1,
+    "step": 0,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: yellow -> east; orange -> west. Which is the next label for the current label in the input? (A) west; (B) east.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "yellow",
+      "orange"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_1_1_0_0",
+    "ep": 1,
+    "step": 1,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> bank; west -> school. Which is the next label for the current label in the input? (A) bank; (B) school.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_1_1_0",
+    "ep": 1,
+    "step": 1,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> school; west -> bank. Which is the next label for the current label in the input? (A) bank; (B) school.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_1_0_1",
+    "ep": 1,
+    "step": 1,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> bank; west -> school. Which is the next label for the current label in the input? (A) school; (B) bank.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_1_1_1",
+    "ep": 1,
+    "step": 1,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> school; west -> bank. Which is the next label for the current label in the input? (A) school; (B) bank.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_2_0_0",
+    "ep": 1,
+    "step": 2,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: bank -> fast; school -> slow. Which is the next label for the current label in the input? (A) fast; (B) slow.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "bank",
+      "school"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_2_1_0",
+    "ep": 1,
+    "step": 2,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: bank -> slow; school -> fast. Which is the next label for the current label in the input? (A) fast; (B) slow.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "bank",
+      "school"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_2_0_1",
+    "ep": 1,
+    "step": 2,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: bank -> fast; school -> slow. Which is the next label for the current label in the input? (A) slow; (B) fast.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "bank",
+      "school"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_2_1_1",
+    "ep": 1,
+    "step": 2,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: bank -> slow; school -> fast. Which is the next label for the current label in the input? (A) slow; (B) fast.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "bank",
+      "school"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_3_0_0",
+    "ep": 1,
+    "step": 3,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> farm; slow -> station. Which is the next label for the current label in the input? (A) farm; (B) station.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "farm",
+      "station"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_3_1_0",
+    "ep": 1,
+    "step": 3,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> station; slow -> farm. Which is the next label for the current label in the input? (A) farm; (B) station.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "farm",
+      "station"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_3_0_1",
+    "ep": 1,
+    "step": 3,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> farm; slow -> station. Which is the next label for the current label in the input? (A) station; (B) farm.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "farm",
+      "station"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_1_3_1_1",
+    "ep": 1,
+    "step": 3,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> station; slow -> farm. Which is the next label for the current label in the input? (A) station; (B) farm.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "farm",
+      "station"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_2_0_0_0",
+    "ep": 2,
+    "step": 0,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: farm -> west; station -> east. Which is the next label for the current label in the input? (A) east; (B) west.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "farm",
+      "station"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_2_0_1_0",
+    "ep": 2,
+    "step": 0,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: farm -> east; station -> west. Which is the next label for the current label in the input? (A) east; (B) west.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "farm",
+      "station"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_2_0_0_1",
+    "ep": 2,
+    "step": 0,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: farm -> west; station -> east. Which is the next label for the current label in the input? (A) west; (B) east.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "farm",
+      "station"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_2_0_1_1",
+    "ep": 2,
+    "step": 0,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: farm -> east; station -> west. Which is the next label for the current label in the input? (A) west; (B) east.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "farm",
+      "station"
+    ],
+    "dest": [
+      "east",
+      "west"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_2_1_0_0",
+    "ep": 2,
+    "step": 1,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> slow; west -> fast. Which is the next label for the current label in the input? (A) fast; (B) slow.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_2_1_1_0",
+    "ep": 2,
+    "step": 1,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> fast; west -> slow. Which is the next label for the current label in the input? (A) fast; (B) slow.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_2_1_0_1",
+    "ep": 2,
+    "step": 1,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> slow; west -> fast. Which is the next label for the current label in the input? (A) slow; (B) fast.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_2_1_1_1",
+    "ep": 2,
+    "step": 1,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: east -> fast; west -> slow. Which is the next label for the current label in the input? (A) slow; (B) fast.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "east",
+      "west"
+    ],
+    "dest": [
+      "fast",
+      "slow"
+    ],
+    "flip": 1
+  },
+  {
+    "id": "test_2_2_0_0",
+    "ep": 2,
+    "step": 2,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> bank; slow -> school. Which is the next label for the current label in the input? (A) bank; (B) school.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_2_2_1_0",
+    "ep": 2,
+    "step": 2,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> school; slow -> bank. Which is the next label for the current label in the input? (A) bank; (B) school.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_2_2_0_1",
+    "ep": 2,
+    "step": 2,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> bank; slow -> school. Which is the next label for the current label in the input? (A) school; (B) bank.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_2_2_1_1",
+    "ep": 2,
+    "step": 2,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: fast -> school; slow -> bank. Which is the next label for the current label in the input? (A) school; (B) bank.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "fast",
+      "slow"
+    ],
+    "dest": [
+      "bank",
+      "school"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_2_3_0_0",
+    "ep": 2,
+    "step": 3,
+    "swap": 0,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: bank -> yellow; school -> orange. Which is the next label for the current label in the input? (A) yellow; (B) orange.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "bank",
+      "school"
+    ],
+    "dest": [
+      "yellow",
+      "orange"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_2_3_1_0",
+    "ep": 2,
+    "step": 3,
+    "swap": 1,
+    "inverse": 0,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: bank -> orange; school -> yellow. Which is the next label for the current label in the input? (A) yellow; (B) orange.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "bank",
+      "school"
+    ],
+    "dest": [
+      "yellow",
+      "orange"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_2_3_0_1",
+    "ep": 2,
+    "step": 3,
+    "swap": 0,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: bank -> yellow; school -> orange. Which is the next label for the current label in the input? (A) orange; (B) yellow.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "bank",
+      "school"
+    ],
+    "dest": [
+      "yellow",
+      "orange"
+    ],
+    "flip": 0
+  },
+  {
+    "id": "test_2_3_1_1",
+    "ep": 2,
+    "step": 3,
+    "swap": 1,
+    "inverse": 1,
+    "stage": "test",
+    "prompt": " In this example, square -> hill and round -> sky. A square maps to hill. Now use only this lookup table: bank -> orange; school -> yellow. Which is the next label for the current label in the input? (A) orange; (B) yellow.",
+    "stem": "The correct option is",
+    "labels": [
+      "A",
+      "B"
+    ],
+    "source": [
+      "bank",
+      "school"
+    ],
+    "dest": [
+      "yellow",
+      "orange"
+    ],
+    "flip": 0
+  }
+]

@@ -2,6 +2,7 @@
 
 同樣表示一個東西，為什麼不同表示讓下游推理表現不同？這裡用真實動物聲、文字和 TTS，在凍結的 Qwen2-Audio 中分別測量概念是否可讀、文字分布、以及模型能否利用概念回答問題。
 
+- [有限步決策研究報告與圖表](MD/finite_horizon_research_20261210.md)
 - [v041 新規則跨模態比較與 v044 嚴格信心配對](experiments/v041_20261210_balanced_rule_transfer/README.md)
 - [v042 缺席類拒判](experiments/v042_20261210_open_set_absolute_support/README.md)
 - [v043 單一位置概念方向介入](experiments/v043_20261210_concept_direction_intervention/README.md)

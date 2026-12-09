@@ -1,0 +1,4906 @@
+{
+  "0": [
+    {
+      "id": "choice_0_direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> yellow; cow -> orange.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> yellow; cow -> orange.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> yellow; cow -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> yellow; cow -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> yellow; cow -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> yellow; cow -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> yellow; cow -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> yellow; cow -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> orange; cow -> yellow.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> orange; cow -> yellow.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> orange; cow -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> orange; cow -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> orange; cow -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> orange; cow -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> orange; cow -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> orange; cow -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cow -> orange; dog -> yellow.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cow -> orange; dog -> yellow.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> orange; dog -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> orange; dog -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> orange; dog -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> orange; dog -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> orange; dog -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> orange; dog -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cow -> yellow; dog -> orange.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cow -> yellow; dog -> orange.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> yellow; dog -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> yellow; dog -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> yellow; dog -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> yellow; dog -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> yellow; dog -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> yellow; dog -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> farm; cow -> station.\n\nFind the starting label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> farm; cow -> station.\n\nFind the starting label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> farm; cow -> station.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> farm; cow -> station.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> farm; cow -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> farm; cow -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> farm; cow -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> farm; cow -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> station; cow -> farm.\n\nFind the starting label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> station; cow -> farm.\n\nFind the starting label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> station; cow -> farm.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> station; cow -> farm.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> station; cow -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> station; cow -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> station; cow -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> station; cow -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 1
+    }
+  ],
+  "1": [
+    {
+      "id": "choice_0_direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> yellow; sheep -> orange.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> yellow; sheep -> orange.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> yellow; sheep -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> yellow; sheep -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> yellow; sheep -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> yellow; sheep -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> yellow; sheep -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> yellow; sheep -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> orange; sheep -> yellow.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> orange; sheep -> yellow.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> orange; sheep -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> orange; sheep -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> orange; sheep -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> orange; sheep -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> orange; sheep -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> orange; sheep -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: sheep -> orange; cat -> yellow.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: sheep -> orange; cat -> yellow.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> orange; cat -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> orange; cat -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> orange; cat -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> orange; cat -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> orange; cat -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> orange; cat -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: sheep -> yellow; cat -> orange.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: sheep -> yellow; cat -> orange.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> yellow; cat -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> yellow; cat -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> yellow; cat -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> yellow; cat -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> yellow; cat -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> yellow; cat -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> farm; sheep -> station.\n\nFind the starting label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> farm; sheep -> station.\n\nFind the starting label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> farm; sheep -> station.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> farm; sheep -> station.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> farm; sheep -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> farm; sheep -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> farm; sheep -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> farm; sheep -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> station; sheep -> farm.\n\nFind the starting label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> station; sheep -> farm.\n\nFind the starting label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> station; sheep -> farm.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> station; sheep -> farm.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> station; sheep -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> station; sheep -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> station; sheep -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> station; sheep -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 1
+    }
+  ],
+  "2": [
+    {
+      "id": "choice_0_direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> yellow; hen -> orange.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> yellow; hen -> orange.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> yellow; hen -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> yellow; hen -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> yellow; hen -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> yellow; hen -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> yellow; hen -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> yellow; hen -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> orange; hen -> yellow.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> orange; hen -> yellow.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> orange; hen -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> orange; hen -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> orange; hen -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> orange; hen -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> orange; hen -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> orange; hen -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: hen -> orange; crow -> yellow.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: hen -> orange; crow -> yellow.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> orange; crow -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> orange; crow -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> orange; crow -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> orange; crow -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> orange; crow -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> orange; crow -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: hen -> yellow; crow -> orange.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: hen -> yellow; crow -> orange.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> yellow; crow -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> yellow; crow -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> yellow; crow -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> yellow; crow -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> yellow; crow -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> yellow; crow -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> farm; hen -> station.\n\nFind the starting label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> farm; hen -> station.\n\nFind the starting label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> farm; hen -> station.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> farm; hen -> station.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> farm; hen -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> farm; hen -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> farm; hen -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> farm; hen -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> station; hen -> farm.\n\nFind the starting label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> station; hen -> farm.\n\nFind the starting label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> station; hen -> farm.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> station; hen -> farm.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> station; hen -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> station; hen -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> station; hen -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> station; hen -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 1
+    }
+  ],
+  "3": [
+    {
+      "id": "choice_0_direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> yellow; pig -> orange.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> yellow; pig -> orange.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> yellow; pig -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> yellow; pig -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> yellow; pig -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> yellow; pig -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> yellow; pig -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> yellow; pig -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> orange; pig -> yellow.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> orange; pig -> yellow.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> orange; pig -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> orange; pig -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> orange; pig -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> orange; pig -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> orange; pig -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> orange; pig -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> fast; west -> slow\nTable 3: fast -> farm; slow -> station\nTable 4: farm -> school; station -> bank\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: pig -> orange; frog -> yellow.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: pig -> orange; frog -> yellow.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> orange; frog -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> orange; frog -> yellow.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> orange; frog -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> orange; frog -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> orange; frog -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> orange; frog -> yellow.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: pig -> yellow; frog -> orange.\n\nFind the starting label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: pig -> yellow; frog -> orange.\n\nFind the starting label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> yellow; frog -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> yellow; frog -> orange.\nTable 1: yellow -> west; orange -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> yellow; frog -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) bank; (B) school. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> yellow; frog -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nFind the final label for the input animal. Options: (A) school; (B) bank. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> yellow; frog -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> yellow; frog -> orange.\nTable 1: yellow -> west; orange -> east\nTable 2: east -> bank; west -> school\nTable 3: bank -> fast; school -> slow\nTable 4: fast -> farm; slow -> station\nFind the final label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> farm; pig -> station.\n\nFind the starting label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> farm; pig -> station.\n\nFind the starting label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> farm; pig -> station.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> farm; pig -> station.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> farm; pig -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> farm; pig -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> farm; pig -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> farm; pig -> station.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> station; pig -> farm.\n\nFind the starting label for the input animal. Options: (A) farm; (B) station. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> station; pig -> farm.\n\nFind the starting label for the input animal. Options: (A) station; (B) farm. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> station; pig -> farm.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) east; (B) west. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> station; pig -> farm.\nTable 1: farm -> west; station -> east\nFind the final label for the input animal. Options: (A) west; (B) east. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> station; pig -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) fast; (B) slow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> station; pig -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nFind the final label for the input animal. Options: (A) slow; (B) fast. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1
+      ],
+      "inverse": 1
+    },
+    {
+      "id": "choice_0_direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> station; pig -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) yellow; (B) orange. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 0
+    },
+    {
+      "id": "choice_1_direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "A",
+        "B"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> station; pig -> farm.\nTable 1: farm -> west; station -> east\nTable 2: east -> slow; west -> fast\nTable 3: fast -> bank; slow -> school\nTable 4: bank -> yellow; school -> orange\nFind the final label for the input animal. Options: (A) orange; (B) yellow. Answer A or B.",
+      "stem": "The correct option is",
+      "flips": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "inverse": 1
+    }
+  ]
+}

@@ -1,0 +1,3676 @@
+{
+  "0": [
+    {
+      "id": "rec0",
+      "family": "rec",
+      "prompt": " Identify the animal seen or heard in the input.",
+      "stem": "The animal is a",
+      "labels": [
+        "dog",
+        "cow"
+      ]
+    },
+    {
+      "id": "rec1",
+      "family": "rec",
+      "prompt": " What species does the input name or depict?",
+      "stem": "The most likely animal is a",
+      "labels": [
+        "dog",
+        "cow"
+      ]
+    },
+    {
+      "id": "direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> park; cow -> beach.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> park; cow -> beach.\nTable 1: park -> high; beach -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> park; cow -> beach.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> park; cow -> beach.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nTable 3: north -> purple; south -> green\nTable 4: green -> museum; purple -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> beach; cow -> park.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> beach; cow -> park.\nTable 1: park -> high; beach -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> beach; cow -> park.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> beach; cow -> park.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nTable 3: north -> purple; south -> green\nTable 4: green -> museum; purple -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cow -> museum; dog -> church.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> museum; dog -> church.\nTable 1: church -> north; museum -> south\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> museum; dog -> church.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> museum; dog -> church.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nTable 3: park -> green; beach -> purple\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cow -> church; dog -> museum.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> church; dog -> museum.\nTable 1: church -> north; museum -> south\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> church; dog -> museum.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> church; dog -> museum.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nTable 3: park -> green; beach -> purple\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> north; cow -> south.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> north; cow -> south.\nTable 1: north -> museum; south -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1
+      ]
+    },
+    {
+      "id": "direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> north; cow -> south.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> north; cow -> south.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nTable 3: park -> purple; beach -> green\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: dog -> south; cow -> north.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> south; cow -> north.\nTable 1: north -> museum; south -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1
+      ]
+    },
+    {
+      "id": "direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> south; cow -> north.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: dog -> south; cow -> north.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nTable 3: park -> purple; beach -> green\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_3_0_0",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cow -> purple; dog -> green.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_3_0_1",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> purple; dog -> green.\nTable 1: green -> church; purple -> museum\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_3_0_2",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> purple; dog -> green.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_0_4",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 0,
+        "cow": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> purple; dog -> green.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nTable 3: north -> high; south -> low\nTable 4: high -> beach; low -> park\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_1_0",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cow -> green; dog -> purple.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_3_1_1",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> green; dog -> purple.\nTable 1: green -> church; purple -> museum\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_3_1_2",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "dog": 0,
+        "cow": 1
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> green; dog -> purple.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_1_4",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "dog": 1,
+        "cow": 0
+      },
+      "start": {
+        "dog": 1,
+        "cow": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cow -> green; dog -> purple.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nTable 3: north -> high; south -> low\nTable 4: high -> beach; low -> park\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "1": [
+    {
+      "id": "rec0",
+      "family": "rec",
+      "prompt": " Identify the animal seen or heard in the input.",
+      "stem": "The animal is a",
+      "labels": [
+        "cat",
+        "sheep"
+      ]
+    },
+    {
+      "id": "rec1",
+      "family": "rec",
+      "prompt": " What species does the input name or depict?",
+      "stem": "The most likely animal is a",
+      "labels": [
+        "cat",
+        "sheep"
+      ]
+    },
+    {
+      "id": "direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> park; sheep -> beach.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> park; sheep -> beach.\nTable 1: park -> high; beach -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> park; sheep -> beach.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> park; sheep -> beach.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nTable 3: north -> purple; south -> green\nTable 4: green -> museum; purple -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> beach; sheep -> park.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> beach; sheep -> park.\nTable 1: park -> high; beach -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> beach; sheep -> park.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> beach; sheep -> park.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nTable 3: north -> purple; south -> green\nTable 4: green -> museum; purple -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: sheep -> museum; cat -> church.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> museum; cat -> church.\nTable 1: church -> north; museum -> south\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> museum; cat -> church.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> museum; cat -> church.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nTable 3: park -> green; beach -> purple\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: sheep -> church; cat -> museum.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> church; cat -> museum.\nTable 1: church -> north; museum -> south\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> church; cat -> museum.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> church; cat -> museum.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nTable 3: park -> green; beach -> purple\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> north; sheep -> south.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> north; sheep -> south.\nTable 1: north -> museum; south -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1
+      ]
+    },
+    {
+      "id": "direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> north; sheep -> south.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> north; sheep -> south.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nTable 3: park -> purple; beach -> green\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: cat -> south; sheep -> north.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> south; sheep -> north.\nTable 1: north -> museum; south -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1
+      ]
+    },
+    {
+      "id": "direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> south; sheep -> north.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: cat -> south; sheep -> north.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nTable 3: park -> purple; beach -> green\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_3_0_0",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: sheep -> purple; cat -> green.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_3_0_1",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> purple; cat -> green.\nTable 1: green -> church; purple -> museum\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_3_0_2",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> purple; cat -> green.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_0_4",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> purple; cat -> green.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nTable 3: north -> high; south -> low\nTable 4: high -> beach; low -> park\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_1_0",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: sheep -> green; cat -> purple.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_3_1_1",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> green; cat -> purple.\nTable 1: green -> church; purple -> museum\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_3_1_2",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "cat": 0,
+        "sheep": 1
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> green; cat -> purple.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_1_4",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "start": {
+        "cat": 1,
+        "sheep": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: sheep -> green; cat -> purple.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nTable 3: north -> high; south -> low\nTable 4: high -> beach; low -> park\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "2": [
+    {
+      "id": "rec0",
+      "family": "rec",
+      "prompt": " Identify the animal seen or heard in the input.",
+      "stem": "The animal is a",
+      "labels": [
+        "crow",
+        "hen"
+      ]
+    },
+    {
+      "id": "rec1",
+      "family": "rec",
+      "prompt": " What species does the input name or depict?",
+      "stem": "The most likely animal is a",
+      "labels": [
+        "crow",
+        "hen"
+      ]
+    },
+    {
+      "id": "direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> park; hen -> beach.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> park; hen -> beach.\nTable 1: park -> high; beach -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> park; hen -> beach.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> park; hen -> beach.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nTable 3: north -> purple; south -> green\nTable 4: green -> museum; purple -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> beach; hen -> park.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> beach; hen -> park.\nTable 1: park -> high; beach -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> beach; hen -> park.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> beach; hen -> park.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nTable 3: north -> purple; south -> green\nTable 4: green -> museum; purple -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: hen -> museum; crow -> church.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> museum; crow -> church.\nTable 1: church -> north; museum -> south\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> museum; crow -> church.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> museum; crow -> church.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nTable 3: park -> green; beach -> purple\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: hen -> church; crow -> museum.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> church; crow -> museum.\nTable 1: church -> north; museum -> south\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> church; crow -> museum.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> church; crow -> museum.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nTable 3: park -> green; beach -> purple\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> north; hen -> south.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> north; hen -> south.\nTable 1: north -> museum; south -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1
+      ]
+    },
+    {
+      "id": "direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> north; hen -> south.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> north; hen -> south.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nTable 3: park -> purple; beach -> green\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: crow -> south; hen -> north.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> south; hen -> north.\nTable 1: north -> museum; south -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1
+      ]
+    },
+    {
+      "id": "direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> south; hen -> north.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: crow -> south; hen -> north.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nTable 3: park -> purple; beach -> green\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_3_0_0",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: hen -> purple; crow -> green.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_3_0_1",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> purple; crow -> green.\nTable 1: green -> church; purple -> museum\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_3_0_2",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> purple; crow -> green.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_0_4",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 0,
+        "hen": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> purple; crow -> green.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nTable 3: north -> high; south -> low\nTable 4: high -> beach; low -> park\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_1_0",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: hen -> green; crow -> purple.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_3_1_1",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> green; crow -> purple.\nTable 1: green -> church; purple -> museum\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_3_1_2",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "crow": 0,
+        "hen": 1
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> green; crow -> purple.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_1_4",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "crow": 1,
+        "hen": 0
+      },
+      "start": {
+        "crow": 1,
+        "hen": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: hen -> green; crow -> purple.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nTable 3: north -> high; south -> low\nTable 4: high -> beach; low -> park\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "3": [
+    {
+      "id": "rec0",
+      "family": "rec",
+      "prompt": " Identify the animal seen or heard in the input.",
+      "stem": "The animal is a",
+      "labels": [
+        "frog",
+        "pig"
+      ]
+    },
+    {
+      "id": "rec1",
+      "family": "rec",
+      "prompt": " What species does the input name or depict?",
+      "stem": "The most likely animal is a",
+      "labels": [
+        "frog",
+        "pig"
+      ]
+    },
+    {
+      "id": "direct_0_0_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> park; pig -> beach.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_0_0_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> park; pig -> beach.\nTable 1: park -> high; beach -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_0_0_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> park; pig -> beach.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_0_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> park; pig -> beach.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nTable 3: north -> purple; south -> green\nTable 4: green -> museum; purple -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_1_0",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> beach; pig -> park.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_0_1_1",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> beach; pig -> park.\nTable 1: park -> high; beach -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_0_1_2",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> beach; pig -> park.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_0_1_4",
+      "family": "direct",
+      "ep": 0,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> beach; pig -> park.\nTable 1: park -> high; beach -> low\nTable 2: high -> south; low -> north\nTable 3: north -> purple; south -> green\nTable 4: green -> museum; purple -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "direct_1_0_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: pig -> museum; frog -> church.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_1_0_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> museum; frog -> church.\nTable 1: church -> north; museum -> south\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_1_0_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> museum; frog -> church.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_0_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> museum; frog -> church.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nTable 3: park -> green; beach -> purple\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_0",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: pig -> church; frog -> museum.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_1_1_1",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> church; frog -> museum.\nTable 1: church -> north; museum -> south\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_2",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> church; frog -> museum.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_1_1_4",
+      "family": "direct",
+      "ep": 1,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> church; frog -> museum.\nTable 1: church -> north; museum -> south\nTable 2: north -> park; south -> beach\nTable 3: park -> green; beach -> purple\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_0_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> north; pig -> south.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_2_0_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> north; pig -> south.\nTable 1: north -> museum; south -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1
+      ]
+    },
+    {
+      "id": "direct_2_0_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> north; pig -> south.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_0_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> north; pig -> south.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nTable 3: park -> purple; beach -> green\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_1_0",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: frog -> south; pig -> north.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_2_1_1",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> south; pig -> north.\nTable 1: north -> museum; south -> church\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1
+      ]
+    },
+    {
+      "id": "direct_2_1_2",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> south; pig -> north.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_2_1_4",
+      "family": "direct",
+      "ep": 2,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: frog -> south; pig -> north.\nTable 1: north -> museum; south -> church\nTable 2: church -> park; museum -> beach\nTable 3: park -> purple; beach -> green\nTable 4: green -> high; purple -> low\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "direct_3_0_0",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 0,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: pig -> purple; frog -> green.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_3_0_1",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 1,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> purple; frog -> green.\nTable 1: green -> church; purple -> museum\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_3_0_2",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 2,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> purple; frog -> green.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_0_4",
+      "family": "direct",
+      "ep": 3,
+      "swap": 0,
+      "depth": 4,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 0,
+        "pig": 1
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> purple; frog -> green.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nTable 3: north -> high; south -> low\nTable 4: high -> beach; low -> park\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_1_0",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 0,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle, the starting label for a horse is circle.\nAnimal to label: pig -> green; frog -> purple.\n\nFind the starting label for the input animal.",
+      "stem": "The starting label is",
+      "flips": []
+    },
+    {
+      "id": "direct_3_1_1",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 1,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> green; frog -> purple.\nTable 1: green -> church; purple -> museum\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0
+      ]
+    },
+    {
+      "id": "direct_3_1_2",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 2,
+      "gold": {
+        "frog": 0,
+        "pig": 1
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> green; frog -> purple.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "direct_3_1_4",
+      "family": "direct",
+      "ep": 3,
+      "swap": 1,
+      "depth": 4,
+      "gold": {
+        "frog": 1,
+        "pig": 0
+      },
+      "start": {
+        "frog": 1,
+        "pig": 0
+      },
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, then a horse ends at river.\nAnimal to label: pig -> green; frog -> purple.\nTable 1: green -> church; purple -> museum\nTable 2: church -> south; museum -> north\nTable 3: north -> high; south -> low\nTable 4: high -> beach; low -> park\nFind the final label for the input animal.",
+      "stem": "The final label is",
+      "flips": [
+        0,
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "kernels": [
+    {
+      "id": "kernel_0_0_0",
+      "family": "kernel",
+      "ep": 0,
+      "step": 0,
+      "bit": 0,
+      "gold": 0,
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Current label: park.\nLookup table: park -> high; beach -> low.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_0_0_1",
+      "family": "kernel",
+      "ep": 0,
+      "step": 0,
+      "bit": 1,
+      "gold": 1,
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Current label: beach.\nLookup table: park -> high; beach -> low.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_0_1_0",
+      "family": "kernel",
+      "ep": 0,
+      "step": 1,
+      "bit": 0,
+      "gold": 1,
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Current label: high.\nLookup table: high -> south; low -> north.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_0_1_1",
+      "family": "kernel",
+      "ep": 0,
+      "step": 1,
+      "bit": 1,
+      "gold": 0,
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Current label: low.\nLookup table: high -> south; low -> north.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_0_2_0",
+      "family": "kernel",
+      "ep": 0,
+      "step": 2,
+      "bit": 0,
+      "gold": 1,
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Current label: north.\nLookup table: north -> purple; south -> green.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_0_2_1",
+      "family": "kernel",
+      "ep": 0,
+      "step": 2,
+      "bit": 1,
+      "gold": 0,
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Current label: south.\nLookup table: north -> purple; south -> green.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_0_3_0",
+      "family": "kernel",
+      "ep": 0,
+      "step": 3,
+      "bit": 0,
+      "gold": 1,
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Current label: green.\nLookup table: green -> museum; purple -> church.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_0_3_1",
+      "family": "kernel",
+      "ep": 0,
+      "step": 3,
+      "bit": 1,
+      "gold": 0,
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Current label: purple.\nLookup table: green -> museum; purple -> church.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_1_0_0",
+      "family": "kernel",
+      "ep": 1,
+      "step": 0,
+      "bit": 0,
+      "gold": 0,
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Current label: church.\nLookup table: church -> north; museum -> south.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_1_0_1",
+      "family": "kernel",
+      "ep": 1,
+      "step": 0,
+      "bit": 1,
+      "gold": 1,
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Current label: museum.\nLookup table: church -> north; museum -> south.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_1_1_0",
+      "family": "kernel",
+      "ep": 1,
+      "step": 1,
+      "bit": 0,
+      "gold": 0,
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Current label: north.\nLookup table: north -> park; south -> beach.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_1_1_1",
+      "family": "kernel",
+      "ep": 1,
+      "step": 1,
+      "bit": 1,
+      "gold": 1,
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Current label: south.\nLookup table: north -> park; south -> beach.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_1_2_0",
+      "family": "kernel",
+      "ep": 1,
+      "step": 2,
+      "bit": 0,
+      "gold": 0,
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Current label: park.\nLookup table: park -> green; beach -> purple.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_1_2_1",
+      "family": "kernel",
+      "ep": 1,
+      "step": 2,
+      "bit": 1,
+      "gold": 1,
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Current label: beach.\nLookup table: park -> green; beach -> purple.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_1_3_0",
+      "family": "kernel",
+      "ep": 1,
+      "step": 3,
+      "bit": 0,
+      "gold": 0,
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Current label: green.\nLookup table: green -> high; purple -> low.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_1_3_1",
+      "family": "kernel",
+      "ep": 1,
+      "step": 3,
+      "bit": 1,
+      "gold": 1,
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Current label: purple.\nLookup table: green -> high; purple -> low.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_2_0_0",
+      "family": "kernel",
+      "ep": 2,
+      "step": 0,
+      "bit": 0,
+      "gold": 1,
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Current label: north.\nLookup table: north -> museum; south -> church.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_2_0_1",
+      "family": "kernel",
+      "ep": 2,
+      "step": 0,
+      "bit": 1,
+      "gold": 0,
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Current label: south.\nLookup table: north -> museum; south -> church.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_2_1_0",
+      "family": "kernel",
+      "ep": 2,
+      "step": 1,
+      "bit": 0,
+      "gold": 0,
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Current label: church.\nLookup table: church -> park; museum -> beach.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_2_1_1",
+      "family": "kernel",
+      "ep": 2,
+      "step": 1,
+      "bit": 1,
+      "gold": 1,
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Current label: museum.\nLookup table: church -> park; museum -> beach.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_2_2_0",
+      "family": "kernel",
+      "ep": 2,
+      "step": 2,
+      "bit": 0,
+      "gold": 1,
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Current label: park.\nLookup table: park -> purple; beach -> green.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_2_2_1",
+      "family": "kernel",
+      "ep": 2,
+      "step": 2,
+      "bit": 1,
+      "gold": 0,
+      "labels": [
+        "green",
+        "purple"
+      ],
+      "prompt": " Current label: beach.\nLookup table: park -> purple; beach -> green.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_2_3_0",
+      "family": "kernel",
+      "ep": 2,
+      "step": 3,
+      "bit": 0,
+      "gold": 0,
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Current label: green.\nLookup table: green -> high; purple -> low.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_2_3_1",
+      "family": "kernel",
+      "ep": 2,
+      "step": 3,
+      "bit": 1,
+      "gold": 1,
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Current label: purple.\nLookup table: green -> high; purple -> low.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_3_0_0",
+      "family": "kernel",
+      "ep": 3,
+      "step": 0,
+      "bit": 0,
+      "gold": 0,
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Current label: green.\nLookup table: green -> church; purple -> museum.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_3_0_1",
+      "family": "kernel",
+      "ep": 3,
+      "step": 0,
+      "bit": 1,
+      "gold": 1,
+      "labels": [
+        "church",
+        "museum"
+      ],
+      "prompt": " Current label: purple.\nLookup table: green -> church; purple -> museum.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_3_1_0",
+      "family": "kernel",
+      "ep": 3,
+      "step": 1,
+      "bit": 0,
+      "gold": 1,
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Current label: church.\nLookup table: church -> south; museum -> north.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_3_1_1",
+      "family": "kernel",
+      "ep": 3,
+      "step": 1,
+      "bit": 1,
+      "gold": 0,
+      "labels": [
+        "north",
+        "south"
+      ],
+      "prompt": " Current label: museum.\nLookup table: church -> south; museum -> north.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_3_2_0",
+      "family": "kernel",
+      "ep": 3,
+      "step": 2,
+      "bit": 0,
+      "gold": 0,
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Current label: north.\nLookup table: north -> high; south -> low.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_3_2_1",
+      "family": "kernel",
+      "ep": 3,
+      "step": 2,
+      "bit": 1,
+      "gold": 1,
+      "labels": [
+        "high",
+        "low"
+      ],
+      "prompt": " Current label: south.\nLookup table: north -> high; south -> low.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_3_3_0",
+      "family": "kernel",
+      "ep": 3,
+      "step": 3,
+      "bit": 0,
+      "gold": 1,
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Current label: high.\nLookup table: high -> beach; low -> park.\nWhat is the next label?",
+      "stem": "The next label is"
+    },
+    {
+      "id": "kernel_3_3_1",
+      "family": "kernel",
+      "ep": 3,
+      "step": 3,
+      "bit": 1,
+      "gold": 0,
+      "labels": [
+        "park",
+        "beach"
+      ],
+      "prompt": " Current label: low.\nLookup table: high -> beach; low -> park.\nWhat is the next label?",
+      "stem": "The next label is"
+    }
+  ]
+}

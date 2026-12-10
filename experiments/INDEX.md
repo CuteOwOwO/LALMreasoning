@@ -70,5 +70,7 @@
 | v066 | [omni_direct_word_rules](v066_20261210_omni_direct_word_rules/README.md) | v064 | 執行中 | 原生終點詞與兩查詢校正分報，重做陽性控制及跨入口選點。 |
 | v067 | [omni_equivalent_word_decisions](v067_20261210_omni_equivalent_word_decisions/README.md) | v065/v066 | 已設計 | 六種等資訊可逆候選，在直接詞任務上盲選。 |
 | v068 | [omni_owner_binding](v068_20261210_omni_owner_binding/README.md) | v064/v066 | 執行中 | 自然物主題通過原生控制；追加兩步居住地診斷。 |
+| v069 | [omni_isometric_binding](v069_20261210_omni_isometric_binding/README.md) | v065/v067/v068 | 執行中 | 同一聲音七種可逆入口，測物主與住處。 |
+| v070 | [omni_flip_precision](v070_20261210_omni_flip_precision/README.md) | v068/v069 | 已設計 | 原生物主題翻轉以 FP32 重驗。 |
 
-下一個實驗版本從 v069 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v071 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

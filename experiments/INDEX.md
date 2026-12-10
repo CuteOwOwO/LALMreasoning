@@ -77,7 +77,7 @@
 | v073 | [omni_search_rules](v073_20261210_omni_search_rules/README.md) | v071/v072 | 完成 | 幾何特徵對新種子組的命名或物主預測均未雙向改善。 |
 | v074 | [omni_concept_swap](v074_20261210_omni_concept_swap/README.md) | v071/v072/v073 | 完成 | 第三折固定配方換物種，真聲＋照片 116/256、五路 38/256、亂序 0/256 雙問命中。 |
 | v075 | [omni_named_point_utility](v075_20261210_omni_named_point_utility/README.md) | v068/v072/v073/v074 | 單 token 斷言停止 | Sara 被拆成兩詞元，保留設計，轉 v076。 |
-| v076 | [omni_named_rules_single_token](v076_20261210_omni_named_rules_single_token/README.md) | v075 | 執行中 | 換成單詞元的 Rose 後測 154 個已命名點的規則成績。 |
-| v077 | [omni_original_seed_utility](v077_20261210_omni_original_seed_utility/README.md) | v074/v076 | 已設計 | 用相同的新物主題測原始五路及池化對照。 |
+| v076 | [omni_named_rules_single_token](v076_20261210_omni_named_rules_single_token/README.md) | v075 | 完成 | 154 個點的 FP32 新規則；9 對嚴配狗的 72 次比較翻轉 7 次，皆近邊界；幾何選點未勝基線。 |
+| v077 | [omni_original_seed_utility](v077_20261210_omni_original_seed_utility/README.md) | v074/v076 | 完成 | 原生狗叫／照片各 7/8，共同池化入口各 4/8；人工狗點與原生嚴配為 0/50。 |
 
 下一個實驗版本從 v078 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

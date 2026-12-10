@@ -67,5 +67,6 @@
 | v063 | [input_equivalence_design](v063_20261210_input_equivalence_design/README.md) | v006/v017/v049/v058/v062 | 文獻與設計完成，未執行 | 固定文字參照距離與線性概念讀數，以可逆入口介入測試能否在未見題事前選出更好用的表示。 |
 | v064 | [omni_crossmodal_rules](v064_20261210_omni_crossmodal_rules/README.md) | v063/v060–062 | 執行中 | 四類動物、五路 Omni 入口與留出規則。 |
 | v065 | [omni_isometric_audio](v065_20261210_omni_isometric_audio/README.md) | v063/v064 | 已設計 | 全音訊 token 可逆且等幅之入口選點；父版原生字母格式控制未過。 |
+| v066 | [omni_direct_word_rules](v066_20261210_omni_direct_word_rules/README.md) | v064 | 執行中 | 原生終點詞與兩查詢校正分報，重做陽性控制及跨入口選點。 |
 
-下一個實驗版本從 v066 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v067 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

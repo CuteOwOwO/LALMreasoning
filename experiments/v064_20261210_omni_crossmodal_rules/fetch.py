@@ -1,5 +1,6 @@
 import requests,concurrent.futures,pathlib,time,hashlib
-root=pathlib.Path(__file__).parent
+root=pathlib.Path('/mnt/local/i_Angus/lalm_reasoning/omni64')
+root.mkdir(parents=True,exist_ok=True)
 def fetch(args):
  repo,rev,file,dest,sha=args
  u='https://huggingface.co/'+repo+'/resolve/'+rev+'/'+file

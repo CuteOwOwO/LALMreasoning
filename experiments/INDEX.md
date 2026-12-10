@@ -75,5 +75,6 @@
 | v071 | [omni_open_names](v071_20261210_omni_open_names/README.md) | v064/v068 | 已設計 | 五入口原生自由命名與異類、空白控制。 |
 | v072 | [omni_seed_search](v072_20261210_omni_seed_search/README.md) | v064/v068/v071 | 已設計 | 從五個種子構造 3,072 個候選，獨立驗證概念與規則。 |
 | v073 | [omni_search_rules](v073_20261210_omni_search_rules/README.md) | v071/v072 | 已設計 | 以雙向留出種子組測幾何規律能否預測命名及物主答題。 |
+| v074 | [omni_concept_swap](v074_20261210_omni_concept_swap/README.md) | v071/v072/v073 | 已設計 | 新種子折，固定配方換物種，以自由描述驗證。 |
 
-下一個實驗版本從 v074 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v075 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

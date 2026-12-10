@@ -60,5 +60,6 @@
 | v056 | [live_fiber_intervention](v056_20261210_live_fiber_intervention/README.md) | v054/v049 | 完成 | block12/24 實際皆跨界，與等幅隨機相比無明顯改善。 |
 | v057 | [reward_fingerprint](v057_20261210_reward_fingerprint/README.md) | v045/v048 | CPU 完成 | pooled 八類重建真聲 95/96、文字 96/96、朗讀 92/96。 |
 | v058 | [payoff_equivalent_match](v058_20261210_payoff_equivalent_match/README.md) | v055/v057/v051 | CPU 完成 | 兩個八類讀取器有 81 對；零步差 2.06 點、一步 35.60 點，原模型嚴配重疊零。 |
+| v059 | [within_sound_rule_ranking](v059_20261210_within_sound_rule_ranking/README.md) | v051/v052/v058 | CPU 完成 | 同物種真聲留出規則，加入第 31 層向量排名 41.98%，信心與音長基線 45.68%。 |
 
-下一個實驗版本從 v059 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v060 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

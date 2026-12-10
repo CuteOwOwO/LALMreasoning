@@ -1,0 +1,1190 @@
+{
+  "model": "/mnt/local/i_Angus/hf-mai/hub/models--Qwen--Qwen2-Audio-7B-Instruct/snapshots/0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "hashes": {
+    "/home/i_Angus/angus_LALM/experiments/v006_20261209_trimodal_geometry/features_index.jsonl": "2a50b815e41f2661df57e6e5bfdd5eda81ebe47ba7ca26f5b2bc6ec06fd9e987",
+    "/home/i_Angus/angus_LALM/experiments/v046_20261210_finite_horizon_campaign/complete.json": "e310481b23aa3001fac90b9c75f0be7431bfd0d18f389cfc7aef0b3a74e27538",
+    "/home/i_Angus/angus_LALM/experiments/v051_20261210_heldout_counterfactual_campaign/summary.json": "578b5cf2eda8ced19fb27aa63f46550834d537a7c7a67b0c20e7f35087d904c3",
+    "/home/i_Angus/angus_LALM/experiments/v059_20261210_within_sound_rule_ranking/run.py": "4ee7d216bd6eb432d7b06b7a96fe3e93161de84c6fdb5fa278434e95cd74bf85",
+    "/home/i_Angus/angus_LALM/experiments/v059_20261210_within_sound_rule_ranking/protocol.md": "8ca35df7d50183c247d1b616edd7169a825bfb54e82d44c247df70d7535593c6"
+  },
+  "numpy": "2.2.6",
+  "sklearn": "1.7.2",
+  "recognized": {
+    "n": 92,
+    "outcomes": 276,
+    "scores": {
+      "confidence_duration": 0.4567901234567901,
+      "with_geometry": 0.41975308641975306,
+      "other_rule_outcomes": 0.41975308641975306
+    },
+    "comparisons": 81,
+    "geometry_folds_won": 2,
+    "folds": [
+      {
+        "group": 0,
+        "held_rule": 0,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "cow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "dog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 0,
+        "held_rule": 1,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "cow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "dog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 0,
+        "held_rule": 2,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "cow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "dog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 1,
+        "held_rule": 0,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            9
+          ],
+          "with_geometry": [
+            0.0,
+            9
+          ],
+          "other_rule_outcomes": [
+            6.0,
+            9
+          ]
+        },
+        "by_animal": {
+          "cat": {
+            "confidence_duration": [
+              0.0,
+              9
+            ],
+            "with_geometry": [
+              0.0,
+              9
+            ],
+            "other_rule_outcomes": [
+              6.0,
+              9
+            ]
+          },
+          "sheep": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 1,
+        "held_rule": 1,
+        "counts": {
+          "confidence_duration": [
+            2.0,
+            9
+          ],
+          "with_geometry": [
+            1.0,
+            9
+          ],
+          "other_rule_outcomes": [
+            5.0,
+            9
+          ]
+        },
+        "by_animal": {
+          "cat": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "sheep": {
+            "confidence_duration": [
+              2.0,
+              9
+            ],
+            "with_geometry": [
+              1.0,
+              9
+            ],
+            "other_rule_outcomes": [
+              5.0,
+              9
+            ]
+          }
+        }
+      },
+      {
+        "group": 1,
+        "held_rule": 2,
+        "counts": {
+          "confidence_duration": [
+            4.0,
+            9
+          ],
+          "with_geometry": [
+            6.0,
+            9
+          ],
+          "other_rule_outcomes": [
+            6.0,
+            9
+          ]
+        },
+        "by_animal": {
+          "cat": {
+            "confidence_duration": [
+              4.0,
+              9
+            ],
+            "with_geometry": [
+              6.0,
+              9
+            ],
+            "other_rule_outcomes": [
+              6.0,
+              9
+            ]
+          },
+          "sheep": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 2,
+        "held_rule": 0,
+        "counts": {
+          "confidence_duration": [
+            10.0,
+            11
+          ],
+          "with_geometry": [
+            7.0,
+            11
+          ],
+          "other_rule_outcomes": [
+            5.5,
+            11
+          ]
+        },
+        "by_animal": {
+          "crow": {
+            "confidence_duration": [
+              10.0,
+              11
+            ],
+            "with_geometry": [
+              7.0,
+              11
+            ],
+            "other_rule_outcomes": [
+              5.5,
+              11
+            ]
+          },
+          "hen": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 2,
+        "held_rule": 1,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            11
+          ],
+          "with_geometry": [
+            1.0,
+            11
+          ],
+          "other_rule_outcomes": [
+            0.5,
+            11
+          ]
+        },
+        "by_animal": {
+          "crow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "hen": {
+            "confidence_duration": [
+              0.0,
+              11
+            ],
+            "with_geometry": [
+              1.0,
+              11
+            ],
+            "other_rule_outcomes": [
+              0.5,
+              11
+            ]
+          }
+        }
+      },
+      {
+        "group": 2,
+        "held_rule": 2,
+        "counts": {
+          "confidence_duration": [
+            14.0,
+            20
+          ],
+          "with_geometry": [
+            13.0,
+            20
+          ],
+          "other_rule_outcomes": [
+            5.0,
+            20
+          ]
+        },
+        "by_animal": {
+          "crow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "hen": {
+            "confidence_duration": [
+              14.0,
+              20
+            ],
+            "with_geometry": [
+              13.0,
+              20
+            ],
+            "other_rule_outcomes": [
+              5.0,
+              20
+            ]
+          }
+        }
+      },
+      {
+        "group": 3,
+        "held_rule": 0,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "frog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "pig": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 3,
+        "held_rule": 1,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "frog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "pig": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 3,
+        "held_rule": 2,
+        "counts": {
+          "confidence_duration": [
+            7.0,
+            12
+          ],
+          "with_geometry": [
+            6.0,
+            12
+          ],
+          "other_rule_outcomes": [
+            6.0,
+            12
+          ]
+        },
+        "by_animal": {
+          "frog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "pig": {
+            "confidence_duration": [
+              7.0,
+              12
+            ],
+            "with_geometry": [
+              6.0,
+              12
+            ],
+            "other_rule_outcomes": [
+              6.0,
+              12
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "all": {
+    "n": 96,
+    "outcomes": 288,
+    "scores": {
+      "confidence_duration": 0.4444444444444444,
+      "with_geometry": 0.4074074074074074,
+      "other_rule_outcomes": 0.41975308641975306
+    },
+    "comparisons": 81,
+    "geometry_folds_won": 2,
+    "folds": [
+      {
+        "group": 0,
+        "held_rule": 0,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "cow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "dog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 0,
+        "held_rule": 1,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "cow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "dog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 0,
+        "held_rule": 2,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "cow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "dog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 1,
+        "held_rule": 0,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            9
+          ],
+          "with_geometry": [
+            0.0,
+            9
+          ],
+          "other_rule_outcomes": [
+            6.0,
+            9
+          ]
+        },
+        "by_animal": {
+          "cat": {
+            "confidence_duration": [
+              0.0,
+              9
+            ],
+            "with_geometry": [
+              0.0,
+              9
+            ],
+            "other_rule_outcomes": [
+              6.0,
+              9
+            ]
+          },
+          "sheep": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 1,
+        "held_rule": 1,
+        "counts": {
+          "confidence_duration": [
+            2.0,
+            9
+          ],
+          "with_geometry": [
+            2.0,
+            9
+          ],
+          "other_rule_outcomes": [
+            5.0,
+            9
+          ]
+        },
+        "by_animal": {
+          "cat": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "sheep": {
+            "confidence_duration": [
+              2.0,
+              9
+            ],
+            "with_geometry": [
+              2.0,
+              9
+            ],
+            "other_rule_outcomes": [
+              5.0,
+              9
+            ]
+          }
+        }
+      },
+      {
+        "group": 1,
+        "held_rule": 2,
+        "counts": {
+          "confidence_duration": [
+            3.0,
+            9
+          ],
+          "with_geometry": [
+            6.0,
+            9
+          ],
+          "other_rule_outcomes": [
+            6.0,
+            9
+          ]
+        },
+        "by_animal": {
+          "cat": {
+            "confidence_duration": [
+              3.0,
+              9
+            ],
+            "with_geometry": [
+              6.0,
+              9
+            ],
+            "other_rule_outcomes": [
+              6.0,
+              9
+            ]
+          },
+          "sheep": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 2,
+        "held_rule": 0,
+        "counts": {
+          "confidence_duration": [
+            10.0,
+            11
+          ],
+          "with_geometry": [
+            5.0,
+            11
+          ],
+          "other_rule_outcomes": [
+            5.5,
+            11
+          ]
+        },
+        "by_animal": {
+          "crow": {
+            "confidence_duration": [
+              10.0,
+              11
+            ],
+            "with_geometry": [
+              5.0,
+              11
+            ],
+            "other_rule_outcomes": [
+              5.5,
+              11
+            ]
+          },
+          "hen": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 2,
+        "held_rule": 1,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            11
+          ],
+          "with_geometry": [
+            1.0,
+            11
+          ],
+          "other_rule_outcomes": [
+            0.5,
+            11
+          ]
+        },
+        "by_animal": {
+          "crow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "hen": {
+            "confidence_duration": [
+              0.0,
+              11
+            ],
+            "with_geometry": [
+              1.0,
+              11
+            ],
+            "other_rule_outcomes": [
+              0.5,
+              11
+            ]
+          }
+        }
+      },
+      {
+        "group": 2,
+        "held_rule": 2,
+        "counts": {
+          "confidence_duration": [
+            14.0,
+            20
+          ],
+          "with_geometry": [
+            13.0,
+            20
+          ],
+          "other_rule_outcomes": [
+            5.0,
+            20
+          ]
+        },
+        "by_animal": {
+          "crow": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "hen": {
+            "confidence_duration": [
+              14.0,
+              20
+            ],
+            "with_geometry": [
+              13.0,
+              20
+            ],
+            "other_rule_outcomes": [
+              5.0,
+              20
+            ]
+          }
+        }
+      },
+      {
+        "group": 3,
+        "held_rule": 0,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "frog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "pig": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 3,
+        "held_rule": 1,
+        "counts": {
+          "confidence_duration": [
+            0.0,
+            0
+          ],
+          "with_geometry": [
+            0.0,
+            0
+          ],
+          "other_rule_outcomes": [
+            0.0,
+            0
+          ]
+        },
+        "by_animal": {
+          "frog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "pig": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "group": 3,
+        "held_rule": 2,
+        "counts": {
+          "confidence_duration": [
+            7.0,
+            12
+          ],
+          "with_geometry": [
+            6.0,
+            12
+          ],
+          "other_rule_outcomes": [
+            6.0,
+            12
+          ]
+        },
+        "by_animal": {
+          "frog": {
+            "confidence_duration": [
+              0.0,
+              0
+            ],
+            "with_geometry": [
+              0.0,
+              0
+            ],
+            "other_rule_outcomes": [
+              0.0,
+              0
+            ]
+          },
+          "pig": {
+            "confidence_duration": [
+              7.0,
+              12
+            ],
+            "with_geometry": [
+              6.0,
+              12
+            ],
+            "other_rule_outcomes": [
+              6.0,
+              12
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

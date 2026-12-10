@@ -79,6 +79,8 @@ def main():
           device=os.environ['CUDA_VISIBLE_DEVICES'],revision='f75b40e3da2003cdd6e1829b1f420ca70797c34e',
           files={str(p):sha(p) for p in (HERE/'run.py',V64/'manifest.json',V69/'run.py',V68/'binding.py',basis)}))
     result={}
+    mean_drift={}
+    indices_by_id={r["id"]:i for i,r in enumerate(meta)}
     for r in selected:
         id_=r['id']
         emb,pos,mask=[t.cuda() for t in prefixes[id_]]
@@ -86,11 +88,16 @@ def main():
         indices=[i for i,q in enumerate(net.qs) if q['id'] in ['r0','r1']+keys]
         net.tokens,net.labels,net.qs=([items[i] for i in indices] for items in (net.tokens,net.labels,net.qs))
         rows={}
+        original_means=np.load(V69/f'shard{indices_by_id[id_]%3}'/(id_+'.npz'))
+        mean_drift[id_]={}
         for arm in ['identity']+list(cases[id_]):
             new=emb.clone()
             new[mask]=turn(emb[mask].float(),P,*ARMS[arm]).to(emb.dtype)
+            actual=new[mask].float().mean(0).half().cpu().numpy().astype(float)
+            mean_drift[id_][arm]=float(np.max(abs(actual-original_means[arm].astype(float))))
             rows[arm]=dict(answers=net.score(new.float(),pos))
         result[id_]=rows
+    write(HERE/'prefix_check.json',mean_drift)
     write(HERE/'results.json',result)
 
 if __name__=='__main__':

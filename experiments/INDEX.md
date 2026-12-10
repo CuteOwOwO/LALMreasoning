@@ -65,5 +65,6 @@
 | v061 | [rule_row_order](v061_20261210_rule_row_order/README.md) | v060 | 完成 | 列序均衡後差距 23.93 點；列在前使四對等權的模態差增加 44.05 點。 |
 | v062 | [duration_matched_silence](v062_20261210_duration_matched_silence/README.md) | v060/v061 | 完成 | 改等長靜音基準，匹配樣本的平均模態差從 23.93 降至 17.25 點。 |
 | v063 | [input_equivalence_design](v063_20261210_input_equivalence_design/README.md) | v006/v017/v049/v058/v062 | 文獻與設計完成，未執行 | 固定文字參照距離與線性概念讀數，以可逆入口介入測試能否在未見題事前選出更好用的表示。 |
+| v064 | [omni_crossmodal_rules](v064_20261210_omni_crossmodal_rules/README.md) | v063/v060–062 | 執行中 | 四類動物、五路 Omni 入口與留出規則。 |
 
-下一個實驗版本從 v064 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v065 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

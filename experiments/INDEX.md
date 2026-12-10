@@ -61,5 +61,6 @@
 | v057 | [reward_fingerprint](v057_20261210_reward_fingerprint/README.md) | v045/v048 | CPU 完成 | pooled 八類重建真聲 95/96、文字 96/96、朗讀 92/96。 |
 | v058 | [payoff_equivalent_match](v058_20261210_payoff_equivalent_match/README.md) | v055/v057/v051 | CPU 完成 | 兩個八類讀取器有 81 對；零步差 2.06 點、一步 35.60 點，原模型嚴配重疊零。 |
 | v059 | [within_sound_rule_ranking](v059_20261210_within_sound_rule_ranking/README.md) | v051/v052/v058 | CPU 完成 | 同物種真聲留出規則，加入第 31 層向量排名 41.98%，信心與音長基線 45.68%。 |
+| v060 | [same_concept_rule_retest](v060_20261210_same_concept_rule_retest/README.md) | v051/v058/v059 | 完成 | 81 對輔助讀取匹配，同運算換詞與問法文字領先 24.48 點；錄音排名 72/115，置換 p=.1015。 |
 
-下一個實驗版本從 v060 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v061 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

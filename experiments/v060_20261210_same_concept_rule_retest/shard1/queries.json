@@ -1,0 +1,646 @@
+{
+  "1": [
+    {
+      "id": "0_0_0_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> red; sheep -> blue.\nTable: red -> north; blue -> south.\nFind the final label for the input animal. Options: (A) north; (B) south. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "0_0_0_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> red; sheep -> blue.\nTable: red -> north; blue -> south.\nFind the final label for the input animal. Options: (A) south; (B) north. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "0_0_1_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> blue; sheep -> red.\nTable: red -> north; blue -> south.\nFind the final label for the input animal. Options: (A) north; (B) south. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "0_0_1_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> blue; sheep -> red.\nTable: red -> north; blue -> south.\nFind the final label for the input animal. Options: (A) south; (B) north. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "0_1_0_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign red to cat and blue to sheep.\nThen red leads to north and blue leads to south.\nWhere does the animal finish? Options: (A) north; (B) south. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "0_1_0_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign red to cat and blue to sheep.\nThen red leads to north and blue leads to south.\nWhere does the animal finish? Options: (A) south; (B) north. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "0_1_1_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign blue to cat and red to sheep.\nThen red leads to north and blue leads to south.\nWhere does the animal finish? Options: (A) north; (B) south. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "0_1_1_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign blue to cat and red to sheep.\nThen red leads to north and blue leads to south.\nWhere does the animal finish? Options: (A) south; (B) north. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "1_0_0_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> gold; sheep -> silver.\nTable: gold -> day; silver -> night.\nFind the final label for the input animal. Options: (A) day; (B) night. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "1_0_0_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> gold; sheep -> silver.\nTable: gold -> day; silver -> night.\nFind the final label for the input animal. Options: (A) night; (B) day. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "1_0_1_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> silver; sheep -> gold.\nTable: gold -> day; silver -> night.\nFind the final label for the input animal. Options: (A) day; (B) night. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "1_0_1_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> silver; sheep -> gold.\nTable: gold -> day; silver -> night.\nFind the final label for the input animal. Options: (A) night; (B) day. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "1_1_0_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign gold to cat and silver to sheep.\nThen gold leads to day and silver leads to night.\nWhere does the animal finish? Options: (A) day; (B) night. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "1_1_0_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign gold to cat and silver to sheep.\nThen gold leads to day and silver leads to night.\nWhere does the animal finish? Options: (A) night; (B) day. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "1_1_1_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign silver to cat and gold to sheep.\nThen gold leads to day and silver leads to night.\nWhere does the animal finish? Options: (A) day; (B) night. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "1_1_1_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign silver to cat and gold to sheep.\nThen gold leads to day and silver leads to night.\nWhere does the animal finish? Options: (A) night; (B) day. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "2_0_0_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> tree; sheep -> rock.\nTable: tree -> left; rock -> right.\nFind the final label for the input animal. Options: (A) left; (B) right. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "2_0_0_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> tree; sheep -> rock.\nTable: tree -> left; rock -> right.\nFind the final label for the input animal. Options: (A) right; (B) left. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "2_0_1_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> rock; sheep -> tree.\nTable: tree -> left; rock -> right.\nFind the final label for the input animal. Options: (A) left; (B) right. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "2_0_1_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> rock; sheep -> tree.\nTable: tree -> left; rock -> right.\nFind the final label for the input animal. Options: (A) right; (B) left. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "2_1_0_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign tree to cat and rock to sheep.\nThen tree leads to left and rock leads to right.\nWhere does the animal finish? Options: (A) left; (B) right. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "2_1_0_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign tree to cat and rock to sheep.\nThen tree leads to left and rock leads to right.\nWhere does the animal finish? Options: (A) right; (B) left. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "2_1_1_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign rock to cat and tree to sheep.\nThen tree leads to left and rock leads to right.\nWhere does the animal finish? Options: (A) left; (B) right. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "2_1_1_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign rock to cat and tree to sheep.\nThen tree leads to left and rock leads to right.\nWhere does the animal finish? Options: (A) right; (B) left. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "3_0_0_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> book; sheep -> pen.\nTable: book -> hot; pen -> cold.\nFind the final label for the input animal. Options: (A) hot; (B) cold. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "3_0_0_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> book; sheep -> pen.\nTable: book -> hot; pen -> cold.\nFind the final label for the input animal. Options: (A) cold; (B) hot. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "3_0_1_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> pen; sheep -> book.\nTable: book -> hot; pen -> cold.\nFind the final label for the input animal. Options: (A) hot; (B) cold. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "3_0_1_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: cat -> pen; sheep -> book.\nTable: book -> hot; pen -> cold.\nFind the final label for the input animal. Options: (A) cold; (B) hot. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "3_1_0_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign book to cat and pen to sheep.\nThen book leads to hot and pen leads to cold.\nWhere does the animal finish? Options: (A) hot; (B) cold. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    },
+    {
+      "id": "3_1_0_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign book to cat and pen to sheep.\nThen book leads to hot and pen leads to cold.\nWhere does the animal finish? Options: (A) cold; (B) hot. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "3_1_1_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign pen to cat and book to sheep.\nThen book leads to hot and pen leads to cold.\nWhere does the animal finish? Options: (A) hot; (B) cold. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "sheep"
+    },
+    {
+      "id": "3_1_1_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign pen to cat and book to sheep.\nThen book leads to hot and pen leads to cold.\nWhere does the animal finish? Options: (A) cold; (B) hot. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "cat"
+    }
+  ],
+  "3": [
+    {
+      "id": "0_0_0_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> red; pig -> blue.\nTable: red -> north; blue -> south.\nFind the final label for the input animal. Options: (A) north; (B) south. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "0_0_0_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> red; pig -> blue.\nTable: red -> north; blue -> south.\nFind the final label for the input animal. Options: (A) south; (B) north. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "0_0_1_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> blue; pig -> red.\nTable: red -> north; blue -> south.\nFind the final label for the input animal. Options: (A) north; (B) south. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "0_0_1_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> blue; pig -> red.\nTable: red -> north; blue -> south.\nFind the final label for the input animal. Options: (A) south; (B) north. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "0_1_0_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign red to frog and blue to pig.\nThen red leads to north and blue leads to south.\nWhere does the animal finish? Options: (A) north; (B) south. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "0_1_0_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign red to frog and blue to pig.\nThen red leads to north and blue leads to south.\nWhere does the animal finish? Options: (A) south; (B) north. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "0_1_1_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign blue to frog and red to pig.\nThen red leads to north and blue leads to south.\nWhere does the animal finish? Options: (A) north; (B) south. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "0_1_1_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign blue to frog and red to pig.\nThen red leads to north and blue leads to south.\nWhere does the animal finish? Options: (A) south; (B) north. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "1_0_0_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> gold; pig -> silver.\nTable: gold -> day; silver -> night.\nFind the final label for the input animal. Options: (A) day; (B) night. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "1_0_0_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> gold; pig -> silver.\nTable: gold -> day; silver -> night.\nFind the final label for the input animal. Options: (A) night; (B) day. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "1_0_1_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> silver; pig -> gold.\nTable: gold -> day; silver -> night.\nFind the final label for the input animal. Options: (A) day; (B) night. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "1_0_1_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> silver; pig -> gold.\nTable: gold -> day; silver -> night.\nFind the final label for the input animal. Options: (A) night; (B) day. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "1_1_0_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign gold to frog and silver to pig.\nThen gold leads to day and silver leads to night.\nWhere does the animal finish? Options: (A) day; (B) night. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "1_1_0_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign gold to frog and silver to pig.\nThen gold leads to day and silver leads to night.\nWhere does the animal finish? Options: (A) night; (B) day. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "1_1_1_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign silver to frog and gold to pig.\nThen gold leads to day and silver leads to night.\nWhere does the animal finish? Options: (A) day; (B) night. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "1_1_1_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign silver to frog and gold to pig.\nThen gold leads to day and silver leads to night.\nWhere does the animal finish? Options: (A) night; (B) day. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "2_0_0_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> tree; pig -> rock.\nTable: tree -> left; rock -> right.\nFind the final label for the input animal. Options: (A) left; (B) right. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "2_0_0_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> tree; pig -> rock.\nTable: tree -> left; rock -> right.\nFind the final label for the input animal. Options: (A) right; (B) left. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "2_0_1_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> rock; pig -> tree.\nTable: tree -> left; rock -> right.\nFind the final label for the input animal. Options: (A) left; (B) right. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "2_0_1_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> rock; pig -> tree.\nTable: tree -> left; rock -> right.\nFind the final label for the input animal. Options: (A) right; (B) left. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "2_1_0_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign tree to frog and rock to pig.\nThen tree leads to left and rock leads to right.\nWhere does the animal finish? Options: (A) left; (B) right. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "2_1_0_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign tree to frog and rock to pig.\nThen tree leads to left and rock leads to right.\nWhere does the animal finish? Options: (A) right; (B) left. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "2_1_1_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign rock to frog and tree to pig.\nThen tree leads to left and rock leads to right.\nWhere does the animal finish? Options: (A) left; (B) right. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "2_1_1_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign rock to frog and tree to pig.\nThen tree leads to left and rock leads to right.\nWhere does the animal finish? Options: (A) right; (B) left. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "3_0_0_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> book; pig -> pen.\nTable: book -> hot; pen -> cold.\nFind the final label for the input animal. Options: (A) hot; (B) cold. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "3_0_0_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> book; pig -> pen.\nTable: book -> hot; pen -> cold.\nFind the final label for the input animal. Options: (A) cold; (B) hot. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "3_0_1_0",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> pen; pig -> book.\nTable: book -> hot; pen -> cold.\nFind the final label for the input animal. Options: (A) hot; (B) cold. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "3_0_1_1",
+      "prompt": " Use the animal in the input. Example: if a horse maps to circle and circle maps to river, a horse ends at river.\nAnimal to label: frog -> pen; pig -> book.\nTable: book -> hot; pen -> cold.\nFind the final label for the input animal. Options: (A) cold; (B) hot. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "3_1_0_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign book to frog and pen to pig.\nThen book leads to hot and pen leads to cold.\nWhere does the animal finish? Options: (A) hot; (B) cold. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    },
+    {
+      "id": "3_1_0_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign book to frog and pen to pig.\nThen book leads to hot and pen leads to cold.\nWhere does the animal finish? Options: (A) cold; (B) hot. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "3_1_1_0",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign pen to frog and book to pig.\nThen book leads to hot and pen leads to cold.\nWhere does the animal finish? Options: (A) hot; (B) cold. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "pig"
+    },
+    {
+      "id": "3_1_1_1",
+      "prompt": " Follow two instructions for the animal in the input. For example, a horse assigned circle would finish at river if circle leads to river.\nAssign pen to frog and book to pig.\nThen book leads to hot and pen leads to cold.\nWhere does the animal finish? Options: (A) cold; (B) hot. Answer A or B.",
+      "stem": "The correct option is",
+      "labels": [
+        "A",
+        "B"
+      ],
+      "gold_A_for": "frog"
+    }
+  ]
+}

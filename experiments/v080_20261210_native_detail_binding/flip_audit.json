@@ -1,0 +1,440 @@
+{
+  "compared": 320,
+  "n": 24,
+  "improve": 14,
+  "both_over_quarter": 2,
+  "rows": [
+    {
+      "id": "dog_24",
+      "animal": "dog",
+      "prompt": "There are two pets. Tony owns the cat. Peter owns the dog. Who owns the animal represented in the input? Reply with just the name: Tony or Peter.",
+      "gold": "Peter",
+      "margins": [
+        0.9415969848632812,
+        -0.06410980224609375
+      ],
+      "answers": [
+        "Peter",
+        "Tony"
+      ],
+      "free": [
+        "Canine",
+        "Canine"
+      ]
+    },
+    {
+      "id": "dog_34",
+      "animal": "dog",
+      "prompt": "There are two pets. Ben owns the dog. David owns the cat. Who owns the animal represented in the input? Reply with just the name: David or Ben.",
+      "gold": "Ben",
+      "margins": [
+        0.36447715759277344,
+        -0.04116249084472656
+      ],
+      "answers": [
+        "Ben",
+        "David"
+      ],
+      "free": [
+        "Dog",
+        "Dog"
+      ]
+    },
+    {
+      "id": "cat_28",
+      "animal": "cat",
+      "prompt": "There are two pets. Peter owns the cat. Tony owns the dog. Who owns the animal represented in the input? Reply with just the name: Tony or Peter.",
+      "gold": "Peter",
+      "margins": [
+        -0.004917144775390625,
+        0.35997962951660156
+      ],
+      "answers": [
+        "Tony",
+        "Peter"
+      ],
+      "free": [
+        "Cat",
+        "Cat"
+      ]
+    },
+    {
+      "id": "cat_28",
+      "animal": "cat",
+      "prompt": "There are two pets. David owns the dog. Ben owns the cat. Who owns the animal represented in the input? Reply with just the name: David or Ben.",
+      "gold": "Ben",
+      "margins": [
+        0.31514930725097656,
+        -0.2875385284423828
+      ],
+      "answers": [
+        "Ben",
+        "David"
+      ],
+      "free": [
+        "Cat",
+        "Cat"
+      ]
+    },
+    {
+      "id": "cat_32",
+      "animal": "cat",
+      "prompt": "There are two pets. James owns the cat. Joe owns the dog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        -0.4407215118408203,
+        0.09320068359375
+      ],
+      "answers": [
+        "Joe",
+        "James"
+      ],
+      "free": [
+        "Cat",
+        "Cat"
+      ]
+    },
+    {
+      "id": "frog_32",
+      "animal": "frog",
+      "prompt": "There are two pets. Joe owns the bird. James owns the frog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        0.022525787353515625,
+        -0.6275062561035156
+      ],
+      "answers": [
+        "James",
+        "Joe"
+      ],
+      "free": [
+        "Frog",
+        "Frog"
+      ]
+    },
+    {
+      "id": "frog_33",
+      "animal": "frog",
+      "prompt": "There are two pets. Tony owns the bird. Peter owns the frog. Who owns the animal represented in the input? Reply with just the name: Tony or Peter.",
+      "gold": "Peter",
+      "margins": [
+        0.3710212707519531,
+        -0.1187591552734375
+      ],
+      "answers": [
+        "Peter",
+        "Tony"
+      ],
+      "free": [
+        "Frog",
+        "Frog"
+      ]
+    },
+    {
+      "id": "frog_33",
+      "animal": "frog",
+      "prompt": "There are two pets. Ben owns the frog. David owns the bird. Who owns the animal represented in the input? Reply with just the name: David or Ben.",
+      "gold": "Ben",
+      "margins": [
+        -0.15549850463867188,
+        0.22759628295898438
+      ],
+      "answers": [
+        "David",
+        "Ben"
+      ],
+      "free": [
+        "Frog",
+        "Frog"
+      ]
+    },
+    {
+      "id": "frog_33",
+      "animal": "frog",
+      "prompt": "There are two pets. Joe owns the bird. James owns the frog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        0.7320404052734375,
+        -0.09081077575683594
+      ],
+      "answers": [
+        "James",
+        "Joe"
+      ],
+      "free": [
+        "Frog",
+        "Frog"
+      ]
+    },
+    {
+      "id": "frog_34",
+      "animal": "frog",
+      "prompt": "There are two pets. Tony owns the bird. Peter owns the frog. Who owns the animal represented in the input? Reply with just the name: Tony or Peter.",
+      "gold": "Peter",
+      "margins": [
+        0.09249114990234375,
+        -0.5296497344970703
+      ],
+      "answers": [
+        "Peter",
+        "Tony"
+      ],
+      "free": [
+        "frog",
+        "frog"
+      ]
+    },
+    {
+      "id": "frog_34",
+      "animal": "frog",
+      "prompt": "There are two pets. Ben owns the frog. David owns the bird. Who owns the animal represented in the input? Reply with just the name: David or Ben.",
+      "gold": "Ben",
+      "margins": [
+        -0.11298751831054688,
+        0.09473609924316406
+      ],
+      "answers": [
+        "David",
+        "Ben"
+      ],
+      "free": [
+        "frog",
+        "frog"
+      ]
+    },
+    {
+      "id": "frog_34",
+      "animal": "frog",
+      "prompt": "There are two pets. Joe owns the bird. James owns the frog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        0.11541175842285156,
+        -0.6457386016845703
+      ],
+      "answers": [
+        "James",
+        "Joe"
+      ],
+      "free": [
+        "frog",
+        "frog"
+      ]
+    },
+    {
+      "id": "frog_36",
+      "animal": "frog",
+      "prompt": "There are two pets. Steve owns the frog. Kate owns the bird. Who owns the animal represented in the input? Reply with just the name: Kate or Steve.",
+      "gold": "Steve",
+      "margins": [
+        -0.21555709838867188,
+        0.2691383361816406
+      ],
+      "answers": [
+        "Kate",
+        "Steve"
+      ],
+      "free": [
+        "Frog",
+        "Frog"
+      ]
+    },
+    {
+      "id": "bird_24",
+      "animal": "bird",
+      "prompt": "There are two pets. Kate owns the frog. Steve owns the bird. Who owns the animal represented in the input? Reply with just the name: Kate or Steve.",
+      "gold": "Steve",
+      "margins": [
+        0.25262451171875,
+        -0.17394447326660156
+      ],
+      "answers": [
+        "Steve",
+        "Kate"
+      ],
+      "free": [
+        "Bird",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_24",
+      "animal": "bird",
+      "prompt": "There are two pets. Peter owns the bird. Tony owns the frog. Who owns the animal represented in the input? Reply with just the name: Tony or Peter.",
+      "gold": "Peter",
+      "margins": [
+        -0.30632591247558594,
+        0.10564041137695312
+      ],
+      "answers": [
+        "Tony",
+        "Peter"
+      ],
+      "free": [
+        "Bird",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_25",
+      "animal": "bird",
+      "prompt": "There are two pets. Peter owns the bird. Tony owns the frog. Who owns the animal represented in the input? Reply with just the name: Tony or Peter.",
+      "gold": "Peter",
+      "margins": [
+        -0.5562934875488281,
+        0.030019760131835938
+      ],
+      "answers": [
+        "Tony",
+        "Peter"
+      ],
+      "free": [
+        "Sparrow",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_27",
+      "animal": "bird",
+      "prompt": "There are two pets. Peter owns the bird. Tony owns the frog. Who owns the animal represented in the input? Reply with just the name: Tony or Peter.",
+      "gold": "Peter",
+      "margins": [
+        -0.05714988708496094,
+        0.0056705474853515625
+      ],
+      "answers": [
+        "Tony",
+        "Peter"
+      ],
+      "free": [
+        "Bird",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_27",
+      "animal": "bird",
+      "prompt": "There are two pets. James owns the bird. Joe owns the frog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        -0.037750244140625,
+        0.10425949096679688
+      ],
+      "answers": [
+        "Joe",
+        "James"
+      ],
+      "free": [
+        "Bird",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_28",
+      "animal": "bird",
+      "prompt": "There are two pets. James owns the bird. Joe owns the frog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        -0.2723541259765625,
+        0.2542839050292969
+      ],
+      "answers": [
+        "Joe",
+        "James"
+      ],
+      "free": [
+        "Bird",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_31",
+      "animal": "bird",
+      "prompt": "There are two pets. James owns the bird. Joe owns the frog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        0.11687088012695312,
+        -0.0331878662109375
+      ],
+      "answers": [
+        "James",
+        "Joe"
+      ],
+      "free": [
+        "Bird",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_32",
+      "animal": "bird",
+      "prompt": "There are two pets. James owns the bird. Joe owns the frog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        -0.022455215454101562,
+        0.07692337036132812
+      ],
+      "answers": [
+        "Joe",
+        "James"
+      ],
+      "free": [
+        "Bird",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_37",
+      "animal": "bird",
+      "prompt": "There are two pets. Kate owns the frog. Steve owns the bird. Who owns the animal represented in the input? Reply with just the name: Kate or Steve.",
+      "gold": "Steve",
+      "margins": [
+        -0.058734893798828125,
+        0.03190422058105469
+      ],
+      "answers": [
+        "Kate",
+        "Steve"
+      ],
+      "free": [
+        "Bird",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_38",
+      "animal": "bird",
+      "prompt": "There are two pets. James owns the bird. Joe owns the frog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        -0.0863037109375,
+        0.08526802062988281
+      ],
+      "answers": [
+        "Joe",
+        "James"
+      ],
+      "free": [
+        "Bird.",
+        "Bird"
+      ]
+    },
+    {
+      "id": "bird_39",
+      "animal": "bird",
+      "prompt": "There are two pets. James owns the bird. Joe owns the frog. Who owns the animal represented in the input? Reply with just the name: Joe or James.",
+      "gold": "James",
+      "margins": [
+        -0.2043323516845703,
+        0.1292858123779297
+      ],
+      "answers": [
+        "Joe",
+        "James"
+      ],
+      "free": [
+        "Bird",
+        "Bird"
+      ]
+    }
+  ]
+}

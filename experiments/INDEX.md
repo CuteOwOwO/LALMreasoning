@@ -81,6 +81,6 @@
 | v077 | [omni_original_seed_utility](v077_20261210_omni_original_seed_utility/README.md) | v074/v076 | 完成 | 原生狗叫／照片各 7/8，共同池化入口各 4/8；人工狗點與原生嚴配為 0/50。 |
 | v078 | [dog_probability_audit](v078_20261210_dog_probability_audit/README.md) | v074/v076/v077 | 完成 | 配方 2 自由題 Dog 首 token 59.63%；抽樣回答 436/512 命中狗詞典。 |
 | v079 | [reversible_detail_design](v079_20261210_reversible_detail_design/README.md) | v069/v076–078 | 文獻與設計，未執行 | 保留原生位置，可逆縮放區間內的細節，交叉替換動物與臨時規則。 |
-| v080 | [native_detail_binding](v080_20261210_native_detail_binding/README.md) | v077/v079 | 已設計 | 原生音訊區間內可逆縮放，檢驗規則綁定與辨識。 |
+| v080 | [native_detail_binding](v080_20261210_native_detail_binding/README.md) | v077/v079 | 完成 | 可逆細節減半，40 段嚴配的正解分差下降 0.365，整體正確率差未確立；1/4 嚴配覆蓋不足。 |
 
 下一個實驗版本從 v081 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

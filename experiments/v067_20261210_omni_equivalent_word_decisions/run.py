@@ -41,11 +41,13 @@ def main():
     assert torch.cuda.mem_get_info()[0]>15*1024**3
     torch.manual_seed(SEED)
     runner=WordRunner();data=json.loads((V64/'manifest.json').read_text())
-    basis=directions(runner,data)
+    basis_file=V65/'frozen_basis.npz'
+    assert sha(basis_file)==json.loads((V65/'basis_manifest.json').read_text())['hash']
+    basis=dict(np.load(basis_file))
     np.savez(folder/'directions.npz',**basis)
     P,W,refs,hold=[torch.tensor(basis[k],device='cuda',dtype=torch.float32) for k in ('P','W','refs','hold')]
     prior=folder/'runtime.json'
-    hashes={str(f):sha(f) for f in [HERE/'run.py',HERE/'protocol.md',V65/'run.py',V66/'words.py',V64/'engine.py',V64/'design.py',V64/'manifest.json']}
+    hashes={str(f):sha(f) for f in [HERE/'run.py',HERE/'protocol.md',V65/'run.py',basis_file,V66/'words.py',V64/'engine.py',V64/'design.py',V64/'manifest.json']}
     if prior.exists():assert json.loads(prior.read_text())['hashes']==hashes
     else:write(prior,dict(host=socket.gethostname(),gpu=state,device=os.environ['CUDA_VISIBLE_DEVICES'],hashes=hashes,seed=SEED,torch=torch.__version__,revision='f75b40e3da2003cdd6e1829b1f420ca70797c34e'))
     start=time.monotonic()

@@ -18,7 +18,7 @@ def features(row,model,task):
 
 def predict(train,test,task,model):
     y=np.array([r[task] for r in train]);weight=np.array([r['wt'] for r in train])
-    if np.ptp(y)==0:return np.full(len(test),y[0],dtype=float)
+    if len(np.unique(y))==1:return np.full(len(test),y[0],dtype=float)
     x=np.array([features(r,model,task) for r in train]);new=np.array([features(r,model,task) for r in test])
     scale=StandardScaler().fit(x,sample_weight=weight)
     if task=='named':

@@ -6,7 +6,7 @@ from torch.nn.functional import adaptive_avg_pool1d
 HERE=Path(__file__).resolve().parent
 V71=next(HERE.parent.glob('v071_*'));sys.path.insert(0,str(V71))
 from inference import Model,label,ANIMALS,MODES,START,END,V64,write,sha
-from run import Q as SEED_Q
+SEED_Q=json.loads((V71/'runtime.json').read_text())['questions']
 Q=['Describe what this example conveys in a few English words.',
    'In one word, which species does this example bring to mind?']
 METHODS=('five_off','natural_off','permuted')

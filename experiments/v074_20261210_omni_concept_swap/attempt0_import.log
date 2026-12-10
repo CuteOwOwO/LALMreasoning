@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v074_20261210_omni_concept_swap/run.py", line 9, in <module>
+    from run import Q as SEED_Q
+ImportError: cannot import name 'Q' from 'run' (/home/i_Angus/angus_LALM/experiments/v064_20261210_omni_crossmodal_rules/run.py)

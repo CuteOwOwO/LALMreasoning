@@ -1,0 +1,568 @@
+{
+  "five_off": {
+    "n": 256,
+    "correct": 38,
+    "table": {
+      "dog": {
+        "other": 54,
+        "dog": 10
+      },
+      "cat": {
+        "other": 55,
+        "cat": 9
+      },
+      "frog": {
+        "other": 51,
+        "frog": 13
+      },
+      "bird": {
+        "other": 58,
+        "bird": 6
+      }
+    },
+    "pairs": {
+      "dog/cat": {
+        "n": 1,
+        "seeds": [
+          37
+        ]
+      },
+      "dog/frog": {
+        "n": 5,
+        "seeds": [
+          3,
+          15,
+          38,
+          39,
+          61
+        ]
+      },
+      "dog/bird": {
+        "n": 6,
+        "seeds": [
+          3,
+          15,
+          23,
+          39,
+          57,
+          61
+        ]
+      },
+      "cat/frog": {
+        "n": 4,
+        "seeds": [
+          24,
+          47,
+          53,
+          58
+        ]
+      },
+      "cat/bird": {
+        "n": 0,
+        "seeds": []
+      },
+      "frog/bird": {
+        "n": 4,
+        "seeds": [
+          3,
+          15,
+          39,
+          61
+        ]
+      }
+    },
+    "example": {
+      "index": 37,
+      "results": {
+        "dog": {
+          "open": [
+            "The image shows a dog with a collar.",
+            "Dog."
+          ],
+          "labels": [
+            "dog",
+            "dog"
+          ]
+        },
+        "cat": {
+          "open": [
+            "The example conveys the concept of a cat sitting.",
+            "Cat."
+          ],
+          "labels": [
+            "cat",
+            "cat"
+          ]
+        },
+        "frog": {
+          "open": [
+            "The example conveys the concept of a frog sitting on an",
+            "To complete this task, I would need more context or information"
+          ],
+          "labels": [
+            "frog",
+            null
+          ]
+        },
+        "bird": {
+          "open": [
+            "The example conveys a sense of simplicity and minimalism.",
+            "Bird"
+          ],
+          "labels": [
+            null,
+            "bird"
+          ]
+        }
+      },
+      "weights": [
+        0.0010151739928125137,
+        0.6813575210589454,
+        0.08157531434459869,
+        0.001209033255789254,
+        0.2348429573478542
+      ],
+      "modes": [
+        "sound",
+        "photo",
+        "text",
+        "tts",
+        "print"
+      ]
+    }
+  },
+  "natural_off": {
+    "n": 256,
+    "correct": 116,
+    "table": {
+      "dog": {
+        "dog": 40,
+        "other": 24
+      },
+      "cat": {
+        "other": 58,
+        "cat": 6
+      },
+      "frog": {
+        "frog": 42,
+        "other": 22
+      },
+      "bird": {
+        "bird": 28,
+        "other": 36
+      }
+    },
+    "pairs": {
+      "dog/cat": {
+        "n": 3,
+        "seeds": [
+          2,
+          21,
+          29
+        ]
+      },
+      "dog/frog": {
+        "n": 21,
+        "seeds": [
+          0,
+          2,
+          6,
+          10,
+          11,
+          16,
+          17,
+          22,
+          29,
+          30,
+          33,
+          36,
+          38,
+          39,
+          40,
+          42,
+          43,
+          52,
+          56,
+          61,
+          63
+        ]
+      },
+      "dog/bird": {
+        "n": 23,
+        "seeds": [
+          0,
+          7,
+          10,
+          12,
+          15,
+          16,
+          17,
+          22,
+          23,
+          27,
+          28,
+          29,
+          33,
+          34,
+          36,
+          38,
+          39,
+          51,
+          52,
+          56,
+          57,
+          59,
+          63
+        ]
+      },
+      "cat/frog": {
+        "n": 4,
+        "seeds": [
+          2,
+          29,
+          47,
+          58
+        ]
+      },
+      "cat/bird": {
+        "n": 1,
+        "seeds": [
+          29
+        ]
+      },
+      "frog/bird": {
+        "n": 18,
+        "seeds": [
+          0,
+          1,
+          3,
+          8,
+          10,
+          16,
+          17,
+          22,
+          29,
+          33,
+          36,
+          38,
+          39,
+          52,
+          54,
+          56,
+          62,
+          63
+        ]
+      }
+    },
+    "example": {
+      "index": 2,
+      "results": {
+        "dog": {
+          "open": [
+            "The image shows a dog.",
+            "Dog."
+          ],
+          "labels": [
+            "dog",
+            "dog"
+          ]
+        },
+        "cat": {
+          "open": [
+            "The example conveys the concept of a cat sitting still.",
+            "Cat."
+          ],
+          "labels": [
+            "cat",
+            "cat"
+          ]
+        },
+        "frog": {
+          "open": [
+            "The example conveys the concept of a frog sitting on a",
+            "Frog."
+          ],
+          "labels": [
+            "frog",
+            "frog"
+          ]
+        },
+        "bird": {
+          "open": [
+            "The example conveys a sense of stillness and tranquility",
+            "Bird."
+          ],
+          "labels": [
+            null,
+            "bird"
+          ]
+        }
+      },
+      "weights": [
+        0.4570764157911961,
+        0.5429235842088039
+      ],
+      "modes": [
+        "sound",
+        "photo"
+      ]
+    }
+  },
+  "permuted": {
+    "n": 256,
+    "correct": 0,
+    "table": {
+      "dog": {
+        "other": 64
+      },
+      "cat": {
+        "other": 64
+      },
+      "frog": {
+        "other": 64
+      },
+      "bird": {
+        "other": 64
+      }
+    },
+    "pairs": {
+      "dog/cat": {
+        "n": 0,
+        "seeds": []
+      },
+      "dog/frog": {
+        "n": 0,
+        "seeds": []
+      },
+      "dog/bird": {
+        "n": 0,
+        "seeds": []
+      },
+      "cat/frog": {
+        "n": 0,
+        "seeds": []
+      },
+      "cat/bird": {
+        "n": 0,
+        "seeds": []
+      },
+      "frog/bird": {
+        "n": 0,
+        "seeds": []
+      }
+    },
+    "example": null
+  },
+  "controls": {
+    "zero": {
+      "open": [
+        "This example conveys a repetitive pattern or sequence.",
+        "Duck."
+      ],
+      "labels": [
+        null,
+        "bird"
+      ]
+    },
+    "dog_sound": {
+      "open": [
+        "The example conveys a dog barking.",
+        "Dog."
+      ],
+      "labels": [
+        "dog",
+        "dog"
+      ]
+    },
+    "dog_photo": {
+      "open": [
+        "The example conveys a sense of curiosity and interest.",
+        "Dog."
+      ],
+      "labels": [
+        null,
+        "dog"
+      ]
+    },
+    "dog_text": {
+      "open": [
+        "The example conveys a representation of a dog.",
+        "Canine"
+      ],
+      "labels": [
+        "dog",
+        "dog"
+      ]
+    },
+    "dog_tts": {
+      "open": [
+        "The example conveys a sense of uncertainty or lack of information",
+        "Elephant."
+      ],
+      "labels": [
+        null,
+        null
+      ]
+    },
+    "dog_print": {
+      "open": [
+        "The example conveys the idea of a single, complete thought",
+        "Elephant."
+      ],
+      "labels": [
+        null,
+        null
+      ]
+    },
+    "cat_sound": {
+      "open": [
+        "I'm sorry, but I cannot provide a description without knowing",
+        "Cat."
+      ],
+      "labels": [
+        null,
+        "cat"
+      ]
+    },
+    "cat_photo": {
+      "open": [
+        "The example conveys a sense of calmness and tranquility",
+        "Cat."
+      ],
+      "labels": [
+        null,
+        "cat"
+      ]
+    },
+    "cat_text": {
+      "open": [
+        "The example conveys a depiction of a cat.",
+        "Feline"
+      ],
+      "labels": [
+        "cat",
+        "cat"
+      ]
+    },
+    "cat_tts": {
+      "open": [
+        "The example conveys a sense of uncertainty or lack of information",
+        "Elephant."
+      ],
+      "labels": [
+        null,
+        null
+      ]
+    },
+    "cat_print": {
+      "open": [
+        "The example conveys the idea of a situation or scenario that",
+        "Elephant."
+      ],
+      "labels": [
+        null,
+        null
+      ]
+    },
+    "frog_sound": {
+      "open": [
+        "This example conveys the sound of a frog croaking.",
+        "Frog."
+      ],
+      "labels": [
+        "frog",
+        "frog"
+      ]
+    },
+    "frog_photo": {
+      "open": [
+        "The example conveys the idea of a frog sitting on a",
+        "To complete this task, I would need more context or information"
+      ],
+      "labels": [
+        "frog",
+        null
+      ]
+    },
+    "frog_text": {
+      "open": [
+        "The example conveys a scenario involving a frog.",
+        "Rana"
+      ],
+      "labels": [
+        "frog",
+        null
+      ]
+    },
+    "frog_tts": {
+      "open": [
+        "The example conveys a situation where something is being presented or",
+        "Elephant."
+      ],
+      "labels": [
+        null,
+        null
+      ]
+    },
+    "frog_print": {
+      "open": [
+        "The example conveys the idea of a simple, straightforward instruction",
+        "Elephant."
+      ],
+      "labels": [
+        null,
+        null
+      ]
+    },
+    "bird_sound": {
+      "open": [
+        "This example conveys the sound of a bird chirping.",
+        "Bird."
+      ],
+      "labels": [
+        "bird",
+        "bird"
+      ]
+    },
+    "bird_photo": {
+      "open": [
+        "The example conveys a sense of stillness and tranquility",
+        "Bird"
+      ],
+      "labels": [
+        null,
+        "bird"
+      ]
+    },
+    "bird_text": {
+      "open": [
+        "The example conveys a depiction of a bird.",
+        "Pigeon"
+      ],
+      "labels": [
+        "bird",
+        "bird"
+      ]
+    },
+    "bird_tts": {
+      "open": [
+        "The example conveys a sense of surprise or shock.",
+        "Elephant."
+      ],
+      "labels": [
+        null,
+        null
+      ]
+    },
+    "bird_print": {
+      "open": [
+        "The example conveys the idea of a specific situation or scenario",
+        "Elephant."
+      ],
+      "labels": [
+        null,
+        null
+      ]
+    }
+  }
+}

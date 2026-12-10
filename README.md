@@ -9,6 +9,7 @@
 
 真聲、文字與 TTS 是目前的實證入口。文字區的邊界和概念的辨識信心是拿來檢驗這兩個問題的量。候選位置也可以來自其他模態或連續向量搜尋。
 
+- [用五個種子掃描新概念位置，逐點以自由描述和物種替換驗證（v071–v076）](MD/omni_seed_search_20261210.md)
 - [Omni 的五種「狗」、同聲音可逆入口與選點結果（v064–v070）](MD/omni_entry_campaign_20261210.md)
 - [v060–v062 同樣知道物種，調換規則列序與等長靜音後差多少？逐物種圖與報告](experiments/v062_20261210_duration_matched_silence/README.md)
 - [有限步決策研究報告與圖表](MD/finite_horizon_research_20261210.md)

@@ -72,5 +72,7 @@
 | v068 | [omni_owner_binding](v068_20261210_omni_owner_binding/README.md) | v064/v066 | 完成 | 原生物主四個保留程式通過；自然兩路選點 93.07%，信心長度基線 92.87%。 |
 | v069 | [omni_isometric_binding](v069_20261210_omni_isometric_binding/README.md) | v065/v067/v068 | 完成 | 62/64 段有多個嚴配入口；單次物主 15/2,912 個嚴格翻轉，選點未勝雙基線。 |
 | v070 | [omni_flip_precision](v070_20261210_omni_flip_precision/README.md) | v068/v069 | 完成 | 全數複核 15 次嚴配 BF16 翻轉，10 次在 FP32 仍翻轉且信心匹配，來自 4 個來源。 |
+| v071 | [omni_open_names](v071_20261210_omni_open_names/README.md) | v064/v068 | 已設計 | 五入口原生自由命名與異類、空白控制。 |
+| v072 | [omni_seed_search](v072_20261210_omni_seed_search/README.md) | v064/v068/v071 | 已設計 | 從五個種子構造 3,072 個候選，獨立驗證概念與規則。 |
 
-下一個實驗版本從 v071 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v073 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

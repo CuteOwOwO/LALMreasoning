@@ -78,5 +78,6 @@
 | v074 | [omni_concept_swap](v074_20261210_omni_concept_swap/README.md) | v071/v072/v073 | 完成 | 第三折固定配方換物種，真聲＋照片 116/256、五路 38/256、亂序 0/256 雙問命中。 |
 | v075 | [omni_named_point_utility](v075_20261210_omni_named_point_utility/README.md) | v068/v072/v073/v074 | 單 token 斷言停止 | Sara 被拆成兩詞元，保留設計，轉 v076。 |
 | v076 | [omni_named_rules_single_token](v076_20261210_omni_named_rules_single_token/README.md) | v075 | 執行中 | 換成單詞元的 Rose 後測 154 個已命名點的規則成績。 |
+| v077 | [omni_original_seed_utility](v077_20261210_omni_original_seed_utility/README.md) | v074/v076 | 已設計 | 用相同的新物主題測原始五路及池化對照。 |
 
-下一個實驗版本從 v077 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v078 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

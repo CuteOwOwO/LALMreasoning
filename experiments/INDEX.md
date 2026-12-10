@@ -63,6 +63,6 @@
 | v059 | [within_sound_rule_ranking](v059_20261210_within_sound_rule_ranking/README.md) | v051/v052/v058 | CPU 完成 | 同物種真聲留出規則，加入第 31 層向量排名 41.98%，信心與音長基線 45.68%。 |
 | v060 | [same_concept_rule_retest](v060_20261210_same_concept_rule_retest/README.md) | v051/v058/v059 | 完成 | 81 對輔助讀取匹配，同運算換詞與問法文字領先 24.48 點；錄音排名 72/115，置換 p=.1015。 |
 | v061 | [rule_row_order](v061_20261210_rule_row_order/README.md) | v060 | 完成 | 列序均衡後差距 23.93 點；列在前使四對等權的模態差增加 44.05 點。 |
-| v062 | [duration_matched_silence](v062_20261210_duration_matched_silence/README.md) | v060/v061 | 執行中 | 用各錄音等長全零波形校正音訊通道。 |
+| v062 | [duration_matched_silence](v062_20261210_duration_matched_silence/README.md) | v060/v061 | 完成 | 改等長靜音基準，匹配樣本的平均模態差從 23.93 降至 17.25 點。 |
 
 下一個實驗版本從 v063 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

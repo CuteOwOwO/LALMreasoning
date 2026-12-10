@@ -9,6 +9,7 @@
 
 真聲、文字與 TTS 是目前的實證入口。文字區的邊界和概念的辨識信心是拿來檢驗這兩個問題的量。候選位置也可以來自其他模態或連續向量搜尋。
 
+- [v060–v062 同樣知道物種，調換規則列序與等長靜音後差多少？逐物種圖與報告](experiments/v062_20261210_duration_matched_silence/README.md)
 - [有限步決策研究報告與圖表](MD/finite_horizon_research_20261210.md)
 - [v041 新規則跨模態比較與 v044 嚴格信心配對](experiments/v041_20261210_balanced_rule_transfer/README.md)
 - [v042 缺席類拒判](experiments/v042_20261210_open_set_absolute_support/README.md)

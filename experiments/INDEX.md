@@ -68,7 +68,7 @@
 | v064 | [omni_crossmodal_rules](v064_20261210_omni_crossmodal_rules/README.md) | v063/v060–062 | 完成 | 16 組留出狗有 11 組五路皆過辨識；原生 A/B 兩題族控制皆未通過。 |
 | v065 | [omni_isometric_audio](v065_20261210_omni_isometric_audio/README.md) | v063/v064 | 方向已封存，未跑字母規則 | BF16 前可逆等幅旋轉，父版字母格式未過，轉 v067/v069。 |
 | v066 | [omni_direct_word_rules](v066_20261210_omni_direct_word_rules/README.md) | v064 | 完成 | 原生只有一個合格保留程式；兩查詢選五路 97.27%，較固定文字多 7.42 點但區間含零。 |
-| v067 | [omni_equivalent_word_decisions](v067_20261210_omni_equivalent_word_decisions/README.md) | v065/v066 | 已設計 | 六種等資訊可逆候選，在直接詞任務上盲選。 |
+| v067 | [omni_equivalent_word_decisions](v067_20261210_omni_equivalent_word_decisions/README.md) | v065/v066 | 完成 | 兩查詢直接詞七選一 87.89%；比固定臂多 3.13 點，未過 5 點門檻。 |
 | v068 | [omni_owner_binding](v068_20261210_omni_owner_binding/README.md) | v064/v066 | 完成 | 原生物主四個保留程式通過；自然兩路選點 93.07%，信心長度基線 92.87%。 |
 | v069 | [omni_isometric_binding](v069_20261210_omni_isometric_binding/README.md) | v065/v067/v068 | 完成 | 62/64 段有多個嚴配入口；單次物主 15/2,912 個嚴格翻轉，選點未勝雙基線。 |
 | v070 | [omni_flip_precision](v070_20261210_omni_flip_precision/README.md) | v068/v069 | 完成 | 全數複核 15 次嚴配 BF16 翻轉，10 次在 FP32 仍翻轉且信心匹配，來自 4 個來源。 |

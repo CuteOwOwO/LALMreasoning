@@ -68,5 +68,6 @@
 | v064 | [omni_crossmodal_rules](v064_20261210_omni_crossmodal_rules/README.md) | v063/v060–062 | 執行中 | 四類動物、五路 Omni 入口與留出規則。 |
 | v065 | [omni_isometric_audio](v065_20261210_omni_isometric_audio/README.md) | v063/v064 | 已設計 | 全音訊 token 可逆且等幅之入口選點；父版原生字母格式控制未過。 |
 | v066 | [omni_direct_word_rules](v066_20261210_omni_direct_word_rules/README.md) | v064 | 執行中 | 原生終點詞與兩查詢校正分報，重做陽性控制及跨入口選點。 |
+| v067 | [omni_equivalent_word_decisions](v067_20261210_omni_equivalent_word_decisions/README.md) | v065/v066 | 已設計 | 六種等資訊可逆候選，在直接詞任務上盲選。 |
 
-下一個實驗版本從 v067 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v068 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

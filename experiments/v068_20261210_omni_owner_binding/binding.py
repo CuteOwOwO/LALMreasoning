@@ -8,7 +8,7 @@ from words import WordRunner,ANIMALS,V64
 from design import questions
 FAMILIES=('owner','home')
 NAMES=(('Alice','Bob'),('John','Mary'),('Tom','Jack'),('Sam','Emma'),('Bob','Tom'),('Mary','Alice'),('Jack','John'),('Emma','Sam'))
-PLACES=(('London','Paris'),('Rome','Berlin'),('Boston','Tokyo'),('Spain','France'),('China','Canada'),('India','Japan'),('Paris','Rome'),('Berlin','London'))
+PLACES=(('London','Paris'),('Texas','Berlin'),('Boston','Canada'),('Spain','France'),('China','Canada'),('India','Japan'),('Paris','Texas'),('Berlin','London'))
 
 
 def bank(animal):

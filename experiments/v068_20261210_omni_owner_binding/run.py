@@ -17,7 +17,7 @@ def main():
     assert torch.cuda.mem_get_info()[0]>13*1024**3
     torch.manual_seed(SEED)
     runner=BindingRunner()
-    hashes={str(k):sha(k) for k in (HERE/'run.py',HERE/'binding.py',HERE/'README.md',V64/'engine.py',V64/'manifest.json')}
+    hashes={str(k):sha(k) for k in (HERE/'run.py',HERE/'binding.py',HERE/'protocol.md',V64/'engine.py',V64/'manifest.json')}
     if (folder/'runtime.json').exists():assert json.loads((folder/'runtime.json').read_text())['hashes']==hashes
     else:write(folder/'runtime.json',dict(hashes=hashes,gpu=state,host=socket.gethostname(),device=os.environ['CUDA_VISIBLE_DEVICES'],seed=SEED,torch=torch.__version__,model_revision='f75b40e3da2003cdd6e1829b1f420ca70797c34e'))
     meta=json.loads((V64/'manifest.json').read_text())

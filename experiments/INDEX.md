@@ -72,9 +72,10 @@
 | v068 | [omni_owner_binding](v068_20261210_omni_owner_binding/README.md) | v064/v066 | 完成 | 原生物主四個保留程式通過；自然兩路選點 93.07%，信心長度基線 92.87%。 |
 | v069 | [omni_isometric_binding](v069_20261210_omni_isometric_binding/README.md) | v065/v067/v068 | 完成 | 62/64 段有多個嚴配入口；單次物主 15/2,912 個嚴格翻轉，選點未勝雙基線。 |
 | v070 | [omni_flip_precision](v070_20261210_omni_flip_precision/README.md) | v068/v069 | 完成 | 全數複核 15 次嚴配 BF16 翻轉，10 次在 FP32 仍翻轉且信心匹配，來自 4 個來源。 |
-| v071 | [omni_open_names](v071_20261210_omni_open_names/README.md) | v064/v068 | 已設計 | 五入口原生自由命名與異類、空白控制。 |
-| v072 | [omni_seed_search](v072_20261210_omni_seed_search/README.md) | v064/v068/v071 | 已設計 | 從五個種子構造 3,072 個候選，獨立驗證概念與規則。 |
-| v073 | [omni_search_rules](v073_20261210_omni_search_rules/README.md) | v071/v072 | 已設計 | 以雙向留出種子組測幾何規律能否預測命名及物主答題。 |
+| v071 | [omni_open_names](v071_20261210_omni_open_names/README.md) | v064/v068 | 完成 | 14/16 組狗在五入口兩個開放問句皆命中；白圖與靜音首問亦會答狗。 |
+| v072 | [omni_seed_search](v072_20261210_omni_seed_search/README.md) | v064/v068/v071 | 完成 | 全掃 3,072 個人工位置，抽驗 326 個中 90 個雙命名命中；含 23 個狗。 |
+| v073 | [omni_search_rules](v073_20261210_omni_search_rules/README.md) | v071/v072 | 完成 | 幾何特徵對新種子組的命名或物主預測均未雙向改善。 |
 | v074 | [omni_concept_swap](v074_20261210_omni_concept_swap/README.md) | v071/v072/v073 | 已設計 | 新種子折，固定配方換物種，以自由描述驗證。 |
+| v075 | [omni_named_point_utility](v075_20261210_omni_named_point_utility/README.md) | v068/v072/v073/v074 | 已設計 | 對所有通過新描述的 154 個點，以 FP32 重測物種信心、配對新規則與事前選點。 |
 
-下一個實驗版本從 v075 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v076 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

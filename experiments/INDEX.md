@@ -66,5 +66,6 @@
 | v062 | [duration_matched_silence](v062_20261210_duration_matched_silence/README.md) | v060/v061 | 完成 | 改等長靜音基準，匹配樣本的平均模態差從 23.93 降至 17.25 點。 |
 | v063 | [input_equivalence_design](v063_20261210_input_equivalence_design/README.md) | v006/v017/v049/v058/v062 | 文獻與設計完成，未執行 | 固定文字參照距離與線性概念讀數，以可逆入口介入測試能否在未見題事前選出更好用的表示。 |
 | v064 | [omni_crossmodal_rules](v064_20261210_omni_crossmodal_rules/README.md) | v063/v060–062 | 執行中 | 四類動物、五路 Omni 入口與留出規則。 |
+| v065 | [omni_isometric_audio](v065_20261210_omni_isometric_audio/README.md) | v063/v064 | 已設計 | 全音訊 token 可逆且等幅之入口選點；父版原生字母格式控制未過。 |
 
-下一個實驗版本從 v065 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v066 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

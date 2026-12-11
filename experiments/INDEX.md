@@ -86,5 +86,16 @@
 | v082 | [natural_counterfactual_audit](v082_20261211_natural_counterfactual_audit/README.md) | v081 | 完成 | 同題換真實事件×正反指派共1,200輸入組合；FP32真聲／文字34對仍嚴配、7個強翻轉；四格文字全過，來源連通不作獨立顯著性推論。 |
 | v083 | [confidence_sensitivity](v083_20261211_confidence_sensitivity/README.md) | v081/v082 | 事後CPU敏感度分析完成 | 九種門檻×三比較全報；最嚴FP32文字／TTS20對仍1個強翻轉（pig），真聲跨路覆蓋不足；不是獨立新資料驗證。 |
 | v084 | [crossed_rule_examples](v084_20261211_crossed_rule_examples/README.md) | v081–083 | 完成 | 96 個來源；聲音規則讓文字測例優勢從 12.24 降至 5.99 點，排名未反轉；全位置辨識與姓名皆對仍有 2 個明確指派錯誤。 |
+| v085 | [matched_rule_position](v085_20261211_matched_rule_position/README.md) | v081/v084 | 完成 | 88 個辨識嚴配事件；文字規則下真聲正解在首／末列為 78.31%／98.86%，主要交互作用 +20.27 點 [11.74, 28.60]。 |
+| v086 | [context_diagnosis](v086_20261212_context_diagnosis/README.md) | v085 | 完成 | 混合輸入正解首列的 36 次明確錯配，獨立診斷皆認對事件、讀對人名；列號兩選可讀 36/36，原生格式 12/36。 |
+| v087 | [neutral_position_bias](v087_20261212_neutral_position_bias/README.md) | v085 | 完成 | 靜音下末列機率 55.55%，選項對齊增加 13.64 點，換真聲增加 60.53 點。 |
+| v088 | [four_reviewer_positions](v088_20261212_four_reviewer_positions/README.md) | v085 | 完成 | 四列真聲 318/320，唯二錯誤從首列跳末列；明顯天花板。 |
+| v089 | [rule_target_distance](v089_20261212_rule_target_distance/README.md) | v085 | 完成 | 14 段新來源；位置填充尺度相同，但列間填充使文字目標末列 0/28。純距離未識別。 |
+| v090 | [paraphrased_rule_keys](v090_20261212_paraphrased_rule_keys/README.md) | v085 | 完成 | 改寫兩路辨識控制全過；文字／真聲差異未因改寫消失。 |
+| v091 | [split_event_reviewer](v091_20261212_split_event_reviewer/README.md) | v085/v086 | 完成 | 合成兩張表後，真聲事件表與姓名表末列優勢各 9.09、13.64 點。 |
+| v092 | [explicit_event_bridge](v092_20261212_explicit_event_bridge/README.md) | v086/v087 | 完成 | 中性旁註已抬升首列，正確旁註額外優勢不確定；矛盾旁註首／末正確率 2.27%／55.68%。 |
+| v093 | [name_option_factorial](v093_20261212_name_option_factorial/README.md) | v085/v086/v087 | 完成 | 只換答案選項順序，David/Ben 原首末差 20.55 點降至 0，Kate/Steve 的相反列法出現 38.16 點。 |
+| v094 | [held_pair_bias_model](v094_20261212_held_pair_bias_model/README.md) | v093 | CPU 分析完成 | 留整對類別，加入事件及提示因子的交互作用後，三組名字的 logit 預測誤差均下降。 |
+| v095 | [sound_rule_name_cross](v095_20261212_sound_rule_name_cross/README.md) | v085/v093 | 完成 | Steve or Kate 在文字／聲音規則皆約 38 點；六配置平均文字超出真聲的列差 5.18 點 [−0.44, 10.20]。 |
 
-下一個實驗版本從 v085 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v096 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

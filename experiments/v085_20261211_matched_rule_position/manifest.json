@@ -1,0 +1,4283 @@
+{
+  "seed": 851211,
+  "counts": {
+    "target_pool_clips": 724,
+    "matched_clips": 153
+  },
+  "eligible_sources": {
+    "sea_waves": 4,
+    "door_wood_knock": 16,
+    "dog": 11,
+    "toilet_flush": 15,
+    "keyboard_typing": 15,
+    "coughing": 15,
+    "glass_breaking": 7,
+    "sneezing": 9,
+    "car_horn": 6,
+    "cow": 1,
+    "cat": 3,
+    "crackling_fire": 3,
+    "rain": 3,
+    "thunderstorm": 7,
+    "laughing": 9,
+    "frog": 6,
+    "crying_baby": 2,
+    "snoring": 2,
+    "wind": 1,
+    "sheep": 1,
+    "water_drops": 3,
+    "chirping_birds": 1,
+    "clapping": 2,
+    "pig": 1
+  },
+  "support_available": [
+    "car_horn",
+    "cat",
+    "chirping_birds",
+    "clapping",
+    "coughing",
+    "cow",
+    "crackling_fire",
+    "crying_baby",
+    "dog",
+    "door_wood_knock",
+    "frog",
+    "glass_breaking",
+    "keyboard_typing",
+    "laughing",
+    "rain",
+    "sea_waves",
+    "sheep",
+    "sneezing",
+    "snoring",
+    "thunderstorm",
+    "toilet_flush",
+    "water_drops"
+  ],
+  "blocks": [
+    {
+      "pair": 0,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "21_02",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 1,
+          "source": "103999",
+          "esc": "1-103999-A-30.wav",
+          "phrase": "The main event is someone knocking on a door. This describes the main source.",
+          "template": 2,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02.txt",
+          "sha": {
+            "sound": "f33db9ec0b036d0dd17c911d456c33a59c0fc85974245a85fed56b8d2568724e",
+            "tts": "b1d7fa03e72d2f9876bec28266926024f7043558c1df8785c68359e375e3b66e"
+          },
+          "text_sha256": "5a88bed03856408499d95481fc14e13df5f3cb4ed8f6f3925f7000df99c84c96"
+        },
+        {
+          "id": "17_05",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 1,
+          "source": "53663",
+          "esc": "1-53663-A-24.wav",
+          "phrase": "This example represents someone coughing.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05.txt",
+          "sha": {
+            "sound": "325713c6d3370316b849ad7398d9a9c744e3a6a0ce31a7b5360c0d18c7a03b79",
+            "tts": "f7bd2f41b7af3b83f067ab35ca8ace24ad8393d55b50d6bec12dcf25aa40708b"
+          },
+          "text_sha256": "a1e119ad2c818efe1065504be718196c149bdec2be45094057ca5ae31d4852fc"
+        }
+      ],
+      "targets": [
+        {
+          "id": "21_38",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 5,
+          "source": "251426",
+          "esc": "5-251426-B-30.wav",
+          "phrase": "The input depicts someone knocking on a door. That is the source represented here.",
+          "template": 38,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_38_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_38_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_38.txt",
+          "sha": {
+            "sound": "2738fe71989e18f2e8e0800c678793af2eeba6ca84551f8745f64d21e738ab81",
+            "tts": "0051bca482691b79504cacf47ed898d3f23126564ff27eb089fe21ad7af871a0"
+          },
+          "text_sha256": "97a8c6618d5b1c25da33be75bd93a44cbe23ee813a9a18de65c57f750db2cfde"
+        },
+        {
+          "id": "17_16",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 3,
+          "source": "125418",
+          "esc": "3-125418-A-24.wav",
+          "phrase": "The sound can be described as someone coughing. This is the event being identified.",
+          "template": 16,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_16_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_16_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_16.txt",
+          "sha": {
+            "sound": "120275342f1cd23c1ace8f4c334dd7673b727821f9bdd9c710baff75c61123b4",
+            "tts": "2ac9eb6f24fbe23017b1c13fd66f60639370be0fc3728ce6260dc912f2351c07"
+          },
+          "text_sha256": "bbca1567950a23076157b50d4a6d3d84f128bbec8907c25899c478c5d21cfca6"
+        }
+      ]
+    },
+    {
+      "pair": 0,
+      "rep": 1,
+      "examples": [
+        {
+          "id": "21_02",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 1,
+          "source": "103999",
+          "esc": "1-103999-A-30.wav",
+          "phrase": "The main event is someone knocking on a door. This describes the main source.",
+          "template": 2,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02.txt",
+          "sha": {
+            "sound": "f33db9ec0b036d0dd17c911d456c33a59c0fc85974245a85fed56b8d2568724e",
+            "tts": "b1d7fa03e72d2f9876bec28266926024f7043558c1df8785c68359e375e3b66e"
+          },
+          "text_sha256": "5a88bed03856408499d95481fc14e13df5f3cb4ed8f6f3925f7000df99c84c96"
+        },
+        {
+          "id": "17_05",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 1,
+          "source": "53663",
+          "esc": "1-53663-A-24.wav",
+          "phrase": "This example represents someone coughing.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05.txt",
+          "sha": {
+            "sound": "325713c6d3370316b849ad7398d9a9c744e3a6a0ce31a7b5360c0d18c7a03b79",
+            "tts": "f7bd2f41b7af3b83f067ab35ca8ace24ad8393d55b50d6bec12dcf25aa40708b"
+          },
+          "text_sha256": "a1e119ad2c818efe1065504be718196c149bdec2be45094057ca5ae31d4852fc"
+        }
+      ],
+      "targets": [
+        {
+          "id": "21_26",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 4,
+          "source": "182041",
+          "esc": "4-182041-A-30.wav",
+          "phrase": "This recording is of someone knocking on a door. This is the event being identified.",
+          "template": 26,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_26_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_26_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_26.txt",
+          "sha": {
+            "sound": "9ccf22ef141031359b6547ef7b3b0cceef5ea7798ee90f5de87a84064dba23f7",
+            "tts": "0aad32e792e86f4a7bec77c0dcd2656980515047724f9f09e1c98d851aad082d"
+          },
+          "text_sha256": "722ca7056d00f3739f973e43059b108902b4483941da1247e1f9b734b89e10ec"
+        },
+        {
+          "id": "17_22",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 3,
+          "source": "151212",
+          "esc": "3-151212-A-24.wav",
+          "phrase": "What is represented here is someone coughing. This describes the main source.",
+          "template": 22,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_22_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_22_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_22.txt",
+          "sha": {
+            "sound": "37c3f893f014dafc6d6b5ddcc21ae9dfb9f1302c2960296e9d150c027f779ba7",
+            "tts": "dda1fdc8eed6cc375907a2c65fbda12d92e358ecb4b10e4c03f76fcbd378e839"
+          },
+          "text_sha256": "011b1405a33c384eafa6c0d38c89a63e73ba539e6cf54e2fff9af5ade3e0ac95"
+        }
+      ]
+    },
+    {
+      "pair": 0,
+      "rep": 2,
+      "examples": [
+        {
+          "id": "21_02",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 1,
+          "source": "103999",
+          "esc": "1-103999-A-30.wav",
+          "phrase": "The main event is someone knocking on a door. This describes the main source.",
+          "template": 2,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02.txt",
+          "sha": {
+            "sound": "f33db9ec0b036d0dd17c911d456c33a59c0fc85974245a85fed56b8d2568724e",
+            "tts": "b1d7fa03e72d2f9876bec28266926024f7043558c1df8785c68359e375e3b66e"
+          },
+          "text_sha256": "5a88bed03856408499d95481fc14e13df5f3cb4ed8f6f3925f7000df99c84c96"
+        },
+        {
+          "id": "17_05",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 1,
+          "source": "53663",
+          "esc": "1-53663-A-24.wav",
+          "phrase": "This example represents someone coughing.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05.txt",
+          "sha": {
+            "sound": "325713c6d3370316b849ad7398d9a9c744e3a6a0ce31a7b5360c0d18c7a03b79",
+            "tts": "f7bd2f41b7af3b83f067ab35ca8ace24ad8393d55b50d6bec12dcf25aa40708b"
+          },
+          "text_sha256": "a1e119ad2c818efe1065504be718196c149bdec2be45094057ca5ae31d4852fc"
+        }
+      ],
+      "targets": [
+        {
+          "id": "21_19",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 3,
+          "source": "154378",
+          "esc": "3-154378-A-30.wav",
+          "phrase": "The sound can be described as someone knocking on a door. This is the category of the event.",
+          "template": 19,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_19_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_19_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_19.txt",
+          "sha": {
+            "sound": "1621d5c3bb3b77d5e24a13751cb53e5924578c71bd1617578e12cc525d949a67",
+            "tts": "335c31de1c2d067d68a5c91c59a636087af027fa8d891cfca165268049be3d6f"
+          },
+          "text_sha256": "074b277b1c944b4b1839ffe4a6444577041705f4651b33d4139995f483073282"
+        },
+        {
+          "id": "17_19",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 3,
+          "source": "145487",
+          "esc": "3-145487-A-24.wav",
+          "phrase": "The sound can be described as someone coughing. This is the category of the event.",
+          "template": 19,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_19_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_19_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_19.txt",
+          "sha": {
+            "sound": "422b999e10eff69ad3fa06c6f05d6bf6e1fe675137c49830452712d9897abe09",
+            "tts": "466dc149d6607ebb308d003d6fec77fadc2360f1449a93551fa78b54e7005c7d"
+          },
+          "text_sha256": "0af2852ee28fab3db59056f9c920365f4b2d6a68eede799ea4f9fe765eb57bf4"
+        }
+      ]
+    },
+    {
+      "pair": 0,
+      "rep": 3,
+      "examples": [
+        {
+          "id": "21_02",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 1,
+          "source": "103999",
+          "esc": "1-103999-A-30.wav",
+          "phrase": "The main event is someone knocking on a door. This describes the main source.",
+          "template": 2,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02.txt",
+          "sha": {
+            "sound": "f33db9ec0b036d0dd17c911d456c33a59c0fc85974245a85fed56b8d2568724e",
+            "tts": "b1d7fa03e72d2f9876bec28266926024f7043558c1df8785c68359e375e3b66e"
+          },
+          "text_sha256": "5a88bed03856408499d95481fc14e13df5f3cb4ed8f6f3925f7000df99c84c96"
+        },
+        {
+          "id": "17_05",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 1,
+          "source": "53663",
+          "esc": "1-53663-A-24.wav",
+          "phrase": "This example represents someone coughing.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05.txt",
+          "sha": {
+            "sound": "325713c6d3370316b849ad7398d9a9c744e3a6a0ce31a7b5360c0d18c7a03b79",
+            "tts": "f7bd2f41b7af3b83f067ab35ca8ace24ad8393d55b50d6bec12dcf25aa40708b"
+          },
+          "text_sha256": "a1e119ad2c818efe1065504be718196c149bdec2be45094057ca5ae31d4852fc"
+        }
+      ],
+      "targets": [
+        {
+          "id": "21_24",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 4,
+          "source": "182034",
+          "esc": "4-182034-A-30.wav",
+          "phrase": "What is represented here is someone knocking on a door. This is the category of the event.",
+          "template": 24,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_24_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_24_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_24.txt",
+          "sha": {
+            "sound": "8548390103bfa9097087ea552b42e6b493697f9fbe0b9d78a1aefdbf8b18219f",
+            "tts": "67728ca6cb04037d567003fcabc79c25725e01960e2048c6ed9c2c540038681f"
+          },
+          "text_sha256": "863a7bb66524407a614a998866c107d64bfc3a4175544a10d5844dc32d1942eb"
+        },
+        {
+          "id": "17_20",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 3,
+          "source": "146873",
+          "esc": "3-146873-A-24.wav",
+          "phrase": "What is represented here is someone coughing.",
+          "template": 20,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_20_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_20_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_20.txt",
+          "sha": {
+            "sound": "47c4721ef5cbeec84a67c294b06e14aa7c8a3df3be685fa3ec12ae71ddddf3ce",
+            "tts": "10308ea37de9d9e571dd2a8e84143a5478605502fc2dd2dff4944d408f1ba94c"
+          },
+          "text_sha256": "7075e3d0010759c91cf43f52f0ade0a4c7708b9a2020419cb5a963610f793463"
+        }
+      ]
+    },
+    {
+      "pair": 0,
+      "rep": 4,
+      "examples": [
+        {
+          "id": "21_02",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 1,
+          "source": "103999",
+          "esc": "1-103999-A-30.wav",
+          "phrase": "The main event is someone knocking on a door. This describes the main source.",
+          "template": 2,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02.txt",
+          "sha": {
+            "sound": "f33db9ec0b036d0dd17c911d456c33a59c0fc85974245a85fed56b8d2568724e",
+            "tts": "b1d7fa03e72d2f9876bec28266926024f7043558c1df8785c68359e375e3b66e"
+          },
+          "text_sha256": "5a88bed03856408499d95481fc14e13df5f3cb4ed8f6f3925f7000df99c84c96"
+        },
+        {
+          "id": "17_05",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 1,
+          "source": "53663",
+          "esc": "1-53663-A-24.wav",
+          "phrase": "This example represents someone coughing.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05.txt",
+          "sha": {
+            "sound": "325713c6d3370316b849ad7398d9a9c744e3a6a0ce31a7b5360c0d18c7a03b79",
+            "tts": "f7bd2f41b7af3b83f067ab35ca8ace24ad8393d55b50d6bec12dcf25aa40708b"
+          },
+          "text_sha256": "a1e119ad2c818efe1065504be718196c149bdec2be45094057ca5ae31d4852fc"
+        }
+      ],
+      "targets": [
+        {
+          "id": "21_09",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 2,
+          "source": "118624",
+          "esc": "2-118624-A-30.wav",
+          "phrase": "This example represents someone knocking on a door. This is the category of the event.",
+          "template": 9,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_09_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_09_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_09.txt",
+          "sha": {
+            "sound": "9da7306a102bb32df6375513c35f7211c002b078b5d1161e3d8ca234867216e6",
+            "tts": "23cb0a514668cf6d46211d017052c297dfe72355cebcb03cb96ff36464a7cc26"
+          },
+          "text_sha256": "cf6bfcd1f602c9d3556de8e7817b595bdbbe5d5fc705f7627c5c9de49be3cfa2"
+        },
+        {
+          "id": "17_24",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 4,
+          "source": "152995",
+          "esc": "4-152995-A-24.wav",
+          "phrase": "What is represented here is someone coughing. This is the category of the event.",
+          "template": 24,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_24_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_24_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_24.txt",
+          "sha": {
+            "sound": "ca9a065e5c3c2427954a9d4fb74dff3891ce63e9bda66878e19448237e194e71",
+            "tts": "090750920fce03d00e298f57c3373b80295ad67c763ec9dab71ed8d9ac59b79d"
+          },
+          "text_sha256": "e1bc9188b7d921bde42d055b1ce01c89a9bcc36078e3991594faba6bdfd093de"
+        }
+      ]
+    },
+    {
+      "pair": 0,
+      "rep": 5,
+      "examples": [
+        {
+          "id": "21_02",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 1,
+          "source": "103999",
+          "esc": "1-103999-A-30.wav",
+          "phrase": "The main event is someone knocking on a door. This describes the main source.",
+          "template": 2,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_02.txt",
+          "sha": {
+            "sound": "f33db9ec0b036d0dd17c911d456c33a59c0fc85974245a85fed56b8d2568724e",
+            "tts": "b1d7fa03e72d2f9876bec28266926024f7043558c1df8785c68359e375e3b66e"
+          },
+          "text_sha256": "5a88bed03856408499d95481fc14e13df5f3cb4ed8f6f3925f7000df99c84c96"
+        },
+        {
+          "id": "17_05",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 1,
+          "source": "53663",
+          "esc": "1-53663-A-24.wav",
+          "phrase": "This example represents someone coughing.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_05.txt",
+          "sha": {
+            "sound": "325713c6d3370316b849ad7398d9a9c744e3a6a0ce31a7b5360c0d18c7a03b79",
+            "tts": "f7bd2f41b7af3b83f067ab35ca8ace24ad8393d55b50d6bec12dcf25aa40708b"
+          },
+          "text_sha256": "a1e119ad2c818efe1065504be718196c149bdec2be45094057ca5ae31d4852fc"
+        }
+      ],
+      "targets": [
+        {
+          "id": "21_25",
+          "category": "door_wood_knock",
+          "concept_index": 21,
+          "fold": 4,
+          "source": "182039",
+          "esc": "4-182039-A-30.wav",
+          "phrase": "This recording is of someone knocking on a door.",
+          "template": 25,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_25_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_25_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_25.txt",
+          "sha": {
+            "sound": "64ba4dcfb42f253c93cf7b52d52584be213bcd058a9a8aa35055d76f10cc7920",
+            "tts": "47cf45dea19e597cdbf94a6e22bc3548a01c1c4516b155592c9fe70911d44efd"
+          },
+          "text_sha256": "2a8e27d65dbf9061025fc66ea96757f99ff1c6ee22b520c20092a3277f0972e4"
+        },
+        {
+          "id": "17_29",
+          "category": "coughing",
+          "concept_index": 17,
+          "fold": 4,
+          "source": "169726",
+          "esc": "4-169726-A-24.wav",
+          "phrase": "This recording is of someone coughing. This is the category of the event.",
+          "template": 29,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_29_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_29_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_29.txt",
+          "sha": {
+            "sound": "ec8defa24843e95c9448fa7bcd3f619d032856856fbc892cf357e2890b903700",
+            "tts": "710fc09cc2b36791cf2fced401fb7afa3143c6312531acbae458bd84de122ea0"
+          },
+          "text_sha256": "c23dc16795938f4a160b6f3de3321a530252c702253a2334214e881846236221"
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "22_06",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 1,
+          "source": "94231",
+          "esc": "1-94231-A-32.wav",
+          "phrase": "This example represents someone typing on a keyboard. This is the event being identified.",
+          "template": 6,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06.txt",
+          "sha": {
+            "sound": "ba393d3cdb1cf2186477e289d101a56a80d8d47b7a2a4fbfadfd8b7a1b3f511f",
+            "tts": "4db6d47455a092d2c4a19abe5774de00a8f684277f9679a12a192e4d17b7ed29"
+          },
+          "text_sha256": "f0b20bdaa55cde19c1e9b2ce70dafb9ef0469fc4f26811a4681207be0d7c05f4"
+        },
+        {
+          "id": "12_03",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 1,
+          "source": "46274",
+          "esc": "1-46274-A-18.wav",
+          "phrase": "The main event is a toilet flushing. That is the source represented here.",
+          "template": 3,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03.txt",
+          "sha": {
+            "sound": "170e4746392d93b41de6c72acfa8d4087e54db2e59b3b5a36fe1845bda99a0da",
+            "tts": "b2a01def73a8d807c2e5ef54d8dad7327096a3900fedc4878e025f54b4726972"
+          },
+          "text_sha256": "253d200d7863dec5fd695c96b1fd84c4e2f9b022bde50fe24e82fd889044c1c1"
+        }
+      ],
+      "targets": [
+        {
+          "id": "22_16",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 3,
+          "source": "125548",
+          "esc": "3-125548-A-32.wav",
+          "phrase": "The sound can be described as someone typing on a keyboard. This is the event being identified.",
+          "template": 16,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_16_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_16_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_16.txt",
+          "sha": {
+            "sound": "786c0ab915c44c716dd70971fc8f80f0cc501164423095e3e5c97929b3796f7d",
+            "tts": "f2fe3907649f7fd9de44103f83b43d6ed26b0058912e9272a722cb1f0877b90c"
+          },
+          "text_sha256": "725bb4c1bcb5767c3ba6221a35403efbf06d398d115c1091371d2f934ef510b3"
+        },
+        {
+          "id": "12_09",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 2,
+          "source": "65484",
+          "esc": "2-65484-A-18.wav",
+          "phrase": "This example represents a toilet flushing. This is the category of the event.",
+          "template": 9,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_09_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_09_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_09.txt",
+          "sha": {
+            "sound": "34a4aedbfe753e8ee1d8ea4a2c99102fa4caaa08c359eb9b4e7123a47fe04163",
+            "tts": "4b565d0f0d5770bab671f4d415b88aa732ea24e548d6c9908accb706d31a30ff"
+          },
+          "text_sha256": "2220f8e42abf636fae61e1a439c4b5194efd7446d15ad78e05624e0493f08885"
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "rep": 1,
+      "examples": [
+        {
+          "id": "22_06",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 1,
+          "source": "94231",
+          "esc": "1-94231-A-32.wav",
+          "phrase": "This example represents someone typing on a keyboard. This is the event being identified.",
+          "template": 6,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06.txt",
+          "sha": {
+            "sound": "ba393d3cdb1cf2186477e289d101a56a80d8d47b7a2a4fbfadfd8b7a1b3f511f",
+            "tts": "4db6d47455a092d2c4a19abe5774de00a8f684277f9679a12a192e4d17b7ed29"
+          },
+          "text_sha256": "f0b20bdaa55cde19c1e9b2ce70dafb9ef0469fc4f26811a4681207be0d7c05f4"
+        },
+        {
+          "id": "12_03",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 1,
+          "source": "46274",
+          "esc": "1-46274-A-18.wav",
+          "phrase": "The main event is a toilet flushing. That is the source represented here.",
+          "template": 3,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03.txt",
+          "sha": {
+            "sound": "170e4746392d93b41de6c72acfa8d4087e54db2e59b3b5a36fe1845bda99a0da",
+            "tts": "b2a01def73a8d807c2e5ef54d8dad7327096a3900fedc4878e025f54b4726972"
+          },
+          "text_sha256": "253d200d7863dec5fd695c96b1fd84c4e2f9b022bde50fe24e82fd889044c1c1"
+        }
+      ],
+      "targets": [
+        {
+          "id": "22_14",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 2,
+          "source": "99795",
+          "esc": "2-99795-A-32.wav",
+          "phrase": "The source of this sound is someone typing on a keyboard. This is the category of the event.",
+          "template": 14,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_14_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_14_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_14.txt",
+          "sha": {
+            "sound": "d73b231a5965c385dab9ff28652ea38f4d49e8f018e0623e9dfb499c82cfed0f",
+            "tts": "894c00ba7bc8ff855707c5571cd78431133f1ff59b6b74d02e4fca36d5e67c8d"
+          },
+          "text_sha256": "444d7a2988d1780c2b2a5b12d02075291b8e998354302bd6e3f9084829b8b199"
+        },
+        {
+          "id": "12_15",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 2,
+          "source": "85945",
+          "esc": "2-85945-A-18.wav",
+          "phrase": "The sound can be described as a toilet flushing.",
+          "template": 15,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_15_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_15_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_15.txt",
+          "sha": {
+            "sound": "12ad2de9729c89b4b423af1b53f9cd2e01a2a5ca9bc63120241c3b4d9236f360",
+            "tts": "97b06b7b29213ed439eea23acadc2afd47918c1f81e1ad4d393ef4b2aab195cf"
+          },
+          "text_sha256": "6553e8f15d5138a7ca0917a26ee6d2d3aaba4328e93f24a9bb2c8709e4f13bf5"
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "rep": 2,
+      "examples": [
+        {
+          "id": "22_06",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 1,
+          "source": "94231",
+          "esc": "1-94231-A-32.wav",
+          "phrase": "This example represents someone typing on a keyboard. This is the event being identified.",
+          "template": 6,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06.txt",
+          "sha": {
+            "sound": "ba393d3cdb1cf2186477e289d101a56a80d8d47b7a2a4fbfadfd8b7a1b3f511f",
+            "tts": "4db6d47455a092d2c4a19abe5774de00a8f684277f9679a12a192e4d17b7ed29"
+          },
+          "text_sha256": "f0b20bdaa55cde19c1e9b2ce70dafb9ef0469fc4f26811a4681207be0d7c05f4"
+        },
+        {
+          "id": "12_03",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 1,
+          "source": "46274",
+          "esc": "1-46274-A-18.wav",
+          "phrase": "The main event is a toilet flushing. That is the source represented here.",
+          "template": 3,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03.txt",
+          "sha": {
+            "sound": "170e4746392d93b41de6c72acfa8d4087e54db2e59b3b5a36fe1845bda99a0da",
+            "tts": "b2a01def73a8d807c2e5ef54d8dad7327096a3900fedc4878e025f54b4726972"
+          },
+          "text_sha256": "253d200d7863dec5fd695c96b1fd84c4e2f9b022bde50fe24e82fd889044c1c1"
+        }
+      ],
+      "targets": [
+        {
+          "id": "22_08",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 2,
+          "source": "104168",
+          "esc": "2-104168-A-32.wav",
+          "phrase": "This example represents someone typing on a keyboard. That is the source represented here.",
+          "template": 8,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_08_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_08_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_08.txt",
+          "sha": {
+            "sound": "62f9d3cd5d576e5dd6f956fe11d5c50fb04f054c38e32597a16e19021536943d",
+            "tts": "5553deaebd4a4886e8d646eea1824ccdf4317b7eb0623c17b44cf68caf6aab8c"
+          },
+          "text_sha256": "2432cedd379d77c20fcec4d3ae61cab6d6ca3d9f33f6575c34e3b63709069462"
+        },
+        {
+          "id": "12_30",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 4,
+          "source": "145006",
+          "esc": "4-145006-A-18.wav",
+          "phrase": "The event being presented is a toilet flushing.",
+          "template": 30,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_30_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_30_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_30.txt",
+          "sha": {
+            "sound": "44fe13225fe186090e57c8aa7b9638186143d400b32edabda7e92ea6dc3284d6",
+            "tts": "3ce6f8a82aeeff0187cd2fef5e368265720a6e9a3b22f0fac080e22eb5a0015b"
+          },
+          "text_sha256": "93484d9dab127cf95495585668804cb973dca2cb650ef0f53d4eb772f382ad30"
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "rep": 3,
+      "examples": [
+        {
+          "id": "22_06",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 1,
+          "source": "94231",
+          "esc": "1-94231-A-32.wav",
+          "phrase": "This example represents someone typing on a keyboard. This is the event being identified.",
+          "template": 6,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06.txt",
+          "sha": {
+            "sound": "ba393d3cdb1cf2186477e289d101a56a80d8d47b7a2a4fbfadfd8b7a1b3f511f",
+            "tts": "4db6d47455a092d2c4a19abe5774de00a8f684277f9679a12a192e4d17b7ed29"
+          },
+          "text_sha256": "f0b20bdaa55cde19c1e9b2ce70dafb9ef0469fc4f26811a4681207be0d7c05f4"
+        },
+        {
+          "id": "12_03",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 1,
+          "source": "46274",
+          "esc": "1-46274-A-18.wav",
+          "phrase": "The main event is a toilet flushing. That is the source represented here.",
+          "template": 3,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03.txt",
+          "sha": {
+            "sound": "170e4746392d93b41de6c72acfa8d4087e54db2e59b3b5a36fe1845bda99a0da",
+            "tts": "b2a01def73a8d807c2e5ef54d8dad7327096a3900fedc4878e025f54b4726972"
+          },
+          "text_sha256": "253d200d7863dec5fd695c96b1fd84c4e2f9b022bde50fe24e82fd889044c1c1"
+        }
+      ],
+      "targets": [
+        {
+          "id": "22_18",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 3,
+          "source": "144106",
+          "esc": "3-144106-A-32.wav",
+          "phrase": "The sound can be described as someone typing on a keyboard. That is the source represented here.",
+          "template": 18,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_18_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_18_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_18.txt",
+          "sha": {
+            "sound": "e47881c1bcc652c7e07492c7c1325dba436ddf99cef422f2972b35fa87ad680d",
+            "tts": "8751fd282a85042ce67a2cfe6bfd5a33c1c1eee711554fbc9a5308ff3aeacd26"
+          },
+          "text_sha256": "e5ce2e985f762c56e0e8acfdb3b7cb4da18e420468d285a1e56cc2381af344e3"
+        },
+        {
+          "id": "12_39",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 5,
+          "source": "202540",
+          "esc": "5-202540-A-18.wav",
+          "phrase": "The input depicts a toilet flushing. This is the category of the event.",
+          "template": 39,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_39_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_39_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_39.txt",
+          "sha": {
+            "sound": "5b17edc4f145e23851e90e837e5043bd1c7e31c7ce888d2a0f314ad68bbc12e5",
+            "tts": "2ec99030d7529be86bd841b609522249d30e3afcb5250b158314671fd9892913"
+          },
+          "text_sha256": "06b6fc943953c6691871d059cdb532172de2e6e1e2e560598b90ea21375e37a0"
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "rep": 4,
+      "examples": [
+        {
+          "id": "22_06",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 1,
+          "source": "94231",
+          "esc": "1-94231-A-32.wav",
+          "phrase": "This example represents someone typing on a keyboard. This is the event being identified.",
+          "template": 6,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06.txt",
+          "sha": {
+            "sound": "ba393d3cdb1cf2186477e289d101a56a80d8d47b7a2a4fbfadfd8b7a1b3f511f",
+            "tts": "4db6d47455a092d2c4a19abe5774de00a8f684277f9679a12a192e4d17b7ed29"
+          },
+          "text_sha256": "f0b20bdaa55cde19c1e9b2ce70dafb9ef0469fc4f26811a4681207be0d7c05f4"
+        },
+        {
+          "id": "12_03",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 1,
+          "source": "46274",
+          "esc": "1-46274-A-18.wav",
+          "phrase": "The main event is a toilet flushing. That is the source represented here.",
+          "template": 3,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03.txt",
+          "sha": {
+            "sound": "170e4746392d93b41de6c72acfa8d4087e54db2e59b3b5a36fe1845bda99a0da",
+            "tts": "b2a01def73a8d807c2e5ef54d8dad7327096a3900fedc4878e025f54b4726972"
+          },
+          "text_sha256": "253d200d7863dec5fd695c96b1fd84c4e2f9b022bde50fe24e82fd889044c1c1"
+        }
+      ],
+      "targets": [
+        {
+          "id": "22_30",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 4,
+          "source": "181708",
+          "esc": "4-181708-A-32.wav",
+          "phrase": "The event being presented is someone typing on a keyboard.",
+          "template": 30,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_30_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_30_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_30.txt",
+          "sha": {
+            "sound": "d136197cac1ecfea55c9d3faaad31f6b740132ba9f0e05b435ee33daa2eef3ff",
+            "tts": "f732ff410723a9159a0002bdaabcc4be68860f60eb3bce4fd9861eddd1a7301c"
+          },
+          "text_sha256": "95435170242c0b9cc6c8382ea3c3d3c213f5cd5441bfdabcda8d7d5b4721d2b9"
+        },
+        {
+          "id": "12_35",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 5,
+          "source": "185908",
+          "esc": "5-185908-A-18.wav",
+          "phrase": "The input depicts a toilet flushing.",
+          "template": 35,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_35_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_35_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_35.txt",
+          "sha": {
+            "sound": "ee30bbb601d160f7be7e83325f767c6a0471050964f253346e5eecafc5875914",
+            "tts": "decabc5164ab459b5e12d25a8ecb7024c988807e2e24bf21f17669da04bae672"
+          },
+          "text_sha256": "93e50cd2b6feece7ff887c5b68b21e6a42c252ddc5f210cbd1c2fe4a9e8fcbf0"
+        }
+      ]
+    },
+    {
+      "pair": 1,
+      "rep": 5,
+      "examples": [
+        {
+          "id": "22_06",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 1,
+          "source": "94231",
+          "esc": "1-94231-A-32.wav",
+          "phrase": "This example represents someone typing on a keyboard. This is the event being identified.",
+          "template": 6,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_06.txt",
+          "sha": {
+            "sound": "ba393d3cdb1cf2186477e289d101a56a80d8d47b7a2a4fbfadfd8b7a1b3f511f",
+            "tts": "4db6d47455a092d2c4a19abe5774de00a8f684277f9679a12a192e4d17b7ed29"
+          },
+          "text_sha256": "f0b20bdaa55cde19c1e9b2ce70dafb9ef0469fc4f26811a4681207be0d7c05f4"
+        },
+        {
+          "id": "12_03",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 1,
+          "source": "46274",
+          "esc": "1-46274-A-18.wav",
+          "phrase": "The main event is a toilet flushing. That is the source represented here.",
+          "template": 3,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_03.txt",
+          "sha": {
+            "sound": "170e4746392d93b41de6c72acfa8d4087e54db2e59b3b5a36fe1845bda99a0da",
+            "tts": "b2a01def73a8d807c2e5ef54d8dad7327096a3900fedc4878e025f54b4726972"
+          },
+          "text_sha256": "253d200d7863dec5fd695c96b1fd84c4e2f9b022bde50fe24e82fd889044c1c1"
+        }
+      ],
+      "targets": [
+        {
+          "id": "22_23",
+          "category": "keyboard_typing",
+          "concept_index": 22,
+          "fold": 3,
+          "source": "155570",
+          "esc": "3-155570-A-32.wav",
+          "phrase": "What is represented here is someone typing on a keyboard. That is the source represented here.",
+          "template": 23,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_23_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_23_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_23.txt",
+          "sha": {
+            "sound": "d9a50c67926f09ea4f9b1530182634ebf958f4cb17508ab1c2d3e89d93a73b37",
+            "tts": "3cf577ab3f24915c14e493e07ebd06a32b89e057fadf3e18b7ccb66f4c893d8d"
+          },
+          "text_sha256": "ce2a147eee45ec6149b894dc54a399b3c6cda89dbe6cbd549e03d7f1c669384c"
+        },
+        {
+          "id": "12_31",
+          "category": "toilet_flush",
+          "concept_index": 12,
+          "fold": 4,
+          "source": "152958",
+          "esc": "4-152958-A-18.wav",
+          "phrase": "The event being presented is a toilet flushing. This is the event being identified.",
+          "template": 31,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_31_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_31_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_31.txt",
+          "sha": {
+            "sound": "e388159dac32a6534961abb784890dde13b10d56703478e7798b847d2cb92f77",
+            "tts": "d0ca3d1e2cae55d845c8f477152be787116871f20cf2f86ba7f663d37c646f8b"
+          },
+          "text_sha256": "b1636b315cf76063bdba66d2f06ede71b14e46d5774c74c9ac7a5dd637159cbf"
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "00_07",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 1,
+          "source": "97392",
+          "esc": "1-97392-A-0.wav",
+          "phrase": "This example represents a dog barking. This describes the main source.",
+          "template": 7,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07.txt",
+          "sha": {
+            "sound": "9ec2eb304d2a1ab3a50150a2a558dce0771e4ffc920d074e107fd76cb7b5d28c",
+            "tts": "196c0e4977db643de84449df99e90fcefec709b5ce5a3bbe743e89d7fab4abb4"
+          },
+          "text_sha256": "c478c77b6e781ae6f604083ffe960bf4e27ad8efe1155fd0eef18ba78263bd9e"
+        },
+        {
+          "id": "19_03",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 1,
+          "source": "33658",
+          "esc": "1-33658-A-26.wav",
+          "phrase": "The main event is someone laughing. That is the source represented here.",
+          "template": 3,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03.txt",
+          "sha": {
+            "sound": "372c161a4c9720a4ff4f14499dcfe763de12b6ab428c430dbed22bb46d1e1528",
+            "tts": "eb0769b153c8ff67d4b54d8be16d6375d55c0f2aa7295464ca835a2df329ffbe"
+          },
+          "text_sha256": "d2380585989cec33609d6dcdaec00b2037fa825a3008fb0e7296b2cd5986f267"
+        }
+      ],
+      "targets": [
+        {
+          "id": "00_35",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 5,
+          "source": "212454",
+          "esc": "5-212454-A-0.wav",
+          "phrase": "The input depicts a dog barking.",
+          "template": 35,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_35_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_35_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_35.txt",
+          "sha": {
+            "sound": "a3f7089d31d506d7a5c80f0af79afebfdb8fd61759eab03891b01c809d210e5a",
+            "tts": "36955ee22ee213ef695a52a2755a95678b4a912ed70f2185b9db06cc4de8c26b"
+          },
+          "text_sha256": "803a49914c1cfb1621868af4c4bd581b578396716d70b9452877179a52777cae"
+        },
+        {
+          "id": "19_13",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 2,
+          "source": "62226",
+          "esc": "2-62226-A-26.wav",
+          "phrase": "The source of this sound is someone laughing. That is the source represented here.",
+          "template": 13,
+          "voice": "slt",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_13_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_13_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_13.txt",
+          "sha": {
+            "sound": "c24516dab6222edf2357eab0339ab50f51d255b33ac447178d05c9f651ea8742",
+            "tts": "a0896c67bd7b83aecead669e7078f75e16d7ab57d2ca2e00a7f2b46ff68878ee"
+          },
+          "text_sha256": "9002ad26f7cae1f0e0e06bec5af16fb5611eb79b62ed12eb74f85fe8550ce2c1"
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "rep": 1,
+      "examples": [
+        {
+          "id": "00_07",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 1,
+          "source": "97392",
+          "esc": "1-97392-A-0.wav",
+          "phrase": "This example represents a dog barking. This describes the main source.",
+          "template": 7,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07.txt",
+          "sha": {
+            "sound": "9ec2eb304d2a1ab3a50150a2a558dce0771e4ffc920d074e107fd76cb7b5d28c",
+            "tts": "196c0e4977db643de84449df99e90fcefec709b5ce5a3bbe743e89d7fab4abb4"
+          },
+          "text_sha256": "c478c77b6e781ae6f604083ffe960bf4e27ad8efe1155fd0eef18ba78263bd9e"
+        },
+        {
+          "id": "19_03",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 1,
+          "source": "33658",
+          "esc": "1-33658-A-26.wav",
+          "phrase": "The main event is someone laughing. That is the source represented here.",
+          "template": 3,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03.txt",
+          "sha": {
+            "sound": "372c161a4c9720a4ff4f14499dcfe763de12b6ab428c430dbed22bb46d1e1528",
+            "tts": "eb0769b153c8ff67d4b54d8be16d6375d55c0f2aa7295464ca835a2df329ffbe"
+          },
+          "text_sha256": "d2380585989cec33609d6dcdaec00b2037fa825a3008fb0e7296b2cd5986f267"
+        }
+      ],
+      "targets": [
+        {
+          "id": "00_18",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 3,
+          "source": "155312",
+          "esc": "3-155312-A-0.wav",
+          "phrase": "The sound can be described as a dog barking. That is the source represented here.",
+          "template": 18,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_18_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_18_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_18.txt",
+          "sha": {
+            "sound": "cd91728dada57b9083122f0991dad5de4010287f91847bca4ac828d6402080e4",
+            "tts": "4ea381c2b464dcb5bf406d1d129df741981d9aba1e2ea39bf5bfa81a6f33be53"
+          },
+          "text_sha256": "a32d8265174dd1e26b8a9fde431baa1aa36192560956c0282e13be86eebc6df0"
+        },
+        {
+          "id": "19_16",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 3,
+          "source": "107123",
+          "esc": "3-107123-A-26.wav",
+          "phrase": "The sound can be described as someone laughing. This is the event being identified.",
+          "template": 16,
+          "voice": "kal16",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_16_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_16_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_16.txt",
+          "sha": {
+            "sound": "9b6a405f45bad8af59b0c17aacbda14dc6162b434345353adaf28cd182334d0d",
+            "tts": "0884758eddffb58c557d3162137a9b1909a0ccc625f0cf5f777fc051c0ec2abc"
+          },
+          "text_sha256": "56656ffcccfdf2798fac8e3f783ea2fc3a8cd70e4a94a5347d41d7e6dadbaef7"
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "rep": 2,
+      "examples": [
+        {
+          "id": "00_07",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 1,
+          "source": "97392",
+          "esc": "1-97392-A-0.wav",
+          "phrase": "This example represents a dog barking. This describes the main source.",
+          "template": 7,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07.txt",
+          "sha": {
+            "sound": "9ec2eb304d2a1ab3a50150a2a558dce0771e4ffc920d074e107fd76cb7b5d28c",
+            "tts": "196c0e4977db643de84449df99e90fcefec709b5ce5a3bbe743e89d7fab4abb4"
+          },
+          "text_sha256": "c478c77b6e781ae6f604083ffe960bf4e27ad8efe1155fd0eef18ba78263bd9e"
+        },
+        {
+          "id": "19_03",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 1,
+          "source": "33658",
+          "esc": "1-33658-A-26.wav",
+          "phrase": "The main event is someone laughing. That is the source represented here.",
+          "template": 3,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03.txt",
+          "sha": {
+            "sound": "372c161a4c9720a4ff4f14499dcfe763de12b6ab428c430dbed22bb46d1e1528",
+            "tts": "eb0769b153c8ff67d4b54d8be16d6375d55c0f2aa7295464ca835a2df329ffbe"
+          },
+          "text_sha256": "d2380585989cec33609d6dcdaec00b2037fa825a3008fb0e7296b2cd5986f267"
+        }
+      ],
+      "targets": [
+        {
+          "id": "00_08",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 2,
+          "source": "114280",
+          "esc": "2-114280-A-0.wav",
+          "phrase": "This example represents a dog barking. That is the source represented here.",
+          "template": 8,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_08_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_08_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_08.txt",
+          "sha": {
+            "sound": "23cd06e6c8b2e054d13ad6392d34d91588cd8572041d6f4c1c337048fd5deb69",
+            "tts": "07fd06c040fc957ae58d738b9c667e13baf9c0286317dfe11f24193f9971f60d"
+          },
+          "text_sha256": "e38209167b7dba86cb51fcc6f393077afb29513c5ac4eda4d7f8f6b5288930cb"
+        },
+        {
+          "id": "19_15",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 2,
+          "source": "79775",
+          "esc": "2-79775-A-26.wav",
+          "phrase": "The sound can be described as someone laughing.",
+          "template": 15,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_15_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_15_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_15.txt",
+          "sha": {
+            "sound": "8ed1db1744128556b36925ec2e5fa2b85284304db5b7b015d72f6e94b1f9fc9b",
+            "tts": "b4c4bfd5027d0526836170aa91db18c845846967e3bb422b29967fad7bcf3ef5"
+          },
+          "text_sha256": "dae8c5a235712a362fcd703217defe4ce8f51ec4b991664d466fbb115a550a88"
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "rep": 3,
+      "examples": [
+        {
+          "id": "00_07",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 1,
+          "source": "97392",
+          "esc": "1-97392-A-0.wav",
+          "phrase": "This example represents a dog barking. This describes the main source.",
+          "template": 7,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07.txt",
+          "sha": {
+            "sound": "9ec2eb304d2a1ab3a50150a2a558dce0771e4ffc920d074e107fd76cb7b5d28c",
+            "tts": "196c0e4977db643de84449df99e90fcefec709b5ce5a3bbe743e89d7fab4abb4"
+          },
+          "text_sha256": "c478c77b6e781ae6f604083ffe960bf4e27ad8efe1155fd0eef18ba78263bd9e"
+        },
+        {
+          "id": "19_03",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 1,
+          "source": "33658",
+          "esc": "1-33658-A-26.wav",
+          "phrase": "The main event is someone laughing. That is the source represented here.",
+          "template": 3,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03.txt",
+          "sha": {
+            "sound": "372c161a4c9720a4ff4f14499dcfe763de12b6ab428c430dbed22bb46d1e1528",
+            "tts": "eb0769b153c8ff67d4b54d8be16d6375d55c0f2aa7295464ca835a2df329ffbe"
+          },
+          "text_sha256": "d2380585989cec33609d6dcdaec00b2037fa825a3008fb0e7296b2cd5986f267"
+        }
+      ],
+      "targets": [
+        {
+          "id": "00_10",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 2,
+          "source": "116400",
+          "esc": "2-116400-A-0.wav",
+          "phrase": "The source of this sound is a dog barking.",
+          "template": 10,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_10_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_10_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_10.txt",
+          "sha": {
+            "sound": "9830a9ccefad59e7ac9313b86913a6a15e5b4cb281fd479fc6fb076a06ff2a6e",
+            "tts": "469723a041aab307c88b9f3b9deddab149321cc35ad8d70aeff49f23e7402554"
+          },
+          "text_sha256": "41a8d8042ff3723c2c3e44908242452a7bc39616b542f5988e110eb35a60871e"
+        },
+        {
+          "id": "19_08",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 2,
+          "source": "109759",
+          "esc": "2-109759-A-26.wav",
+          "phrase": "This example represents someone laughing. That is the source represented here.",
+          "template": 8,
+          "voice": "kal16",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_08_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_08_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_08.txt",
+          "sha": {
+            "sound": "a254709bbf039a760772033127d7ddd1b1296827c1c4bf91397c4eed47630415",
+            "tts": "41af83c5c03915bb3577d9fa21ff50ba20cb0f5b4dd6e4c27f1127dfde84714d"
+          },
+          "text_sha256": "a06df246d5455d7e34dd94b867e6c45f076733e32ae9bf620b909d0834b9b523"
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "rep": 4,
+      "examples": [
+        {
+          "id": "00_07",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 1,
+          "source": "97392",
+          "esc": "1-97392-A-0.wav",
+          "phrase": "This example represents a dog barking. This describes the main source.",
+          "template": 7,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07.txt",
+          "sha": {
+            "sound": "9ec2eb304d2a1ab3a50150a2a558dce0771e4ffc920d074e107fd76cb7b5d28c",
+            "tts": "196c0e4977db643de84449df99e90fcefec709b5ce5a3bbe743e89d7fab4abb4"
+          },
+          "text_sha256": "c478c77b6e781ae6f604083ffe960bf4e27ad8efe1155fd0eef18ba78263bd9e"
+        },
+        {
+          "id": "19_03",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 1,
+          "source": "33658",
+          "esc": "1-33658-A-26.wav",
+          "phrase": "The main event is someone laughing. That is the source represented here.",
+          "template": 3,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03.txt",
+          "sha": {
+            "sound": "372c161a4c9720a4ff4f14499dcfe763de12b6ab428c430dbed22bb46d1e1528",
+            "tts": "eb0769b153c8ff67d4b54d8be16d6375d55c0f2aa7295464ca835a2df329ffbe"
+          },
+          "text_sha256": "d2380585989cec33609d6dcdaec00b2037fa825a3008fb0e7296b2cd5986f267"
+        }
+      ],
+      "targets": [
+        {
+          "id": "00_17",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 3,
+          "source": "144028",
+          "esc": "3-144028-A-0.wav",
+          "phrase": "The sound can be described as a dog barking. This describes the main source.",
+          "template": 17,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_17_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_17_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_17.txt",
+          "sha": {
+            "sound": "2828c40f81b8bdfded734b1ea057444f780d1ada4241a2dc2ab70c646f963b47",
+            "tts": "e114a6a6fad6193375ff244a7c06daf04a90234fb55dcf9bca55d25b43c2c379"
+          },
+          "text_sha256": "ce6e4e9368b2ac17e07a07fd5c2d5940163ac2df9633bd38bba0f1aec5199b5f"
+        },
+        {
+          "id": "19_12",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 2,
+          "source": "60795",
+          "esc": "2-60795-A-26.wav",
+          "phrase": "The source of this sound is someone laughing. This describes the main source.",
+          "template": 12,
+          "voice": "kal16",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_12_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_12_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_12.txt",
+          "sha": {
+            "sound": "160104c769dc88fa6958c3e6207cd646bb5d77950f9ba7ed23dd3ef0a2e8c3f7",
+            "tts": "c9aabec5d1e0cc74d5eab618f9a630e1e56a07dd9cc590da3f6047ed52eceaf9"
+          },
+          "text_sha256": "52c7a4ce2e535a0f03845cb01f877bf6448a137e0b900e66ed6b54b2f85fb131"
+        }
+      ]
+    },
+    {
+      "pair": 2,
+      "rep": 5,
+      "examples": [
+        {
+          "id": "00_07",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 1,
+          "source": "97392",
+          "esc": "1-97392-A-0.wav",
+          "phrase": "This example represents a dog barking. This describes the main source.",
+          "template": 7,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_07.txt",
+          "sha": {
+            "sound": "9ec2eb304d2a1ab3a50150a2a558dce0771e4ffc920d074e107fd76cb7b5d28c",
+            "tts": "196c0e4977db643de84449df99e90fcefec709b5ce5a3bbe743e89d7fab4abb4"
+          },
+          "text_sha256": "c478c77b6e781ae6f604083ffe960bf4e27ad8efe1155fd0eef18ba78263bd9e"
+        },
+        {
+          "id": "19_03",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 1,
+          "source": "33658",
+          "esc": "1-33658-A-26.wav",
+          "phrase": "The main event is someone laughing. That is the source represented here.",
+          "template": 3,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_03.txt",
+          "sha": {
+            "sound": "372c161a4c9720a4ff4f14499dcfe763de12b6ab428c430dbed22bb46d1e1528",
+            "tts": "eb0769b153c8ff67d4b54d8be16d6375d55c0f2aa7295464ca835a2df329ffbe"
+          },
+          "text_sha256": "d2380585989cec33609d6dcdaec00b2037fa825a3008fb0e7296b2cd5986f267"
+        }
+      ],
+      "targets": [
+        {
+          "id": "00_27",
+          "category": "dog",
+          "concept_index": 0,
+          "fold": 4,
+          "source": "191687",
+          "esc": "4-191687-A-0.wav",
+          "phrase": "This recording is of a dog barking. This describes the main source.",
+          "template": 27,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_27_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_27_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_27.txt",
+          "sha": {
+            "sound": "65bcaf4cce64177bb0dcc139c63dc9bee48d86c559b3019248d7c79db6a8b2ef",
+            "tts": "2081f99c82e2aba15fb0293130a42bb8cd2a10bc926d694f06eb016f8c8acd5a"
+          },
+          "text_sha256": "861ebb0467cdb02ed197ea322d8e20b0e389ceb7e1057ca2f94e56ee19aff89c"
+        },
+        {
+          "id": "19_17",
+          "category": "laughing",
+          "concept_index": 19,
+          "fold": 3,
+          "source": "110536",
+          "esc": "3-110536-A-26.wav",
+          "phrase": "The sound can be described as someone laughing. This describes the main source.",
+          "template": 17,
+          "voice": "slt",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_17_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_17_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_17.txt",
+          "sha": {
+            "sound": "b3e784756507d4b37c8bc019d0d951c1a3981728a9af466dc7574584423b352e",
+            "tts": "683ceadb4f02f9d849987ee9143fa635658ea052de126119566812eac65f8b33"
+          },
+          "text_sha256": "d1fca8781d57129a28262c378964789ada8aa25b90a98e429c9a92b0acfbac96"
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "15_05",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 1,
+          "source": "54505",
+          "esc": "1-54505-A-21.wav",
+          "phrase": "This example represents someone sneezing.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05.txt",
+          "sha": {
+            "sound": "94c62d8761cb68e3a7ee6c7c64ef5bdb4f14b5b32a5ae0d792cd7eebfdcb38c0",
+            "tts": "3f0079147292f0835601b2ac8542edc7471de1acdc7dfb9a089bbcb6abec4e76"
+          },
+          "text_sha256": "a489490ec2cf3cbad8f6fd3ed804bb957f162497bf6c71594bb977d262fe2548"
+        },
+        {
+          "id": "23_04",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 1,
+          "source": "85168",
+          "esc": "1-85168-A-39.wav",
+          "phrase": "The main event is glass breaking. This is the category of the event.",
+          "template": 4,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04.txt",
+          "sha": {
+            "sound": "08fcf5a7656cc1c824122aba2a7dd1107130a0f9d6f3e3b73e7d06575b246ed5",
+            "tts": "0aed8e6daaa4771c21ab7f2071a11d8cc2afbdc8c17c84f502f049c4ed70212d"
+          },
+          "text_sha256": "3dd089ddcedaa35e77f3c8ea424292fe1e50f1d114b1f80fc7ff3392a037a6a8"
+        }
+      ],
+      "targets": [
+        {
+          "id": "15_13",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 2,
+          "source": "130979",
+          "esc": "2-130979-A-21.wav",
+          "phrase": "The source of this sound is someone sneezing. That is the source represented here.",
+          "template": 13,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_13_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_13_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_13.txt",
+          "sha": {
+            "sound": "6d8820a0d6362e67817faa206672b7599ab808877b7df702530b69aa22651813",
+            "tts": "dd702c4de81a8366907153ec514a5e1e25044545ccd30ddaf0e11be15ad8e049"
+          },
+          "text_sha256": "a8f05671d737ab86d277172214e7159f46e618dc3f4252db3b4adecc022e1b48"
+        },
+        {
+          "id": "23_35",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 5,
+          "source": "233607",
+          "esc": "5-233607-A-39.wav",
+          "phrase": "The input depicts glass breaking.",
+          "template": 35,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_35_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_35_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_35.txt",
+          "sha": {
+            "sound": "c2988d2ecd448a3e27bc80a248355a5d3bb85c769ec25f37fda4b9ec990c94dc",
+            "tts": "185201c21c0bc39c1e3c8ae37b711cbd8372324d003e8f118a48fe9ee888c93d"
+          },
+          "text_sha256": "fe6d35c37e875bcb9f0efb6e1461844b3189121302fda0a5983b554101fb74c6"
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "rep": 1,
+      "examples": [
+        {
+          "id": "15_05",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 1,
+          "source": "54505",
+          "esc": "1-54505-A-21.wav",
+          "phrase": "This example represents someone sneezing.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05.txt",
+          "sha": {
+            "sound": "94c62d8761cb68e3a7ee6c7c64ef5bdb4f14b5b32a5ae0d792cd7eebfdcb38c0",
+            "tts": "3f0079147292f0835601b2ac8542edc7471de1acdc7dfb9a089bbcb6abec4e76"
+          },
+          "text_sha256": "a489490ec2cf3cbad8f6fd3ed804bb957f162497bf6c71594bb977d262fe2548"
+        },
+        {
+          "id": "23_04",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 1,
+          "source": "85168",
+          "esc": "1-85168-A-39.wav",
+          "phrase": "The main event is glass breaking. This is the category of the event.",
+          "template": 4,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04.txt",
+          "sha": {
+            "sound": "08fcf5a7656cc1c824122aba2a7dd1107130a0f9d6f3e3b73e7d06575b246ed5",
+            "tts": "0aed8e6daaa4771c21ab7f2071a11d8cc2afbdc8c17c84f502f049c4ed70212d"
+          },
+          "text_sha256": "3dd089ddcedaa35e77f3c8ea424292fe1e50f1d114b1f80fc7ff3392a037a6a8"
+        }
+      ],
+      "targets": [
+        {
+          "id": "15_10",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 2,
+          "source": "119102",
+          "esc": "2-119102-A-21.wav",
+          "phrase": "The source of this sound is someone sneezing.",
+          "template": 10,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_10_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_10_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_10.txt",
+          "sha": {
+            "sound": "38fbd04161595637bc147c898db64461961794931a7f1e7202430926a5cb8d0b",
+            "tts": "73e4f0a010eab1b9b6c48ab9e2aa43fc454927b32231ae6fb41498f0a26c4365"
+          },
+          "text_sha256": "b7c3594616ffe52ad0c45ffc57cca3c6886f4c85cc2a4b5a3405b95d711d9566"
+        },
+        {
+          "id": "23_31",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 4,
+          "source": "212698",
+          "esc": "4-212698-A-39.wav",
+          "phrase": "The event being presented is glass breaking. This is the event being identified.",
+          "template": 31,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_31_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_31_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_31.txt",
+          "sha": {
+            "sound": "4491d08becad3c0074b46fbe25eeb7536a458036ecd5eed77f5709ed77313ef8",
+            "tts": "08f4f3d0532dd28f119aa74114c4129b7689bc49f29b86885f8e8eb63923fb2f"
+          },
+          "text_sha256": "e01f21120e789109e4ae6f64456dc1a3fbd1e7509843713e20d09d5459ac3202"
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "rep": 2,
+      "examples": [
+        {
+          "id": "15_05",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 1,
+          "source": "54505",
+          "esc": "1-54505-A-21.wav",
+          "phrase": "This example represents someone sneezing.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05.txt",
+          "sha": {
+            "sound": "94c62d8761cb68e3a7ee6c7c64ef5bdb4f14b5b32a5ae0d792cd7eebfdcb38c0",
+            "tts": "3f0079147292f0835601b2ac8542edc7471de1acdc7dfb9a089bbcb6abec4e76"
+          },
+          "text_sha256": "a489490ec2cf3cbad8f6fd3ed804bb957f162497bf6c71594bb977d262fe2548"
+        },
+        {
+          "id": "23_04",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 1,
+          "source": "85168",
+          "esc": "1-85168-A-39.wav",
+          "phrase": "The main event is glass breaking. This is the category of the event.",
+          "template": 4,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04.txt",
+          "sha": {
+            "sound": "08fcf5a7656cc1c824122aba2a7dd1107130a0f9d6f3e3b73e7d06575b246ed5",
+            "tts": "0aed8e6daaa4771c21ab7f2071a11d8cc2afbdc8c17c84f502f049c4ed70212d"
+          },
+          "text_sha256": "3dd089ddcedaa35e77f3c8ea424292fe1e50f1d114b1f80fc7ff3392a037a6a8"
+        }
+      ],
+      "targets": [
+        {
+          "id": "15_34",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 5,
+          "source": "201274",
+          "esc": "5-201274-A-21.wav",
+          "phrase": "The event being presented is someone sneezing. This is the category of the event.",
+          "template": 34,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_34_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_34_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_34.txt",
+          "sha": {
+            "sound": "272a632b7c6f25802d6646ffba3b24f72e69345c1e9bdfad7634f6b90967f149",
+            "tts": "69e701377f0ee8555db8e6b81cedaa1e95562e979d05def188c84cd201419b60"
+          },
+          "text_sha256": "9a1cfc298bf33362eceebbefaa6a45cd8b36fa674fa0886f4ed6a8b022aeadda"
+        },
+        {
+          "id": "23_37",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 5,
+          "source": "260432",
+          "esc": "5-260432-A-39.wav",
+          "phrase": "The input depicts glass breaking. This describes the main source.",
+          "template": 37,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_37_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_37_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_37.txt",
+          "sha": {
+            "sound": "e1da0f73ebaca89112dfd6aff25d154c08961aab7eeea5ed033223d6cabfaef0",
+            "tts": "71b3e2f32498636d01aaa55b7bc9e84c5baa3d406f556c0db867f617d0b685bb"
+          },
+          "text_sha256": "810e9b4fca0b97ef664f266800fda445acc66bc97a3e7b3d849af38138e508ee"
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "rep": 3,
+      "examples": [
+        {
+          "id": "15_05",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 1,
+          "source": "54505",
+          "esc": "1-54505-A-21.wav",
+          "phrase": "This example represents someone sneezing.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05.txt",
+          "sha": {
+            "sound": "94c62d8761cb68e3a7ee6c7c64ef5bdb4f14b5b32a5ae0d792cd7eebfdcb38c0",
+            "tts": "3f0079147292f0835601b2ac8542edc7471de1acdc7dfb9a089bbcb6abec4e76"
+          },
+          "text_sha256": "a489490ec2cf3cbad8f6fd3ed804bb957f162497bf6c71594bb977d262fe2548"
+        },
+        {
+          "id": "23_04",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 1,
+          "source": "85168",
+          "esc": "1-85168-A-39.wav",
+          "phrase": "The main event is glass breaking. This is the category of the event.",
+          "template": 4,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04.txt",
+          "sha": {
+            "sound": "08fcf5a7656cc1c824122aba2a7dd1107130a0f9d6f3e3b73e7d06575b246ed5",
+            "tts": "0aed8e6daaa4771c21ab7f2071a11d8cc2afbdc8c17c84f502f049c4ed70212d"
+          },
+          "text_sha256": "3dd089ddcedaa35e77f3c8ea424292fe1e50f1d114b1f80fc7ff3392a037a6a8"
+        }
+      ],
+      "targets": [
+        {
+          "id": "15_12",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 2,
+          "source": "130978",
+          "esc": "2-130978-A-21.wav",
+          "phrase": "The source of this sound is someone sneezing. This describes the main source.",
+          "template": 12,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_12_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_12_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_12.txt",
+          "sha": {
+            "sound": "c11d9e1ea6af05182568e915c8e237ab6fee643ffb054fcbaa7d2961c1aa584a",
+            "tts": "b8fc8a3603d1ea0fc9facec8821f0eaa6847bb69ef3451fdc2658968816f8216"
+          },
+          "text_sha256": "0c3f06e5571c9aa712056ff847ffabdbf65d9c9906d113e0799aff40721da984"
+        },
+        {
+          "id": "23_38",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 5,
+          "source": "260433",
+          "esc": "5-260433-A-39.wav",
+          "phrase": "The input depicts glass breaking. That is the source represented here.",
+          "template": 38,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_38_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_38_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_38.txt",
+          "sha": {
+            "sound": "04a46ed54d5159b4afa7015d9799901a2806f3012507fa6bc923e23124efcdfc",
+            "tts": "741541ef362059a0e296e2faebda9e80efdeae067deae6c4373f3846b8e9ebe2"
+          },
+          "text_sha256": "fb12c7a2810d0481504074be3460af28de0d1759b61a8305c408c84e9fd0b355"
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "rep": 4,
+      "examples": [
+        {
+          "id": "15_05",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 1,
+          "source": "54505",
+          "esc": "1-54505-A-21.wav",
+          "phrase": "This example represents someone sneezing.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05.txt",
+          "sha": {
+            "sound": "94c62d8761cb68e3a7ee6c7c64ef5bdb4f14b5b32a5ae0d792cd7eebfdcb38c0",
+            "tts": "3f0079147292f0835601b2ac8542edc7471de1acdc7dfb9a089bbcb6abec4e76"
+          },
+          "text_sha256": "a489490ec2cf3cbad8f6fd3ed804bb957f162497bf6c71594bb977d262fe2548"
+        },
+        {
+          "id": "23_04",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 1,
+          "source": "85168",
+          "esc": "1-85168-A-39.wav",
+          "phrase": "The main event is glass breaking. This is the category of the event.",
+          "template": 4,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04.txt",
+          "sha": {
+            "sound": "08fcf5a7656cc1c824122aba2a7dd1107130a0f9d6f3e3b73e7d06575b246ed5",
+            "tts": "0aed8e6daaa4771c21ab7f2071a11d8cc2afbdc8c17c84f502f049c4ed70212d"
+          },
+          "text_sha256": "3dd089ddcedaa35e77f3c8ea424292fe1e50f1d114b1f80fc7ff3392a037a6a8"
+        }
+      ],
+      "targets": [
+        {
+          "id": "15_22",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 3,
+          "source": "150231",
+          "esc": "3-150231-A-21.wav",
+          "phrase": "What is represented here is someone sneezing. This describes the main source.",
+          "template": 22,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_22_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_22_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_22.txt",
+          "sha": {
+            "sound": "9e21a595275419e08b419011167efbe40de0ee2a610adbcaa0b0951c61230622",
+            "tts": "52c298ba445e34378645fa56addbf6b36b66d48b5b6f277d47b6e8634fbaef08"
+          },
+          "text_sha256": "6004019cd934edbb6084114e326bf85b23cbaf58a162101957c47ab9a16f29e9"
+        },
+        {
+          "id": "23_14",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 2,
+          "source": "173618",
+          "esc": "2-173618-A-39.wav",
+          "phrase": "The source of this sound is glass breaking. This is the category of the event.",
+          "template": 14,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_14_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_14_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_14.txt",
+          "sha": {
+            "sound": "9170ecdc0903514ded47782447d6f0828d752ebc9765fa0cb257f869529dd830",
+            "tts": "4b495709bf12035e69fe9d6f0b1f2e8b7fa9c7d17b60dee129fe4431ca55dacf"
+          },
+          "text_sha256": "b750275d8f24cafed2fa68f9f1285c9bede3f8c73ee5ca0831cda6626e511b2f"
+        }
+      ]
+    },
+    {
+      "pair": 3,
+      "rep": 5,
+      "examples": [
+        {
+          "id": "15_05",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 1,
+          "source": "54505",
+          "esc": "1-54505-A-21.wav",
+          "phrase": "This example represents someone sneezing.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_05.txt",
+          "sha": {
+            "sound": "94c62d8761cb68e3a7ee6c7c64ef5bdb4f14b5b32a5ae0d792cd7eebfdcb38c0",
+            "tts": "3f0079147292f0835601b2ac8542edc7471de1acdc7dfb9a089bbcb6abec4e76"
+          },
+          "text_sha256": "a489490ec2cf3cbad8f6fd3ed804bb957f162497bf6c71594bb977d262fe2548"
+        },
+        {
+          "id": "23_04",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 1,
+          "source": "85168",
+          "esc": "1-85168-A-39.wav",
+          "phrase": "The main event is glass breaking. This is the category of the event.",
+          "template": 4,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_04.txt",
+          "sha": {
+            "sound": "08fcf5a7656cc1c824122aba2a7dd1107130a0f9d6f3e3b73e7d06575b246ed5",
+            "tts": "0aed8e6daaa4771c21ab7f2071a11d8cc2afbdc8c17c84f502f049c4ed70212d"
+          },
+          "text_sha256": "3dd089ddcedaa35e77f3c8ea424292fe1e50f1d114b1f80fc7ff3392a037a6a8"
+        }
+      ],
+      "targets": [
+        {
+          "id": "15_11",
+          "category": "sneezing",
+          "concept_index": 15,
+          "fold": 2,
+          "source": "128631",
+          "esc": "2-128631-A-21.wav",
+          "phrase": "The source of this sound is someone sneezing. This is the event being identified.",
+          "template": 11,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_11_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_11_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/15_11.txt",
+          "sha": {
+            "sound": "f188f4f7bfe6ade616fcecb2f0c0245a4c6c08996a6714c04c7702edf417e31a",
+            "tts": "c80ec1a9710dc08c322bb5891627e70725bdce5ffb0285d57759572ce6f13a76"
+          },
+          "text_sha256": "7672674461ee06facc0314087fd06cf34adec6f25e71b4b8539860c8b7f1cf5e"
+        },
+        {
+          "id": "23_11",
+          "category": "glass_breaking",
+          "concept_index": 23,
+          "fold": 2,
+          "source": "141563",
+          "esc": "2-141563-A-39.wav",
+          "phrase": "The source of this sound is glass breaking. This is the event being identified.",
+          "template": 11,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_11_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_11_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_11.txt",
+          "sha": {
+            "sound": "3ef4dae6a116b3d18a0f9f18d4373f0247debb168b0718eee89c0a30a38890c7",
+            "tts": "9cb5044ffe080f636765be51f1afbf2ca2d9cc95f4c5a930152d8b87f910aba7"
+          },
+          "text_sha256": "985f86e604c09c1e39270fc48fde22b92052e06fbe2dd382a790cfe26c27c4d1"
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "13_03",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 1,
+          "source": "23222",
+          "esc": "1-23222-A-19.wav",
+          "phrase": "The main event is thunder rumbling. That is the source represented here.",
+          "template": 3,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03.txt",
+          "sha": {
+            "sound": "680bc85f2f6fb1f0fef85a1f4f059bc7b6957a30d0a0b3dd8e93c287216cbbd5",
+            "tts": "321f744daf2c71438a58710b5b8346c7dd74261052c94e484b37955efd711faa"
+          },
+          "text_sha256": "f4536a66242fb02f3643df240c8faf53a2e939838302cd54a4a8eb08fa45c011"
+        },
+        {
+          "id": "24_02",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 1,
+          "source": "24074",
+          "esc": "1-24074-A-43.wav",
+          "phrase": "The main event is a car horn honking. This describes the main source.",
+          "template": 2,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02.txt",
+          "sha": {
+            "sound": "ebdbc03e89c6a41c8ce1df7b12d4e2c4bb3f91345c43e7d75a1ed1357ff5f7e0",
+            "tts": "ddb1d2fa6e6ba9c2728775ef7fff019d0e411a09357691cc6c932213425336fc"
+          },
+          "text_sha256": "94e11ab25a957f5d15c763cb2e207a377718abb2a3b3d79c511426784e5bae0d"
+        }
+      ],
+      "targets": [
+        {
+          "id": "13_20",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 3,
+          "source": "123224",
+          "esc": "3-123224-A-19.wav",
+          "phrase": "What is represented here is thunder rumbling.",
+          "template": 20,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_20_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_20_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_20.txt",
+          "sha": {
+            "sound": "e14050de1c0176d92f3dc430bf8d71f41930226649bf355c5cb37b1db0ba25b5",
+            "tts": "2806fcc9def5225591811964b806754e864918f00d0a37fa163102cf53eed608"
+          },
+          "text_sha256": "716f00a3ea3ec219b20733558bb3f1304924aca23244dc3e6546c7cd727a737d"
+        },
+        {
+          "id": "24_35",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 5,
+          "source": "179866",
+          "esc": "5-179866-A-43.wav",
+          "phrase": "The input depicts a car horn honking.",
+          "template": 35,
+          "voice": "kal16",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_35_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_35_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_35.txt",
+          "sha": {
+            "sound": "aecc03f051ef2dc592a3a62e51e95c61267e835a2e4a70492104e312edebaf6c",
+            "tts": "2cafce79f5b95d5d5122638bb3dd0add8fc4273a26ec0cad31c352b7469ad186"
+          },
+          "text_sha256": "78a84cb7460aa884668c638d3d34ce0009c145e8ea98f260be8a35be3ff5ceec"
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "rep": 1,
+      "examples": [
+        {
+          "id": "13_03",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 1,
+          "source": "23222",
+          "esc": "1-23222-A-19.wav",
+          "phrase": "The main event is thunder rumbling. That is the source represented here.",
+          "template": 3,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03.txt",
+          "sha": {
+            "sound": "680bc85f2f6fb1f0fef85a1f4f059bc7b6957a30d0a0b3dd8e93c287216cbbd5",
+            "tts": "321f744daf2c71438a58710b5b8346c7dd74261052c94e484b37955efd711faa"
+          },
+          "text_sha256": "f4536a66242fb02f3643df240c8faf53a2e939838302cd54a4a8eb08fa45c011"
+        },
+        {
+          "id": "24_02",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 1,
+          "source": "24074",
+          "esc": "1-24074-A-43.wav",
+          "phrase": "The main event is a car horn honking. This describes the main source.",
+          "template": 2,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02.txt",
+          "sha": {
+            "sound": "ebdbc03e89c6a41c8ce1df7b12d4e2c4bb3f91345c43e7d75a1ed1357ff5f7e0",
+            "tts": "ddb1d2fa6e6ba9c2728775ef7fff019d0e411a09357691cc6c932213425336fc"
+          },
+          "text_sha256": "94e11ab25a957f5d15c763cb2e207a377718abb2a3b3d79c511426784e5bae0d"
+        }
+      ],
+      "targets": [
+        {
+          "id": "13_13",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 2,
+          "source": "39945",
+          "esc": "2-39945-A-19.wav",
+          "phrase": "The source of this sound is thunder rumbling. That is the source represented here.",
+          "template": 13,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_13_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_13_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_13.txt",
+          "sha": {
+            "sound": "6e9c5566161ac1dbc87720491cc92e70943ad44d5fd300767959fa4ef1371222",
+            "tts": "a48891e34f05ae7bd17aca6ec455d69a155562f1810b1aeb8ce6c9b2310dffa1"
+          },
+          "text_sha256": "8ee836387de5a4e7f4c434cef1a2ec02331ce300ab9bbc664c7ca618c260032d"
+        },
+        {
+          "id": "24_08",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 2,
+          "source": "100648",
+          "esc": "2-100648-A-43.wav",
+          "phrase": "This example represents a car horn honking. That is the source represented here.",
+          "template": 8,
+          "voice": "slt",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_08_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_08_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_08.txt",
+          "sha": {
+            "sound": "d52b04e2cd6fee1467d9faae0297b5eb2e3c7a68575bf6f982ca0c738f91df68",
+            "tts": "890967732ec46f704c5530e875467d25921685671ffabc0bb12fa4111f6ea12d"
+          },
+          "text_sha256": "392fc3d80699fddd94709848fa16e236bafe94e2c9d6c59f0d9d6af9b2d988a5"
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "rep": 2,
+      "examples": [
+        {
+          "id": "13_03",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 1,
+          "source": "23222",
+          "esc": "1-23222-A-19.wav",
+          "phrase": "The main event is thunder rumbling. That is the source represented here.",
+          "template": 3,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03.txt",
+          "sha": {
+            "sound": "680bc85f2f6fb1f0fef85a1f4f059bc7b6957a30d0a0b3dd8e93c287216cbbd5",
+            "tts": "321f744daf2c71438a58710b5b8346c7dd74261052c94e484b37955efd711faa"
+          },
+          "text_sha256": "f4536a66242fb02f3643df240c8faf53a2e939838302cd54a4a8eb08fa45c011"
+        },
+        {
+          "id": "24_02",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 1,
+          "source": "24074",
+          "esc": "1-24074-A-43.wav",
+          "phrase": "The main event is a car horn honking. This describes the main source.",
+          "template": 2,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02.txt",
+          "sha": {
+            "sound": "ebdbc03e89c6a41c8ce1df7b12d4e2c4bb3f91345c43e7d75a1ed1357ff5f7e0",
+            "tts": "ddb1d2fa6e6ba9c2728775ef7fff019d0e411a09357691cc6c932213425336fc"
+          },
+          "text_sha256": "94e11ab25a957f5d15c763cb2e207a377718abb2a3b3d79c511426784e5bae0d"
+        }
+      ],
+      "targets": [
+        {
+          "id": "13_27",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 4,
+          "source": "125072",
+          "esc": "4-125072-B-19.wav",
+          "phrase": "This recording is of thunder rumbling. This describes the main source.",
+          "template": 27,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_27_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_27_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_27.txt",
+          "sha": {
+            "sound": "740bc4d9421e207dd70835ed6daa6982fda8c16a51a00256baaa69b4491ca29e",
+            "tts": "dc3513c91b4709022c21098c7d226a8c2c69a10bf8d9a28f86f8e75cf8bd91e7"
+          },
+          "text_sha256": "fe1c2008604f6e6b199c299cf3cbd5d42801eea5ebbfae689a86c51252004ff6"
+        },
+        {
+          "id": "24_33",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 5,
+          "source": "179863",
+          "esc": "5-179863-A-43.wav",
+          "phrase": "The event being presented is a car horn honking. That is the source represented here.",
+          "template": 33,
+          "voice": "rms",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_33_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_33_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_33.txt",
+          "sha": {
+            "sound": "9a777c790a2476a3de0efd0318e6fb369ad5af8bee0d007193ce08913dd9ae33",
+            "tts": "0fafa4234f4a1bdf19d6e33b4c130c2dcbb78622cfd95374f0510ed17b5daca9"
+          },
+          "text_sha256": "ca3eaa578328103b380e7474fa658fcb65cf8af02927918beed88ae895ab90f9"
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "rep": 3,
+      "examples": [
+        {
+          "id": "13_03",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 1,
+          "source": "23222",
+          "esc": "1-23222-A-19.wav",
+          "phrase": "The main event is thunder rumbling. That is the source represented here.",
+          "template": 3,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03.txt",
+          "sha": {
+            "sound": "680bc85f2f6fb1f0fef85a1f4f059bc7b6957a30d0a0b3dd8e93c287216cbbd5",
+            "tts": "321f744daf2c71438a58710b5b8346c7dd74261052c94e484b37955efd711faa"
+          },
+          "text_sha256": "f4536a66242fb02f3643df240c8faf53a2e939838302cd54a4a8eb08fa45c011"
+        },
+        {
+          "id": "24_02",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 1,
+          "source": "24074",
+          "esc": "1-24074-A-43.wav",
+          "phrase": "The main event is a car horn honking. This describes the main source.",
+          "template": 2,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02.txt",
+          "sha": {
+            "sound": "ebdbc03e89c6a41c8ce1df7b12d4e2c4bb3f91345c43e7d75a1ed1357ff5f7e0",
+            "tts": "ddb1d2fa6e6ba9c2728775ef7fff019d0e411a09357691cc6c932213425336fc"
+          },
+          "text_sha256": "94e11ab25a957f5d15c763cb2e207a377718abb2a3b3d79c511426784e5bae0d"
+        }
+      ],
+      "targets": [
+        {
+          "id": "13_38",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 5,
+          "source": "192191",
+          "esc": "5-192191-A-19.wav",
+          "phrase": "The input depicts thunder rumbling. That is the source represented here.",
+          "template": 38,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_38_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_38_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_38.txt",
+          "sha": {
+            "sound": "7799d633ddf90c0120a0cf2dd7cfe2aa0ac56a2cc382f3a90b5518c87f91d67f",
+            "tts": "a2d3d12d7a06a211706f9c82aaef2b91a1c5eb53316b46fd8fba715de6c553dc"
+          },
+          "text_sha256": "78086c4f1e3198e5f48b1095f948768253f869d5ce388984356e7d4539861c6e"
+        },
+        {
+          "id": "24_25",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 4,
+          "source": "175846",
+          "esc": "4-175846-A-43.wav",
+          "phrase": "This recording is of a car horn honking.",
+          "template": 25,
+          "voice": "rms",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_25_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_25_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_25.txt",
+          "sha": {
+            "sound": "5d8600b8472cd713a5ab9953a78ab4c47e1d400b91b23dada33fbeb2597a6daf",
+            "tts": "5f48d4c7aa7ed2bf90b84a8d69746e31d3d4fc53e241c7afa28da29fac00c00a"
+          },
+          "text_sha256": "7482869ad54725c97544213a067a67934978f1e16e081e3fe04dce17dcdee41d"
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "rep": 4,
+      "examples": [
+        {
+          "id": "13_03",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 1,
+          "source": "23222",
+          "esc": "1-23222-A-19.wav",
+          "phrase": "The main event is thunder rumbling. That is the source represented here.",
+          "template": 3,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03.txt",
+          "sha": {
+            "sound": "680bc85f2f6fb1f0fef85a1f4f059bc7b6957a30d0a0b3dd8e93c287216cbbd5",
+            "tts": "321f744daf2c71438a58710b5b8346c7dd74261052c94e484b37955efd711faa"
+          },
+          "text_sha256": "f4536a66242fb02f3643df240c8faf53a2e939838302cd54a4a8eb08fa45c011"
+        },
+        {
+          "id": "24_02",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 1,
+          "source": "24074",
+          "esc": "1-24074-A-43.wav",
+          "phrase": "The main event is a car horn honking. This describes the main source.",
+          "template": 2,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02.txt",
+          "sha": {
+            "sound": "ebdbc03e89c6a41c8ce1df7b12d4e2c4bb3f91345c43e7d75a1ed1357ff5f7e0",
+            "tts": "ddb1d2fa6e6ba9c2728775ef7fff019d0e411a09357691cc6c932213425336fc"
+          },
+          "text_sha256": "94e11ab25a957f5d15c763cb2e207a377718abb2a3b3d79c511426784e5bae0d"
+        }
+      ],
+      "targets": [
+        {
+          "id": "13_23",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 3,
+          "source": "144891",
+          "esc": "3-144891-B-19.wav",
+          "phrase": "What is represented here is thunder rumbling. That is the source represented here.",
+          "template": 23,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_23_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_23_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_23.txt",
+          "sha": {
+            "sound": "31a199e7042205a1066faca86517a4f7bddfa604d5fa0dc0feca46e62a9dfc48",
+            "tts": "65637e792d9de4212164c66540e7ed23e785f7d47d66f703bc4aca7bcf8cf261"
+          },
+          "text_sha256": "8a8613d890bcd6ab79430574faa666cf6587b70e7ecb8450cf90d9234f9c1a51"
+        },
+        {
+          "id": "24_13",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 2,
+          "source": "144137",
+          "esc": "2-144137-A-43.wav",
+          "phrase": "The source of this sound is a car horn honking. That is the source represented here.",
+          "template": 13,
+          "voice": "rms",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_13_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_13_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_13.txt",
+          "sha": {
+            "sound": "47a434e6db6ed5f323cb3c27db65d6bb3e8b63190126ede88e0b5d07597df8bd",
+            "tts": "4dad2201f65fa35f43c42850910e2ac4ffdb6c71bacb1c597d4596931df11810"
+          },
+          "text_sha256": "eb80c428dde1169aee299ab19ce9caaeebdb1db22c6adacf68beb5796bc4effd"
+        }
+      ]
+    },
+    {
+      "pair": 4,
+      "rep": 5,
+      "examples": [
+        {
+          "id": "13_03",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 1,
+          "source": "23222",
+          "esc": "1-23222-A-19.wav",
+          "phrase": "The main event is thunder rumbling. That is the source represented here.",
+          "template": 3,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_03.txt",
+          "sha": {
+            "sound": "680bc85f2f6fb1f0fef85a1f4f059bc7b6957a30d0a0b3dd8e93c287216cbbd5",
+            "tts": "321f744daf2c71438a58710b5b8346c7dd74261052c94e484b37955efd711faa"
+          },
+          "text_sha256": "f4536a66242fb02f3643df240c8faf53a2e939838302cd54a4a8eb08fa45c011"
+        },
+        {
+          "id": "24_02",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 1,
+          "source": "24074",
+          "esc": "1-24074-A-43.wav",
+          "phrase": "The main event is a car horn honking. This describes the main source.",
+          "template": 2,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_02.txt",
+          "sha": {
+            "sound": "ebdbc03e89c6a41c8ce1df7b12d4e2c4bb3f91345c43e7d75a1ed1357ff5f7e0",
+            "tts": "ddb1d2fa6e6ba9c2728775ef7fff019d0e411a09357691cc6c932213425336fc"
+          },
+          "text_sha256": "94e11ab25a957f5d15c763cb2e207a377718abb2a3b3d79c511426784e5bae0d"
+        }
+      ],
+      "targets": [
+        {
+          "id": "13_17",
+          "category": "thunderstorm",
+          "concept_index": 13,
+          "fold": 3,
+          "source": "103051",
+          "esc": "3-103051-A-19.wav",
+          "phrase": "The sound can be described as thunder rumbling. This describes the main source.",
+          "template": 17,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_17_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_17_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_17.txt",
+          "sha": {
+            "sound": "527de954dc9d28a742146db130fbb8143a446cf88a487c2d43cd0ef22bbd3a3b",
+            "tts": "c6a0869a116156d4fdc51ded69a49111acf869b2d692190f0cb8cc9377bc9341"
+          },
+          "text_sha256": "2250d497081b6032116ea05033003c64d2498edc52e70c637d6903f85aa835c5"
+        },
+        {
+          "id": "24_27",
+          "category": "car_horn",
+          "concept_index": 24,
+          "fold": 4,
+          "source": "175856",
+          "esc": "4-175856-A-43.wav",
+          "phrase": "This recording is of a car horn honking. This describes the main source.",
+          "template": 27,
+          "voice": "kal16",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_27_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_27_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_27.txt",
+          "sha": {
+            "sound": "2ef0a166b66435ecd822f654692dc8e128835fb438bc8a5b061502271176e3d2",
+            "tts": "ad77c98ec2ed8ee0de467f1f92b2b9fe04a197311c5cedcacba4183bfd66795a"
+          },
+          "text_sha256": "4be5b373f79333a807e8d498fce651aff549db2070421797b1aca04ef80efef4"
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "03_05",
+          "category": "frog",
+          "concept_index": 3,
+          "fold": 1,
+          "source": "18757",
+          "esc": "1-18757-A-4.wav",
+          "phrase": "This example represents a frog croaking.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05.txt",
+          "sha": {
+            "sound": "dac86a651f49fccc16b5b5de5dac68182ed572841ea5914da2afccc83ae83700",
+            "tts": "6234c569636608b9541e954c75cd35318ea4135823616737a5f99cc81fef1ca3"
+          },
+          "text_sha256": "71d3c676f81afd90c6544990ed328e3a3a4553fc024d73ca189cffd1cae750ed"
+        },
+        {
+          "id": "08_06",
+          "category": "sea_waves",
+          "concept_index": 8,
+          "fold": 1,
+          "source": "91359",
+          "esc": "1-91359-A-11.wav",
+          "phrase": "This example represents ocean waves. This is the event being identified.",
+          "template": 6,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06.txt",
+          "sha": {
+            "sound": "dc68614d5082a595bce514b13304d91451cc6d570dddfb84a9283e5d77fc3148",
+            "tts": "5a7bb298548513a0a3b8ec68375d59f9df70effaaccb21b132995615279937ae"
+          },
+          "text_sha256": "b0f8d4b39660ddc6f2ce222591700ced36d2c7a1c915a0e3c22486fe534947fa"
+        }
+      ],
+      "targets": [
+        {
+          "id": "03_09",
+          "category": "frog",
+          "concept_index": 3,
+          "fold": 2,
+          "source": "32515",
+          "esc": "2-32515-B-4.wav",
+          "phrase": "This example represents a frog croaking. This is the category of the event.",
+          "template": 9,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_09_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_09_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_09.txt",
+          "sha": {
+            "sound": "076124f0a17498055ab1fa51af998dd8e24a96e791e32da1224c69bfab030e95",
+            "tts": "c359c4a7908865c12fe412d97a3f2e9148e918f7ae94934364b5874de9d60614"
+          },
+          "text_sha256": "9612fb88f2d6667ab27e009bf124ebab8a5b28f6be46c945fd138c4979cdb8d7"
+        },
+        {
+          "id": "08_25",
+          "category": "sea_waves",
+          "concept_index": 8,
+          "fold": 4,
+          "source": "167063",
+          "esc": "4-167063-B-11.wav",
+          "phrase": "This recording is of ocean waves.",
+          "template": 25,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_25_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_25_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_25.txt",
+          "sha": {
+            "sound": "0dd8330a8d102d1192dca1e0c43e83602f3f308994aaf8f9f68bb8b1c682cb4a",
+            "tts": "3fee81079f400c121627b6459a1748aadd9352561ac8dfde6030836552d7c2f2"
+          },
+          "text_sha256": "b4b3f510c60add3350815217dade9d4f85264beeaa5ebf588c8e4109d9e517f7"
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "rep": 1,
+      "examples": [
+        {
+          "id": "03_05",
+          "category": "frog",
+          "concept_index": 3,
+          "fold": 1,
+          "source": "18757",
+          "esc": "1-18757-A-4.wav",
+          "phrase": "This example represents a frog croaking.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05.txt",
+          "sha": {
+            "sound": "dac86a651f49fccc16b5b5de5dac68182ed572841ea5914da2afccc83ae83700",
+            "tts": "6234c569636608b9541e954c75cd35318ea4135823616737a5f99cc81fef1ca3"
+          },
+          "text_sha256": "71d3c676f81afd90c6544990ed328e3a3a4553fc024d73ca189cffd1cae750ed"
+        },
+        {
+          "id": "08_06",
+          "category": "sea_waves",
+          "concept_index": 8,
+          "fold": 1,
+          "source": "91359",
+          "esc": "1-91359-A-11.wav",
+          "phrase": "This example represents ocean waves. This is the event being identified.",
+          "template": 6,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06.txt",
+          "sha": {
+            "sound": "dc68614d5082a595bce514b13304d91451cc6d570dddfb84a9283e5d77fc3148",
+            "tts": "5a7bb298548513a0a3b8ec68375d59f9df70effaaccb21b132995615279937ae"
+          },
+          "text_sha256": "b0f8d4b39660ddc6f2ce222591700ced36d2c7a1c915a0e3c22486fe534947fa"
+        }
+      ],
+      "targets": [
+        {
+          "id": "03_14",
+          "category": "frog",
+          "concept_index": 3,
+          "fold": 2,
+          "source": "52085",
+          "esc": "2-52085-B-4.wav",
+          "phrase": "The source of this sound is a frog croaking. This is the category of the event.",
+          "template": 14,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_14_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_14_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_14.txt",
+          "sha": {
+            "sound": "9f3adbf5dffeffba4bdcd5991a9acccc9f22e411f553270b94b25ff10fbc44b3",
+            "tts": "8dcccbdf0a6b0e90865c44b6a3015162abda548e1c0ef7291f53b3482fa0e2a9"
+          },
+          "text_sha256": "211ea9a3680ffce44a67607f6415a9412a58b37b9e063256d255e0905a539024"
+        },
+        {
+          "id": "08_08",
+          "category": "sea_waves",
+          "concept_index": 8,
+          "fold": 2,
+          "source": "102852",
+          "esc": "2-102852-A-11.wav",
+          "phrase": "This example represents ocean waves. That is the source represented here.",
+          "template": 8,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_08_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_08_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_08.txt",
+          "sha": {
+            "sound": "88e893f0db59886dd96f9b2c0f839eaad0364e9d2ec948eca3ef6af1a66e64b5",
+            "tts": "9ece55968cf7137b9906f031d4b8c7612154b3f259b38ae46dd01521ea8f3249"
+          },
+          "text_sha256": "91878b7df9911c6f29a94d318daf4bfe0c63464c5fd0729b1f48f63713890560"
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "rep": 2,
+      "examples": [
+        {
+          "id": "03_05",
+          "category": "frog",
+          "concept_index": 3,
+          "fold": 1,
+          "source": "18757",
+          "esc": "1-18757-A-4.wav",
+          "phrase": "This example represents a frog croaking.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05.txt",
+          "sha": {
+            "sound": "dac86a651f49fccc16b5b5de5dac68182ed572841ea5914da2afccc83ae83700",
+            "tts": "6234c569636608b9541e954c75cd35318ea4135823616737a5f99cc81fef1ca3"
+          },
+          "text_sha256": "71d3c676f81afd90c6544990ed328e3a3a4553fc024d73ca189cffd1cae750ed"
+        },
+        {
+          "id": "08_06",
+          "category": "sea_waves",
+          "concept_index": 8,
+          "fold": 1,
+          "source": "91359",
+          "esc": "1-91359-A-11.wav",
+          "phrase": "This example represents ocean waves. This is the event being identified.",
+          "template": 6,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06.txt",
+          "sha": {
+            "sound": "dc68614d5082a595bce514b13304d91451cc6d570dddfb84a9283e5d77fc3148",
+            "tts": "5a7bb298548513a0a3b8ec68375d59f9df70effaaccb21b132995615279937ae"
+          },
+          "text_sha256": "b0f8d4b39660ddc6f2ce222591700ced36d2c7a1c915a0e3c22486fe534947fa"
+        }
+      ],
+      "targets": [
+        {
+          "id": "03_22",
+          "category": "frog",
+          "concept_index": 3,
+          "fold": 3,
+          "source": "71964",
+          "esc": "3-71964-C-4.wav",
+          "phrase": "What is represented here is a frog croaking. This describes the main source.",
+          "template": 22,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_22_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_22_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_22.txt",
+          "sha": {
+            "sound": "aab6176d922cc933204cd8798d6bee77c35266e70e9c555d3f98232752dff6a2",
+            "tts": "474c2a782f8a7558da749a1944191d3bb373a0f80da302c05e2c0f2198323622"
+          },
+          "text_sha256": "3b6305692ab912293ed5426a28956af0379bfb45d6c42616115bbb9ece3fb747"
+        },
+        {
+          "id": "08_13",
+          "category": "sea_waves",
+          "concept_index": 8,
+          "fold": 2,
+          "source": "133863",
+          "esc": "2-133863-A-11.wav",
+          "phrase": "The source of this sound is ocean waves. That is the source represented here.",
+          "template": 13,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_13_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_13_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_13.txt",
+          "sha": {
+            "sound": "a5dc90f79b7bfbe1b1b8279d5f5542be82af3fa32502ba57518d1302e9e38a9f",
+            "tts": "afc3affec65c24dd12ea356cffa4b2087d731de312f42b9c3c15dad2918f7834"
+          },
+          "text_sha256": "30fdc22adcb48a8e85c9a8f0adc85eaa663832ba4e5e559989d4fda2beb43cbf"
+        }
+      ]
+    },
+    {
+      "pair": 5,
+      "rep": 3,
+      "examples": [
+        {
+          "id": "03_05",
+          "category": "frog",
+          "concept_index": 3,
+          "fold": 1,
+          "source": "18757",
+          "esc": "1-18757-A-4.wav",
+          "phrase": "This example represents a frog croaking.",
+          "template": 5,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_05.txt",
+          "sha": {
+            "sound": "dac86a651f49fccc16b5b5de5dac68182ed572841ea5914da2afccc83ae83700",
+            "tts": "6234c569636608b9541e954c75cd35318ea4135823616737a5f99cc81fef1ca3"
+          },
+          "text_sha256": "71d3c676f81afd90c6544990ed328e3a3a4553fc024d73ca189cffd1cae750ed"
+        },
+        {
+          "id": "08_06",
+          "category": "sea_waves",
+          "concept_index": 8,
+          "fold": 1,
+          "source": "91359",
+          "esc": "1-91359-A-11.wav",
+          "phrase": "This example represents ocean waves. This is the event being identified.",
+          "template": 6,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_06.txt",
+          "sha": {
+            "sound": "dc68614d5082a595bce514b13304d91451cc6d570dddfb84a9283e5d77fc3148",
+            "tts": "5a7bb298548513a0a3b8ec68375d59f9df70effaaccb21b132995615279937ae"
+          },
+          "text_sha256": "b0f8d4b39660ddc6f2ce222591700ced36d2c7a1c915a0e3c22486fe534947fa"
+        }
+      ],
+      "targets": [
+        {
+          "id": "03_23",
+          "category": "frog",
+          "concept_index": 3,
+          "fold": 3,
+          "source": "83527",
+          "esc": "3-83527-A-4.wav",
+          "phrase": "What is represented here is a frog croaking. That is the source represented here.",
+          "template": 23,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_23_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_23_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_23.txt",
+          "sha": {
+            "sound": "132e40f789fa26bd861af24281ca956470506b1bcd03cb4bea94deb16cffbf71",
+            "tts": "fc805c4a8ec9a14edfbe26f980c33f767cc34ccc5aae62f459423324a31d288d"
+          },
+          "text_sha256": "d6930a2c1b17854c01c88b8d69c4606142f9613dfee36349040686acb7dfbec9"
+        },
+        {
+          "id": "08_37",
+          "category": "sea_waves",
+          "concept_index": 8,
+          "fold": 5,
+          "source": "219379",
+          "esc": "5-219379-A-11.wav",
+          "phrase": "The input depicts ocean waves. This describes the main source.",
+          "template": 37,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_37_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_37_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/08_37.txt",
+          "sha": {
+            "sound": "152ec7b65431ae066b3ed6e19d695febbd641f9186fd7e549526160108b123e7",
+            "tts": "d15d76be0175fb18ffafb7805fd2b7cca93b098b130d4c351f64a370ca56fc7f"
+          },
+          "text_sha256": "8c240be69f61162d173eef8a366c94f0c0b2b1ccf01ffcd684eaca39d197b49d"
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "04_06",
+          "category": "cat",
+          "concept_index": 4,
+          "fold": 1,
+          "source": "56380",
+          "esc": "1-56380-B-5.wav",
+          "phrase": "This example represents a cat meowing. This is the event being identified.",
+          "template": 6,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_06.txt",
+          "sha": {
+            "sound": "c4f5bc0cf370ff7cb75ef9be003e0b0ee867be6c58e81c1d47cad0018e1b5bce",
+            "tts": "404f8e237c8a22be0ceeee97387ed5e38b4559173917eeac8efddb9f5800070b"
+          },
+          "text_sha256": "d63e8e32b13b5646c2a9d91e69e1558028eba947ed71a62c52601678346c5afa"
+        },
+        {
+          "id": "09_05",
+          "category": "crackling_fire",
+          "concept_index": 9,
+          "fold": 1,
+          "source": "4211",
+          "esc": "1-4211-A-12.wav",
+          "phrase": "This example represents a fire crackling.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_05.txt",
+          "sha": {
+            "sound": "6e8d15a855d1622c1f7dcd12e00ba2bfc3b65a316947e1bbdcaa0be0157175db",
+            "tts": "9538f4ba05e57c8f78d9e4d6fa6732c0a5012ea01234cf551603b321a7f0de14"
+          },
+          "text_sha256": "38cb9caf4ae7093d5b0cf742be4ff493ac61ec0b4af78097ad8c8455d0744987"
+        }
+      ],
+      "targets": [
+        {
+          "id": "04_09",
+          "category": "cat",
+          "concept_index": 4,
+          "fold": 2,
+          "source": "110011",
+          "esc": "2-110011-A-5.wav",
+          "phrase": "This example represents a cat meowing. This is the category of the event.",
+          "template": 9,
+          "voice": "rms",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_09_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_09_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_09.txt",
+          "sha": {
+            "sound": "8b5c8afd02a5a79ab464446bec0a06b345ca092eb408660c13e3d76e68e8cdba",
+            "tts": "ba003ee36d43939183a5e117a1436ef05b880fb0ac63b19ec9e5ff69d40b7178"
+          },
+          "text_sha256": "bb47e851b46584f3082e31034f8dd87e2f9000b21f149c12e355cdbb8c4ccbc6"
+        },
+        {
+          "id": "09_09",
+          "category": "crackling_fire",
+          "concept_index": 9,
+          "fold": 2,
+          "source": "18766",
+          "esc": "2-18766-B-12.wav",
+          "phrase": "This example represents a fire crackling. This is the category of the event.",
+          "template": 9,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_09_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_09_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_09.txt",
+          "sha": {
+            "sound": "ce9d67f6f6b8d093d3dc2d14088251d76b2772210733908d01b0ecc08c349fe4",
+            "tts": "90a4fafdd3780f46b950f720d100dd5e95fd07d6a8f01aec2a0a570b57777c5b"
+          },
+          "text_sha256": "92d5e8991d3c3c269fc0ca9beab33d843835db7ffa5c3c2e209d0bd93a8be708"
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "rep": 1,
+      "examples": [
+        {
+          "id": "04_06",
+          "category": "cat",
+          "concept_index": 4,
+          "fold": 1,
+          "source": "56380",
+          "esc": "1-56380-B-5.wav",
+          "phrase": "This example represents a cat meowing. This is the event being identified.",
+          "template": 6,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_06.txt",
+          "sha": {
+            "sound": "c4f5bc0cf370ff7cb75ef9be003e0b0ee867be6c58e81c1d47cad0018e1b5bce",
+            "tts": "404f8e237c8a22be0ceeee97387ed5e38b4559173917eeac8efddb9f5800070b"
+          },
+          "text_sha256": "d63e8e32b13b5646c2a9d91e69e1558028eba947ed71a62c52601678346c5afa"
+        },
+        {
+          "id": "09_05",
+          "category": "crackling_fire",
+          "concept_index": 9,
+          "fold": 1,
+          "source": "4211",
+          "esc": "1-4211-A-12.wav",
+          "phrase": "This example represents a fire crackling.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_05.txt",
+          "sha": {
+            "sound": "6e8d15a855d1622c1f7dcd12e00ba2bfc3b65a316947e1bbdcaa0be0157175db",
+            "tts": "9538f4ba05e57c8f78d9e4d6fa6732c0a5012ea01234cf551603b321a7f0de14"
+          },
+          "text_sha256": "38cb9caf4ae7093d5b0cf742be4ff493ac61ec0b4af78097ad8c8455d0744987"
+        }
+      ],
+      "targets": [
+        {
+          "id": "04_22",
+          "category": "cat",
+          "concept_index": 4,
+          "fold": 3,
+          "source": "95697",
+          "esc": "3-95697-A-5.wav",
+          "phrase": "What is represented here is a cat meowing. This describes the main source.",
+          "template": 22,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_22_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_22_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_22.txt",
+          "sha": {
+            "sound": "25581b29392dcaffe667101bab712e16a1422e7c98a410c1dd59934b8d175b86",
+            "tts": "50b8d876eebc842936892a2c90a1cabb75f3479f1d5bbb9992a142dfafe475de"
+          },
+          "text_sha256": "dcda60c8d1fedd5ebe63e3230cd56afe60c0ed15f2709846a5f16cfc40685919"
+        },
+        {
+          "id": "09_20",
+          "category": "crackling_fire",
+          "concept_index": 9,
+          "fold": 3,
+          "source": "147965",
+          "esc": "3-147965-A-12.wav",
+          "phrase": "What is represented here is a fire crackling.",
+          "template": 20,
+          "voice": "rms",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_20_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_20_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_20.txt",
+          "sha": {
+            "sound": "e5de3d144c438512347ce7ebad8a7d69b0f1a28e47dc1c2ee86da44a6ef30a03",
+            "tts": "754ecfd1c7c60790ae846d6461cdd6869def67d6b75e01e98e054e3c5b13496a"
+          },
+          "text_sha256": "695bd65711681d8dcf371d10fd346db0c38a711c47bfe1aa240bce47c1a75199"
+        }
+      ]
+    },
+    {
+      "pair": 6,
+      "rep": 2,
+      "examples": [
+        {
+          "id": "04_06",
+          "category": "cat",
+          "concept_index": 4,
+          "fold": 1,
+          "source": "56380",
+          "esc": "1-56380-B-5.wav",
+          "phrase": "This example represents a cat meowing. This is the event being identified.",
+          "template": 6,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_06.txt",
+          "sha": {
+            "sound": "c4f5bc0cf370ff7cb75ef9be003e0b0ee867be6c58e81c1d47cad0018e1b5bce",
+            "tts": "404f8e237c8a22be0ceeee97387ed5e38b4559173917eeac8efddb9f5800070b"
+          },
+          "text_sha256": "d63e8e32b13b5646c2a9d91e69e1558028eba947ed71a62c52601678346c5afa"
+        },
+        {
+          "id": "09_05",
+          "category": "crackling_fire",
+          "concept_index": 9,
+          "fold": 1,
+          "source": "4211",
+          "esc": "1-4211-A-12.wav",
+          "phrase": "This example represents a fire crackling.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_05.txt",
+          "sha": {
+            "sound": "6e8d15a855d1622c1f7dcd12e00ba2bfc3b65a316947e1bbdcaa0be0157175db",
+            "tts": "9538f4ba05e57c8f78d9e4d6fa6732c0a5012ea01234cf551603b321a7f0de14"
+          },
+          "text_sha256": "38cb9caf4ae7093d5b0cf742be4ff493ac61ec0b4af78097ad8c8455d0744987"
+        }
+      ],
+      "targets": [
+        {
+          "id": "04_08",
+          "category": "cat",
+          "concept_index": 4,
+          "fold": 2,
+          "source": "110010",
+          "esc": "2-110010-A-5.wav",
+          "phrase": "This example represents a cat meowing. That is the source represented here.",
+          "template": 8,
+          "voice": "slt",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_08_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_08_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_08.txt",
+          "sha": {
+            "sound": "e3777378fd307de79c32e6f3e035001343bb0e9d6726fd5d871833bd8522c731",
+            "tts": "961ca17a58bca4da7d17bff13d0e801eac2bd2e9f5c37fdac0dafedd20d6a3c1"
+          },
+          "text_sha256": "badfa4364d4a5b759f2a8db8b95c23ffcdf5c07c5a4a5af3bc13715308b6a825"
+        },
+        {
+          "id": "09_18",
+          "category": "crackling_fire",
+          "concept_index": 9,
+          "fold": 3,
+          "source": "120644",
+          "esc": "3-120644-A-12.wav",
+          "phrase": "The sound can be described as a fire crackling. That is the source represented here.",
+          "template": 18,
+          "voice": "kal16",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_18_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_18_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_18.txt",
+          "sha": {
+            "sound": "44acca39a9f884a0ba916ea8f5865079006d42acd31a8498f4e5bb0d5bd10146",
+            "tts": "725564945aec744c7a0cf8a963facfbf9e3dc537a2a9a6d6e376cacc53fd21fc"
+          },
+          "text_sha256": "ec9de676df333fcc61722ff1f6139015a018c9a39d9a7c44cfe1c4c2c4a11fe2"
+        }
+      ]
+    },
+    {
+      "pair": 7,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "07_07",
+          "category": "rain",
+          "concept_index": 7,
+          "fold": 1,
+          "source": "63871",
+          "esc": "1-63871-A-10.wav",
+          "phrase": "This example represents rain falling. This describes the main source.",
+          "template": 7,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_07.txt",
+          "sha": {
+            "sound": "9ae1461223eaecf2df3818b51e0d7b5987ef497b17038594455bbcee6673d350",
+            "tts": "cec596e4551d4b7a9c4a7580536ae8b4b2f9701e93f161aed79ec1ecb1c5ebc9"
+          },
+          "text_sha256": "062bd92c483d8dc4f06069444c51ac2e067db6a0eff98887302df8bbcf7c8855"
+        },
+        {
+          "id": "10_06",
+          "category": "water_drops",
+          "concept_index": 10,
+          "fold": 1,
+          "source": "50623",
+          "esc": "1-50623-A-15.wav",
+          "phrase": "This example represents water dripping. This is the event being identified.",
+          "template": 6,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_06.txt",
+          "sha": {
+            "sound": "7d73ac9525cb81fe60a0728b310e1f27affc550945da7fa780961dc2f39cbbc9",
+            "tts": "e211c56e49a40d20486d56b03332c061b4c2c0b1d1959ba013a41d987f820938"
+          },
+          "text_sha256": "f89580d5500decc496f43c7a254a8c937e312edb9a8a8cbf8a7cf8eac1e1b1c5"
+        }
+      ],
+      "targets": [
+        {
+          "id": "07_14",
+          "category": "rain",
+          "concept_index": 7,
+          "fold": 2,
+          "source": "82367",
+          "esc": "2-82367-A-10.wav",
+          "phrase": "The source of this sound is rain falling. This is the category of the event.",
+          "template": 14,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_14_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_14_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_14.txt",
+          "sha": {
+            "sound": "2cce637e5f60368db490c8ec980eb0cc7dbdd623c077bcd456a2fb60afdd4820",
+            "tts": "b1a6e8c92546eb17c51d3413aae9f05b3b175a6c9424bee691cb84c6e047ccb6"
+          },
+          "text_sha256": "7a3eba2ffbff90fe97ef56b078972e5c3989e2229d411edea279b7cee38f8fab"
+        },
+        {
+          "id": "10_27",
+          "category": "water_drops",
+          "concept_index": 10,
+          "fold": 4,
+          "source": "188293",
+          "esc": "4-188293-B-15.wav",
+          "phrase": "This recording is of water dripping. This describes the main source.",
+          "template": 27,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_27_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_27_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_27.txt",
+          "sha": {
+            "sound": "1a03d745bf7369d52b014b17cd9415e5ac7e29546d6468c41e3ba4cba4052985",
+            "tts": "6fd6bfd85c37a7ef72ef28f1fe375149b84b9027b54f7f4b7baf0b1e19f5f6f4"
+          },
+          "text_sha256": "a2627b343602ad42c83341e462304d06ad63ad64d331749565f5b7bb77bf74b2"
+        }
+      ]
+    },
+    {
+      "pair": 7,
+      "rep": 1,
+      "examples": [
+        {
+          "id": "07_07",
+          "category": "rain",
+          "concept_index": 7,
+          "fold": 1,
+          "source": "63871",
+          "esc": "1-63871-A-10.wav",
+          "phrase": "This example represents rain falling. This describes the main source.",
+          "template": 7,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_07.txt",
+          "sha": {
+            "sound": "9ae1461223eaecf2df3818b51e0d7b5987ef497b17038594455bbcee6673d350",
+            "tts": "cec596e4551d4b7a9c4a7580536ae8b4b2f9701e93f161aed79ec1ecb1c5ebc9"
+          },
+          "text_sha256": "062bd92c483d8dc4f06069444c51ac2e067db6a0eff98887302df8bbcf7c8855"
+        },
+        {
+          "id": "10_06",
+          "category": "water_drops",
+          "concept_index": 10,
+          "fold": 1,
+          "source": "50623",
+          "esc": "1-50623-A-15.wav",
+          "phrase": "This example represents water dripping. This is the event being identified.",
+          "template": 6,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_06.txt",
+          "sha": {
+            "sound": "7d73ac9525cb81fe60a0728b310e1f27affc550945da7fa780961dc2f39cbbc9",
+            "tts": "e211c56e49a40d20486d56b03332c061b4c2c0b1d1959ba013a41d987f820938"
+          },
+          "text_sha256": "f89580d5500decc496f43c7a254a8c937e312edb9a8a8cbf8a7cf8eac1e1b1c5"
+        }
+      ],
+      "targets": [
+        {
+          "id": "07_12",
+          "category": "rain",
+          "concept_index": 7,
+          "fold": 2,
+          "source": "73260",
+          "esc": "2-73260-A-10.wav",
+          "phrase": "The source of this sound is rain falling. This describes the main source.",
+          "template": 12,
+          "voice": "kal16",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_12_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_12_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_12.txt",
+          "sha": {
+            "sound": "206b445eaf57f739c09185695e82bc0c3e7b9f68215ad9f7cb4374f7648e9acc",
+            "tts": "d84815ad562bbba5f536d83b4b9d525f630b59a61fe3a8ec9624abcf7272e5af"
+          },
+          "text_sha256": "d6b39199183a3ac1b301052539f7edef5fd2d574e8a5023344396f6a9300bea0"
+        },
+        {
+          "id": "10_31",
+          "category": "water_drops",
+          "concept_index": 10,
+          "fold": 4,
+          "source": "212604",
+          "esc": "4-212604-C-15.wav",
+          "phrase": "The event being presented is water dripping. This is the event being identified.",
+          "template": 31,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_31_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_31_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_31.txt",
+          "sha": {
+            "sound": "37a396f6b359636a75441102b032bd058681986a94b158488dbcfa0381b3da30",
+            "tts": "65b13095c969a3f18cd5fae3b02f5a5c6a8492491ec5e52c1b87451572a784c0"
+          },
+          "text_sha256": "a75600862c231804858ea92a70d7077479cf454b9b67d1466531cf78d87cdd21"
+        }
+      ]
+    },
+    {
+      "pair": 7,
+      "rep": 2,
+      "examples": [
+        {
+          "id": "07_07",
+          "category": "rain",
+          "concept_index": 7,
+          "fold": 1,
+          "source": "63871",
+          "esc": "1-63871-A-10.wav",
+          "phrase": "This example represents rain falling. This describes the main source.",
+          "template": 7,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_07.txt",
+          "sha": {
+            "sound": "9ae1461223eaecf2df3818b51e0d7b5987ef497b17038594455bbcee6673d350",
+            "tts": "cec596e4551d4b7a9c4a7580536ae8b4b2f9701e93f161aed79ec1ecb1c5ebc9"
+          },
+          "text_sha256": "062bd92c483d8dc4f06069444c51ac2e067db6a0eff98887302df8bbcf7c8855"
+        },
+        {
+          "id": "10_06",
+          "category": "water_drops",
+          "concept_index": 10,
+          "fold": 1,
+          "source": "50623",
+          "esc": "1-50623-A-15.wav",
+          "phrase": "This example represents water dripping. This is the event being identified.",
+          "template": 6,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_06.txt",
+          "sha": {
+            "sound": "7d73ac9525cb81fe60a0728b310e1f27affc550945da7fa780961dc2f39cbbc9",
+            "tts": "e211c56e49a40d20486d56b03332c061b4c2c0b1d1959ba013a41d987f820938"
+          },
+          "text_sha256": "f89580d5500decc496f43c7a254a8c937e312edb9a8a8cbf8a7cf8eac1e1b1c5"
+        }
+      ],
+      "targets": [
+        {
+          "id": "07_22",
+          "category": "rain",
+          "concept_index": 7,
+          "fold": 3,
+          "source": "157487",
+          "esc": "3-157487-A-10.wav",
+          "phrase": "What is represented here is rain falling. This describes the main source.",
+          "template": 22,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_22_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_22_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_22.txt",
+          "sha": {
+            "sound": "2acadf44d110c13b39bf17d6db9afa13bb4db19c8b3147b1a61b4f492caf1e97",
+            "tts": "898dea3f89c7b117916c9fc714a96c8003ee857dc2ff7e17baeb59a58de9b961"
+          },
+          "text_sha256": "270aac3ed440b89ae6097d976bb8238875a91bba5fa4ea8ee167a1ff5fd8a9b6"
+        },
+        {
+          "id": "10_10",
+          "category": "water_drops",
+          "concept_index": 10,
+          "fold": 2,
+          "source": "139748",
+          "esc": "2-139748-B-15.wav",
+          "phrase": "The source of this sound is water dripping.",
+          "template": 10,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_10_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_10_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/10_10.txt",
+          "sha": {
+            "sound": "f00e971cd95874f3db87879e6fd6e687663184db5cb21dd681e44343f02932ee",
+            "tts": "5ae7c31bbd90e2ed23508275a722d4852c2581de8d3ccaf87aceb8b698fba5a7"
+          },
+          "text_sha256": "6f62f051d63ea3deb0409f3aaa5763479c55a88fc997660faa38b47accca2b17"
+        }
+      ]
+    },
+    {
+      "pair": 8,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "16_04",
+          "category": "clapping",
+          "concept_index": 16,
+          "fold": 1,
+          "source": "115920",
+          "esc": "1-115920-A-22.wav",
+          "phrase": "The main event is people clapping. This is the category of the event.",
+          "template": 4,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_04_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_04_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_04.txt",
+          "sha": {
+            "sound": "8ed0886be0b6491573df97a5541b270415f95573cfef9b9ff0360a2b0d042bb6",
+            "tts": "33615c470c8d33d917fbecd4409c2782588c9f3f985fd08e0ef5b279094e0405"
+          },
+          "text_sha256": "066b54a2c8beaf4c962adf6916ac48e1849763cc805dab24ef4aa00d86bb01bf"
+        },
+        {
+          "id": "14_05",
+          "category": "crying_baby",
+          "concept_index": 14,
+          "fold": 1,
+          "source": "22694",
+          "esc": "1-22694-B-20.wav",
+          "phrase": "This example represents a baby crying.",
+          "template": 5,
+          "voice": "kal16",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_05.txt",
+          "sha": {
+            "sound": "cf7f480ac6fe0f61ed436d230200ca160f0c936c70009f3622b71c432af8b5ce",
+            "tts": "e07fd9e12376c754205b6c6c4571889bb7db43840dd99254387e9f329f31add9"
+          },
+          "text_sha256": "02379e8344a41f4e6d65514904323ce91dde07aea3ae8af3cae4cf612a3f74c4"
+        }
+      ],
+      "targets": [
+        {
+          "id": "16_18",
+          "category": "clapping",
+          "concept_index": 16,
+          "fold": 3,
+          "source": "149465",
+          "esc": "3-149465-A-22.wav",
+          "phrase": "The sound can be described as people clapping. That is the source represented here.",
+          "template": 18,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_18_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_18_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_18.txt",
+          "sha": {
+            "sound": "ee4fb4e272d455fba80256516334d4842a3d3206f3653fd5e3f37c42e1372bf1",
+            "tts": "b4657365c669714b24a30fa362a85d933920af8b2b011505c9abee1f49d78cdd"
+          },
+          "text_sha256": "58bbd905e2400d768edda88c6b1a9b1a4023962d1ba7120162d20cc0c1d7e367"
+        },
+        {
+          "id": "14_08",
+          "category": "crying_baby",
+          "concept_index": 14,
+          "fold": 2,
+          "source": "107351",
+          "esc": "2-107351-A-20.wav",
+          "phrase": "This example represents a baby crying. That is the source represented here.",
+          "template": 8,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_08_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_08_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_08.txt",
+          "sha": {
+            "sound": "f89a24c9494eab238d80013b9409e6da4058b8097c665a789e48de1aef1bcef5",
+            "tts": "6552ed6ce00c33c0d22df026146406181d82cdd28133d6a379b5143888360d18"
+          },
+          "text_sha256": "e12785f7478583b026aff97bcc896725bf377ad6f2d0078ebe244281f09b2004"
+        }
+      ]
+    },
+    {
+      "pair": 8,
+      "rep": 1,
+      "examples": [
+        {
+          "id": "16_04",
+          "category": "clapping",
+          "concept_index": 16,
+          "fold": 1,
+          "source": "115920",
+          "esc": "1-115920-A-22.wav",
+          "phrase": "The main event is people clapping. This is the category of the event.",
+          "template": 4,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_04_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_04_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_04.txt",
+          "sha": {
+            "sound": "8ed0886be0b6491573df97a5541b270415f95573cfef9b9ff0360a2b0d042bb6",
+            "tts": "33615c470c8d33d917fbecd4409c2782588c9f3f985fd08e0ef5b279094e0405"
+          },
+          "text_sha256": "066b54a2c8beaf4c962adf6916ac48e1849763cc805dab24ef4aa00d86bb01bf"
+        },
+        {
+          "id": "14_05",
+          "category": "crying_baby",
+          "concept_index": 14,
+          "fold": 1,
+          "source": "22694",
+          "esc": "1-22694-B-20.wav",
+          "phrase": "This example represents a baby crying.",
+          "template": 5,
+          "voice": "kal16",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_05.txt",
+          "sha": {
+            "sound": "cf7f480ac6fe0f61ed436d230200ca160f0c936c70009f3622b71c432af8b5ce",
+            "tts": "e07fd9e12376c754205b6c6c4571889bb7db43840dd99254387e9f329f31add9"
+          },
+          "text_sha256": "02379e8344a41f4e6d65514904323ce91dde07aea3ae8af3cae4cf612a3f74c4"
+        }
+      ],
+      "targets": [
+        {
+          "id": "16_22",
+          "category": "clapping",
+          "concept_index": 16,
+          "fold": 3,
+          "source": "197435",
+          "esc": "3-197435-A-22.wav",
+          "phrase": "What is represented here is people clapping. This describes the main source.",
+          "template": 22,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_22_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_22_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/16_22.txt",
+          "sha": {
+            "sound": "f53b4f40d335fea48b1bf90ee59e60bd29501214c8acac9c7cefebd89fbb9703",
+            "tts": "0c79daaa3f6803e4ecfce0d375823e02be7c372d0375d8fa64e031fd49f05692"
+          },
+          "text_sha256": "ac3daa131f824fa8bf5a110323f386f0ad3c40fe2ad508756b08ac497b386631"
+        },
+        {
+          "id": "14_12",
+          "category": "crying_baby",
+          "concept_index": 14,
+          "fold": 2,
+          "source": "50666",
+          "esc": "2-50666-A-20.wav",
+          "phrase": "The source of this sound is a baby crying. This describes the main source.",
+          "template": 12,
+          "voice": "awb",
+          "held_concept": true,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_12_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_12_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_12.txt",
+          "sha": {
+            "sound": "1f15be2b6c7bc156ccb5174b205b03eace593d728ea227a889ecd17375d4f5ea",
+            "tts": "4f81274b80b4b13eeaf33b2b2c6250227c2935bc9962e559b3182c16005148b4"
+          },
+          "text_sha256": "00dbf8c7206590e0d24a16a2282e3862d15573163a2b49744464f3c77a5243cb"
+        }
+      ]
+    },
+    {
+      "pair": 9,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "20_06",
+          "category": "snoring",
+          "concept_index": 20,
+          "fold": 1,
+          "source": "47923",
+          "esc": "1-47923-A-28.wav",
+          "phrase": "This example represents someone snoring. This is the event being identified.",
+          "template": 6,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/20_06_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/20_06_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/20_06.txt",
+          "sha": {
+            "sound": "7a7b0c062646ac6d2bda5aebb7e35f869f9d405e74286e84affdfeabe0343c97",
+            "tts": "2e866b650dc8ddb1b905da6646b35f13082bd6ccbaa554c213bc7cebb902c746"
+          },
+          "text_sha256": "064e23f137ec34a70d4149b587487f3f4096ae8ed666aeefea97e3ebc1135782"
+        },
+        {
+          "id": "06_03",
+          "category": "chirping_birds",
+          "concept_index": 6,
+          "fold": 1,
+          "source": "38559",
+          "esc": "1-38559-A-14.wav",
+          "phrase": "The main event is birds chirping. That is the source represented here.",
+          "template": 3,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_03_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_03_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_03.txt",
+          "sha": {
+            "sound": "bda988c22f4b928012abe6d4231b4244700dc615b6d43f439476cda3d7f8a5d8",
+            "tts": "2e6aee9bda6750a7c0636dd41d7eac338522d8ea8ea2b487b20a5adf65d42105"
+          },
+          "text_sha256": "4f456acbd960b4022b681b6f23b6c15dcd6b90794b26ff8cd9dba422edc51f2d"
+        }
+      ],
+      "targets": [
+        {
+          "id": "20_16",
+          "category": "snoring",
+          "concept_index": 20,
+          "fold": 3,
+          "source": "123086",
+          "esc": "3-123086-A-28.wav",
+          "phrase": "The sound can be described as someone snoring. This is the event being identified.",
+          "template": 16,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/20_16_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/20_16_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/20_16.txt",
+          "sha": {
+            "sound": "dd8ace67ea53d1e677fdcc34d65ba93db53aa91ca5e8d81a5db275ea6d5dd06d",
+            "tts": "0c3978b3d807a96777d7d81dc38c7f4182d429680f0deecec7b9df47effab6c4"
+          },
+          "text_sha256": "e801c0430fef710c0aa763c1ffa42defa2d1f8893d7ea8deb76cb52e10c04912"
+        },
+        {
+          "id": "06_08",
+          "category": "chirping_birds",
+          "concept_index": 6,
+          "fold": 2,
+          "source": "108760",
+          "esc": "2-108760-A-14.wav",
+          "phrase": "This example represents birds chirping. That is the source represented here.",
+          "template": 8,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_08_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_08_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_08.txt",
+          "sha": {
+            "sound": "c8b166433114f83cb401192a7f485e501698c9ebc091bf8c4c21a17b9b3040fc",
+            "tts": "46e9748c5417fe014d11277f0976f99f1de64176625c1117e7d88789ca19fe84"
+          },
+          "text_sha256": "5d70bd4e94b148ecbdbb18155a153e88ac17bee1e6e37be01d6f0fa53d6bbf81"
+        }
+      ]
+    },
+    {
+      "pair": 10,
+      "rep": 0,
+      "examples": [
+        {
+          "id": "02_07",
+          "category": "cow",
+          "concept_index": 2,
+          "fold": 1,
+          "source": "81269",
+          "esc": "1-81269-A-3.wav",
+          "phrase": "This example represents a cow mooing. This describes the main source.",
+          "template": 7,
+          "voice": "rms",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/02_07_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/02_07_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/02_07.txt",
+          "sha": {
+            "sound": "c90db3c3e0a705ed7c566cd6658377a1e3244045fb46b482f7a8c7b96a5b8ab1",
+            "tts": "100b9193638d0b890d5d42a9bdd603f458989e8bf2ee7674094460d89b1d31da"
+          },
+          "text_sha256": "38d66c3c13db2e94f5bbd81dc04ae0099d0ca274e66f2bc26adc277a140259f5"
+        },
+        {
+          "id": "05_05",
+          "category": "sheep",
+          "concept_index": 5,
+          "fold": 1,
+          "source": "57795",
+          "esc": "1-57795-A-8.wav",
+          "phrase": "This example represents a sheep bleating.",
+          "template": 5,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/05_05_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/05_05_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/05_05.txt",
+          "sha": {
+            "sound": "3513598567597a06bd786b87e76f62ffbda3f66a90f838fd9567f8ac32e719f9",
+            "tts": "ce2da4802828eb2139aa9d79401527353b44d6f4cc5887cdd414004e07560ab4"
+          },
+          "text_sha256": "c001ebc1ce0b0374fc0a3f8e6fe53cb6cde2dbd57efb39b536906d05eb2eb3c2"
+        }
+      ],
+      "targets": [
+        {
+          "id": "02_08",
+          "category": "cow",
+          "concept_index": 2,
+          "fold": 2,
+          "source": "103423",
+          "esc": "2-103423-A-3.wav",
+          "phrase": "This example represents a cow mooing. That is the source represented here.",
+          "template": 8,
+          "voice": "awb",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/02_08_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/02_08_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/02_08.txt",
+          "sha": {
+            "sound": "8fea1be61f324f3ab5a98655cac91f027542aa2ab609d5c45e603cf9bda5d15e",
+            "tts": "6b80a5e681eb06cd09838022713ba2b6729c62127e5c546b8a0b80c35e62049e"
+          },
+          "text_sha256": "7c98243963113293bce59704307f1c29261702cdd18c9d3689699fa1bda0d900"
+        },
+        {
+          "id": "05_23",
+          "category": "sheep",
+          "concept_index": 5,
+          "fold": 3,
+          "source": "20861",
+          "esc": "3-20861-A-8.wav",
+          "phrase": "What is represented here is a sheep bleating. That is the source represented here.",
+          "template": 23,
+          "voice": "slt",
+          "held_concept": false,
+          "paths": {
+            "sound": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/05_23_sound.wav",
+            "tts": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/05_23_tts.wav"
+          },
+          "textfile": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/05_23.txt",
+          "sha": {
+            "sound": "becad9c6424e0e7743f11a7c9fa2a6c1fcb8088a667e40a354d725c5c72f0197",
+            "tts": "499bab0f6a7edd607327b1291a75893ef27f37bece5463dc1f52fe65fa729088"
+          },
+          "text_sha256": "0e2304e74c6ed76eab47bb1a5c2630cbbc71430a191713c5a9a568164587845b"
+        }
+      ]
+    }
+  ]
+}

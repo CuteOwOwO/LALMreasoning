@@ -1,0 +1,68 @@
+{
+  "versions": {
+    "86": {
+      "predictions": 7040,
+      "blocks": 44,
+      "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+      "manifest": "66eb5e65e6a43e568bec93bd98a964d0c685618a9eb0148a498bac0091525ecf",
+      "hashes_verified": true
+    },
+    "87": {
+      "predictions": 352,
+      "blocks": 11,
+      "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+      "manifest": "4e1e2e5c54820ad3b175d264e213d73df20ade09b42e4691cc06a9eff7ded41e",
+      "hashes_verified": true
+    },
+    "88": {
+      "predictions": 880,
+      "blocks": 5,
+      "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+      "manifest": "2ccce852cc86b66cb7f1369a7f326449ad6c67c9e55efe626b04c157d84b1fdb",
+      "hashes_verified": true
+    },
+    "89": {
+      "predictions": 448,
+      "blocks": 7,
+      "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+      "manifest": "4a803c53d11909671a3f6fb99c0d0b955aab44d6e4dd663d1a2e779278277abe",
+      "hashes_verified": true
+    },
+    "90": {
+      "predictions": 728,
+      "blocks": 20,
+      "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+      "manifest": "adf717b914a6af889c989d59ad34b0d44f29be37dfbd8e3471d42a8c76ed862d",
+      "hashes_verified": true
+    },
+    "91": {
+      "predictions": 352,
+      "blocks": 11,
+      "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+      "manifest": "cb77d60ff1e4e42cb94b8e5ee752f52db784ecac735e27dd0adc16fd8d02098e",
+      "hashes_verified": true
+    },
+    "92": {
+      "predictions": 352,
+      "blocks": 11,
+      "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+      "manifest": "39f325471b7cb01b66a4e4a8900d970075a4d3af821dff95259a5346ed4a1a02",
+      "hashes_verified": true
+    },
+    "93": {
+      "predictions": 2112,
+      "blocks": 44,
+      "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+      "manifest": "216c81327bbbc1e810054ddc567e1975d016eead5e4c2347511fba3a816deed1",
+      "hashes_verified": true
+    },
+    "95": {
+      "predictions": 2112,
+      "blocks": 44,
+      "revision": "f75b40e3da2003cdd6e1829b1f420ca70797c34e",
+      "manifest": "12e57d6d0e711ed3728d6200f736e867ab6c7976dd1208d16d656f5a607f71a0",
+      "hashes_verified": true
+    }
+  },
+  "total": 14376
+}

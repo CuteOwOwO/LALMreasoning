@@ -1,0 +1,2589 @@
+{
+  "order": [
+    "gold_first",
+    "gold_last"
+  ],
+  "sign": "1 correct, 0 tie, -1 wrong",
+  "counts": {
+    "text/text": {
+      "(1, 1)": 176
+    },
+    "text/sound": {
+      "(1, 1)": 127,
+      "(-1, 1)": 34,
+      "(0, 1)": 13,
+      "(-1, -1)": 1,
+      "(-1, 0)": 1
+    },
+    "sound/text": {
+      "(1, 1)": 175,
+      "(1, -1)": 1
+    },
+    "sound/sound": {
+      "(1, 1)": 168,
+      "(1, 0)": 4,
+      "(1, -1)": 1,
+      "(0, 0)": 1,
+      "(0, -1)": 1,
+      "(0, 1)": 1
+    }
+  },
+  "strict_reversals": [
+    {
+      "id": "21_26",
+      "category": "door_wood_knock",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "21_02",
+        "17_05"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          20.875
+        ],
+        "probs": [
+          0.6176895499229431,
+          0.3746476471424103
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.75
+        ],
+        "probs": [
+          0.09474854916334152,
+          0.8989492654800415
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9959527489400164,
+        "min_text": 0.9977734015332507,
+        "max_tv": 0.0018225338692596143,
+        "max_full_delta": 0.0027750134468078613,
+        "max_log_odds_delta": 0.5993892126589024
+      },
+      "smaller_abs_margin": 0.5
+    },
+    {
+      "id": "21_19",
+      "category": "door_wood_knock",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "21_02",
+        "17_05"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          20.875
+        ],
+        "probs": [
+          0.6175872087478638,
+          0.3745855689048767
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.625
+        ],
+        "probs": [
+          0.10594996809959412,
+          0.8871082067489624
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9946343949185034,
+        "min_text": 0.9911030315673627,
+        "max_tv": 0.0035390881771062456,
+        "max_full_delta": 0.006706178188323975,
+        "max_log_odds_delta": 0.5092581714553504
+      },
+      "smaller_abs_margin": 0.5
+    },
+    {
+      "id": "21_25",
+      "category": "door_wood_knock",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "21_02",
+        "17_05"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          20.875
+        ],
+        "probs": [
+          0.6177531480789185,
+          0.37468621134757996
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.25,
+          21.75
+        ],
+        "probs": [
+          0.07538484781980515,
+          0.9183754920959473
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9952618828696629,
+        "min_text": 0.9979068292900272,
+        "max_tv": 0.0026449464203641554,
+        "max_full_delta": 0.0053594112396240234,
+        "max_log_odds_delta": 0.8196138375647948
+      },
+      "smaller_abs_margin": 0.5
+    },
+    {
+      "id": "22_16",
+      "category": "keyboard_typing",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "22_06",
+        "12_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.5,
+          21.0
+        ],
+        "probs": [
+          0.6179530024528503,
+          0.3748074471950531
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.0,
+          21.625
+        ],
+        "probs": [
+          0.16339722275733948,
+          0.8297996520996094
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9976724306682769,
+        "min_text": 0.9982715454309621,
+        "max_tv": 0.0010529990500080313,
+        "max_full_delta": 0.007150709629058838,
+        "max_log_odds_delta": 0.603270329033128
+      },
+      "smaller_abs_margin": 0.5
+    },
+    {
+      "id": "13_23",
+      "category": "thunderstorm",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "13_03",
+        "24_02"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.625
+        ],
+        "probs": [
+          0.618003249168396,
+          0.3748379349708557
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.875,
+          20.625
+        ],
+        "probs": [
+          0.31795942783355713,
+          0.6731200814247131
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9916008166631034,
+        "min_text": 0.9844218641285644,
+        "max_tv": 0.007178952534539086,
+        "max_full_delta": 0.017071068286895752,
+        "max_log_odds_delta": 0.6249999999999902
+      },
+      "smaller_abs_margin": 0.5
+    },
+    {
+      "id": "21_09",
+      "category": "door_wood_knock",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "21_02",
+        "17_05"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.5,
+          21.125
+        ],
+        "probs": [
+          0.58854079246521,
+          0.40449780225753784
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.25,
+          22.25
+        ],
+        "probs": [
+          0.047188736498355865,
+          0.9478111267089844
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9916008166631034,
+        "min_text": 0.9966475415318299,
+        "max_tv": 0.005046724868726509,
+        "max_full_delta": 0.0052149295806884766,
+        "max_log_odds_delta": 0.923517096236214
+      },
+      "smaller_abs_margin": 0.375
+    },
+    {
+      "id": "12_35",
+      "category": "toilet_flush",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "22_06",
+        "12_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.0
+        ],
+        "probs": [
+          0.5888175368309021,
+          0.4046880006790161
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.375,
+          21.875
+        ],
+        "probs": [
+          0.07546978443861008,
+          0.919410228729248
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9987396552760519,
+        "min_text": 0.998688321595634,
+        "max_tv": 0.00047158002795992537,
+        "max_full_delta": 0.010480880737304688,
+        "max_log_odds_delta": 0.4460159090356104
+      },
+      "smaller_abs_margin": 0.375
+    },
+    {
+      "id": "00_35",
+      "category": "dog",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "00_07",
+        "19_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.0
+        ],
+        "probs": [
+          0.5887972116470337,
+          0.4046740233898163
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.75,
+          21.875
+        ],
+        "probs": [
+          0.1060931533575058,
+          0.8883070945739746
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9964266185217352,
+        "min_text": 0.992114987840243,
+        "max_tv": 0.004311630681492207,
+        "max_full_delta": 0.005788028240203857,
+        "max_log_odds_delta": 0.9993738907699825
+      },
+      "smaller_abs_margin": 0.375
+    },
+    {
+      "id": "19_12",
+      "category": "laughing",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "00_07",
+        "19_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.0
+        ],
+        "probs": [
+          0.5886769890785217,
+          0.4045914113521576
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.125,
+          21.375
+        ],
+        "probs": [
+          0.09462912380695343,
+          0.8978161811828613
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9804946737733884,
+        "min_text": 0.9921694966669813,
+        "max_tv": 0.01167482289359286,
+        "max_full_delta": 0.006618380546569824,
+        "max_log_odds_delta": 0.9244975203269785
+      },
+      "smaller_abs_margin": 0.375
+    },
+    {
+      "id": "13_38",
+      "category": "thunderstorm",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "13_03",
+        "24_02"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.0
+        ],
+        "probs": [
+          0.5889909267425537,
+          0.4048071801662445
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.375,
+          21.375
+        ],
+        "probs": [
+          0.11848758906126022,
+          0.8755114674568176
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9958396230414035,
+        "min_text": 0.9981990122160227,
+        "max_tv": 0.0023593891746192613,
+        "max_full_delta": 0.004352688789367676,
+        "max_log_odds_delta": 0.8396368458485632
+      },
+      "smaller_abs_margin": 0.375
+    },
+    {
+      "id": "07_14",
+      "category": "rain",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "07_07",
+        "10_06"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.5,
+          21.125
+        ],
+        "probs": [
+          0.58900386095047,
+          0.40481603145599365
+        ],
+        "top": "David",
+        "tokens": 209,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.375,
+          21.125
+        ],
+        "probs": [
+          0.31813108921051025,
+          0.6734834909439087
+        ],
+        "top": "Ben",
+        "tokens": 209,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9967569150667275,
+        "min_text": 0.9964850149740694,
+        "max_tv": 0.0005308262766485773,
+        "max_full_delta": 0.005466938018798828,
+        "max_log_odds_delta": 0.09163258031389443
+      },
+      "smaller_abs_margin": 0.375
+    },
+    {
+      "id": "12_09",
+      "category": "toilet_flush",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "22_06",
+        "12_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.875
+        ],
+        "probs": [
+          0.5578276515007019,
+          0.4344366192817688
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.25,
+          21.375
+        ],
+        "probs": [
+          0.10594817996025085,
+          0.887093186378479
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9986483155546975,
+        "min_text": 0.9978499283411076,
+        "max_tv": 0.0013027946196859943,
+        "max_full_delta": 0.006581127643585205,
+        "max_log_odds_delta": 0.9325334764234121
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "12_30",
+      "category": "toilet_flush",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "22_06",
+        "12_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5584155917167664,
+          0.43489447236061096
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.875
+        ],
+        "probs": [
+          0.08469230681657791,
+          0.9105281233787537
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.998392036102886,
+        "min_text": 0.9984641046480943,
+        "max_tv": 0.0005283119480472781,
+        "max_full_delta": 0.006221652030944824,
+        "max_log_odds_delta": 0.39885902151311825
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "22_30",
+      "category": "keyboard_typing",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "22_06",
+        "12_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.125
+        ],
+        "probs": [
+          0.5582064390182495,
+          0.4347316026687622
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.625,
+          21.75
+        ],
+        "probs": [
+          0.1060563400387764,
+          0.8879988193511963
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.996937030543936,
+        "min_text": 0.9981818315344717,
+        "max_tv": 0.0018804099209111574,
+        "max_full_delta": 0.008093476295471191,
+        "max_log_odds_delta": 0.9530543438677794
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "22_23",
+      "category": "keyboard_typing",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "22_06",
+        "12_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.5,
+          21.25
+        ],
+        "probs": [
+          0.5585330128669739,
+          0.4349859654903412
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.875,
+          21.75
+        ],
+        "probs": [
+          0.13212455809116364,
+          0.8615603446960449
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9963608344434777,
+        "min_text": 0.9966160693953208,
+        "max_tv": 0.0007567595294356448,
+        "max_full_delta": 0.016336381435394287,
+        "max_log_odds_delta": 0.2819858959600978
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "12_31",
+      "category": "toilet_flush",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "22_06",
+        "12_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5584431290626526,
+          0.4349159598350525
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          18.5,
+          22.0
+        ],
+        "probs": [
+          0.029184909537434578,
+          0.9664714932441711
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.998129434281607,
+        "min_text": 0.9979869381465767,
+        "max_tv": 0.0007113378971364149,
+        "max_full_delta": 0.00511324405670166,
+        "max_log_odds_delta": 0.4427240212378152
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "00_18",
+      "category": "dog",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "00_07",
+        "19_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.125
+        ],
+        "probs": [
+          0.5585111975669861,
+          0.4349689483642578
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.0,
+          21.75
+        ],
+        "probs": [
+          0.14709635078907013,
+          0.8464811444282532
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9969391451386461,
+        "min_text": 0.9957479048164289,
+        "max_tv": 0.001410106345198445,
+        "max_full_delta": 0.004837632179260254,
+        "max_log_odds_delta": 0.40374110952964504
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "13_20",
+      "category": "thunderstorm",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "13_03",
+        "24_02"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.875
+        ],
+        "probs": [
+          0.5585153698921204,
+          0.43497219681739807
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.125
+        ],
+        "probs": [
+          0.16339533030986786,
+          0.8297900557518005
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.991644028033074,
+        "min_text": 0.9952882853289616,
+        "max_tv": 0.003644257295887321,
+        "max_full_delta": 0.004604995250701904,
+        "max_log_odds_delta": 0.576592827029633
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "13_13",
+      "category": "thunderstorm",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "13_03",
+        "24_02"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.875
+        ],
+        "probs": [
+          0.5586060881614685,
+          0.4350428879261017
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.625,
+          20.875
+        ],
+        "probs": [
+          0.22088538110256195,
+          0.7709656953811646
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9931209102136596,
+        "min_text": 0.9960148457528528,
+        "max_tv": 0.002893935539193233,
+        "max_full_delta": 0.0020856261253356934,
+        "max_log_odds_delta": 0.5488200699287376
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "13_27",
+      "category": "thunderstorm",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "13_03",
+        "24_02"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.875
+        ],
+        "probs": [
+          0.5583478808403015,
+          0.4348417818546295
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          20.875
+        ],
+        "probs": [
+          0.20028704404830933,
+          0.792150616645813
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9939879638054174,
+        "min_text": 0.9976731959008142,
+        "max_tv": 0.0036852320953966134,
+        "max_full_delta": 0.0033881068229675293,
+        "max_log_odds_delta": 0.9529684634148099
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "03_14",
+      "category": "frog",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "03_05",
+        "08_06"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5585905313491821,
+          0.4350307583808899
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.625,
+          21.25
+        ],
+        "probs": [
+          0.16328996419906616,
+          0.8292548656463623
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9934252122394597,
+        "min_text": 0.9973720047566865,
+        "max_tv": 0.003946792517226679,
+        "max_full_delta": 0.0043582916259765625,
+        "max_log_odds_delta": 0.9209860495592954
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "03_22",
+      "category": "frog",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "03_05",
+        "08_06"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5587191581726074,
+          0.43513089418411255
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.25,
+          21.25
+        ],
+        "probs": [
+          0.11832832545042038,
+          0.8743346333503723
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9957997104670205,
+        "min_text": 0.9952498810831857,
+        "max_tv": 0.000681228436789923,
+        "max_full_delta": 0.014828264713287354,
+        "max_log_odds_delta": 0.36619535300409645
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "03_23",
+      "category": "frog",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "03_05",
+        "08_06"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.875,
+          20.625
+        ],
+        "probs": [
+          0.5579100251197815,
+          0.4345007836818695
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.625,
+          21.125
+        ],
+        "probs": [
+          0.18106524646282196,
+          0.8114781379699707
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9957469260272753,
+        "min_text": 0.9952199655916872,
+        "max_tv": 0.0010096715576707735,
+        "max_full_delta": 0.013169288635253906,
+        "max_log_odds_delta": 0.3734342761123557
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "10_27",
+      "category": "water_drops",
+      "inv": 0,
+      "rules": "sound",
+      "query": "text",
+      "example_ids": [
+        "07_07",
+        "10_06"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "sound",
+        "query": "text",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.5,
+          21.625
+        ],
+        "probs": [
+          0.2435753345489502,
+          0.7502648830413818
+        ],
+        "top": "Ben",
+        "tokens": 345,
+        "audio_segments": 2
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "sound",
+        "query": "text",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.0,
+          20.75
+        ],
+        "probs": [
+          0.5574030876159668,
+          0.4341059923171997
+        ],
+        "top": "David",
+        "tokens": 345,
+        "audio_segments": 2
+      },
+      "recognition": {
+        "min_sound": 0.9969585343125146,
+        "min_text": 0.9980068488736545,
+        "max_tv": 0.0016825398882459762,
+        "max_full_delta": 0.007293283939361572,
+        "max_log_odds_delta": 0.8073312494891525
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "06_08",
+      "category": "chirping_birds",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "20_06",
+        "06_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5580474734306335,
+          0.4346078336238861
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.625
+        ],
+        "probs": [
+          0.1059095710515976,
+          0.8867699503898621
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9749373735617657,
+        "min_text": 0.9889315892771017,
+        "max_tv": 0.013994215715335922,
+        "max_full_delta": 0.010802924633026123,
+        "max_log_odds_delta": 0.8315345006201516
+      },
+      "smaller_abs_margin": 0.25
+    },
+    {
+      "id": "21_38",
+      "category": "door_wood_knock",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "21_02",
+        "17_05"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.125
+        ],
+        "probs": [
+          0.5274370908737183,
+          0.4654615819454193
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          18.5,
+          22.25
+        ],
+        "probs": [
+          0.022876713424921036,
+          0.9727425575256348
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9980507454349735,
+        "min_text": 0.9989115910296585,
+        "max_tv": 0.0010826916160205746,
+        "max_full_delta": 0.005818843841552734,
+        "max_log_odds_delta": 0.8117517683732309
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "17_29",
+      "category": "coughing",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "21_02",
+        "17_05"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.125
+        ],
+        "probs": [
+          0.5275118350982666,
+          0.4655275344848633
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.75
+        ],
+        "probs": [
+          0.09474651515483856,
+          0.8989298939704895
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9969196963856426,
+        "min_text": 0.9979847283534937,
+        "max_tv": 0.001761182778240627,
+        "max_full_delta": 0.0020577311515808105,
+        "max_log_odds_delta": 0.8498277526349121
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "22_14",
+      "category": "keyboard_typing",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "22_06",
+        "12_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.25
+        ],
+        "probs": [
+          0.5275505781173706,
+          0.46556174755096436
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.0,
+          21.5
+        ],
+        "probs": [
+          0.1811695545911789,
+          0.8119456171989441
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.996937030543936,
+        "min_text": 0.9983281147276258,
+        "max_tv": 0.001626549164149409,
+        "max_full_delta": 0.007020294666290283,
+        "max_log_odds_delta": 0.7588609627193437
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "22_08",
+      "category": "keyboard_typing",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "22_06",
+        "12_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.25
+        ],
+        "probs": [
+          0.5274692177772522,
+          0.46548992395401
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.125,
+          21.625
+        ],
+        "probs": [
+          0.18120966851711273,
+          0.8121253848075867
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9954876950019506,
+        "min_text": 0.9948030341957894,
+        "max_tv": 0.0009115088029885139,
+        "max_full_delta": 0.00773930549621582,
+        "max_log_odds_delta": 0.40587473434124455
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "00_08",
+      "category": "dog",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "00_07",
+        "19_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          21.0
+        ],
+        "probs": [
+          0.5274462103843689,
+          0.4654696583747864
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.125,
+          21.5
+        ],
+        "probs": [
+          0.20039696991443634,
+          0.7925853729248047
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9943463345089285,
+        "min_text": 0.991519481609609,
+        "max_tv": 0.0037552082127798384,
+        "max_full_delta": 0.011119186878204346,
+        "max_log_odds_delta": 0.5886185468731293
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "19_08",
+      "category": "laughing",
+      "inv": 0,
+      "rules": "sound",
+      "query": "sound",
+      "example_ids": [
+        "00_07",
+        "19_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "sound",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.625,
+          21.125
+        ],
+        "probs": [
+          0.3744867146015167,
+          0.6174241900444031
+        ],
+        "top": "Ben",
+        "tokens": 461,
+        "audio_segments": 3
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "sound",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.5,
+          20.375
+        ],
+        "probs": [
+          0.5259214639663696,
+          0.46412408351898193
+        ],
+        "top": "David",
+        "tokens": 461,
+        "audio_segments": 3
+      },
+      "recognition": {
+        "min_sound": 0.9886048615190324,
+        "min_text": 0.9929757967426995,
+        "max_tv": 0.004370935223667137,
+        "max_full_delta": 0.011754095554351807,
+        "max_log_odds_delta": 0.48823659338385994
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "00_17",
+      "category": "dog",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "00_07",
+        "19_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.25
+        ],
+        "probs": [
+          0.5276630520820618,
+          0.4656609892845154
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.25,
+          21.375
+        ],
+        "probs": [
+          0.24303746223449707,
+          0.7486081123352051
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9951617129003231,
+        "min_text": 0.9934291350459603,
+        "max_tv": 0.001732577854362784,
+        "max_full_delta": 0.006123840808868408,
+        "max_log_odds_delta": 0.30782724145075324
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "19_17",
+      "category": "laughing",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "00_07",
+        "19_03"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.125
+        ],
+        "probs": [
+          0.5273590087890625,
+          0.46539267897605896
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.0,
+          21.625
+        ],
+        "probs": [
+          0.0670587345957756,
+          0.9257172346115112
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9865067407439916,
+        "min_text": 0.9912637048032604,
+        "max_tv": 0.004756964059268705,
+        "max_full_delta": 0.010890424251556396,
+        "max_log_odds_delta": 0.4395144773121151
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "24_08",
+      "category": "car_horn",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "13_03",
+        "24_02"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.0,
+          20.875
+        ],
+        "probs": [
+          0.5273725986480713,
+          0.4654046893119812
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.375,
+          21.125
+        ],
+        "probs": [
+          0.1467764526605606,
+          0.8446402549743652
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9949371245890791,
+        "min_text": 0.9921402361508831,
+        "max_tv": 0.003257691916389511,
+        "max_full_delta": 0.011780023574829102,
+        "max_log_odds_delta": 0.5365381494928556
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "13_17",
+      "category": "thunderstorm",
+      "inv": 1,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "13_03",
+        "24_02"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          21.0
+        ],
+        "probs": [
+          0.5278154611587524,
+          0.46579548716545105
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          18.875,
+          21.375
+        ],
+        "probs": [
+          0.07541909068822861,
+          0.9187926650047302
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9952180236215676,
+        "min_text": 0.9886048615190324,
+        "max_tv": 0.006613162102535226,
+        "max_full_delta": 0.010834753513336182,
+        "max_log_odds_delta": 0.8750000000000115
+      },
+      "smaller_abs_margin": 0.125
+    },
+    {
+      "id": "09_18",
+      "category": "crackling_fire",
+      "inv": 0,
+      "rules": "text",
+      "query": "sound",
+      "example_ids": [
+        "04_06",
+        "09_05"
+      ],
+      "first": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.125
+        ],
+        "probs": [
+          0.5277609825134277,
+          0.4657474458217621
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "last": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.75,
+          21.25
+        ],
+        "probs": [
+          0.18092504143714905,
+          0.8108497262001038
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "recognition": {
+        "min_sound": 0.9914675402644048,
+        "min_text": 0.9797622871569258,
+        "max_tv": 0.011705253107478997,
+        "max_full_delta": 0.019079387187957764,
+        "max_log_odds_delta": 0.8755463846675418
+      },
+      "smaller_abs_margin": 0.125
+    }
+  ]
+}

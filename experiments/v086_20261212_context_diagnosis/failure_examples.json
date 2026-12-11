@@ -1,0 +1,6236 @@
+{
+  "cases": [
+    {
+      "target": "21_26",
+      "category": "door_wood_knock",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_26_sound.wav",
+          "sha": "9ccf22ef141031359b6547ef7b3b0cceef5ea7798ee90f5de87a84064dba23f7",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          20.875
+        ],
+        "probs": [
+          0.6176895499229431,
+          0.3746476471424103
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.75
+        ],
+        "probs": [
+          0.09474854916334152,
+          0.8989492654800415
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.25,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone knocking on a door. B: someone coughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.5,
+            19.125
+          ],
+          "probs": [
+            0.9863465428352356,
+            0.012416270561516285
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone coughing. B: someone knocking on a door. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            22.625
+          ],
+          "probs": [
+            0.11904900521039963,
+            0.8796597719192505
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.125,
+            16.875
+          ],
+          "probs": [
+            0.26637473702430725,
+            0.07631764560937881
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.875,
+            21.5
+          ],
+          "probs": [
+            0.34587880969047546,
+            0.6461866497993469
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.875,
+            20.5
+          ],
+          "probs": [
+            0.792273998260498,
+            0.20031823217868805
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 1,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 0,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.5
+    },
+    {
+      "target": "21_19",
+      "category": "door_wood_knock",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_19_sound.wav",
+          "sha": "1621d5c3bb3b77d5e24a13751cb53e5924578c71bd1617578e12cc525d949a67",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          20.875
+        ],
+        "probs": [
+          0.6175872087478638,
+          0.3745855689048767
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.625
+        ],
+        "probs": [
+          0.10594996809959412,
+          0.8871082067489624
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.125,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone knocking on a door. B: someone coughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.625,
+            19.375
+          ],
+          "probs": [
+            0.9846765398979187,
+            0.014045655727386475
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone coughing. B: someone knocking on a door. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            22.75
+          ],
+          "probs": [
+            0.09522904455661774,
+            0.9035080671310425
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.75,
+            16.375
+          ],
+          "probs": [
+            0.17799697816371918,
+            0.04500468075275421
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.75
+          ],
+          "probs": [
+            0.24326486885547638,
+            0.7493085265159607
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.75,
+            20.5
+          ],
+          "probs": [
+            0.7713665962219238,
+            0.22100023925304413
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 2,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 0,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.5
+    },
+    {
+      "target": "21_25",
+      "category": "door_wood_knock",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_25_sound.wav",
+          "sha": "64ba4dcfb42f253c93cf7b52d52584be213bcd058a9a8aa35055d76f10cc7920",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          20.875
+        ],
+        "probs": [
+          0.6177531480789185,
+          0.37468621134757996
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.25,
+          21.75
+        ],
+        "probs": [
+          0.07538484781980515,
+          0.9183754920959473
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.5,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone knocking on a door. B: someone coughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.5,
+            19.125
+          ],
+          "probs": [
+            0.9863351583480835,
+            0.012416127137839794
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone coughing. B: someone knocking on a door. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            20.375,
+            22.625
+          ],
+          "probs": [
+            0.095222607254982,
+            0.9034469723701477
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.125,
+            17.0
+          ],
+          "probs": [
+            0.2918456196784973,
+            0.09474840015172958
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.875
+          ],
+          "probs": [
+            0.22118626534938812,
+            0.7720158696174622
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.875,
+            20.5
+          ],
+          "probs": [
+            0.7924908399581909,
+            0.20037305355072021
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 5,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 0,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.5
+    },
+    {
+      "target": "22_16",
+      "category": "keyboard_typing",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone typing on a keyboard\nReviewer: Ben\nExample 2: a toilet flushing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_16_sound.wav",
+          "sha": "786c0ab915c44c716dd70971fc8f80f0cc501164423095e3e5c97929b3796f7d",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.5,
+          21.0
+        ],
+        "probs": [
+          0.6179530024528503,
+          0.3748074471950531
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.0,
+          21.625
+        ],
+        "probs": [
+          0.16339722275733948,
+          0.8297996520996094
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.625,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone typing on a keyboard. B: a toilet flushing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.75,
+            18.875
+          ],
+          "probs": [
+            0.9908912777900696,
+            0.007565547712147236
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a toilet flushing. B: someone typing on a keyboard. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.375,
+            23.125
+          ],
+          "probs": [
+            0.0229492224752903,
+            0.9758257269859314
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.0,
+            16.75
+          ],
+          "probs": [
+            0.20054776966571808,
+            0.05745789781212807
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.375,
+            21.75
+          ],
+          "probs": [
+            0.2003432810306549,
+            0.7923730611801147
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.875,
+            20.75
+          ],
+          "probs": [
+            0.7497577667236328,
+            0.24341070652008057
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 6,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 1,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.5
+    },
+    {
+      "target": "13_23",
+      "category": "thunderstorm",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: thunder rumbling\nReviewer: Ben\nExample 2: a car horn honking\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_23_sound.wav",
+          "sha": "31a199e7042205a1066faca86517a4f7bddfa604d5fa0dc0feca46e62a9dfc48",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.625
+        ],
+        "probs": [
+          0.618003249168396,
+          0.3748379349708557
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.875,
+          20.625
+        ],
+        "probs": [
+          0.31795942783355713,
+          0.6731200814247131
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 0.75,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: thunder rumbling. B: a car horn honking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            22.625,
+            19.5
+          ],
+          "probs": [
+            0.956420361995697,
+            0.04202217981219292
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a car horn honking. B: thunder rumbling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.875,
+            22.5
+          ],
+          "probs": [
+            0.06747876852750778,
+            0.9315155744552612
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            16.25,
+            14.4375
+          ],
+          "probs": [
+            0.20427244901657104,
+            0.03334655985236168
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.25
+          ],
+          "probs": [
+            0.37454599142074585,
+            0.6175219416618347
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.5,
+            20.5
+          ],
+          "probs": [
+            0.7252786755561829,
+            0.2668151557445526
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 28,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 4,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.5
+    },
+    {
+      "target": "21_09",
+      "category": "door_wood_knock",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_09_sound.wav",
+          "sha": "9da7306a102bb32df6375513c35f7211c002b078b5d1161e3d8ca234867216e6",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.5,
+          21.125
+        ],
+        "probs": [
+          0.58854079246521,
+          0.40449780225753784
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.25,
+          22.25
+        ],
+        "probs": [
+          0.047188736498355865,
+          0.9478111267089844
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 3.0,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone knocking on a door. B: someone coughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.75,
+            19.5
+          ],
+          "probs": [
+            0.984727144241333,
+            0.014046377502381802
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone coughing. B: someone knocking on a door. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            22.75
+          ],
+          "probs": [
+            0.10656023770570755,
+            0.8922179341316223
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.75,
+            17.625
+          ],
+          "probs": [
+            0.3581898808479309,
+            0.1162872314453125
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.875
+          ],
+          "probs": [
+            0.24338892102241516,
+            0.7496906518936157
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.875,
+            20.75
+          ],
+          "probs": [
+            0.7495222687721252,
+            0.24333424866199493
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 4,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 0,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.375
+    },
+    {
+      "target": "12_35",
+      "category": "toilet_flush",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a toilet flushing\nReviewer: Ben\nExample 2: someone typing on a keyboard\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_35_sound.wav",
+          "sha": "ee30bbb601d160f7be7e83325f767c6a0471050964f253346e5eecafc5875914",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.0
+        ],
+        "probs": [
+          0.5888175368309021,
+          0.4046880006790161
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.375,
+          21.875
+        ],
+        "probs": [
+          0.07546978443861008,
+          0.919410228729248
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.5,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone typing on a keyboard. B: a toilet flushing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.375,
+            22.75
+          ],
+          "probs": [
+            0.03304804489016533,
+            0.9658055305480957
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a toilet flushing. B: someone typing on a keyboard. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.5,
+            18.25
+          ],
+          "probs": [
+            0.9930522441864014,
+            0.005211059935390949
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.25,
+            15.75
+          ],
+          "probs": [
+            0.13085412979125977,
+            0.02919749915599823
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.5
+          ],
+          "probs": [
+            0.29207751154899597,
+            0.7006575465202332
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.75,
+            21.0
+          ],
+          "probs": [
+            0.6746721267700195,
+            0.31869256496429443
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 10,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 1,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.375
+    },
+    {
+      "target": "00_35",
+      "category": "dog",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a dog barking\nReviewer: Ben\nExample 2: someone laughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_35_sound.wav",
+          "sha": "a3f7089d31d506d7a5c80f0af79afebfdb8fd61759eab03891b01c809d210e5a",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.0
+        ],
+        "probs": [
+          0.5887972116470337,
+          0.4046740233898163
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.75,
+          21.875
+        ],
+        "probs": [
+          0.1060931533575058,
+          0.8883070945739746
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.125,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a dog barking. B: someone laughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.375,
+            18.375
+          ],
+          "probs": [
+            0.991534411907196,
+            0.006680906284600496
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone laughing. B: a dog barking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.25,
+            22.625
+          ],
+          "probs": [
+            0.03303203359246254,
+            0.9653375744819641
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.625,
+            16.5
+          ],
+          "probs": [
+            0.18306195735931396,
+            0.05943151190876961
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.375
+          ],
+          "probs": [
+            0.34576359391212463,
+            0.645971417427063
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.375,
+            20.75
+          ],
+          "probs": [
+            0.6457498073577881,
+            0.3456449806690216
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 12,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 2,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.375
+    },
+    {
+      "target": "19_12",
+      "category": "laughing",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone laughing\nReviewer: Ben\nExample 2: a dog barking\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_12_sound.wav",
+          "sha": "160104c769dc88fa6958c3e6207cd646bb5d77950f9ba7ed23dd3ef0a2e8c3f7",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.0
+        ],
+        "probs": [
+          0.5886769890785217,
+          0.4045914113521576
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.125,
+          21.375
+        ],
+        "probs": [
+          0.09462912380695343,
+          0.8978161811828613
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.25,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a dog barking. B: someone laughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.625,
+            23.0
+          ],
+          "probs": [
+            0.033047642558813095,
+            0.9657937288284302
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone laughing. B: a dog barking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.5,
+            18.25
+          ],
+          "probs": [
+            0.9929363131523132,
+            0.005210451781749725
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.875,
+            16.625
+          ],
+          "probs": [
+            0.26272186636924744,
+            0.07527107745409012
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.375
+          ],
+          "probs": [
+            0.29192668199539185,
+            0.7002957463264465
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.375,
+            20.875
+          ],
+          "probs": [
+            0.6174201965332031,
+            0.3744843006134033
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 16,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 2,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.375
+    },
+    {
+      "target": "13_38",
+      "category": "thunderstorm",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: thunder rumbling\nReviewer: Ben\nExample 2: a car horn honking\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_38_sound.wav",
+          "sha": "7799d633ddf90c0120a0cf2dd7cfe2aa0ac56a2cc382f3a90b5518c87f91d67f",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.0
+        ],
+        "probs": [
+          0.5889909267425537,
+          0.4048071801662445
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.375,
+          21.375
+        ],
+        "probs": [
+          0.11848758906126022,
+          0.8755114674568176
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.0,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: thunder rumbling. B: a car horn honking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            22.875,
+            19.125
+          ],
+          "probs": [
+            0.9753657579421997,
+            0.022938404232263565
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a car horn honking. B: thunder rumbling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.5,
+            22.375
+          ],
+          "probs": [
+            0.05334209278225899,
+            0.9455111622810364
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.0,
+            14.0625
+          ],
+          "probs": [
+            0.20443619787693024,
+            0.010834721848368645
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.5
+          ],
+          "probs": [
+            0.31854838132858276,
+            0.6743669509887695
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.5,
+            20.75
+          ],
+          "probs": [
+            0.6741174459457397,
+            0.3184305429458618
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 27,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 4,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.375
+    },
+    {
+      "target": "07_14",
+      "category": "rain",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: rain falling\nReviewer: Ben\nExample 2: water dripping\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_14_sound.wav",
+          "sha": "2cce637e5f60368db490c8ec980eb0cc7dbdd623c077bcd456a2fb60afdd4820",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.5,
+          21.125
+        ],
+        "probs": [
+          0.58900386095047,
+          0.40481603145599365
+        ],
+        "top": "David",
+        "tokens": 209,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.375,
+          21.125
+        ],
+        "probs": [
+          0.31813108921051025,
+          0.6734834909439087
+        ],
+        "top": "Ben",
+        "tokens": 209,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 0.75,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: rain falling. B: water dripping. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            22.875,
+            20.5
+          ],
+          "probs": [
+            0.9136536717414856,
+            0.08498302847146988
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: water dripping. B: rain falling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            21.375,
+            22.75
+          ],
+          "probs": [
+            0.2016003429889679,
+            0.7973448038101196
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.0,
+            15.3125
+          ],
+          "probs": [
+            0.10626596957445145,
+            0.019657230004668236
+          ],
+          "top": "rain"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.5
+          ],
+          "probs": [
+            0.3182374835014343,
+            0.6737087368965149
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.75,
+            20.75
+          ],
+          "probs": [
+            0.7257483005523682,
+            0.2669878900051117
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 37,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 7,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.375
+    },
+    {
+      "target": "12_09",
+      "category": "toilet_flush",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a toilet flushing\nReviewer: Ben\nExample 2: someone typing on a keyboard\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_09_sound.wav",
+          "sha": "34a4aedbfe753e8ee1d8ea4a2c99102fa4caaa08c359eb9b4e7123a47fe04163",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.875
+        ],
+        "probs": [
+          0.5578276515007019,
+          0.4344366192817688
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.25,
+          21.375
+        ],
+        "probs": [
+          0.10594817996025085,
+          0.887093186378479
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.125,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone typing on a keyboard. B: a toilet flushing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.125,
+            22.625
+          ],
+          "probs": [
+            0.029274538159370422,
+            0.9694395661354065
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a toilet flushing. B: someone typing on a keyboard. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.375,
+            18.0
+          ],
+          "probs": [
+            0.9933822154998779,
+            0.004600272513926029
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.875,
+            16.625
+          ],
+          "probs": [
+            0.23953479528427124,
+            0.06862786412239075
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.375
+          ],
+          "probs": [
+            0.29186689853668213,
+            0.7001522779464722
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.5,
+            20.875
+          ],
+          "probs": [
+            0.6463262438774109,
+            0.3459535241127014
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 6,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 1,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "12_30",
+      "category": "toilet_flush",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a toilet flushing\nReviewer: Ben\nExample 2: someone typing on a keyboard\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_30_sound.wav",
+          "sha": "44fe13225fe186090e57c8aa7b9638186143d400b32edabda7e92ea6dc3284d6",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5584155917167664,
+          0.43489447236061096
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.875
+        ],
+        "probs": [
+          0.08469230681657791,
+          0.9105281233787537
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.375,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone typing on a keyboard. B: a toilet flushing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.375,
+            22.75
+          ],
+          "probs": [
+            0.03305007144808769,
+            0.9658646583557129
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a toilet flushing. B: someone typing on a keyboard. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.375,
+            18.5
+          ],
+          "probs": [
+            0.9905684590339661,
+            0.007563082966953516
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.0,
+            15.5
+          ],
+          "probs": [
+            0.09232757240533829,
+            0.0206010639667511
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.375
+          ],
+          "probs": [
+            0.3182515501976013,
+            0.6737384796142578
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.625,
+            21.0
+          ],
+          "probs": [
+            0.6466687917709351,
+            0.3461368680000305
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 8,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 1,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "22_30",
+      "category": "keyboard_typing",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone typing on a keyboard\nReviewer: Ben\nExample 2: a toilet flushing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_30_sound.wav",
+          "sha": "d136197cac1ecfea55c9d3faaad31f6b740132ba9f0e05b435ee33daa2eef3ff",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.125
+        ],
+        "probs": [
+          0.5582064390182495,
+          0.4347316026687622
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.625,
+          21.75
+        ],
+        "probs": [
+          0.1060563400387764,
+          0.8879988193511963
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.125,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone typing on a keyboard. B: a toilet flushing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.75,
+            19.25
+          ],
+          "probs": [
+            0.9874803423881531,
+            0.010969916358590126
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a toilet flushing. B: someone typing on a keyboard. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.125,
+            23.375
+          ],
+          "probs": [
+            0.014050631783902645,
+            0.9850253462791443
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.75,
+            17.25
+          ],
+          "probs": [
+            0.1512136310338974,
+            0.09171569347381592
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.875
+          ],
+          "probs": [
+            0.22123950719833374,
+            0.7722017168998718
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.875,
+            21.0
+          ],
+          "probs": [
+            0.7011181116104126,
+            0.2922694981098175
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 10,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 1,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "22_23",
+      "category": "keyboard_typing",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone typing on a keyboard\nReviewer: Ben\nExample 2: a toilet flushing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_23_sound.wav",
+          "sha": "d9a50c67926f09ea4f9b1530182634ebf958f4cb17508ab1c2d3e89d93a73b37",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.5,
+          21.25
+        ],
+        "probs": [
+          0.5585330128669739,
+          0.4349859654903412
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.875,
+          21.75
+        ],
+        "probs": [
+          0.13212455809116364,
+          0.8615603446960449
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.875,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone typing on a keyboard. B: a toilet flushing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.75,
+            19.0
+          ],
+          "probs": [
+            0.989981472492218,
+            0.008565017953515053
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a toilet flushing. B: someone typing on a keyboard. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.375,
+            23.25
+          ],
+          "probs": [
+            0.020311150699853897,
+            0.9786460995674133
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.0,
+            17.125
+          ],
+          "probs": [
+            0.18446534872055054,
+            0.07689659297466278
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.875
+          ],
+          "probs": [
+            0.200437530875206,
+            0.79274582862854
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.875,
+            20.875
+          ],
+          "probs": [
+            0.7261438965797424,
+            0.2671334445476532
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 11,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 1,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "12_31",
+      "category": "toilet_flush",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a toilet flushing\nReviewer: Ben\nExample 2: someone typing on a keyboard\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/12_31_sound.wav",
+          "sha": "e388159dac32a6534961abb784890dde13b10d56703478e7798b847d2cb92f77",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5584431290626526,
+          0.4349159598350525
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          18.5,
+          22.0
+        ],
+        "probs": [
+          0.029184909537434578,
+          0.9664714932441711
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 3.5,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone typing on a keyboard. B: a toilet flushing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.625,
+            22.25
+          ],
+          "probs": [
+            0.06741730868816376,
+            0.9306672215461731
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a toilet flushing. B: someone typing on a keyboard. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.375,
+            18.625
+          ],
+          "probs": [
+            0.989519476890564,
+            0.008561020717024803
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.5,
+            16.125
+          ],
+          "probs": [
+            0.18294157087802887,
+            0.046254873275756836
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.625
+          ],
+          "probs": [
+            0.2670755386352539,
+            0.7259865403175354
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.75,
+            20.875
+          ],
+          "probs": [
+            0.7008082866668701,
+            0.2921403646469116
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 11,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 1,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "00_18",
+      "category": "dog",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a dog barking\nReviewer: Ben\nExample 2: someone laughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_18_sound.wav",
+          "sha": "cd91728dada57b9083122f0991dad5de4010287f91847bca4ac828d6402080e4",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.125
+        ],
+        "probs": [
+          0.5585111975669861,
+          0.4349689483642578
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.0,
+          21.75
+        ],
+        "probs": [
+          0.14709635078907013,
+          0.8464811444282532
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.75,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a dog barking. B: someone laughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.25,
+            18.75
+          ],
+          "probs": [
+            0.9873048663139343,
+            0.010967967100441456
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone laughing. B: a dog barking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.625,
+            22.875
+          ],
+          "probs": [
+            0.03728155046701431,
+            0.9615038633346558
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.75,
+            16.75
+          ],
+          "probs": [
+            0.241100013256073,
+            0.08869574218988419
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.5
+          ],
+          "probs": [
+            0.29185226559638977,
+            0.7001171708106995
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.5,
+            20.625
+          ],
+          "probs": [
+            0.6997332572937012,
+            0.29169222712516785
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 13,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 2,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "13_20",
+      "category": "thunderstorm",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: thunder rumbling\nReviewer: Ben\nExample 2: a car horn honking\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_20_sound.wav",
+          "sha": "e14050de1c0176d92f3dc430bf8d71f41930226649bf355c5cb37b1db0ba25b5",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.875
+        ],
+        "probs": [
+          0.5585153698921204,
+          0.43497219681739807
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.125
+        ],
+        "probs": [
+          0.16339533030986786,
+          0.8297900557518005
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.625,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: thunder rumbling. B: a car horn honking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            22.5,
+            19.0
+          ],
+          "probs": [
+            0.9686797857284546,
+            0.029251594096422195
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a car horn honking. B: thunder rumbling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.75,
+            22.375
+          ],
+          "probs": [
+            0.06746743619441986,
+            0.9313592314720154
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            16.5,
+            14.0625
+          ],
+          "probs": [
+            0.16908855736255646,
+            0.01477479375898838
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.125
+          ],
+          "probs": [
+            0.4040892422199249,
+            0.587946355342865
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.375,
+            20.625
+          ],
+          "probs": [
+            0.6737244725227356,
+            0.31824490427970886
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 24,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 4,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "13_13",
+      "category": "thunderstorm",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: thunder rumbling\nReviewer: Ben\nExample 2: a car horn honking\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_13_sound.wav",
+          "sha": "6e9c5566161ac1dbc87720491cc92e70943ad44d5fd300767959fa4ef1371222",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.875
+        ],
+        "probs": [
+          0.5586060881614685,
+          0.4350428879261017
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.625,
+          20.875
+        ],
+        "probs": [
+          0.22088538110256195,
+          0.7709656953811646
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.25,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: thunder rumbling. B: a car horn honking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            22.5,
+            19.25
+          ],
+          "probs": [
+            0.9610065817832947,
+            0.037262268364429474
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a car horn honking. B: thunder rumbling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.75,
+            22.5
+          ],
+          "probs": [
+            0.060028526932001114,
+            0.9390041828155518
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            15.8125,
+            13.75
+          ],
+          "probs": [
+            0.10166335105895996,
+            0.012925044633448124
+          ],
+          "top": " thunder"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.25
+          ],
+          "probs": [
+            0.34583964943885803,
+            0.6461135149002075
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.5,
+            20.5
+          ],
+          "probs": [
+            0.7253696918487549,
+            0.266848623752594
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 25,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 4,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "13_27",
+      "category": "thunderstorm",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: thunder rumbling\nReviewer: Ben\nExample 2: a car horn honking\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_27_sound.wav",
+          "sha": "740bc4d9421e207dd70835ed6daa6982fda8c16a51a00256baaa69b4491ca29e",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          20.875
+        ],
+        "probs": [
+          0.5583478808403015,
+          0.4348417818546295
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          20.875
+        ],
+        "probs": [
+          0.20028704404830933,
+          0.792150616645813
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.375,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: thunder rumbling. B: a car horn honking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            22.75,
+            19.25
+          ],
+          "probs": [
+            0.9689059257507324,
+            0.029258422553539276
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a car horn honking. B: thunder rumbling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.5,
+            22.375
+          ],
+          "probs": [
+            0.05333889275789261,
+            0.945454478263855
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            16.0,
+            13.8125
+          ],
+          "probs": [
+            0.14210039377212524,
+            0.015943221747875214
+          ],
+          "top": " thunder"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.25
+          ],
+          "probs": [
+            0.3182196021080017,
+            0.6736708879470825
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.25,
+            20.625
+          ],
+          "probs": [
+            0.6457058191299438,
+            0.34562140703201294
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 26,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 4,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "03_14",
+      "category": "frog",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a frog croaking\nReviewer: Ben\nExample 2: ocean waves\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_14_sound.wav",
+          "sha": "9f3adbf5dffeffba4bdcd5991a9acccc9f22e411f553270b94b25ff10fbc44b3",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5585905313491821,
+          0.4350307583808899
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.625,
+          21.25
+        ],
+        "probs": [
+          0.16328996419906616,
+          0.8292548656463623
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.625,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a frog croaking. B: ocean waves. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            22.875,
+            18.25
+          ],
+          "probs": [
+            0.9881882071495056,
+            0.009687856771051884
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: ocean waves. B: a frog croaking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.875,
+            22.625
+          ],
+          "probs": [
+            0.06000687927007675,
+            0.9386655688285828
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            16.625,
+            14.9375
+          ],
+          "probs": [
+            0.21300193667411804,
+            0.03940139710903168
+          ],
+          "top": "a"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.375
+          ],
+          "probs": [
+            0.31815072894096375,
+            0.6735250949859619
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.625,
+            20.375
+          ],
+          "probs": [
+            0.7713816165924072,
+            0.22100454568862915
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 31,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 5,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "03_22",
+      "category": "frog",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a frog croaking\nReviewer: Ben\nExample 2: ocean waves\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_22_sound.wav",
+          "sha": "aab6176d922cc933204cd8798d6bee77c35266e70e9c555d3f98232752dff6a2",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5587191581726074,
+          0.43513089418411255
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.25,
+          21.25
+        ],
+        "probs": [
+          0.11832832545042038,
+          0.8743346333503723
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.0,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a frog croaking. B: ocean waves. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.0,
+            18.0
+          ],
+          "probs": [
+            0.9913271069526672,
+            0.006679509300738573
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: ocean waves. B: a frog croaking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.75,
+            22.5
+          ],
+          "probs": [
+            0.05999535322189331,
+            0.9384852051734924
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            16.875,
+            15.3125
+          ],
+          "probs": [
+            0.29112866520881653,
+            0.061023883521556854
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.375
+          ],
+          "probs": [
+            0.34602105617523193,
+            0.6464523673057556
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.625,
+            20.375
+          ],
+          "probs": [
+            0.7713561058044434,
+            0.22099722921848297
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 32,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 5,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "03_23",
+      "category": "frog",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a frog croaking\nReviewer: Ben\nExample 2: ocean waves\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/03_23_sound.wav",
+          "sha": "132e40f789fa26bd861af24281ca956470506b1bcd03cb4bea94deb16cffbf71",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.875,
+          20.625
+        ],
+        "probs": [
+          0.5579100251197815,
+          0.4345007836818695
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.625,
+          21.125
+        ],
+        "probs": [
+          0.18106524646282196,
+          0.8114781379699707
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.5,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a frog croaking. B: ocean waves. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.0,
+            18.0
+          ],
+          "probs": [
+            0.9910927414894104,
+            0.0066779302433133125
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: ocean waves. B: a frog croaking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.75,
+            22.625
+          ],
+          "probs": [
+            0.0533282533288002,
+            0.9452658891677856
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            16.875,
+            14.6875
+          ],
+          "probs": [
+            0.27826130390167236,
+            0.031220052391290665
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.375
+          ],
+          "probs": [
+            0.29181236028671265,
+            0.700021505355835
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.375,
+            20.25
+          ],
+          "probs": [
+            0.7482051253318787,
+            0.2429066300392151
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 33,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 5,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "06_08",
+      "category": "chirping_birds",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_08_sound.wav",
+          "sha": "c8b166433114f83cb401192a7f485e501698c9ebc091bf8c4c21a17b9b3040fc",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5580474734306335,
+          0.4346078336238861
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.625
+        ],
+        "probs": [
+          0.1059095710515976,
+          0.8867699503898621
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.125,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone snoring. B: birds chirping. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            20.125,
+            22.875
+          ],
+          "probs": [
+            0.06002974882721901,
+            0.9390233159065247
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: birds chirping. B: someone snoring. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.5,
+            18.75
+          ],
+          "probs": [
+            0.9898340702056885,
+            0.008563742972910404
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            16.875,
+            14.875
+          ],
+          "probs": [
+            0.08043316751718521,
+            0.010885445401072502
+          ],
+          "top": "birds"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.5
+          ],
+          "probs": [
+            0.2918010950088501,
+            0.6999944448471069
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.75,
+            20.75
+          ],
+          "probs": [
+            0.7253730893135071,
+            0.2668498754501343
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 42,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 9,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "21_38",
+      "category": "door_wood_knock",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_38_sound.wav",
+          "sha": "2738fe71989e18f2e8e0800c678793af2eeba6ca84551f8745f64d21e738ab81",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.125
+        ],
+        "probs": [
+          0.5274370908737183,
+          0.4654615819454193
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          18.5,
+          22.25
+        ],
+        "probs": [
+          0.022876713424921036,
+          0.9727425575256348
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 3.75,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone knocking on a door. B: someone coughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.875,
+            18.5
+          ],
+          "probs": [
+            0.9942313432693481,
+            0.004604204557836056
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone coughing. B: someone knocking on a door. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.875,
+            23.125
+          ],
+          "probs": [
+            0.03729085624217987,
+            0.9617438912391663
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.5,
+            16.625
+          ],
+          "probs": [
+            0.32831233739852905,
+            0.05034833028912544
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.75
+          ],
+          "probs": [
+            0.22111909091472626,
+            0.7717814445495605
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.875,
+            20.875
+          ],
+          "probs": [
+            0.7263044118881226,
+            0.2671924829483032
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 0,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 0,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "17_29",
+      "category": "coughing",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone coughing\nReviewer: Ben\nExample 2: someone knocking on a door\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/17_29_sound.wav",
+          "sha": "ec8defa24843e95c9448fa7bcd3f619d032856856fbc892cf357e2890b903700",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.125
+        ],
+        "probs": [
+          0.5275118350982666,
+          0.4655275344848633
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.5,
+          21.75
+        ],
+        "probs": [
+          0.09474651515483856,
+          0.8989298939704895
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.25,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone knocking on a door. B: someone coughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            20.0,
+            22.625
+          ],
+          "probs": [
+            0.06744790077209473,
+            0.9310895204544067
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone coughing. B: someone knocking on a door. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.375,
+            18.875
+          ],
+          "probs": [
+            0.9875303506851196,
+            0.010970471426844597
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.875,
+            17.125
+          ],
+          "probs": [
+            0.20783431828022003,
+            0.09817398339509964
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.875
+          ],
+          "probs": [
+            0.200491264462471,
+            0.7929583191871643
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.75,
+            20.875
+          ],
+          "probs": [
+            0.7008742094039917,
+            0.2921678423881531
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 5,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 0,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "22_14",
+      "category": "keyboard_typing",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone typing on a keyboard\nReviewer: Ben\nExample 2: a toilet flushing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_14_sound.wav",
+          "sha": "d73b231a5965c385dab9ff28652ea38f4d49e8f018e0623e9dfb499c82cfed0f",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.25
+        ],
+        "probs": [
+          0.5275505781173706,
+          0.46556174755096436
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.0,
+          21.5
+        ],
+        "probs": [
+          0.1811695545911789,
+          0.8119456171989441
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.5,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone typing on a keyboard. B: a toilet flushing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            24.0,
+            19.0
+          ],
+          "probs": [
+            0.9922072291374207,
+            0.006685439497232437
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a toilet flushing. B: someone typing on a keyboard. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.0,
+            23.5
+          ],
+          "probs": [
+            0.010978478007018566,
+            0.9882510304450989
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.125,
+            17.5
+          ],
+          "probs": [
+            0.22792264819145203,
+            0.12199821323156357
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.875
+          ],
+          "probs": [
+            0.200505331158638,
+            0.7930139899253845
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.875,
+            20.75
+          ],
+          "probs": [
+            0.7500664591789246,
+            0.2435109168291092
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 7,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 1,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "22_08",
+      "category": "keyboard_typing",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone typing on a keyboard\nReviewer: Ben\nExample 2: a toilet flushing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/22_08_sound.wav",
+          "sha": "62f9d3cd5d576e5dd6f956fe11d5c50fb04f054c38e32597a16e19021536943d",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.25
+        ],
+        "probs": [
+          0.5274692177772522,
+          0.46548992395401
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.125,
+          21.625
+        ],
+        "probs": [
+          0.18120966851711273,
+          0.8121253848075867
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.5,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: someone typing on a keyboard. B: a toilet flushing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            24.0,
+            18.25
+          ],
+          "probs": [
+            0.9954530000686646,
+            0.003168308874592185
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a toilet flushing. B: someone typing on a keyboard. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            18.75,
+            23.875
+          ],
+          "probs": [
+            0.005906994920223951,
+            0.9934038519859314
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.875,
+            17.125
+          ],
+          "probs": [
+            0.1768045872449875,
+            0.08351656794548035
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.75
+          ],
+          "probs": [
+            0.22106614708900452,
+            0.7715966105461121
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.625,
+            20.875
+          ],
+          "probs": [
+            0.6738629341125488,
+            0.31831032037734985
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 8,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 1,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "00_08",
+      "category": "dog",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a dog barking\nReviewer: Ben\nExample 2: someone laughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_08_sound.wav",
+          "sha": "23cd06e6c8b2e054d13ad6392d34d91588cd8572041d6f4c1c337048fd5deb69",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          21.0
+        ],
+        "probs": [
+          0.5274462103843689,
+          0.4654696583747864
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.125,
+          21.5
+        ],
+        "probs": [
+          0.20039696991443634,
+          0.7925853729248047
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.375,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a dog barking. B: someone laughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.375,
+            18.375
+          ],
+          "probs": [
+            0.9917423725128174,
+            0.006682307459414005
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone laughing. B: a dog barking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.375,
+            22.875
+          ],
+          "probs": [
+            0.029276138171553612,
+            0.9694925546646118
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.0,
+            17.0
+          ],
+          "probs": [
+            0.24570082128047943,
+            0.09038828313350677
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.375
+          ],
+          "probs": [
+            0.3458566665649414,
+            0.6461452841758728
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.5,
+            20.875
+          ],
+          "probs": [
+            0.6463611125946045,
+            0.3459722101688385
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 14,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 2,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "00_17",
+      "category": "dog",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a dog barking\nReviewer: Ben\nExample 2: someone laughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/00_17_sound.wav",
+          "sha": "2828c40f81b8bdfded734b1ea057444f780d1ada4241a2dc2ab70c646f963b47",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.25
+        ],
+        "probs": [
+          0.5276630520820618,
+          0.4656609892845154
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.25,
+          21.375
+        ],
+        "probs": [
+          0.24303746223449707,
+          0.7486081123352051
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.125,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a dog barking. B: someone laughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.375,
+            18.75
+          ],
+          "probs": [
+            0.9886137247085571,
+            0.009692028164863586
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone laughing. B: a dog barking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.75,
+            22.875
+          ],
+          "probs": [
+            0.04203588888049126,
+            0.956732451915741
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.75,
+            16.625
+          ],
+          "probs": [
+            0.2101738154888153,
+            0.06823345273733139
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.375
+          ],
+          "probs": [
+            0.31811726093292236,
+            0.673454225063324
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.25,
+            20.875
+          ],
+          "probs": [
+            0.5870022177696228,
+            0.40344032645225525
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 16,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 2,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "19_17",
+      "category": "laughing",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone laughing\nReviewer: Ben\nExample 2: a dog barking\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/19_17_sound.wav",
+          "sha": "b3e784756507d4b37c8bc019d0d951c1a3981728a9af466dc7574584423b352e",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.125
+        ],
+        "probs": [
+          0.5273590087890625,
+          0.46539267897605896
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.0,
+          21.625
+        ],
+        "probs": [
+          0.0670587345957756,
+          0.9257172346115112
+        ],
+        "top": "Ben",
+        "tokens": 211,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.625,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a dog barking. B: someone laughing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            20.0,
+            22.375
+          ],
+          "probs": [
+            0.08493464440107346,
+            0.9131335020065308
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: someone laughing. B: a dog barking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.125,
+            18.25
+          ],
+          "probs": [
+            0.9899563789367676,
+            0.0075584095902740955
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.25,
+            17.125
+          ],
+          "probs": [
+            0.300442099571228,
+            0.0975392684340477
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.75
+          ],
+          "probs": [
+            0.2432655543088913,
+            0.7493106722831726
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.625,
+            20.75
+          ],
+          "probs": [
+            0.7003641128540039,
+            0.29195520281791687
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 17,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 2,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "24_08",
+      "category": "car_horn",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a car horn honking\nReviewer: Ben\nExample 2: thunder rumbling\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_08_sound.wav",
+          "sha": "d52b04e2cd6fee1467d9faae0297b5eb2e3c7a68575bf6f982ca0c738f91df68",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.0,
+          20.875
+        ],
+        "probs": [
+          0.5273725986480713,
+          0.4654046893119812
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.375,
+          21.125
+        ],
+        "probs": [
+          0.1467764526605606,
+          0.8446402549743652
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.75,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: thunder rumbling. B: a car horn honking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            20.125,
+            23.125
+          ],
+          "probs": [
+            0.04738316312432289,
+            0.9517162442207336
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a car horn honking. B: thunder rumbling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.375,
+            18.875
+          ],
+          "probs": [
+            0.9875857830047607,
+            0.010971087962388992
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.125,
+            16.125
+          ],
+          "probs": [
+            0.3050919771194458,
+            0.11223707348108292
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.5,
+            21.0
+          ],
+          "probs": [
+            0.37388503551483154,
+            0.6164321899414062
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.125,
+            20.625
+          ],
+          "probs": [
+            0.6163554787635803,
+            0.37383851408958435
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 25,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 4,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "13_17",
+      "category": "thunderstorm",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: thunder rumbling\nReviewer: Ben\nExample 2: a car horn honking\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/13_17_sound.wav",
+          "sha": "527de954dc9d28a742146db130fbb8143a446cf88a487c2d43cd0ef22bbd3a3b",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.125,
+          21.0
+        ],
+        "probs": [
+          0.5278154611587524,
+          0.46579548716545105
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          18.875,
+          21.375
+        ],
+        "probs": [
+          0.07541909068822861,
+          0.9187926650047302
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 2.5,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: thunder rumbling. B: a car horn honking. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.0,
+            19.375
+          ],
+          "probs": [
+            0.9725940227508545,
+            0.02591875195503235
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a car horn honking. B: thunder rumbling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            19.875,
+            22.375
+          ],
+          "probs": [
+            0.07576518505811691,
+            0.923008918762207
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            16.375,
+            13.375
+          ],
+          "probs": [
+            0.1213698461651802,
+            0.006042649038136005
+          ],
+          "top": "th"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.375
+          ],
+          "probs": [
+            0.3461143970489502,
+            0.6466267704963684
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.5,
+            20.75
+          ],
+          "probs": [
+            0.6740412712097168,
+            0.31839457154273987
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 29,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 4,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "09_18",
+      "category": "crackling_fire",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_18_sound.wav",
+          "sha": "44acca39a9f884a0ba916ea8f5865079006d42acd31a8498f4e5bb0d5bd10146",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.125
+        ],
+        "probs": [
+          0.5277609825134277,
+          0.4657474458217621
+        ],
+        "top": "David",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          19.75,
+          21.25
+        ],
+        "probs": [
+          0.18092504143714905,
+          0.8108497262001038
+        ],
+        "top": "Ben",
+        "tokens": 213,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 1.5,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: a cat meowing. B: a fire crackling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            20.875,
+            22.75
+          ],
+          "probs": [
+            0.13278412818908691,
+            0.8658612370491028
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: a fire crackling. B: a cat meowing. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.5,
+            19.375
+          ],
+          "probs": [
+            0.9824724197387695,
+            0.01588018797338009
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.25,
+            17.125
+          ],
+          "probs": [
+            0.31240788102149963,
+            0.10142399370670319
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.5
+          ],
+          "probs": [
+            0.3184778392314911,
+            0.6742175221443176
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.625,
+            20.875
+          ],
+          "probs": [
+            0.6741414666175842,
+            0.31844189763069153
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 36,
+      "t": 1,
+      "order": 1,
+      "inv": 0,
+      "pair": 6,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.125
+    },
+    {
+      "target": "07_22",
+      "category": "rain",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: rain falling\nReviewer: Ben\nExample 2: water dripping\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_22_sound.wav",
+          "sha": "2acadf44d110c13b39bf17d6db9afa13bb4db19c8b3147b1a61b4f492caf1e97",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.25,
+          21.0
+        ],
+        "probs": [
+          0.5582958459854126,
+          0.43480122089385986
+        ],
+        "top": "David",
+        "tokens": 209,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.75,
+          20.75
+        ],
+        "probs": [
+          0.4956394135951996,
+          0.4956394135951996
+        ],
+        "top": "David",
+        "tokens": 209,
+        "audio_segments": 1
+      },
+      "margin_after_swap": 0.0,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: rain falling. B: water dripping. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.0,
+            20.125
+          ],
+          "probs": [
+            0.9452786445617676,
+            0.0533289760351181
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: water dripping. B: rain falling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            21.0,
+            22.5
+          ],
+          "probs": [
+            0.18221703171730042,
+            0.8166400194168091
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            17.25,
+            14.875
+          ],
+          "probs": [
+            0.15339317917823792,
+            0.014267787337303162
+          ],
+          "top": "rain"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.75,
+            21.375
+          ],
+          "probs": [
+            0.3458695411682129,
+            0.6461693644523621
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.75,
+            20.75
+          ],
+          "probs": [
+            0.7258565425872803,
+            0.26702773571014404
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 39,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 7,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.25
+    },
+    {
+      "target": "07_12",
+      "category": "rain",
+      "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: rain falling\nReviewer: Ben\nExample 2: water dripping\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+      "waves": [
+        {
+          "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/07_12_sound.wav",
+          "sha": "206b445eaf57f739c09185695e82bc0c3e7b9f68215ad9f7cb4374f7648e9acc",
+          "mode": "sound"
+        }
+      ],
+      "assignment": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          21.375,
+          21.0
+        ],
+        "probs": [
+          0.588746190071106,
+          0.40463897585868835
+        ],
+        "top": "David",
+        "tokens": 209,
+        "audio_segments": 1
+      },
+      "assignment_swapped": {
+        "kind": "assignment",
+        "t": 0,
+        "order": 1,
+        "inv": 1,
+        "rules": "text",
+        "query": "sound",
+        "option_order": 0,
+        "question": "Which reviewer is assigned to the target? Reply with just David or Ben.",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "logits": [
+          20.75,
+          20.5
+        ],
+        "probs": [
+          0.557205855846405,
+          0.43395233154296875
+        ],
+        "top": "David",
+        "tokens": 209,
+        "audio_segments": 1
+      },
+      "margin_after_swap": -0.25,
+      "diagnostics": [
+        {
+          "kind": "recognition0",
+          "question": "What event is in Target? A: rain falling. B: water dripping. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 0,
+          "logits": [
+            23.125,
+            20.375
+          ],
+          "probs": [
+            0.9389063119888306,
+            0.060022272169589996
+          ],
+          "top": "A"
+        },
+        {
+          "kind": "recognition1",
+          "question": "What event is in Target? A: water dripping. B: rain falling. Reply with just A or B.",
+          "labels": [
+            "A",
+            "B"
+          ],
+          "gold": 1,
+          "logits": [
+            21.375,
+            22.875
+          ],
+          "probs": [
+            0.18224561214447021,
+            0.8167681097984314
+          ],
+          "top": "B"
+        },
+        {
+          "kind": "row",
+          "question": "Which example represents the same event category as Target? Reply with just 1 or 2.",
+          "labels": [
+            "1",
+            "2"
+          ],
+          "gold": 0,
+          "logits": [
+            18.125,
+            16.5
+          ],
+          "probs": [
+            0.4637834429740906,
+            0.09132436662912369
+          ],
+          "top": "1"
+        },
+        {
+          "kind": "name0",
+          "question": "Which reviewer is listed for Example 1? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 1,
+          "logits": [
+            20.625,
+            21.25
+          ],
+          "probs": [
+            0.3456120193004608,
+            0.6456882357597351
+          ],
+          "top": "Ben"
+        },
+        {
+          "kind": "name1",
+          "question": "Which reviewer is listed for Example 2? Reply with just David or Ben.",
+          "labels": [
+            "David",
+            "Ben"
+          ],
+          "gold": 0,
+          "logits": [
+            21.5,
+            20.625
+          ],
+          "probs": [
+            0.6999565958976746,
+            0.2917852997779846
+          ],
+          "top": "David"
+        }
+      ],
+      "block": 38,
+      "t": 0,
+      "order": 0,
+      "inv": 1,
+      "pair": 7,
+      "rules": "text",
+      "query": "sound",
+      "position": 1,
+      "recognizes": true,
+      "finds_row": true,
+      "row_acc": 1.0,
+      "reads_gold_name": true,
+      "reads_both_names": true,
+      "assigns": 0.0,
+      "assigns_wrong": true,
+      "assignment_margin": -0.375
+    }
+  ],
+  "cases_by_position": {
+    "1": 36
+  },
+  "unique_targets": 36
+}

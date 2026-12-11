@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v082_20261211_natural_counterfactual_audit/measure.py", line 76, in <module>
+    if __name__=='__main__':main()
+  File "/home/i_Angus/.local/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v082_20261211_natural_counterfactual_audit/measure.py", line 21, in main
+    resource=ensure_gpu_idle();torch.manual_seed(SEED)
+  File "/home/i_Angus/angus_LALM/experiments/v081_20261211_natural_semantic_atlas/measure.py", line 60, in ensure_gpu_idle
+    assert int(mem)<1000 and int(util)<10 and not any(line.startswith(uuid) for line in apps.splitlines()),(info,apps)
+AssertionError: ('GPU-df3ec2ab-5496-6af4-0b20-f886e2c50ecc, 3457, 90', 'GPU-4faca54b-3154-4eeb-8570-4cbcddcf39f2, 2355110, ./katago\nGPU-c4f53a63-ff3b-dc4b-e509-48734f4017e0, 1715616, ./build/go/minizero_go\nGPU-c4f53a63-ff3b-dc4b-e509-48734f4017e0, 1724988, ./build/hex/minizero_hex\nGPU-df3ec2ab-5496-6af4-0b20-f886e2c50ecc, 1715545, ./build/go/minizero_go\nGPU-df3ec2ab-5496-6af4-0b20-f886e2c50ecc, 1725029, ./build/hex/minizero_hex\n')

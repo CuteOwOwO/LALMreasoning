@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v081_20261211_natural_semantic_atlas/pack_features.py", line 32, in <module>
+    if __name__=='__main__':main()
+  File "/home/i_Angus/angus_LALM/experiments/v081_20261211_natural_semantic_atlas/pack_features.py", line 26, in main
+    assert all(np.array_equal(raw[f],packed[f][i]) for f in raw.files)
+  File "/home/i_Angus/angus_LALM/experiments/v081_20261211_natural_semantic_atlas/pack_features.py", line 26, in <genexpr>
+    assert all(np.array_equal(raw[f],packed[f][i]) for f in raw.files)
+  File "/home/i_Angus/.local/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py", line 254, in __getitem__
+    return format.read_array(bytes,
+  File "/home/i_Angus/.local/lib/python3.10/site-packages/numpy/lib/format.py", line 852, in read_array
+    array[i:i+read_count] = numpy.frombuffer(data, dtype=dtype,
+KeyboardInterrupt

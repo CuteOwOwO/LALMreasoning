@@ -1,0 +1,54 @@
+{
+  "BF16": [
+    {
+      "tv": 0.01,
+      "log_odds": 0.25,
+      "comparison": "sound_vs_text",
+      "n": 1,
+      "strong_flips": 0,
+      "strong_with_name_mass_ge_09": 0
+    },
+    {
+      "tv": 0.01,
+      "log_odds": 0.25,
+      "comparison": "sound_vs_tts",
+      "n": 6,
+      "strong_flips": 0,
+      "strong_with_name_mass_ge_09": 0
+    },
+    {
+      "tv": 0.01,
+      "log_odds": 0.25,
+      "comparison": "text_vs_tts",
+      "n": 19,
+      "strong_flips": 1,
+      "strong_with_name_mass_ge_09": 1
+    }
+  ],
+  "FP32_decoder": [
+    {
+      "tv": 0.01,
+      "log_odds": 0.25,
+      "comparison": "sound_vs_text",
+      "n": 1,
+      "strong_flips": 0,
+      "strong_with_name_mass_ge_09": 0
+    },
+    {
+      "tv": 0.01,
+      "log_odds": 0.25,
+      "comparison": "sound_vs_tts",
+      "n": 5,
+      "strong_flips": 0,
+      "strong_with_name_mass_ge_09": 0
+    },
+    {
+      "tv": 0.01,
+      "log_odds": 0.25,
+      "comparison": "text_vs_tts",
+      "n": 20,
+      "strong_flips": 1,
+      "strong_with_name_mass_ge_09": 1
+    }
+  ]
+}

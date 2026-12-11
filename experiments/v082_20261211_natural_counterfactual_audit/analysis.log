@@ -1,0 +1,54 @@
+{
+  "per_mode": {
+    "sound": {
+      "n": 200,
+      "control_qualified": 200,
+      "both_freely_named": 130,
+      "both_recognized": 121,
+      "four_cell_accuracy": 0.833984375,
+      "all_four_correct": 0.3515625,
+      "D": 1.7621084426840146,
+      "decisions": 1536
+    },
+    "text": {
+      "n": 200,
+      "control_qualified": 200,
+      "both_freely_named": 169,
+      "both_recognized": 169,
+      "four_cell_accuracy": 1.0,
+      "all_four_correct": 1.0,
+      "D": 3.391352197776238,
+      "decisions": 1536
+    },
+    "tts": {
+      "n": 200,
+      "control_qualified": 200,
+      "both_freely_named": 113,
+      "both_recognized": 113,
+      "four_cell_accuracy": 0.96484375,
+      "all_four_correct": 0.8619791666666666,
+      "D": 2.620120263348023,
+      "decisions": 1536
+    }
+  },
+  "paired": {
+    "sound_vs_text": {
+      "bf16_preselected": 38,
+      "fp32_still_matched": 34,
+      "flips": 17,
+      "robust_flips": 7
+    },
+    "sound_vs_tts": {
+      "bf16_preselected": 46,
+      "fp32_still_matched": 43,
+      "flips": 18,
+      "robust_flips": 4
+    },
+    "text_vs_tts": {
+      "bf16_preselected": 84,
+      "fp32_still_matched": 79,
+      "flips": 7,
+      "robust_flips": 2
+    }
+  }
+}

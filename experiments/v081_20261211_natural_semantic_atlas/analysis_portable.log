@@ -1,0 +1,105 @@
+{
+  "status": "complete",
+  "n": 3000,
+  "global_gate": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "per_mode": {
+    "sound": {
+      "n": 200,
+      "free_name": 164,
+      "recognized": 180,
+      "utility": {
+        "mean": 0.84,
+        "ci95": [
+          0.8183833260417807,
+          0.8614725239322534
+        ],
+        "sources": 156,
+        "n": 200
+      }
+    },
+    "text": {
+      "n": 200,
+      "free_name": 183,
+      "recognized": 200,
+      "utility": {
+        "mean": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "sources": 156,
+        "n": 200
+      }
+    },
+    "tts": {
+      "n": 200,
+      "free_name": 148,
+      "recognized": 197,
+      "utility": {
+        "mean": 0.944375,
+        "ci95": [
+          0.9291211210692639,
+          0.9594915674603174
+        ],
+        "sources": 156,
+        "n": 200
+      }
+    }
+  },
+  "matched": {
+    "sound_vs_text": {
+      "n": 38,
+      "sources": 35,
+      "concepts": 13,
+      "flips": 15,
+      "robust_flips": 6
+    },
+    "sound_vs_tts": {
+      "n": 46,
+      "sources": 44,
+      "concepts": 18,
+      "flips": 17,
+      "robust_flips": 4
+    },
+    "text_vs_tts": {
+      "n": 84,
+      "sources": 71,
+      "concepts": 25,
+      "flips": 6,
+      "robust_flips": 1
+    },
+    "cross_record_all": {
+      "n": 67,
+      "sources": 134,
+      "concepts": 25,
+      "flips": 4,
+      "robust_flips": 2
+    },
+    "cross_record_sound": {
+      "n": 50,
+      "sources": 100,
+      "concepts": 23,
+      "flips": 4,
+      "robust_flips": 0
+    },
+    "cross_record_text": {
+      "n": 62,
+      "sources": 124,
+      "concepts": 25,
+      "flips": 0,
+      "robust_flips": 0
+    },
+    "cross_record_tts": {
+      "n": 49,
+      "sources": 98,
+      "concepts": 24,
+      "flips": 7,
+      "robust_flips": 0
+    }
+  }
+}

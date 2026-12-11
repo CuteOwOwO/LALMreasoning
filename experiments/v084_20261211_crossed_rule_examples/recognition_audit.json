@@ -1,0 +1,328 @@
+{
+  "matched": 14,
+  "also_support": 11,
+  "rows": [
+    {
+      "id": "00_32",
+      "category": "dog",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "12_32",
+      "category": "toilet_flush",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "00_34",
+      "category": "dog",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "12_33",
+      "category": "toilet_flush",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "01_32",
+      "category": "pig",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "13_32",
+      "category": "thunderstorm",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "01_33",
+      "category": "pig",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "13_37",
+      "category": "thunderstorm",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "02_32",
+      "category": "cow",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "14_32",
+      "category": "crying_baby",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "02_36",
+      "category": "cow",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "14_33",
+      "category": "crying_baby",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "03_32",
+      "category": "frog",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "15_32",
+      "category": "sneezing",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "03_36",
+      "category": "frog",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "15_33",
+      "category": "sneezing",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "04_32",
+      "category": "cat",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "16_32",
+      "category": "clapping",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "04_33",
+      "category": "cat",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "16_33",
+      "category": "clapping",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "05_32",
+      "category": "sheep",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "17_32",
+      "category": "coughing",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "05_36",
+      "category": "sheep",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "17_33",
+      "category": "coughing",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "06_32",
+      "category": "chirping_birds",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "18_32",
+      "category": "footsteps",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "06_33",
+      "category": "chirping_birds",
+      "target_match": false,
+      "support_sound_named_and_recognized": false
+    },
+    {
+      "id": "18_33",
+      "category": "footsteps",
+      "target_match": false,
+      "support_sound_named_and_recognized": false
+    },
+    {
+      "id": "07_32",
+      "category": "rain",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "19_32",
+      "category": "laughing",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "07_33",
+      "category": "rain",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "19_33",
+      "category": "laughing",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "08_32",
+      "category": "sea_waves",
+      "target_match": true,
+      "support_sound_named_and_recognized": false
+    },
+    {
+      "id": "20_32",
+      "category": "snoring",
+      "target_match": false,
+      "support_sound_named_and_recognized": false
+    },
+    {
+      "id": "08_34",
+      "category": "sea_waves",
+      "target_match": false,
+      "support_sound_named_and_recognized": false
+    },
+    {
+      "id": "20_33",
+      "category": "snoring",
+      "target_match": false,
+      "support_sound_named_and_recognized": false
+    },
+    {
+      "id": "09_32",
+      "category": "crackling_fire",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "21_32",
+      "category": "door_wood_knock",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "09_33",
+      "category": "crackling_fire",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "21_33",
+      "category": "door_wood_knock",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "10_32",
+      "category": "water_drops",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "22_32",
+      "category": "keyboard_typing",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "10_33",
+      "category": "water_drops",
+      "target_match": false,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "22_33",
+      "category": "keyboard_typing",
+      "target_match": true,
+      "support_sound_named_and_recognized": true
+    },
+    {
+      "id": "11_32",
+      "category": "wind",
+      "target_match": false,
+      "support_sound_named_and_recognized": false
+    },
+    {
+      "id": "23_32",
+      "category": "glass_breaking",
+      "target_match": true,
+      "support_sound_named_and_recognized": false
+    },
+    {
+      "id": "11_33",
+      "category": "wind",
+      "target_match": false,
+      "support_sound_named_and_recognized": false
+    },
+    {
+      "id": "23_33",
+      "category": "glass_breaking",
+      "target_match": true,
+      "support_sound_named_and_recognized": false
+    }
+  ],
+  "cells": {
+    "('matched_target', 'text/text')": {
+      "n": 56,
+      "acc": 1.0
+    },
+    "('also_recognized_support', 'text/text')": {
+      "n": 44,
+      "acc": 1.0
+    },
+    "('matched_target', 'text/sound')": {
+      "n": 56,
+      "acc": 0.9107142857142857
+    },
+    "('also_recognized_support', 'text/sound')": {
+      "n": 44,
+      "acc": 0.8977272727272727
+    },
+    "('matched_target', 'sound/text')": {
+      "n": 56,
+      "acc": 0.9910714285714286
+    },
+    "('also_recognized_support', 'sound/text')": {
+      "n": 44,
+      "acc": 0.9886363636363636
+    },
+    "('matched_target', 'sound/sound')": {
+      "n": 56,
+      "acc": 0.9821428571428571
+    },
+    "('also_recognized_support', 'sound/sound')": {
+      "n": 44,
+      "acc": 0.9772727272727273
+    }
+  }
+}

@@ -1,0 +1,1067 @@
+{
+  "n": 96,
+  "passed": 78,
+  "among_passed_inverse_correct": {
+    "2": 67,
+    "1": 11
+  },
+  "among_passed_original_correct": 73,
+  "rows": [
+    {
+      "pair": 0,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 0,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 0,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 0,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 0,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 0,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 0,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 0,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 1,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 1,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 1,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 1,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": false,
+        "1": true
+      }
+    },
+    {
+      "pair": 1,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 1,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 1,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 1,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": false,
+        "1": true
+      }
+    },
+    {
+      "pair": 2,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 2,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 2,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 2,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 2,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 2,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 2,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 2,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 3,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 3,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 3,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 3,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 3,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 3,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 3,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 3,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 4,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 4,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 4,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 4,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 4,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 4,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 4,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 4,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 5,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 5,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 5,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 5,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 5,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 5,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 5,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 5,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 6,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 6,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 6,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": false,
+        "1": true
+      }
+    },
+    {
+      "pair": 6,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": false,
+        "1": true
+      }
+    },
+    {
+      "pair": 6,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 6,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 6,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 6,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 7,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 7,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 7,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 7,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 7,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 7,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 7,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": false,
+        "1": true
+      }
+    },
+    {
+      "pair": 7,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 8,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 8,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 8,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 8,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 8,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 8,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": false,
+        "1": false
+      }
+    },
+    {
+      "pair": 8,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 8,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 9,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 9,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 9,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 9,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 9,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 9,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 9,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 9,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 10,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": false,
+        "1": true
+      }
+    },
+    {
+      "pair": 10,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": false,
+        "1": true
+      }
+    },
+    {
+      "pair": 10,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 10,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 10,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 10,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 10,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 10,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 11,
+      "rep": 0,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 11,
+      "rep": 0,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": false
+      }
+    },
+    {
+      "pair": 11,
+      "rep": 0,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 11,
+      "rep": 0,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 11,
+      "rep": 1,
+      "target": 0,
+      "order": 0,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 11,
+      "rep": 1,
+      "target": 0,
+      "order": 1,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 11,
+      "rep": 1,
+      "target": 1,
+      "order": 0,
+      "all_checks_pass": true,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    },
+    {
+      "pair": 11,
+      "rep": 1,
+      "target": 1,
+      "order": 1,
+      "all_checks_pass": false,
+      "inverse_scores": {
+        "0": true,
+        "1": true
+      }
+    }
+  ]
+}

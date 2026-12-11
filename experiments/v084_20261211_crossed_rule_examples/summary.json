@@ -1,0 +1,183 @@
+{
+  "rule_query": {
+    "text/text": {
+      "accuracy": {
+        "mean": 1.0,
+        "interval": [
+          1.0,
+          1.0
+        ]
+      },
+      "n": 192,
+      "pair_means": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "both_inverses": 96,
+      "inverse_pairs": 96,
+      "gold_in_first_or_second_row": [
+        1.0,
+        1.0
+      ],
+      "globally_correct": 192,
+      "ties": 0
+    },
+    "text/sound": {
+      "accuracy": {
+        "mean": 0.8776041666666666,
+        "interval": [
+          0.8333333333333334,
+          0.9140625
+        ]
+      },
+      "n": 192,
+      "pair_means": [
+        0.9375,
+        0.90625,
+        0.90625,
+        0.90625,
+        0.875,
+        0.96875,
+        0.71875,
+        0.84375,
+        0.96875,
+        0.875,
+        0.75,
+        0.875
+      ],
+      "both_inverses": 68,
+      "inverse_pairs": 96,
+      "gold_in_first_or_second_row": [
+        0.7552083333333334,
+        1.0
+      ],
+      "globally_correct": 164,
+      "ties": 11
+    },
+    "sound/text": {
+      "accuracy": {
+        "mean": 0.9869791666666666,
+        "interval": [
+          0.9661458333333334,
+          1.0
+        ]
+      },
+      "n": 192,
+      "pair_means": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.875,
+        1.0,
+        1.0,
+        0.96875,
+        1.0,
+        1.0
+      ],
+      "both_inverses": 94,
+      "inverse_pairs": 96,
+      "gold_in_first_or_second_row": [
+        1.0,
+        0.9739583333333334
+      ],
+      "globally_correct": 189,
+      "ties": 1
+    },
+    "sound/sound": {
+      "accuracy": {
+        "mean": 0.9270833333333334,
+        "interval": [
+          0.8828125,
+          0.9661458333333334
+        ]
+      },
+      "n": 192,
+      "pair_means": [
+        1.0,
+        0.78125,
+        0.96875,
+        1.0,
+        1.0,
+        1.0,
+        0.84375,
+        0.8125,
+        0.9375,
+        0.96875,
+        0.9375,
+        0.875
+      ],
+      "both_inverses": 76,
+      "inverse_pairs": 96,
+      "gold_in_first_or_second_row": [
+        0.9427083333333334,
+        0.9114583333333334
+      ],
+      "globally_correct": 175,
+      "ties": 14
+    }
+  },
+  "text_query_advantage": {
+    "text": {
+      "mean": 0.12239583333333333,
+      "interval": [
+        0.0859375,
+        0.16666666666666666
+      ]
+    },
+    "sound": {
+      "mean": 0.059895833333333336,
+      "interval": [
+        0.020833333333333332,
+        0.10677083333333333
+      ]
+    }
+  },
+  "interaction": {
+    "mean": 0.0625,
+    "interval": [
+      0.010416666666666666,
+      0.11979166666666667
+    ]
+  },
+  "sources": 96,
+  "checks": {
+    "Example 1": {
+      "n": 192,
+      "accuracy": 1.0,
+      "global_accuracy": 1.0
+    },
+    "Example 1 reviewer": {
+      "n": 96,
+      "accuracy": 1.0,
+      "global_accuracy": 1.0
+    },
+    "Example 2": {
+      "n": 192,
+      "accuracy": 0.9817708333333334,
+      "global_accuracy": 0.9791666666666666
+    },
+    "Example 2 reviewer": {
+      "n": 96,
+      "accuracy": 1.0,
+      "global_accuracy": 1.0
+    },
+    "Target": {
+      "n": 192,
+      "accuracy": 0.9296875,
+      "global_accuracy": 0.921875
+    }
+  }
+}

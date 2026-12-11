@@ -85,5 +85,6 @@
 | v081 | [natural_semantic_atlas](v081_20261211_natural_semantic_atlas/README.md) | v064/v068/v071/v080 | 完成 | 1,000組三路；真聲／文字嚴配38對文字高11.18點，預測未勝文字滿分基線；同模態50對零強翻轉。完整向量無損備份可重做分析。 |
 | v082 | [natural_counterfactual_audit](v082_20261211_natural_counterfactual_audit/README.md) | v081 | 完成 | 同題換真實事件×正反指派共1,200輸入組合；FP32真聲／文字34對仍嚴配、7個強翻轉；四格文字全過，來源連通不作獨立顯著性推論。 |
 | v083 | [confidence_sensitivity](v083_20261211_confidence_sensitivity/README.md) | v081/v082 | 事後CPU敏感度分析完成 | 九種門檻×三比較全報；最嚴FP32文字／TTS20對仍1個強翻轉（pig），真聲跨路覆蓋不足；不是獨立新資料驗證。 |
+| v084 | [crossed_rule_examples](v084_20261211_crossed_rule_examples/README.md) | v081–083 | 完成 | 96 個來源；聲音規則讓文字測例優勢從 12.24 降至 5.99 點，排名未反轉；全位置辨識與姓名皆對仍有 2 個明確指派錯誤。 |
 
-下一個實驗版本從 v084 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v085 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

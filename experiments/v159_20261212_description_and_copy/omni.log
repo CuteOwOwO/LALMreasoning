@@ -1,0 +1,30 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  8.05it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 18.36it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+v159_20261212_description_and_copy 0
+v159_20261212_description_and_copy 1
+v159_20261212_description_and_copy 2
+v159_20261212_description_and_copy 3
+v159_20261212_description_and_copy 4
+v159_20261212_description_and_copy 5
+v159_20261212_description_and_copy 6
+v159_20261212_description_and_copy 7
+v159_20261212_description_and_copy 8
+v159_20261212_description_and_copy 9
+v159_20261212_description_and_copy 10
+v159_20261212_description_and_copy 11
+v159_20261212_description_and_copy 12
+v159_20261212_description_and_copy 13
+v159_20261212_description_and_copy 14
+v159_20261212_description_and_copy 15
+v159_20261212_description_and_copy 16
+v159_20261212_description_and_copy 17
+v159_20261212_description_and_copy 18
+v159_20261212_description_and_copy 19
+v159_20261212_description_and_copy 20
+v159_20261212_description_and_copy 21
+v159_20261212_description_and_copy 22
+v159_20261212_description_and_copy 23
+v159_20261212_description_and_copy 24
+v159_20261212_description_and_copy 25
+v159_20261212_description_and_copy completed in 918.8 seconds

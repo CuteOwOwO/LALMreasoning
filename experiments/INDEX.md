@@ -178,4 +178,8 @@
 
 | v158 | [exact_copy_replication](v158_20261212_exact_copy_replication/README.md) | v153/v155 | 完成 | 留出 68 對；三段精確複本 Omni 合成 50.0%、同類自然聲 88.5%、跨類 97.6%；兩段題重現。 |
 
-下一個實驗版本從 v159 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v159 | [description_and_copy](v159_20261212_description_and_copy/README.md) | v153/v155/v158 | 跑分中 | 20 組真人、24 對其他音，配對交叉及兩種自由描述。 |
+| v160 | [description_only_matching](v160_20261212_description_only_matching/README.md) | v159 | 待上游 | 把自由描述當文字盲配對。 |
+| v161 | [speech_speaker_rule](v161_20261212_speech_speaker_rule/README.md) | v159 | 完成 | 同詞直接辨人 50%；詞、人衝突時問人仍 86.2% 選同詞。 |
+
+下一個實驗版本從 v162 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

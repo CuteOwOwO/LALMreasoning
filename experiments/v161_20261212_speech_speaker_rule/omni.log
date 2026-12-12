@@ -1,0 +1,24 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.97it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 18.17it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+v161_20261212_speech_speaker_rule 0
+v161_20261212_speech_speaker_rule 1
+v161_20261212_speech_speaker_rule 2
+v161_20261212_speech_speaker_rule 3
+v161_20261212_speech_speaker_rule 4
+v161_20261212_speech_speaker_rule 5
+v161_20261212_speech_speaker_rule 6
+v161_20261212_speech_speaker_rule 7
+v161_20261212_speech_speaker_rule 8
+v161_20261212_speech_speaker_rule 9
+v161_20261212_speech_speaker_rule 10
+v161_20261212_speech_speaker_rule 11
+v161_20261212_speech_speaker_rule 12
+v161_20261212_speech_speaker_rule 13
+v161_20261212_speech_speaker_rule 14
+v161_20261212_speech_speaker_rule 15
+v161_20261212_speech_speaker_rule 16
+v161_20261212_speech_speaker_rule 17
+v161_20261212_speech_speaker_rule 18
+v161_20261212_speech_speaker_rule 19
+v161_20261212_speech_speaker_rule completed in 202.3 seconds

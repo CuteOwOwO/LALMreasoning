@@ -195,4 +195,8 @@
 | v169 | [decision_profile](v169_20261213_decision_profile/README.md) | v121/v126/v128/v137/v148 | 完成 | 新事件類別上依成本選模態未達門檻。解碼器讀取已知班別後收益為零。 |
 | v170 | [boundary_transfer](v170_20261213_boundary_transfer/README.md) | v159/v161/v165 | 完成 | 臨時分類可用，三個房間詞聲來源條件皆 64/64。 |
 
-下一個實驗版本從 v171 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v171 | [segmentation_by_question](v171_20261213_segmentation_by_question/README.md) | v019/v159/v169/v170 | 完成 | 逐 PCM 一致的分段近乎打平；裁切辨詞維持，背景主要轉向火聲。 |
+| v172 | [segmentation_under_masking](v172_20261213_segmentation_under_masking/README.md) | v171 | 完成 | 新背景、兩個負 SNR，對齊相較偏移 +1.04 點，未達門檻。 |
+| v173 | [shared_state_oracle](v173_20261213_shared_state_oracle/README.md) | v170/v167/v169 | 完成 | CPU 枚舉 16 個共同裝置世界，驗證校準與介入範圍均須可見。 |
+
+下一個實驗版本從 v174 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

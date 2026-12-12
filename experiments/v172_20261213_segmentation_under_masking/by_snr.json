@@ -1,0 +1,119 @@
+{
+  "-6": {
+    "correct": {
+      "whole word": 48,
+      "whole background": 45,
+      "aligned word": 46,
+      "aligned background": 44,
+      "offset word": 46,
+      "offset background": 44,
+      "crop word": 45,
+      "crop background": 34
+    },
+    "n_per_arm": 48,
+    "alignment_gain": {
+      "word": [
+        0.0,
+        -0.0625,
+        0.0625
+      ],
+      "background": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "unique_token_counts": {
+      "whole": [
+        125
+      ],
+      "aligned": [
+        125
+      ],
+      "offset": [
+        125
+      ],
+      "crop": [
+        25
+      ]
+    }
+  },
+  "-12": {
+    "correct": {
+      "whole word": 39,
+      "whole background": 46,
+      "aligned word": 38,
+      "aligned background": 44,
+      "offset word": 37,
+      "offset background": 44,
+      "crop word": 40,
+      "crop background": 34
+    },
+    "n_per_arm": 48,
+    "alignment_gain": {
+      "word": [
+        0.020833333333333332,
+        -0.0625,
+        0.10416666666666667
+      ],
+      "background": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "unique_token_counts": {
+      "whole": [
+        125
+      ],
+      "aligned": [
+        125
+      ],
+      "offset": [
+        125
+      ],
+      "crop": [
+        25
+      ]
+    }
+  },
+  "pooled": {
+    "correct": {
+      "whole word": 87,
+      "whole background": 91,
+      "aligned word": 84,
+      "aligned background": 88,
+      "offset word": 83,
+      "offset background": 88,
+      "crop word": 85,
+      "crop background": 68
+    },
+    "n_per_arm": 96,
+    "alignment_gain": {
+      "word": [
+        0.010416666666666666,
+        -0.0625,
+        0.07291666666666667
+      ],
+      "background": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "unique_token_counts": {
+      "whole": [
+        125
+      ],
+      "aligned": [
+        125
+      ],
+      "offset": [
+        125
+      ],
+      "crop": [
+        25
+      ]
+    }
+  }
+}

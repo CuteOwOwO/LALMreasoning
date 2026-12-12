@@ -140,10 +140,10 @@
 | v131 | [prequestion_audio_selection](v131_20261212_prequestion_audio_selection/README.md) | v081/v126/v128/v129 | 完成 | 用題前向量挑同類錄音。 |
 | v132 | [silence_evidence_transfer](v132_20261212_silence_evidence_transfer/README.md) | v128/v129 | 完成 | 靜音偏好與固定聲音增益的跨操作預測。 |
 | v133 | [probe_transfer_selection](v133_20261212_probe_transfer_selection/README.md) | v081/v126/v129/v131 | 完成 | 舊查表診斷能否預測新題。 |
-| v134 | [alias_grounding_and_carrier](v134_20261212_alias_grounding_and_carrier/README.md) | v126/v129/v130 | 排程 | 自選代號與文字、TTS、真聲。 |
+| v134 | [alias_grounding_and_carrier](v134_20261212_alias_grounding_and_carrier/README.md) | v126/v129/v130 | 完成 | 自選代號 66/66，直查姓名 90.2%，TTS 91.7%，真聲 82.2%。 |
 | v135 | [concept_geometry_selection](v135_20261212_concept_geometry_selection/README.md) | v081/v129/v131/v133 | 完成 | 概念典型性與文字方向檢驗。 |
-| v136 | [explicit_rule_transfer](v136_20261212_explicit_rule_transfer/README.md) | v129/v132 | 排程 | 對調規則的明示措辭檢查。 |
-| v137 | [operation_specific_ranking](v137_20261212_operation_specific_ranking/README.md) | v129/v131/v133/v136 | 等待資料 | 固定同分數或依操作挑錄音。 |
+| v136 | [explicit_rule_transfer](v136_20261212_explicit_rule_transfer/README.md) | v129/v132 | 完成 | 明示換列仍失敗，不能將反問失敗歸於音訊。 |
+| v137 | [operation_specific_ranking](v137_20261212_operation_specific_ranking/README.md) | v129/v131/v133/v136 | 完成 | 無達門檻的同事件強反轉；直查與兩步共享錄音排序。 |
 | v138 | [recognition_under_conflict](v138_20261212_recognition_under_conflict/README.md) | v126/v129/v131/v132 | 排程 | 抗文字誤導的辨識是否預測下游。 |
 | v139 | [learn_use_from_other_recordings](v139_20261212_learn_use_from_other_recordings/README.md) | v081/v129/v131/v135 | 完成 | 用其他原始來源學排序器。 |
 
@@ -154,4 +154,6 @@
 | v142 | [predeclared_negation_controls](v142_20261212_predeclared_negation_controls/README.md) | v129/v132/v136 | 排程 | 反問與兩種等價改寫，問句前置。 |
 | v143 | [prediction_increment_audit](v143_20261212_prediction_increment_audit/README.md) | v131/v133/v140 | 完成 | 八題額外診斷的姓名收益未明確勝過辨識基線。 |
 
-下一個實驗版本從 v144 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v144 | [same_name_same_model](v144_20261212_same_name_same_model/README.md) | v081/v129/v130/v140 | 完成 | 184 對逐字同名兼辨識嚴配，11 對在兩套表皆有一方勝出。 |
+
+下一個實驗版本從 v145 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

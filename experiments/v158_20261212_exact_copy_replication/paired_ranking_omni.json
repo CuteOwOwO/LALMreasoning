@@ -1,0 +1,160 @@
+{
+  "three_clips": {
+    "caption_different": {
+      "source_pairs": 16,
+      "ranking": 0.796875,
+      "ranking_interval": [
+        0.65625,
+        0.921875
+      ],
+      "mean_target_contrast": 0.2109375,
+      "mean_answer_a_log_odds": 0.96484375,
+      "held_source_centered_accuracy": 0.625
+    },
+    "caption_same": {
+      "source_pairs": 18,
+      "ranking": 0.7777777777777778,
+      "ranking_interval": [
+        0.6944444444444444,
+        0.8611111111111112
+      ],
+      "mean_target_contrast": 0.16319444444444445,
+      "mean_answer_a_log_odds": 0.9913194444444444,
+      "held_source_centered_accuracy": 0.6597222222222222
+    },
+    "contour": {
+      "source_pairs": 17,
+      "ranking": 0.6764705882352942,
+      "ranking_interval": [
+        0.5735294117647058,
+        0.7794117647058824
+      ],
+      "mean_target_contrast": 0.07352941176470588,
+      "mean_answer_a_log_odds": 1.0220588235294117,
+      "held_source_centered_accuracy": 0.5588235294117647
+    },
+    "natural_cross": {
+      "source_pairs": 21,
+      "ranking": 1.0,
+      "ranking_interval": [
+        1.0,
+        1.0
+      ],
+      "mean_target_contrast": 1.7976190476190477,
+      "mean_answer_a_log_odds": 0.3125,
+      "held_source_centered_accuracy": 0.9642857142857143
+    },
+    "natural_within": {
+      "source_pairs": 13,
+      "ranking": 1.0,
+      "ranking_interval": [
+        1.0,
+        1.0
+      ],
+      "mean_target_contrast": 0.9375,
+      "mean_answer_a_log_odds": 0.2283653846153846,
+      "held_source_centered_accuracy": 0.9615384615384616
+    },
+    "synthetic": {
+      "source_pairs": 34,
+      "ranking": 0.7867647058823529,
+      "ranking_interval": [
+        0.7058823529411765,
+        0.8602941176470589
+      ],
+      "mean_target_contrast": 0.18566176470588236,
+      "mean_answer_a_log_odds": 0.9788602941176471,
+      "held_source_centered_accuracy": 0.6470588235294118
+    },
+    "timbre": {
+      "source_pairs": 17,
+      "ranking": 0.8970588235294118,
+      "ranking_interval": [
+        0.8088235294117647,
+        0.9705882352941176
+      ],
+      "mean_target_contrast": 0.2977941176470588,
+      "mean_answer_a_log_odds": 0.9356617647058824,
+      "held_source_centered_accuracy": 0.7352941176470589
+    }
+  },
+  "two_clips": {
+    "caption_different": {
+      "source_pairs": 16,
+      "ranking": 0.8125,
+      "ranking_interval": [
+        0.703125,
+        0.921875
+      ],
+      "mean_target_contrast": 0.66015625,
+      "mean_answer_a_log_odds": 1.236328125,
+      "held_source_centered_accuracy": 0.734375
+    },
+    "caption_same": {
+      "source_pairs": 18,
+      "ranking": 0.8055555555555556,
+      "ranking_interval": [
+        0.6944444444444444,
+        0.9027777777777778
+      ],
+      "mean_target_contrast": 0.4270833333333333,
+      "mean_answer_a_log_odds": 1.1788194444444444,
+      "held_source_centered_accuracy": 0.7916666666666666
+    },
+    "contour": {
+      "source_pairs": 17,
+      "ranking": 0.8088235294117647,
+      "ranking_interval": [
+        0.7058823529411765,
+        0.9117647058823529
+      ],
+      "mean_target_contrast": 0.35661764705882354,
+      "mean_answer_a_log_odds": 1.2261029411764706,
+      "held_source_centered_accuracy": 0.6911764705882353
+    },
+    "natural_cross": {
+      "source_pairs": 21,
+      "ranking": 1.0,
+      "ranking_interval": [
+        1.0,
+        1.0
+      ],
+      "mean_target_contrast": 2.1875,
+      "mean_answer_a_log_odds": -0.7961309523809523,
+      "held_source_centered_accuracy": 1.0
+    },
+    "natural_within": {
+      "source_pairs": 13,
+      "ranking": 1.0,
+      "ranking_interval": [
+        1.0,
+        1.0
+      ],
+      "mean_target_contrast": 1.4230769230769231,
+      "mean_answer_a_log_odds": -0.6105769230769231,
+      "held_source_centered_accuracy": 1.0
+    },
+    "synthetic": {
+      "source_pairs": 34,
+      "ranking": 0.8088235294117647,
+      "ranking_interval": [
+        0.7352941176470589,
+        0.8823529411764706
+      ],
+      "mean_target_contrast": 0.5367647058823529,
+      "mean_answer_a_log_odds": 1.2058823529411764,
+      "held_source_centered_accuracy": 0.7720588235294118
+    },
+    "timbre": {
+      "source_pairs": 17,
+      "ranking": 0.8088235294117647,
+      "ranking_interval": [
+        0.6911764705882353,
+        0.9117647058823529
+      ],
+      "mean_target_contrast": 0.7169117647058824,
+      "mean_answer_a_log_odds": 1.1856617647058822,
+      "held_source_centered_accuracy": 0.8529411764705882
+    }
+  }
+}

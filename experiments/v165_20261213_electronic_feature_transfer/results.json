@@ -1,0 +1,1001 @@
+{
+  "feature": "count",
+  "single_correct": 92,
+  "single_full_vocab": 92,
+  "passed": 22,
+  "all": {
+    "raw": {
+      "accuracy": 0.78125,
+      "full_vocab": 0.78125,
+      "ranking": 0.9791666666666666,
+      "both": 0.5625
+    },
+    "cue": {
+      "accuracy": 0.6354166666666666,
+      "full_vocab": 0.6354166666666666,
+      "ranking": 0.96875,
+      "both": 0.2708333333333333
+    },
+    "irrelevant": {
+      "accuracy": 0.75,
+      "full_vocab": 0.75,
+      "ranking": 0.9583333333333334,
+      "both": 0.5
+    },
+    "self": {
+      "accuracy": 0.9583333333333334,
+      "full_vocab": 0.9583333333333334,
+      "ranking": 0.9583333333333334,
+      "both": 0.9166666666666666
+    },
+    "oracle": {
+      "accuracy": 1.0,
+      "full_vocab": 1.0,
+      "ranking": 1.0,
+      "both": 1.0
+    }
+  },
+  "passing": {
+    "raw": {
+      "accuracy": 0.7727272727272727,
+      "full_vocab": 0.7727272727272727,
+      "ranking": 0.9886363636363636,
+      "both": 0.5454545454545454
+    },
+    "cue": {
+      "accuracy": 0.6477272727272727,
+      "full_vocab": 0.6477272727272727,
+      "ranking": 0.9659090909090909,
+      "both": 0.29545454545454547
+    },
+    "irrelevant": {
+      "accuracy": 0.75,
+      "full_vocab": 0.75,
+      "ranking": 0.9659090909090909,
+      "both": 0.5
+    },
+    "self": {
+      "accuracy": 1.0,
+      "full_vocab": 1.0,
+      "ranking": 1.0,
+      "both": 1.0
+    },
+    "oracle": {
+      "accuracy": 1.0,
+      "full_vocab": 1.0,
+      "ranking": 1.0,
+      "both": 1.0
+    }
+  },
+  "differences": {
+    "cue minus raw": [
+      -0.14583333333333334,
+      -0.21875,
+      -0.08333333333333333
+    ],
+    "cue minus irrelevant": [
+      -0.11458333333333333,
+      -0.16666666666666666,
+      -0.052083333333333336
+    ],
+    "self minus raw": [
+      0.17708333333333334,
+      0.09375,
+      0.25
+    ]
+  },
+  "pairs": [
+    {
+      "id": 0,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 1,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 2,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 0.75,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 0.75,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 3,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 4,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 5,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 0.75,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 0.75,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 0.75,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 6,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 7,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 8,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 0.75,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 0.75,
+          "both": 0.0
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 9,
+      "passed": false,
+      "single_correct": 2,
+      "single_full_vocab": 2,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 0.75,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 0.75,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 0.5,
+          "both": 0.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 10,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 11,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 12,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 13,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 14,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 15,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 16,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 17,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 18,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 19,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 20,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 21,
+      "passed": false,
+      "single_correct": 2,
+      "single_full_vocab": 2,
+      "arms": {
+        "raw": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "cue": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 1.0,
+          "both": 0.0
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 0.5,
+          "full_vocab": 0.5,
+          "ranking": 0.5,
+          "both": 0.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 22,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    },
+    {
+      "id": 23,
+      "passed": true,
+      "single_correct": 4,
+      "single_full_vocab": 4,
+      "arms": {
+        "raw": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "cue": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "irrelevant": {
+          "accuracy": 0.75,
+          "full_vocab": 0.75,
+          "ranking": 1.0,
+          "both": 0.5
+        },
+        "self": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        },
+        "oracle": {
+          "accuracy": 1.0,
+          "full_vocab": 1.0,
+          "ranking": 1.0,
+          "both": 1.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "raw": {
+    "leave_pair_out_correct": 84,
+    "trials": 96,
+    "chose_a": 69,
+    "mean_a_minus_b": 0.14583333333333334,
+    "mean_target_swap": 0.46875
+  },
+  "cue": {
+    "leave_pair_out_correct": 86,
+    "trials": 96,
+    "chose_a": 83,
+    "mean_a_minus_b": 0.16536458333333334,
+    "mean_target_swap": 0.2942708333333333
+  },
+  "irrelevant": {
+    "leave_pair_out_correct": 83,
+    "trials": 96,
+    "chose_a": 72,
+    "mean_a_minus_b": 0.10546875,
+    "mean_target_swap": 0.3359375
+  }
+}

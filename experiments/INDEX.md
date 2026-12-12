@@ -187,4 +187,7 @@
 
 | v164 | [electronic_feature_screen](v164_20261213_electronic_feature_screen/README.md) | v155/v162/v163 | 完成 | 電子音三項單段屬性，僅單聲／四聲過開發門檻（23/24）。 |
 
-下一個實驗版本從 v165 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v165 | [electronic_feature_transfer](v165_20261213_electronic_feature_transfer/README.md) | v164/v162/v160 | 完成 | 留出 24 對，直接比 78.1%，提示數聲 63.5%，模型自產屬性記號 95.8%；原音配對排序 97.9%。 |
+| v166 | [feature_in_shared_context](v166_20261213_feature_in_shared_context/README.md) | v165 | 未啟動 | v165 原音超過預設 75% 上限，保留同前綴定位設計。 |
+
+下一個實驗版本從 v167 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

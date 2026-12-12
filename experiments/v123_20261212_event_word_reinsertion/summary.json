@@ -1,0 +1,257 @@
+{
+  "paired_row_flip": {
+    "total": 1552,
+    "correct_hint_right_incorrect_hint_wrong": 1331,
+    "both_hints_correct_shift": 1294,
+    "row_flip_and_both_correct_shift": 1129
+  },
+  "metrics": [
+    "exact_name",
+    "event_row",
+    "shift_column",
+    "outside"
+  ],
+  "conditions": {
+    "correct": {
+      "n": 1552,
+      "rates": [
+        0.8435013546160817,
+        0.9057246839398366,
+        0.915947487266619,
+        0.0
+      ],
+      "vs_neutral": [
+        0.38171257882593373,
+        0.4195757932903479,
+        -0.024502163486824345,
+        0.0
+      ],
+      "ci": [
+        [
+          0.36509240807567045,
+          0.40244668198129624,
+          -0.03500244982544273,
+          0.0
+        ],
+        [
+          0.39745974246049,
+          0.4362642058780886,
+          -0.013423607290893744,
+          0.0
+        ]
+      ]
+    },
+    "incorrect": {
+      "n": 1552,
+      "rates": [
+        0.03852605073492352,
+        0.053470763939909724,
+        0.916082865109216,
+        0.0
+      ],
+      "vs_neutral": [
+        -0.42326272505522433,
+        -0.43267812670957895,
+        -0.02436678564422724,
+        0.0
+      ],
+      "ci": [
+        [
+          -0.44153734520123833,
+          -0.45465569002720707,
+          -0.03526848976323891,
+          0.0
+        ],
+        [
+          -0.40359632464882433,
+          -0.4064006437992771,
+          -0.01374071553915172,
+          0.0
+        ]
+      ]
+    },
+    "neutral": {
+      "n": 1552,
+      "rates": [
+        0.4617887757901478,
+        0.48614889064948874,
+        0.9404496507534432,
+        0.0
+      ],
+      "vs_neutral": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ci": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    "original": {
+      "n": 1552,
+      "rates": [
+        0.46078251466963477,
+        0.5184115274716526,
+        0.8837149908172635,
+        0.0006313131313131313
+      ],
+      "vs_neutral": [
+        -0.0010062611205131583,
+        0.03226263682216399,
+        -0.056734659936179786,
+        0.0006313131313131313
+      ],
+      "ci": [
+        [
+          -0.032596025605762094,
+          0.01167462997958355,
+          -0.08331724596645967,
+          0.0
+        ],
+        [
+          0.027513613363643257,
+          0.054613376804614845,
+          -0.03166980996944235,
+          0.0018939393939393938
+        ]
+      ]
+    },
+    "self": {
+      "n": 1552,
+      "rates": [
+        0.744686539615121,
+        0.8174188236806974,
+        0.893958472181101,
+        0.0006313131313131313
+      ],
+      "vs_neutral": [
+        0.28289776382497317,
+        0.3312699330312087,
+        -0.04649117857234237,
+        0.0006313131313131313
+      ],
+      "ci": [
+        [
+          0.20387284610179432,
+          0.25096246239180026,
+          -0.05717188819307626,
+          0.0
+        ],
+        [
+          0.3386530246069719,
+          0.3889157697817962,
+          -0.035599394866145696,
+          0.0018939393939393938
+        ]
+      ]
+    }
+  },
+  "caption_count": 194,
+  "empty_captions": 0,
+  "caption_regex_diagnostic": {
+    "gold_only": {
+      "n": 161,
+      "top_rates": {
+        "self": [
+          0.8090062111801242,
+          0.8835403726708074,
+          0.8928571428571429,
+          0.0007763975155279503
+        ],
+        "neutral": [
+          0.45962732919254656,
+          0.4860248447204969,
+          0.9332298136645962,
+          0.0
+        ]
+      }
+    },
+    "other_or_unmatched": {
+      "n": 33,
+      "top_rates": {
+        "self": [
+          0.5303030303030303,
+          0.5984848484848485,
+          0.8863636363636364,
+          0.0
+        ],
+        "neutral": [
+          0.48863636363636365,
+          0.5037878787878788,
+          0.9696969696969697,
+          0.0
+        ]
+      }
+    }
+  },
+  "examples": [
+    {
+      "source": "188878",
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Steve | David\nsomeone knocking on a door | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nEvent description: The target depicts someone knocking on a door.\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+      "correct": "Kate",
+      "original": "Steve",
+      "new": "Kate"
+    },
+    {
+      "source": "108017",
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Ben | Kate\nsomeone coughing | David | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nEvent description: The target depicts someone coughing.\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+      "correct": "David",
+      "original": "Kate",
+      "new": "David"
+    },
+    {
+      "source": "108017",
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Ben | Kate\nsomeone coughing | David | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nEvent description: The target depicts someone coughing.\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+      "correct": "Steve",
+      "original": "Kate",
+      "new": "Steve"
+    },
+    {
+      "source": "108017",
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Ben\nsomeone coughing | Steve | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nEvent description: The target depicts someone coughing.\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+      "correct": "David",
+      "original": "Ben",
+      "new": "David"
+    },
+    {
+      "source": "108017",
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Ben\nsomeone coughing | Steve | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nEvent description: The target depicts someone coughing.\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+      "correct": "Steve",
+      "original": "Kate",
+      "new": "Steve"
+    },
+    {
+      "source": "170574",
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Peter | James\nsomeone knocking on a door | Joe | Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nEvent description: The target depicts someone knocking on a door.\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+      "correct": "Joe",
+      "original": "Peter",
+      "new": "Joe"
+    },
+    {
+      "source": "142604",
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Tony | Joe\nsomeone coughing | James | Peter\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nEvent description: The target depicts someone coughing.\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+      "correct": "James",
+      "original": "Tony",
+      "new": "James"
+    },
+    {
+      "source": "142604",
+      "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Tony | Joe\nsomeone coughing | James | Peter\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nEvent description: The target depicts someone coughing.\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+      "correct": "Peter",
+      "original": "Joe",
+      "new": "Peter"
+    }
+  ]
+}

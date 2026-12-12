@@ -30,11 +30,14 @@ scores=defaultdict(list)
 examples=[]
 source_results=defaultdict(lambda:defaultdict(list))
 source_gold={}
+by_prompt=defaultdict(dict)
 for b,items in load(HERE,'audio'):
     for j,p in items:
         score=tally(j,p)
         scores[b['pair'],j['hint']].append(score)
         source_results[j['source']][j['hint']].append(score)
+        key=(j['source'],j['row_order'],j['col_order'],j['shift'])
+        by_prompt[key][j['hint']]=score
         if j['hint']==REF:
             scores[b['pair'],'original'].append(tally(j,j['baseline']))
         if (j['hint']=='correct' and tally(j,p)[0] and not tally(j,j['baseline'])[1]
@@ -67,7 +70,17 @@ for source, v in raw.items():
 caption_audit={k:dict(n=len(ids), top_rates={condition:np.mean([source_results[source][condition]
                                                                 for source in ids],axis=(0,1)).tolist()
                                             for condition in ('self','neutral')}) for k,ids in groups.items()}
-out=dict(metrics=['exact_name','event_row','shift_column','outside'],conditions=result,
+paired_row_flip = {'total':len(by_prompt), 'correct_hint_right_incorrect_hint_wrong':0,
+                   'both_hints_correct_shift':0, 'row_flip_and_both_correct_shift':0}
+for variants in by_prompt.values():
+    assert set(variants)=={'self','neutral','correct','incorrect'}
+    right,wrong=variants['correct'],variants['incorrect']
+    flipped=right[1] and not wrong[1] and not wrong[3]
+    held_shift=right[2] and wrong[2]
+    paired_row_flip['correct_hint_right_incorrect_hint_wrong'] += int(flipped)
+    paired_row_flip['both_hints_correct_shift'] += int(held_shift)
+    paired_row_flip['row_flip_and_both_correct_shift'] += int(flipped and held_shift)
+out=dict(paired_row_flip=paired_row_flip,metrics=['exact_name','event_row','shift_column','outside'],conditions=result,
          caption_count=len(raw),empty_captions=sum(not a['phrase'] for a in raw.values()),
          caption_regex_diagnostic=caption_audit,examples=examples)
 (HERE/'summary.json').write_text(json.dumps(out,indent=2)+'\n')

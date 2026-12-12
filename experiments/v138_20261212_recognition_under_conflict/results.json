@@ -1,0 +1,388 @@
+{
+  "mean_by_prompt": {
+    "neutral": 4.780397727272727,
+    "conflict": 2.2008522727272726,
+    "congruent": 4.533238636363636
+  },
+  "n_high": 202,
+  "operations": {
+    "direct": {
+      "all": {
+        "neutral": {
+          "pairwise": 0.751010101010101,
+          "n": 990,
+          "macro_by_event_pair": 0.751010101010101,
+          "event_pair_interval": [
+            0.7065656565656565,
+            0.7994949494949495
+          ],
+          "pairwise_gain_log_odds": 0.18289420586394187,
+          "rescue_gain": 0.05893518518518518,
+          "n_rescue_pairs": 900
+        },
+        "conflict": {
+          "pairwise": 0.7075757575757575,
+          "n": 990,
+          "macro_by_event_pair": 0.7075757575757575,
+          "event_pair_interval": [
+            0.6535353535353536,
+            0.7616161616161615
+          ],
+          "pairwise_gain_log_odds": 0.15216660328914594,
+          "rescue_gain": 0.042916666666666665,
+          "n_rescue_pairs": 900
+        },
+        "erosion": {
+          "pairwise": 0.4444444444444444,
+          "n": 990,
+          "macro_by_event_pair": 0.4444444444444444,
+          "event_pair_interval": [
+            0.3727272727272727,
+            0.5202020202020202
+          ],
+          "pairwise_gain_log_odds": -0.06510351998683683,
+          "rescue_gain": -0.035787037037037034,
+          "n_rescue_pairs": 900
+        },
+        "both_hints": {
+          "pairwise": 0.7257575757575757,
+          "n": 990,
+          "macro_by_event_pair": 0.7257575757575757,
+          "event_pair_interval": [
+            0.6737247474747475,
+            0.7772853535353534
+          ],
+          "pairwise_gain_log_odds": 0.1662574906696619,
+          "rescue_gain": 0.05458333333333333,
+          "n_rescue_pairs": 900
+        },
+        "joint": {
+          "pairwise": 0.7545454545454545,
+          "n": 990,
+          "macro_by_event_pair": 0.7545454545454546,
+          "event_pair_interval": [
+            0.7101010101010101,
+            0.8020202020202021
+          ],
+          "pairwise_gain_log_odds": 0.18468330077358236,
+          "rescue_gain": 0.06175925925925926,
+          "n_rescue_pairs": 900
+        }
+      },
+      "high": {
+        "neutral": {
+          "pairwise": 0.7147093712930012,
+          "n": 843,
+          "macro_by_event_pair": 0.724876427901542,
+          "event_pair_interval": [
+            0.6788618106483404,
+            0.7698232995864274
+          ],
+          "pairwise_gain_log_odds": 0.1355530871724165,
+          "rescue_gain": 0.03709025117071094,
+          "n_rescue_pairs": 783
+        },
+        "conflict": {
+          "pairwise": 0.669632265717675,
+          "n": 843,
+          "macro_by_event_pair": 0.6790730507126055,
+          "event_pair_interval": [
+            0.6171632798446798,
+            0.7382692399162862
+          ],
+          "pairwise_gain_log_odds": 0.09996523339960213,
+          "rescue_gain": 0.01867816091954023,
+          "n_rescue_pairs": 783
+        },
+        "erosion": {
+          "pairwise": 0.49228944246737844,
+          "n": 843,
+          "macro_by_event_pair": 0.4904598208108482,
+          "event_pair_interval": [
+            0.4416876167496886,
+            0.5399652237269958
+          ],
+          "pairwise_gain_log_odds": -0.01965443206518611,
+          "rescue_gain": -0.01926351638995317,
+          "n_rescue_pairs": 783
+        },
+        "both_hints": {
+          "pairwise": 0.6880189798339265,
+          "n": 843,
+          "macro_by_event_pair": 0.6940926098888427,
+          "event_pair_interval": [
+            0.641222498962225,
+            0.7434320228541118
+          ],
+          "pairwise_gain_log_odds": 0.11631771924514088,
+          "rescue_gain": 0.031449553001277136,
+          "n_rescue_pairs": 783
+        },
+        "joint": {
+          "pairwise": 0.7176749703440095,
+          "n": 843,
+          "macro_by_event_pair": 0.725734321910121,
+          "event_pair_interval": [
+            0.6827512616653598,
+            0.7668655735436558
+          ],
+          "pairwise_gain_log_odds": 0.13753215739341554,
+          "rescue_gain": 0.04001702852277565,
+          "n_rescue_pairs": 783
+        }
+      }
+    },
+    "opposite": {
+      "all": {
+        "neutral": {
+          "pairwise": 0.5782828282828283,
+          "n": 990,
+          "macro_by_event_pair": 0.5782828282828283,
+          "event_pair_interval": [
+            0.5166666666666666,
+            0.6383838383838384
+          ],
+          "pairwise_gain_log_odds": 0.024857349235219095,
+          "rescue_gain": 0.007083333333333332,
+          "n_rescue_pairs": 900
+        },
+        "conflict": {
+          "pairwise": 0.5863636363636363,
+          "n": 990,
+          "macro_by_event_pair": 0.5863636363636364,
+          "event_pair_interval": [
+            0.5176767676767677,
+            0.6595959595959596
+          ],
+          "pairwise_gain_log_odds": 0.02923007594347276,
+          "rescue_gain": 0.010601851851851852,
+          "n_rescue_pairs": 900
+        },
+        "erosion": {
+          "pairwise": 0.5131313131313131,
+          "n": 990,
+          "macro_by_event_pair": 0.5131313131313131,
+          "event_pair_interval": [
+            0.45303030303030306,
+            0.580820707070707
+          ],
+          "pairwise_gain_log_odds": 0.003566971650670438,
+          "rescue_gain": 0.0012962962962962965,
+          "n_rescue_pairs": 900
+        },
+        "both_hints": {
+          "pairwise": 0.5843434343434344,
+          "n": 990,
+          "macro_by_event_pair": 0.5843434343434342,
+          "event_pair_interval": [
+            0.5272727272727272,
+            0.6363636363636362
+          ],
+          "pairwise_gain_log_odds": 0.027348148885920746,
+          "rescue_gain": 0.009398148148148149,
+          "n_rescue_pairs": 900
+        },
+        "joint": {
+          "pairwise": 0.5868686868686869,
+          "n": 990,
+          "macro_by_event_pair": 0.5868686868686869,
+          "event_pair_interval": [
+            0.5221969696969696,
+            0.6535353535353535
+          ],
+          "pairwise_gain_log_odds": 0.027745638617787564,
+          "rescue_gain": 0.010046296296296296,
+          "n_rescue_pairs": 900
+        }
+      },
+      "high": {
+        "neutral": {
+          "pairwise": 0.5747330960854092,
+          "n": 843,
+          "macro_by_event_pair": 0.5759203046446196,
+          "event_pair_interval": [
+            0.5197615135371983,
+            0.6300530994880309
+          ],
+          "pairwise_gain_log_odds": 0.022918466248419433,
+          "rescue_gain": 0.006671041119860017,
+          "n_rescue_pairs": 762
+        },
+        "conflict": {
+          "pairwise": 0.5865954922894425,
+          "n": 843,
+          "macro_by_event_pair": 0.5877685963516442,
+          "event_pair_interval": [
+            0.5246791996016097,
+            0.6527753887332227
+          ],
+          "pairwise_gain_log_odds": 0.028295893866581205,
+          "rescue_gain": 0.010826771653543307,
+          "n_rescue_pairs": 762
+        },
+        "erosion": {
+          "pairwise": 0.5361803084223014,
+          "n": 843,
+          "macro_by_event_pair": 0.5453159352274649,
+          "event_pair_interval": [
+            0.47941184101286843,
+            0.6141705391048998
+          ],
+          "pairwise_gain_log_odds": 0.011706492368186357,
+          "rescue_gain": 0.004046369203849519,
+          "n_rescue_pairs": 762
+        },
+        "both_hints": {
+          "pairwise": 0.5765124555160143,
+          "n": 843,
+          "macro_by_event_pair": 0.5799715188413818,
+          "event_pair_interval": [
+            0.5313786841012869,
+            0.6241299986162999
+          ],
+          "pairwise_gain_log_odds": 0.025306034293495993,
+          "rescue_gain": 0.009405074365704286,
+          "n_rescue_pairs": 762
+        },
+        "joint": {
+          "pairwise": 0.5871886120996441,
+          "n": 843,
+          "macro_by_event_pair": 0.5872807219839185,
+          "event_pair_interval": [
+            0.5278057592669465,
+            0.6469748089725258
+          ],
+          "pairwise_gain_log_odds": 0.02661073592103986,
+          "rescue_gain": 0.01017060367454068,
+          "n_rescue_pairs": 762
+        }
+      }
+    },
+    "compose": {
+      "all": {
+        "neutral": {
+          "pairwise": 0.747979797979798,
+          "n": 990,
+          "macro_by_event_pair": 0.747979797979798,
+          "event_pair_interval": [
+            0.6929292929292928,
+            0.7959595959595959
+          ],
+          "pairwise_gain_log_odds": 0.1428702606088139,
+          "rescue_gain": 0.06005291005291006,
+          "n_rescue_pairs": 945
+        },
+        "conflict": {
+          "pairwise": 0.7136363636363636,
+          "n": 990,
+          "macro_by_event_pair": 0.7136363636363635,
+          "event_pair_interval": [
+            0.655050505050505,
+            0.7671843434343434
+          ],
+          "pairwise_gain_log_odds": 0.12333421975787037,
+          "rescue_gain": 0.037962962962962955,
+          "n_rescue_pairs": 945
+        },
+        "erosion": {
+          "pairwise": 0.4717171717171717,
+          "n": 990,
+          "macro_by_event_pair": 0.47171717171717165,
+          "event_pair_interval": [
+            0.4075631313131312,
+            0.5363636363636363
+          ],
+          "pairwise_gain_log_odds": -0.04359932516203302,
+          "rescue_gain": -0.02971781305114639,
+          "n_rescue_pairs": 945
+        },
+        "both_hints": {
+          "pairwise": 0.7328282828282828,
+          "n": 990,
+          "macro_by_event_pair": 0.7328282828282829,
+          "event_pair_interval": [
+            0.6787878787878788,
+            0.7828282828282828
+          ],
+          "pairwise_gain_log_odds": 0.13404524565465376,
+          "rescue_gain": 0.04792768959435627,
+          "n_rescue_pairs": 945
+        },
+        "joint": {
+          "pairwise": 0.7393939393939394,
+          "n": 990,
+          "macro_by_event_pair": 0.7393939393939394,
+          "event_pair_interval": [
+            0.685858585858586,
+            0.7878787878787878
+          ],
+          "pairwise_gain_log_odds": 0.14002045318068787,
+          "rescue_gain": 0.05912698412698413,
+          "n_rescue_pairs": 945
+        }
+      },
+      "high": {
+        "neutral": {
+          "pairwise": 0.7230130486358244,
+          "n": 843,
+          "macro_by_event_pair": 0.7242801877219684,
+          "event_pair_interval": [
+            0.6563714917439232,
+            0.7749223542502652
+          ],
+          "pairwise_gain_log_odds": 0.1103888831220448,
+          "rescue_gain": 0.049516908212560384,
+          "n_rescue_pairs": 828
+        },
+        "conflict": {
+          "pairwise": 0.6826809015421115,
+          "n": 843,
+          "macro_by_event_pair": 0.6866994959103978,
+          "event_pair_interval": [
+            0.6151258398290361,
+            0.7479086437289563
+          ],
+          "pairwise_gain_log_odds": 0.08793645143018032,
+          "rescue_gain": 0.025060386473429952,
+          "n_rescue_pairs": 828
+        },
+        "erosion": {
+          "pairwise": 0.5100830367734283,
+          "n": 843,
+          "macro_by_event_pair": 0.5063761665359838,
+          "event_pair_interval": [
+            0.46116647832972035,
+            0.5495127454145718
+          ],
+          "pairwise_gain_log_odds": -0.0092106002587326,
+          "rescue_gain": -0.01806561996779388,
+          "n_rescue_pairs": 828
+        },
+        "both_hints": {
+          "pairwise": 0.7034400948991696,
+          "n": 843,
+          "macro_by_event_pair": 0.7028177993788725,
+          "event_pair_interval": [
+            0.6398014210310872,
+            0.7584746905412574
+          ],
+          "pairwise_gain_log_odds": 0.09990866261009616,
+          "rescue_gain": 0.03598027375201288,
+          "n_rescue_pairs": 828
+        },
+        "joint": {
+          "pairwise": 0.7129300118623962,
+          "n": 843,
+          "macro_by_event_pair": 0.7134936215272973,
+          "event_pair_interval": [
+            0.6508086501429824,
+            0.7636075101279154
+          ],
+          "pairwise_gain_log_odds": 0.1070421341850997,
+          "rescue_gain": 0.04846014492753623,
+          "n_rescue_pairs": 828
+        }
+      }
+    }
+  }
+}

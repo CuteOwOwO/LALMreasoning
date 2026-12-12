@@ -1,0 +1,174 @@
+{
+  "rows": {
+    "conditionals/sound": {
+      "goal": 0.9886363636363636,
+      "direct_gold": 0.011363636363636364,
+      "actual_direct": 0.028409090909090908,
+      "correct_shift": 1.0,
+      "outside": 0.0,
+      "n": 176
+    },
+    "conditionals/text": {
+      "goal": 1.0,
+      "direct_gold": 0.0,
+      "actual_direct": 0.0,
+      "correct_shift": 1.0,
+      "outside": 0.0,
+      "n": 176
+    },
+    "conditionals/tts": {
+      "goal": 1.0,
+      "direct_gold": 0.0,
+      "actual_direct": 0.0,
+      "correct_shift": 1.0,
+      "outside": 0.0,
+      "n": 176
+    },
+    "direct/sound": {
+      "goal": 0.7897727272727273,
+      "direct_gold": 0.7897727272727273,
+      "actual_direct": 1.0,
+      "correct_shift": 0.8068181818181818,
+      "outside": 0.0,
+      "n": 176
+    },
+    "direct/text": {
+      "goal": 0.7613636363636364,
+      "direct_gold": 0.7613636363636364,
+      "actual_direct": 1.0,
+      "correct_shift": 0.7613636363636364,
+      "outside": 0.0,
+      "n": 176
+    },
+    "direct/tts": {
+      "goal": 0.7556818181818182,
+      "direct_gold": 0.7556818181818182,
+      "actual_direct": 1.0,
+      "correct_shift": 0.7556818181818182,
+      "outside": 0.0,
+      "n": 176
+    },
+    "reverse/sound": {
+      "goal": 0.03409090909090909,
+      "direct_gold": 0.7670454545454546,
+      "actual_direct": 0.8693181818181818,
+      "correct_shift": 0.8011363636363636,
+      "outside": 0.0,
+      "n": 176
+    },
+    "reverse/text": {
+      "goal": 0.0,
+      "direct_gold": 0.7556818181818182,
+      "actual_direct": 0.9715909090909091,
+      "correct_shift": 0.7556818181818182,
+      "outside": 0.0,
+      "n": 176
+    },
+    "reverse/tts": {
+      "goal": 0.017045454545454544,
+      "direct_gold": 0.7386363636363636,
+      "actual_direct": 0.9261363636363636,
+      "correct_shift": 0.7556818181818182,
+      "outside": 0.0,
+      "n": 176
+    },
+    "swapped/sound": {
+      "goal": 0.7727272727272727,
+      "direct_gold": 0.0,
+      "actual_direct": 0.017045454545454544,
+      "correct_shift": 0.7727272727272727,
+      "outside": 0.0,
+      "n": 176
+    },
+    "swapped/text": {
+      "goal": 0.7102272727272727,
+      "direct_gold": 0.0,
+      "actual_direct": 0.0,
+      "correct_shift": 0.7102272727272727,
+      "outside": 0.0,
+      "n": 176
+    },
+    "swapped/tts": {
+      "goal": 0.7215909090909091,
+      "direct_gold": 0.0,
+      "actual_direct": 0.0,
+      "correct_shift": 0.7215909090909091,
+      "outside": 0.0,
+      "n": 176
+    }
+  },
+  "event_switches": {
+    "conditionals/sound": {
+      "both_goal": 0.9772727272727273,
+      "answer_changes": 0.9772727272727273,
+      "both_direct": 0.0,
+      "n": 88
+    },
+    "conditionals/text": {
+      "both_goal": 1.0,
+      "answer_changes": 1.0,
+      "both_direct": 0.0,
+      "n": 88
+    },
+    "conditionals/tts": {
+      "both_goal": 1.0,
+      "answer_changes": 1.0,
+      "both_direct": 0.0,
+      "n": 88
+    },
+    "direct/sound": {
+      "both_goal": 0.6590909090909091,
+      "answer_changes": 0.9659090909090909,
+      "both_direct": 0.6590909090909091,
+      "n": 88
+    },
+    "direct/text": {
+      "both_goal": 0.6704545454545454,
+      "answer_changes": 1.0,
+      "both_direct": 0.6704545454545454,
+      "n": 88
+    },
+    "direct/tts": {
+      "both_goal": 0.6477272727272727,
+      "answer_changes": 1.0,
+      "both_direct": 0.6477272727272727,
+      "n": 88
+    },
+    "reverse/sound": {
+      "both_goal": 0.0,
+      "answer_changes": 0.9090909090909091,
+      "both_direct": 0.6704545454545454,
+      "n": 88
+    },
+    "reverse/text": {
+      "both_goal": 0.0,
+      "answer_changes": 1.0,
+      "both_direct": 0.6477272727272727,
+      "n": 88
+    },
+    "reverse/tts": {
+      "both_goal": 0.0,
+      "answer_changes": 0.9659090909090909,
+      "both_direct": 0.6136363636363636,
+      "n": 88
+    },
+    "swapped/sound": {
+      "both_goal": 0.6477272727272727,
+      "answer_changes": 1.0,
+      "both_direct": 0.0,
+      "n": 88
+    },
+    "swapped/text": {
+      "both_goal": 0.5681818181818182,
+      "answer_changes": 1.0,
+      "both_direct": 0.0,
+      "n": 88
+    },
+    "swapped/tts": {
+      "both_goal": 0.6022727272727273,
+      "answer_changes": 1.0,
+      "both_direct": 0.0,
+      "n": 88
+    }
+  }
+}

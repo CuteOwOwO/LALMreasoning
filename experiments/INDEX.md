@@ -144,16 +144,20 @@
 | v135 | [concept_geometry_selection](v135_20261212_concept_geometry_selection/README.md) | v081/v129/v131/v133 | 完成 | 概念典型性與文字方向檢驗。 |
 | v136 | [explicit_rule_transfer](v136_20261212_explicit_rule_transfer/README.md) | v129/v132 | 完成 | 明示換列仍失敗，不能將反問失敗歸於音訊。 |
 | v137 | [operation_specific_ranking](v137_20261212_operation_specific_ranking/README.md) | v129/v131/v133/v136 | 完成 | 無達門檻的同事件強反轉；直查與兩步共享錄音排序。 |
-| v138 | [recognition_under_conflict](v138_20261212_recognition_under_conflict/README.md) | v126/v129/v131/v132 | 排程 | 抗文字誤導的辨識是否預測下游。 |
+| v138 | [recognition_under_conflict](v138_20261212_recognition_under_conflict/README.md) | v126/v129/v131/v132 | 完成 | 矛盾提示削弱辨識，抗干擾排序未增加預測力。 |
 | v139 | [learn_use_from_other_recordings](v139_20261212_learn_use_from_other_recordings/README.md) | v081/v129/v131/v135 | 完成 | 用其他原始來源學排序器。 |
 
 | v140 | [high_confidence_audio_examples](v140_20261212_high_confidence_audio_examples/README.md) | v126/v129/v133 | 完成 | 545 對嚴配錄音，事件分差排序 71.6%，選錄音姓名正答 +1.67 點。 |
 
 | v141 | [cross_model_audio_margin](v141_20261212_cross_model_audio_margin/README.md) | v121/v124/v126/v129 | 完成 | 7B 推理增益不能預測 Omni 的錄音排序，辨識信心可部分轉移。 |
 
-| v142 | [predeclared_negation_controls](v142_20261212_predeclared_negation_controls/README.md) | v129/v132/v136 | 排程 | 反問與兩種等價改寫，問句前置。 |
+| v142 | [predeclared_negation_controls](v142_20261212_predeclared_negation_controls/README.md) | v129/v132/v136 | 完成 | 反問三路近 0%；把相同反向映射寫成條件句後三路近 100%。 |
 | v143 | [prediction_increment_audit](v143_20261212_prediction_increment_audit/README.md) | v131/v133/v140 | 完成 | 八題額外診斷的姓名收益未明確勝過辨識基線。 |
 
 | v144 | [same_name_same_model](v144_20261212_same_name_same_model/README.md) | v081/v129/v130/v140 | 完成 | 184 對逐字同名兼辨識嚴配，11 對在兩套表皆有一方勝出。 |
 
-下一個實驗版本從 v145 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v145 | [operator_aware_probability](v145_20261212_operator_aware_probability/README.md) | v128/v129/v132/v136/v142 | 完成 | 用文字量同題操作，固定增益可預測反問錯答。 |
+| v146 | [reverse_error_attribution](v146_20261212_reverse_error_attribution/README.md) | v129/v136/v142/v145 | 完成 | 反問喪失反轉，但多數答成同題正問的答案。 |
+| v147 | [unseen_recording_replication](v147_20261212_unseen_recording_replication/README.md) | v081/v129/v133/v140/v142–144 | 執行中 | 176 個原始來源完全隔離，先凍結預測再執行。 |
+
+下一個實驗版本從 v148 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

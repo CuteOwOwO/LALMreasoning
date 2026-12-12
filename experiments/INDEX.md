@@ -124,4 +124,8 @@
 | v120 | [omni_instruction_control](v120_20261212_omni_instruction_control/README.md) | v112/v119 | 依使用者要求暫停 | 3B 補齊同題前言及 TTS 對照。 |
 | v121 | [shift_table_error_analysis](v121_20261212_shift_table_error_analysis/README.md) | v112/v116/v119 | 完成 | 220 段、7,480 次。高辨識真聲多錯事件而保留班別，換列常留物理首列。 |
 
-下一個實驗版本從 v122 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v122 | [intro_and_query](v122_20261212_intro_and_query/README.md) | v112/v119–121 | 完成 | 13,200 次。Omni 真聲反問落差在中性前言重現，7B 連真聲正問也弱。 |
+| v123 | [event_word_reinsertion](v123_20261212_event_word_reinsertion/README.md) | v121 | 排程待執行 | 自產、中性、正確與矛盾描述回填。 |
+| v124 | [recording_retest](v124_20261212_recording_retest/README.md) | v121 | 排程待執行 | 新班表上同類別錄音排名重測。 |
+
+下一個實驗版本從 v125 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

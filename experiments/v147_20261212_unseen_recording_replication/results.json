@@ -1,0 +1,192 @@
+{
+  "coverage": {
+    "direct/all": {
+      "n_pairs": 616,
+      "n_event_pairs": 11
+    },
+    "direct/matched": {
+      "n_pairs": 490,
+      "n_event_pairs": 11
+    },
+    "conditional/all": {
+      "n_pairs": 616,
+      "n_event_pairs": 11
+    },
+    "conditional/matched": {
+      "n_pairs": 490,
+      "n_event_pairs": 11
+    }
+  },
+  "results": {
+    "direct/all": {
+      "recognition": {
+        "name_gain": 0.024350649350649352,
+        "ordering_accuracy": 0.7224025974025974,
+        "name_gain_ci": [
+          0.010349025974025972,
+          0.03916396103896103
+        ],
+        "incremental_vs_recognition": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "recognition_and_acoustics": {
+        "name_gain": 0.028409090909090908,
+        "ordering_accuracy": 0.7305194805194806,
+        "name_gain_ci": [
+          0.015016233766233766,
+          0.041599025974025976
+        ],
+        "incremental_vs_recognition": 0.004058441558441559,
+        "delta_ci": [
+          0.000811688311688305,
+          0.007305194805194804
+        ]
+      },
+      "also_probe": {
+        "name_gain": 0.02719155844155844,
+        "ordering_accuracy": 0.7694805194805194,
+        "name_gain_ci": [
+          0.014199472402597405,
+          0.04078733766233766
+        ],
+        "incremental_vs_recognition": 0.0028409090909090906,
+        "delta_ci": [
+          -0.002435064935064936,
+          0.008522727272727276
+        ]
+      }
+    },
+    "direct/matched": {
+      "recognition": {
+        "name_gain": 0.018877551020408164,
+        "ordering_accuracy": 0.7020408163265306,
+        "name_gain_ci": [
+          0.003295845263482648,
+          0.028695291495324664
+        ],
+        "incremental_vs_recognition": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "recognition_and_acoustics": {
+        "name_gain": 0.023979591836734693,
+        "ordering_accuracy": 0.7122448979591837,
+        "name_gain_ci": [
+          0.009481172403171794,
+          0.033377105155183155
+        ],
+        "incremental_vs_recognition": 0.005755730337773681,
+        "delta_ci": [
+          0.0014559125085440855,
+          0.010063922145965486
+        ]
+      },
+      "also_probe": {
+        "name_gain": 0.02142857142857143,
+        "ordering_accuracy": 0.753061224489796,
+        "name_gain_ci": [
+          0.00528448766790485,
+          0.03284136185298557
+        ],
+        "incremental_vs_recognition": 0.002952593624862532,
+        "delta_ci": [
+          -0.002093922621496149,
+          0.008597494942032758
+        ]
+      }
+    },
+    "conditional/all": {
+      "recognition": {
+        "name_gain": 0.004667207792207792,
+        "ordering_accuracy": 0.6866883116883117,
+        "name_gain_ci": [
+          0.0,
+          0.009943181818181818
+        ],
+        "incremental_vs_recognition": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "recognition_and_acoustics": {
+        "name_gain": 0.006696428571428571,
+        "ordering_accuracy": 0.6396103896103896,
+        "name_gain_ci": [
+          0.0,
+          0.014813311688311688
+        ],
+        "incremental_vs_recognition": 0.0020292207792207795,
+        "delta_ci": [
+          -0.002435064935064934,
+          0.008522727272727272
+        ]
+      },
+      "also_probe": {
+        "name_gain": 0.006290584415584416,
+        "ordering_accuracy": 0.6558441558441559,
+        "name_gain_ci": [
+          0.0,
+          0.014001623376623378
+        ],
+        "incremental_vs_recognition": 0.0016233766233766233,
+        "delta_ci": [
+          0.0,
+          0.0040584415584415615
+        ]
+      }
+    },
+    "conditional/matched": {
+      "recognition": {
+        "name_gain": 0.0033163265306122448,
+        "ordering_accuracy": 0.6714285714285714,
+        "name_gain_ci": [
+          0.0,
+          0.009798057979172532
+        ],
+        "incremental_vs_recognition": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "recognition_and_acoustics": {
+        "name_gain": 0.00586734693877551,
+        "ordering_accuracy": 0.6122448979591837,
+        "name_gain_ci": [
+          0.0,
+          0.02007106670419364
+        ],
+        "incremental_vs_recognition": 0.002849704475091472,
+        "delta_ci": [
+          -0.004010695187165776,
+          0.012559808612440194
+        ]
+      },
+      "also_probe": {
+        "name_gain": 0.0033163265306122448,
+        "ordering_accuracy": 0.636734693877551,
+        "name_gain_ci": [
+          0.0,
+          0.009973965662820152
+        ],
+        "incremental_vs_recognition": -7.036307345904872e-05,
+        "delta_ci": [
+          -0.002005347593582888,
+          0.0017942583732057423
+        ]
+      }
+    }
+  },
+  "accuracy": {
+    "direct/sound": 0.7755681818181818,
+    "direct/text": 0.9389204545454546,
+    "conditional/sound": 0.9815340909090909,
+    "conditional/text": 1.0
+  }
+}

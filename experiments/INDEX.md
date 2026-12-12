@@ -158,7 +158,7 @@
 
 | v145 | [operator_aware_probability](v145_20261212_operator_aware_probability/README.md) | v128/v129/v132/v136/v142 | 完成 | 用文字量同題操作，固定增益可預測反問錯答。 |
 | v146 | [reverse_error_attribution](v146_20261212_reverse_error_attribution/README.md) | v129/v136/v142/v145 | 完成 | 反問喪失反轉，但多數答成同題正問的答案。 |
-| v147 | [unseen_recording_replication](v147_20261212_unseen_recording_replication/README.md) | v081/v129/v133/v140/v142–144 | 執行中 | 176 個原始來源完全隔離，先凍結預測再執行。 |
+| v147 | [unseen_recording_replication](v147_20261212_unseen_recording_replication/README.md) | v081/v129/v133/v140/v142–144 | 完成 | 176 個隔離來源，嚴配直查排序 75.3%，姓名正答可提高約 2 點。 |
 
 | v148 | [choose_audio_or_caption](v148_20261212_choose_audio_or_caption/README.md) | v121/v123/v130/v140 | 完成 | 逐段選原音或自產描述未勝永遠用自產描述。 |
 

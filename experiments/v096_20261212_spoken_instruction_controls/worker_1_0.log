@@ -1,0 +1,32 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.79it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 15.50it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+1797014903.49235 96 complete
+1797014950.7651792 97 complete
+1797014980.97612 98 complete
+1797015049.3527675 99 complete
+1797015116.7212403 100 complete
+1797015227.5299494 101 complete
+1797015489.775809 102 complete
+1797015754.7288427 103 complete
+1797015853.1585732 104 complete
+1797016109.6782255 105 complete
+1797016359.130533 106 complete
+1797016373.781509 107 complete
+1797016388.5454664 108 complete
+1797016415.000788 109 complete
+1797016434.0846994 110 complete
+1797016448.6001308 111 complete
+1797016463.5018337 112 complete
+1797016573.5749931 113 complete
+1797016588.7803617 114 complete
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/measure_campaign.py", line 73, in <module>
+    main(int(sys.argv[1]),int(sys.argv[2]))
+  File "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/measure_campaign.py", line 64, in main
+    s=run.score(model,j["prefix"],waves,j["question"],j["labels"],j["gold"])
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v084_20261211_crossed_rule_examples/run.py", line 84, in score
+    assert all(x[:-1] == prefix for x in endings)
+AssertionError

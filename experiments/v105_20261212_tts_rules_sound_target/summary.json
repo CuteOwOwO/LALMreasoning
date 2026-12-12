@@ -1,0 +1,79 @@
+{
+  "version": 105,
+  "n_predictions": 744,
+  "n_blocks": 31,
+  "cells": {
+    "new/tts/sound/awb/0/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.0326704545454546
+    },
+    "new/tts/sound/awb/1/0": {
+      "n": 44,
+      "acc": 0.9886363636363636,
+      "global_acc": 0.9772727272727273,
+      "margin": 2.518465909090909
+    },
+    "new/tts/sound/slt/0/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.9715909090909092
+    },
+    "new/tts/sound/slt/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.330965909090909
+    },
+    "new/tts/sound/text/0/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.0482954545454546
+    },
+    "new/tts/sound/text/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.59375
+    },
+    "reused/tts/sound/awb/0/0": {
+      "n": 80,
+      "acc": 0.975,
+      "global_acc": 0.975,
+      "margin": 2.059375
+    },
+    "reused/tts/sound/awb/1/0": {
+      "n": 80,
+      "acc": 0.98125,
+      "global_acc": 0.975,
+      "margin": 2.49375
+    },
+    "reused/tts/sound/slt/0/0": {
+      "n": 80,
+      "acc": 0.975,
+      "global_acc": 0.975,
+      "margin": 1.8078125
+    },
+    "reused/tts/sound/slt/1/0": {
+      "n": 80,
+      "acc": 0.9875,
+      "global_acc": 0.9875,
+      "margin": 2.20078125
+    },
+    "reused/tts/sound/text/0/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.090625
+    },
+    "reused/tts/sound/text/1/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.46015625
+    }
+  }
+}

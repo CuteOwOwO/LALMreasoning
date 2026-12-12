@@ -1,0 +1,79 @@
+{
+  "version": 113,
+  "n_predictions": 264,
+  "n_blocks": 11,
+  "cells": {
+    "new/full/sound/slt/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 5.153409090909091
+    },
+    "new/full/sound/slt/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.7443181818181817
+    },
+    "new/full/sound/text/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 4.8210227272727275
+    },
+    "new/full/sound/text/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.866477272727273
+    },
+    "new/full/text/slt/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 6.525568181818182
+    },
+    "new/full/text/slt/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 5.426136363636363
+    },
+    "new/full/text/text/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 6.232954545454546
+    },
+    "new/full/text/text/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 4.775568181818182
+    },
+    "new/full/tts/slt/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 5.301136363636363
+    },
+    "new/full/tts/slt/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 4.778409090909091
+    },
+    "new/full/tts/text/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 4.53125
+    },
+    "new/full/tts/text/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 4.159090909090909
+    }
+  }
+}

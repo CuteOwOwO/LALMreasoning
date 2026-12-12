@@ -1,0 +1,55 @@
+{
+  "version": 107,
+  "n_predictions": 176,
+  "n_blocks": 11,
+  "cells": {
+    "new/text/sound/slt/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.403409090909091
+    },
+    "new/text/sound/slt/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.1363636363636362
+    },
+    "new/text/sound/text/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.465909090909091
+    },
+    "new/text/sound/text/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.247159090909091
+    },
+    "new/text/text/slt/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.8551136363636362
+    },
+    "new/text/text/slt/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.7386363636363638
+    },
+    "new/text/text/text/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.977272727272727
+    },
+    "new/text/text/text/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 4.636363636363637
+    }
+  }
+}

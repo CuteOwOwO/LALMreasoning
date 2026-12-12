@@ -1,0 +1,22 @@
+{
+  "text": {
+    "n": 264,
+    "exact_case_correct": 264,
+    "casefold_correct": 264,
+    "first_token": {
+      "A": 132,
+      "B": 132
+    }
+  },
+  "slt": {
+    "n": 264,
+    "exact_case_correct": 202,
+    "casefold_correct": 264,
+    "first_token": {
+      "A": 109,
+      "B": 93,
+      "b": 39,
+      "a": 23
+    }
+  }
+}

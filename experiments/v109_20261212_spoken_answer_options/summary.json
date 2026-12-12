@@ -1,0 +1,103 @@
+{
+  "version": 109,
+  "n_predictions": 352,
+  "n_blocks": 11,
+  "cells": {
+    "new/text/sound/slt/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.4431818181818181
+    },
+    "new/text/sound/slt/0/1": {
+      "n": 22,
+      "acc": 0.7727272727272727,
+      "global_acc": 0.7727272727272727,
+      "margin": 1.4034090909090908
+    },
+    "new/text/sound/slt/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.3125
+    },
+    "new/text/sound/slt/1/1": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.5568181818181817
+    },
+    "new/text/sound/text/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.1761363636363635
+    },
+    "new/text/sound/text/0/1": {
+      "n": 22,
+      "acc": 0.75,
+      "global_acc": 0.7272727272727273,
+      "margin": 0.9772727272727273
+    },
+    "new/text/sound/text/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.3181818181818183
+    },
+    "new/text/sound/text/1/1": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.4204545454545454
+    },
+    "new/text/text/slt/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.5284090909090908
+    },
+    "new/text/text/slt/0/1": {
+      "n": 22,
+      "acc": 0.7727272727272727,
+      "global_acc": 0.7727272727272727,
+      "margin": 1.2954545454545454
+    },
+    "new/text/text/slt/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.403409090909091
+    },
+    "new/text/text/slt/1/1": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.5738636363636362
+    },
+    "new/text/text/text/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.7443181818181819
+    },
+    "new/text/text/text/0/1": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.6534090909090908
+    },
+    "new/text/text/text/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.3806818181818183
+    },
+    "new/text/text/text/1/1": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.6988636363636362
+    }
+  }
+}

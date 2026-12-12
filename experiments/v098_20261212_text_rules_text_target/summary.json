@@ -1,0 +1,79 @@
+{
+  "version": 98,
+  "n_predictions": 744,
+  "n_blocks": 31,
+  "cells": {
+    "new/text/text/awb/0/0": {
+      "n": 44,
+      "acc": 0.9772727272727273,
+      "global_acc": 0.9772727272727273,
+      "margin": 2.2698863636363638
+    },
+    "new/text/text/awb/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 4.153409090909091
+    },
+    "new/text/text/slt/0/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.428977272727273
+    },
+    "new/text/text/slt/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 4.0
+    },
+    "new/text/text/text/0/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.65625
+    },
+    "new/text/text/text/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.8607954545454546
+    },
+    "reused/text/text/awb/0/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.728125
+    },
+    "reused/text/text/awb/1/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.825
+    },
+    "reused/text/text/slt/0/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.9359375
+    },
+    "reused/text/text/slt/1/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.67265625
+    },
+    "reused/text/text/text/0/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.1078125
+    },
+    "reused/text/text/text/1/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.69375
+    }
+  }
+}

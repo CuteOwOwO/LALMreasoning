@@ -1,0 +1,43 @@
+{
+  "version": 96,
+  "n_predictions": 66,
+  "n_blocks": 11,
+  "cells": {
+    "new/none/none/awb/0/0": {
+      "n": 6,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 9.46875
+    },
+    "new/none/none/slt/0/0": {
+      "n": 6,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 9.645833333333334
+    },
+    "new/none/none/text/0/0": {
+      "n": 6,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 12.28125
+    },
+    "reused/none/none/awb/0/0": {
+      "n": 16,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 9.4296875
+    },
+    "reused/none/none/slt/0/0": {
+      "n": 16,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 9.568359375
+    },
+    "reused/none/none/text/0/0": {
+      "n": 16,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 12.267578125
+    }
+  }
+}

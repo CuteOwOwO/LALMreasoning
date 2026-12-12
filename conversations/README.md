@@ -5,3 +5,5 @@
 [lalm-research-through-v084.json](lalm-research-through-v084.json) 接續上一份快照，收錄至 12 月 11 日要求推送 v084 的訊息。一次連線錯誤截圖以文字註記保存。
 
 [lalm-research-through-v095.json](lalm-research-through-v095.json) 接續 v084，保存至 12 月 12 日要求推送過夜實驗的訊息。
+
+[lalm-research-through-v118.json](lalm-research-through-v118.json) 接續 v095，收錄語音提問實驗與本輪推送要求。

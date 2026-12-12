@@ -1,0 +1,4394 @@
+{
+  "counts": {
+    "('sound', 'awb', 'loss', 'recognized')": 7,
+    "('text', 'awb', 'loss', 'recognized')": 7,
+    "('text', 'slt', 'loss', 'recognized')": 2,
+    "('text', 'slt', 'loss', 'other')": 1,
+    "('text', 'awb', 'loss', 'other')": 5,
+    "('sound', 'slt', 'gain', 'other')": 2,
+    "('text', 'awb', 'loss', 'matched')": 1,
+    "('sound', 'awb', 'gain', 'other')": 2,
+    "('sound', 'slt', 'loss', 'recognized')": 8,
+    "('sound', 'slt', 'loss', 'other')": 3,
+    "('sound', 'awb', 'loss', 'other')": 1,
+    "('sound', 'slt', 'gain', 'recognized')": 1,
+    "('sound', 'awb', 'gain', 'recognized')": 1
+  },
+  "cases": [
+    {
+      "target_id": "06_19",
+      "category": "chirping_birds",
+      "source": "155583",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.638835608959198,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: The sound can be described as birds chirping. This is the category of the event.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.875,
+          19.5
+        ],
+        "probs": [
+          0.3419440686702728,
+          0.638835608959198
+        ],
+        "top": "Ben",
+        "tokens": 104,
+        "audio_segments": 0,
+        "q": [
+          0.34864513533394575,
+          0.6513548646660542
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.625,
+        "global_acc": 1.0,
+        "pair": 9,
+        "block": 96
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: The sound can be described as birds chirping. This is the category of the event.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.75,
+          19.125
+        ],
+        "probs": [
+          0.6392490267753601,
+          0.34216535091400146
+        ],
+        "top": "David",
+        "tokens": 208,
+        "audio_segments": 1,
+        "q": [
+          0.6513548646660542,
+          0.34864513533394575
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.625,
+        "global_acc": 0.0,
+        "pair": 9,
+        "block": 96
+      }
+    },
+    {
+      "target_id": "06_18",
+      "category": "chirping_birds",
+      "source": "155579",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.6359940767288208,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: The sound can be described as birds chirping. That is the source represented here.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.75,
+          19.375
+        ],
+        "probs": [
+          0.34128105640411377,
+          0.6375969648361206
+        ],
+        "top": "Ben",
+        "tokens": 103,
+        "audio_segments": 0,
+        "q": [
+          0.34864513533394575,
+          0.6513548646660542
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.625,
+        "global_acc": 1.0,
+        "pair": 9,
+        "block": 92
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: The sound can be described as birds chirping. That is the source represented here.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.5,
+          18.875
+        ],
+        "probs": [
+          0.6359940767288208,
+          0.3404231071472168
+        ],
+        "top": "David",
+        "tokens": 207,
+        "audio_segments": 1,
+        "q": [
+          0.6513548646660542,
+          0.34864513533394575
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.625,
+        "global_acc": 0.0,
+        "pair": 9,
+        "block": 92
+      }
+    },
+    {
+      "target_id": "23_17",
+      "category": "glass_breaking",
+      "source": "203373",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.6068165898323059,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This describes the main source.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.875,
+          19.375
+        ],
+        "probs": [
+          0.3695860207080841,
+          0.6093443036079407
+        ],
+        "top": "Ben",
+        "tokens": 101,
+        "audio_segments": 0,
+        "q": [
+          0.37754066879814546,
+          0.6224593312018546
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.5,
+        "global_acc": 1.0,
+        "pair": 3,
+        "block": 37
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This describes the main source.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.375,
+          18.875
+        ],
+        "probs": [
+          0.6068165898323059,
+          0.3680528700351715
+        ],
+        "top": "David",
+        "tokens": 205,
+        "audio_segments": 1,
+        "q": [
+          0.6224593312018546,
+          0.37754066879814546
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.5,
+        "global_acc": 0.0,
+        "pair": 3,
+        "block": 37
+      }
+    },
+    {
+      "target_id": "04_19",
+      "category": "cat",
+      "source": "95694",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5792835354804993,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a cat meowing\nReviewer: Ben\nExample 2: a fire crackling\nReviewer: David\nTarget: The sound can be described as a cat meowing. This is the category of the event.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.75,
+          19.25
+        ],
+        "probs": [
+          0.3698202073574066,
+          0.6097304224967957
+        ],
+        "top": "Ben",
+        "tokens": 107,
+        "audio_segments": 0,
+        "q": [
+          0.37754066879814546,
+          0.6224593312018546
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.5,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 62
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a cat meowing\nReviewer: Ben\nExample 2: a fire crackling\nReviewer: David\nTarget: The sound can be described as a cat meowing. This is the category of the event.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.375,
+          19.0
+        ],
+        "probs": [
+          0.5792835354804993,
+          0.39813539385795593
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1,
+        "q": [
+          0.5926665999540697,
+          0.4073334000459302
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.375,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 62
+      }
+    },
+    {
+      "target_id": "21_18",
+      "category": "door_wood_knock",
+      "source": "152594",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.571824312210083,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: The sound can be described as someone knocking on a door. That is the source represented here.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.375,
+          19.0
+        ],
+        "probs": [
+          0.3379030227661133,
+          0.6312859058380127
+        ],
+        "top": "Ben",
+        "tokens": 107,
+        "audio_segments": 0,
+        "q": [
+          0.34864513533394575,
+          0.6513548646660542
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.625,
+        "global_acc": 1.0,
+        "pair": 0,
+        "block": 6
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: The sound can be described as someone knocking on a door. That is the source represented here.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.0,
+          18.625
+        ],
+        "probs": [
+          0.571824312210083,
+          0.3930087089538574
+        ],
+        "top": "David",
+        "tokens": 211,
+        "audio_segments": 1,
+        "q": [
+          0.5926665999540697,
+          0.4073334000459302
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.375,
+        "global_acc": 0.0,
+        "pair": 0,
+        "block": 6
+      }
+    },
+    {
+      "target_id": "23_19",
+      "category": "glass_breaking",
+      "source": "203375",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5474696159362793,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This is the category of the event.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.75,
+          19.0
+        ],
+        "probs": [
+          0.4263697862625122,
+          0.5474696159362793
+        ],
+        "top": "Ben",
+        "tokens": 103,
+        "audio_segments": 0,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 3,
+        "block": 33
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This is the category of the event.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.375,
+          18.375
+        ],
+        "probs": [
+          0.7098073363304138,
+          0.26112353801727295
+        ],
+        "top": "David",
+        "tokens": 207,
+        "audio_segments": 1,
+        "q": [
+          0.7310585786300049,
+          0.2689414213699951
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -1.0,
+        "global_acc": 0.0,
+        "pair": 3,
+        "block": 33
+      }
+    },
+    {
+      "target_id": "15_16",
+      "category": "sneezing",
+      "source": "141684",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5462899804115295,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone sneezing\nReviewer: Ben\nExample 2: glass breaking\nReviewer: David\nTarget: The sound can be described as someone sneezing. This is the event being identified.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.875,
+          19.125
+        ],
+        "probs": [
+          0.42620939016342163,
+          0.5472636818885803
+        ],
+        "top": "Ben",
+        "tokens": 104,
+        "audio_segments": 0,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 3,
+        "block": 34
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone sneezing\nReviewer: Ben\nExample 2: glass breaking\nReviewer: David\nTarget: The sound can be described as someone sneezing. This is the event being identified.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.25,
+          19.0
+        ],
+        "probs": [
+          0.5462899804115295,
+          0.42545104026794434
+        ],
+        "top": "David",
+        "tokens": 208,
+        "audio_segments": 1,
+        "q": [
+          0.5621765008857981,
+          0.4378234991142019
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.25,
+        "global_acc": 0.0,
+        "pair": 3,
+        "block": 34
+      }
+    },
+    {
+      "target_id": "09_11",
+      "category": "crackling_fire",
+      "source": "28314",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5461772680282593,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_11_sound.wav",
+            "sha": "6c5f3f8b6af384c0b553741b51e7348c24537d686e7abaa6eadf4badd2da2168",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.375,
+          18.625
+        ],
+        "probs": [
+          0.42536330223083496,
+          0.5461772680282593
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 60
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_11_sound.wav",
+            "sha": "6c5f3f8b6af384c0b553741b51e7348c24537d686e7abaa6eadf4badd2da2168",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          19.125,
+          18.75
+        ],
+        "probs": [
+          0.5795536041259766,
+          0.3983209729194641
+        ],
+        "top": "David",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.5926665999540697,
+          0.4073334000459302
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.375,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 60
+      }
+    },
+    {
+      "target_id": "09_11",
+      "category": "crackling_fire",
+      "source": "28314",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5461772680282593,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_11_sound.wav",
+            "sha": "6c5f3f8b6af384c0b553741b51e7348c24537d686e7abaa6eadf4badd2da2168",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.375,
+          18.625
+        ],
+        "probs": [
+          0.42536330223083496,
+          0.5461772680282593
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 60
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_11_sound.wav",
+            "sha": "6c5f3f8b6af384c0b553741b51e7348c24537d686e7abaa6eadf4badd2da2168",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          19.125,
+          18.875
+        ],
+        "probs": [
+          0.5501313209533691,
+          0.42844268679618835
+        ],
+        "top": "David",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.5621765008857981,
+          0.4378234991142019
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.25,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 60
+      }
+    },
+    {
+      "target_id": "23_13",
+      "category": "glass_breaking",
+      "source": "173607",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5449490547180176,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The source of this sound is glass breaking. That is the source represented here.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.75,
+          19.0
+        ],
+        "probs": [
+          0.4259108006954193,
+          0.546880304813385
+        ],
+        "top": "Ben",
+        "tokens": 102,
+        "audio_segments": 0,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 3,
+        "block": 38
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The source of this sound is glass breaking. That is the source represented here.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.0,
+          18.75
+        ],
+        "probs": [
+          0.5449490547180176,
+          0.4244067668914795
+        ],
+        "top": "David",
+        "tokens": 206,
+        "audio_segments": 1,
+        "q": [
+          0.5621765008857981,
+          0.4378234991142019
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.25,
+        "global_acc": 0.0,
+        "pair": 3,
+        "block": 38
+      }
+    },
+    {
+      "target_id": "09_24",
+      "category": "crackling_fire",
+      "source": "164661",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5448594689369202,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_24_sound.wav",
+            "sha": "5dba3d3689ad470168a93c321674fb1d0e152a939bc034dcfe88c7a055e6d5f5",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.625,
+          18.0
+        ],
+        "probs": [
+          0.38482430577278137,
+          0.559916079044342
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4073334000459302,
+          0.5926665999540697
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.375,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 62
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_24_sound.wav",
+            "sha": "5dba3d3689ad470168a93c321674fb1d0e152a939bc034dcfe88c7a055e6d5f5",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.75,
+          18.5
+        ],
+        "probs": [
+          0.5448594689369202,
+          0.4243369698524475
+        ],
+        "top": "David",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.5621765008857981,
+          0.4378234991142019
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.25,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 62
+      }
+    },
+    {
+      "target_id": "14_15",
+      "category": "crying_baby",
+      "source": "80482",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Peter",
+      "strength": 0.5442633032798767,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a baby crying\nReviewer: Peter\nExample 2: people clapping\nReviewer: Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_15_sound.wav",
+            "sha": "1bc0b84be46c90e74f19f4704f488cb17a4e34686fd76bc4454007f13bf64f33",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "Tony",
+          "Peter"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.25,
+          18.875
+        ],
+        "probs": [
+          0.33728522062301636,
+          0.630131721496582
+        ],
+        "top": "Peter",
+        "tokens": 215,
+        "audio_segments": 1,
+        "q": [
+          0.34864513533394575,
+          0.6513548646660542
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.625,
+        "global_acc": 1.0,
+        "pair": 8,
+        "block": 88
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a baby crying\nReviewer: Peter\nExample 2: people clapping\nReviewer: Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/14_15_sound.wav",
+            "sha": "1bc0b84be46c90e74f19f4704f488cb17a4e34686fd76bc4454007f13bf64f33",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "Tony",
+          "Peter"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.875,
+          18.625
+        ],
+        "probs": [
+          0.5442633032798767,
+          0.4238726794719696
+        ],
+        "top": "Tony",
+        "tokens": 334,
+        "audio_segments": 2,
+        "q": [
+          0.5621765008857981,
+          0.4378234991142019
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.25,
+        "global_acc": 0.0,
+        "pair": 8,
+        "block": 88
+      }
+    },
+    {
+      "target_id": "09_30",
+      "category": "crackling_fire",
+      "source": "182368",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5442010760307312,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_30_sound.wav",
+            "sha": "c3ba5793bb74cbf7e92b678bc41f7ad4ab925b175c77e8320a755d92e4d1bad8",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.25,
+          18.5
+        ],
+        "probs": [
+          0.4238242506980896,
+          0.5442010760307312
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 64
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_30_sound.wav",
+            "sha": "c3ba5793bb74cbf7e92b678bc41f7ad4ab925b175c77e8320a755d92e4d1bad8",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.875,
+          18.625
+        ],
+        "probs": [
+          0.5476824045181274,
+          0.4265354871749878
+        ],
+        "top": "David",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.5621765008857981,
+          0.4378234991142019
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.25,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 64
+      }
+    },
+    {
+      "target_id": "21_20",
+      "category": "door_wood_knock",
+      "source": "170574",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.544025182723999,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_20_sound.wav",
+            "sha": "d017959970fb74e3ba50b976fbf3841a26b9ae38e29da0d1b82c31b8eb703c60",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.5,
+          18.75
+        ],
+        "probs": [
+          0.42368724942207336,
+          0.544025182723999
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 0,
+        "block": 1
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_20_sound.wav",
+            "sha": "d017959970fb74e3ba50b976fbf3841a26b9ae38e29da0d1b82c31b8eb703c60",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          19.5,
+          18.875
+        ],
+        "probs": [
+          0.6369743347167969,
+          0.34094780683517456
+        ],
+        "top": "David",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.6513548646660542,
+          0.34864513533394575
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.625,
+        "global_acc": 0.0,
+        "pair": 0,
+        "block": 1
+      }
+    },
+    {
+      "target_id": "09_22",
+      "category": "crackling_fire",
+      "source": "158476",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5292227268218994,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_22_sound.wav",
+            "sha": "6d5eb5cbb48457fddc3647fa4750e1c5d3c8f5121756182206adfbf9c9eedc50",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.625,
+          17.875
+        ],
+        "probs": [
+          0.4121590852737427,
+          0.5292227268218994
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 66
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_22_sound.wav",
+            "sha": "6d5eb5cbb48457fddc3647fa4750e1c5d3c8f5121756182206adfbf9c9eedc50",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.25,
+          17.75
+        ],
+        "probs": [
+          0.5926358103752136,
+          0.3594518005847931
+        ],
+        "top": "David",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.6224593312018546,
+          0.37754066879814546
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.5,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 66
+      }
+    },
+    {
+      "target_id": "09_22",
+      "category": "crackling_fire",
+      "source": "158476",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5292227268218994,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_22_sound.wav",
+            "sha": "6d5eb5cbb48457fddc3647fa4750e1c5d3c8f5121756182206adfbf9c9eedc50",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.625,
+          17.875
+        ],
+        "probs": [
+          0.4121590852737427,
+          0.5292227268218994
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 66
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_22_sound.wav",
+            "sha": "6d5eb5cbb48457fddc3647fa4750e1c5d3c8f5121756182206adfbf9c9eedc50",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          18.375,
+          17.875
+        ],
+        "probs": [
+          0.5936872363090515,
+          0.3600895404815674
+        ],
+        "top": "David",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.6224593312018546,
+          0.37754066879814546
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.5,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 66
+      }
+    },
+    {
+      "target_id": "21_18",
+      "category": "door_wood_knock",
+      "source": "152594",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5201627016067505,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_18_sound.wav",
+            "sha": "8d897589e0bf01b2f19f4cc90253688711a522a05306ecc13fa7903f7be8bbdd",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.625,
+          19.125
+        ],
+        "probs": [
+          0.3682006895542145,
+          0.6070603132247925
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.37754066879814546,
+          0.6224593312018546
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.5,
+        "global_acc": 1.0,
+        "pair": 0,
+        "block": 6
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/21_18_sound.wav",
+            "sha": "8d897589e0bf01b2f19f4cc90253688711a522a05306ecc13fa7903f7be8bbdd",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          19.375,
+          19.25
+        ],
+        "probs": [
+          0.5201627016067505,
+          0.459041953086853
+        ],
+        "top": "David",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 0,
+        "block": 6
+      }
+    },
+    {
+      "target_id": "06_20",
+      "category": "chirping_birds",
+      "source": "155584",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5187841653823853,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_20_sound.wav",
+            "sha": "f806bf97ee343fdec1eb56fa9347e3ea9a48143282f4b2f8753beb2717ad69ae",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          16.5,
+          17.125
+        ],
+        "probs": [
+          0.3009554147720337,
+          0.5622587203979492
+        ],
+        "top": "Ben",
+        "tokens": 215,
+        "audio_segments": 1,
+        "q": [
+          0.34864513533394575,
+          0.6513548646660542
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.625,
+        "global_acc": 1.0,
+        "pair": 9,
+        "block": 91
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_20_sound.wav",
+            "sha": "f806bf97ee343fdec1eb56fa9347e3ea9a48143282f4b2f8753beb2717ad69ae",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          17.75,
+          17.5
+        ],
+        "probs": [
+          0.5187841653823853,
+          0.40402951836586
+        ],
+        "top": "David",
+        "tokens": 334,
+        "audio_segments": 2,
+        "q": [
+          0.5621765008857981,
+          0.4378234991142019
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.25,
+        "global_acc": 0.0,
+        "pair": 9,
+        "block": 91
+      }
+    },
+    {
+      "target_id": "09_30",
+      "category": "crackling_fire",
+      "source": "182368",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5173695683479309,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_30_sound.wav",
+            "sha": "c3ba5793bb74cbf7e92b678bc41f7ad4ab925b175c77e8320a755d92e4d1bad8",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.25,
+          18.5
+        ],
+        "probs": [
+          0.4238242506980896,
+          0.5442010760307312
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 64
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_30_sound.wav",
+            "sha": "c3ba5793bb74cbf7e92b678bc41f7ad4ab925b175c77e8320a755d92e4d1bad8",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          18.875,
+          18.75
+        ],
+        "probs": [
+          0.5173695683479309,
+          0.45657703280448914
+        ],
+        "top": "David",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 64
+      }
+    },
+    {
+      "target_id": "09_12",
+      "category": "crackling_fire",
+      "source": "30322",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5169467926025391,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_12_sound.wav",
+            "sha": "894526cbb7e9ca1150893b332a69cdc2cffaede5a29a881b4b7fe7dab4f1156e",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.0,
+          18.625
+        ],
+        "probs": [
+          0.33718419075012207,
+          0.6299429535865784
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.34864513533394575,
+          0.6513548646660542
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.625,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 69
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_12_sound.wav",
+            "sha": "894526cbb7e9ca1150893b332a69cdc2cffaede5a29a881b4b7fe7dab4f1156e",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.875,
+          18.75
+        ],
+        "probs": [
+          0.5169467926025391,
+          0.4562039077281952
+        ],
+        "top": "David",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 69
+      }
+    },
+    {
+      "target_id": "09_16",
+      "category": "crackling_fire",
+      "source": "104632",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5159718990325928,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_16_sound.wav",
+            "sha": "415e6d92371447377a916760fdda326f55f6f88cf428dc45b3edfe45b1d2b0a5",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.25,
+          17.5
+        ],
+        "probs": [
+          0.40183931589126587,
+          0.5159718990325928
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 61
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_16_sound.wav",
+            "sha": "415e6d92371447377a916760fdda326f55f6f88cf428dc45b3edfe45b1d2b0a5",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.25,
+          17.625
+        ],
+        "probs": [
+          0.6164827346801758,
+          0.32997944951057434
+        ],
+        "top": "David",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.6513548646660542,
+          0.34864513533394575
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.625,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 61
+      }
+    },
+    {
+      "target_id": "09_16",
+      "category": "crackling_fire",
+      "source": "104632",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5159718990325928,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_16_sound.wav",
+            "sha": "415e6d92371447377a916760fdda326f55f6f88cf428dc45b3edfe45b1d2b0a5",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.25,
+          17.5
+        ],
+        "probs": [
+          0.40183931589126587,
+          0.5159718990325928
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 61
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_16_sound.wav",
+            "sha": "415e6d92371447377a916760fdda326f55f6f88cf428dc45b3edfe45b1d2b0a5",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          18.125,
+          17.625
+        ],
+        "probs": [
+          0.5889201164245605,
+          0.3571980893611908
+        ],
+        "top": "David",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.6224593312018546,
+          0.37754066879814546
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.5,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 61
+      }
+    },
+    {
+      "target_id": "06_38",
+      "category": "chirping_birds",
+      "source": "243459",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5159215927124023,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_38_sound.wav",
+            "sha": "878ddf2e264e4a665bff818337b57282ed1e831c54b4103e9ed89a5b187c7a5a",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.375,
+          17.625
+        ],
+        "probs": [
+          0.40180015563964844,
+          0.5159215927124023
+        ],
+        "top": "Ben",
+        "tokens": 215,
+        "audio_segments": 1,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 9,
+        "block": 95
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_38_sound.wav",
+            "sha": "878ddf2e264e4a665bff818337b57282ed1e831c54b4103e9ed89a5b187c7a5a",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          17.75,
+          17.5
+        ],
+        "probs": [
+          0.5167825818061829,
+          0.4024706780910492
+        ],
+        "top": "David",
+        "tokens": 334,
+        "audio_segments": 2,
+        "q": [
+          0.5621765008857981,
+          0.4378234991142019
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.25,
+        "global_acc": 0.0,
+        "pair": 9,
+        "block": 95
+      }
+    },
+    {
+      "target_id": "06_18",
+      "category": "chirping_birds",
+      "source": "155579",
+      "target_route": "text",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5156618356704712,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: The sound can be described as birds chirping. That is the source represented here.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.75,
+          19.375
+        ],
+        "probs": [
+          0.34128105640411377,
+          0.6375969648361206
+        ],
+        "top": "Ben",
+        "tokens": 103,
+        "audio_segments": 0,
+        "q": [
+          0.34864513533394575,
+          0.6513548646660542
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.625,
+        "global_acc": 1.0,
+        "pair": 9,
+        "block": 92
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: The sound can be described as birds chirping. That is the source represented here.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "slt",
+        "logits": [
+          19.0,
+          18.875
+        ],
+        "probs": [
+          0.5156618356704712,
+          0.45506995916366577
+        ],
+        "top": "David",
+        "tokens": 222,
+        "audio_segments": 1,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 9,
+        "block": 92
+      }
+    },
+    {
+      "target_id": "09_14",
+      "category": "crackling_fire",
+      "source": "61311",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5155940651893616,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_14_sound.wav",
+            "sha": "e0c27e6498d90f6e3a70346ebd43669478a92a170d453ebae6afbda2af1954e2",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.625,
+          18.5
+        ],
+        "probs": [
+          0.2826942801475525,
+          0.6781483292579651
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.29421497216298875,
+          0.7057850278370112
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.875,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 67
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_14_sound.wav",
+            "sha": "e0c27e6498d90f6e3a70346ebd43669478a92a170d453ebae6afbda2af1954e2",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.75,
+          18.625
+        ],
+        "probs": [
+          0.5155940651893616,
+          0.45501014590263367
+        ],
+        "top": "David",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 67
+      }
+    },
+    {
+      "target_id": "21_17",
+      "category": "door_wood_knock",
+      "source": "151089",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5152666568756104,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: The sound can be described as someone knocking on a door. This describes the main source.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.625,
+          19.125
+        ],
+        "probs": [
+          0.36704766750335693,
+          0.6051592826843262
+        ],
+        "top": "Ben",
+        "tokens": 106,
+        "audio_segments": 0,
+        "q": [
+          0.37754066879814546,
+          0.6224593312018546
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.5,
+        "global_acc": 1.0,
+        "pair": 0,
+        "block": 8
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone knocking on a door\nReviewer: Ben\nExample 2: someone coughing\nReviewer: David\nTarget: The sound can be described as someone knocking on a door. This describes the main source.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.125,
+          19.0
+        ],
+        "probs": [
+          0.5152666568756104,
+          0.45472121238708496
+        ],
+        "top": "David",
+        "tokens": 210,
+        "audio_segments": 1,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 0,
+        "block": 8
+      }
+    },
+    {
+      "target_id": "15_18",
+      "category": "sneezing",
+      "source": "142605",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "matched",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5143473148345947,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone sneezing\nReviewer: Ben\nExample 2: glass breaking\nReviewer: David\nTarget: The sound can be described as someone sneezing. That is the source represented here.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.875,
+          19.0
+        ],
+        "probs": [
+          0.4559951722621918,
+          0.5167102217674255
+        ],
+        "top": "Ben",
+        "tokens": 104,
+        "audio_segments": 0,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.125,
+        "global_acc": 1.0,
+        "pair": 3,
+        "block": 37
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: someone sneezing\nReviewer: Ben\nExample 2: glass breaking\nReviewer: David\nTarget: The sound can be described as someone sneezing. That is the source represented here.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.0,
+          18.875
+        ],
+        "probs": [
+          0.5143473148345947,
+          0.4539099335670471
+        ],
+        "top": "David",
+        "tokens": 208,
+        "audio_segments": 1,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 3,
+        "block": 37
+      }
+    },
+    {
+      "target_id": "23_16",
+      "category": "glass_breaking",
+      "source": "203371",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5137976408004761,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This is the event being identified.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.625,
+          18.75
+        ],
+        "probs": [
+          0.4534248411655426,
+          0.5137976408004761
+        ],
+        "top": "Ben",
+        "tokens": 102,
+        "audio_segments": 0,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.125,
+        "global_acc": 1.0,
+        "pair": 3,
+        "block": 34
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This is the event being identified.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          19.375,
+          18.0
+        ],
+        "probs": [
+          0.7725630402565002,
+          0.1953345388174057
+        ],
+        "top": "David",
+        "tokens": 206,
+        "audio_segments": 1,
+        "q": [
+          0.7981867777396212,
+          0.20181322226037882
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -1.375,
+        "global_acc": 0.0,
+        "pair": 3,
+        "block": 34
+      }
+    },
+    {
+      "target_id": "04_35",
+      "category": "cat",
+      "source": "177614",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "gain",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5124428868293762,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a cat meowing\nReviewer: Ben\nExample 2: a fire crackling\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_35_sound.wav",
+            "sha": "61a6eb0d092a96cff85210340c7a169c0ece373d1dc68da3dbfe340670b4f3d9",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.375,
+          18.25
+        ],
+        "probs": [
+          0.5124428868293762,
+          0.45222926139831543
+        ],
+        "top": "David",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 67
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a cat meowing\nReviewer: Ben\nExample 2: a fire crackling\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_35_sound.wav",
+            "sha": "61a6eb0d092a96cff85210340c7a169c0ece373d1dc68da3dbfe340670b4f3d9",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.875,
+          19.0
+        ],
+        "probs": [
+          0.4576500356197357,
+          0.5185854434967041
+        ],
+        "top": "Ben",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.125,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 67
+      }
+    },
+    {
+      "target_id": "04_35",
+      "category": "cat",
+      "source": "177614",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "gain",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5124428868293762,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a cat meowing\nReviewer: Ben\nExample 2: a fire crackling\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_35_sound.wav",
+            "sha": "61a6eb0d092a96cff85210340c7a169c0ece373d1dc68da3dbfe340670b4f3d9",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.375,
+          18.25
+        ],
+        "probs": [
+          0.5124428868293762,
+          0.45222926139831543
+        ],
+        "top": "David",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 67
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a cat meowing\nReviewer: Ben\nExample 2: a fire crackling\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/04_35_sound.wav",
+            "sha": "61a6eb0d092a96cff85210340c7a169c0ece373d1dc68da3dbfe340670b4f3d9",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          18.75,
+          18.875
+        ],
+        "probs": [
+          0.45714616775512695,
+          0.5180144906044006
+        ],
+        "top": "Ben",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.125,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 67
+      }
+    },
+    {
+      "target_id": "10_19",
+      "category": "water_drops",
+      "source": "164593",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Steve",
+      "strength": 0.5117214918136597,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: water dripping\nReviewer: Steve\nExample 2: rain falling\nReviewer: Kate\nTarget: The sound can be described as water dripping. This is the category of the event.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "Kate",
+          "Steve"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.375,
+          19.0
+        ],
+        "probs": [
+          0.3377583920955658,
+          0.6310157179832458
+        ],
+        "top": "Steve",
+        "tokens": 101,
+        "audio_segments": 0,
+        "q": [
+          0.34864513533394575,
+          0.6513548646660542
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.625,
+        "global_acc": 1.0,
+        "pair": 7,
+        "block": 74
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: water dripping\nReviewer: Steve\nExample 2: rain falling\nReviewer: Kate\nTarget: The sound can be described as water dripping. This is the category of the event.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "Kate",
+          "Steve"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          18.75,
+          18.625
+        ],
+        "probs": [
+          0.5117214918136597,
+          0.4515925943851471
+        ],
+        "top": "Kate",
+        "tokens": 205,
+        "audio_segments": 1,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 7,
+        "block": 74
+      }
+    },
+    {
+      "target_id": "23_16",
+      "category": "glass_breaking",
+      "source": "203371",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "gain",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5105469822883606,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_16_sound.wav",
+            "sha": "60a600ff3e1ac00b41c60b0e3979ee8b1b46ebfcbc370523389094e4fbda415b",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.25,
+          18.0
+        ],
+        "probs": [
+          0.5347524881362915,
+          0.4164656400680542
+        ],
+        "top": "David",
+        "tokens": 215,
+        "audio_segments": 1,
+        "q": [
+          0.5621765008857981,
+          0.4378234991142019
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.25,
+        "global_acc": 0.0,
+        "pair": 3,
+        "block": 34
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/23_16_sound.wav",
+            "sha": "60a600ff3e1ac00b41c60b0e3979ee8b1b46ebfcbc370523389094e4fbda415b",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.375,
+          18.5
+        ],
+        "probs": [
+          0.4505561590194702,
+          0.5105469822883606
+        ],
+        "top": "Ben",
+        "tokens": 334,
+        "audio_segments": 2,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.125,
+        "global_acc": 1.0,
+        "pair": 3,
+        "block": 34
+      }
+    },
+    {
+      "target_id": "24_26",
+      "category": "car_horn",
+      "source": "175855",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "gain",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Kate",
+      "strength": 0.5088781118392944,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a car horn honking\nReviewer: Kate\nExample 2: thunder rumbling\nReviewer: Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_26_sound.wav",
+            "sha": "b7b7a822f27aa7af474e69404c0694f4c3811769e99f64f58493d99b85dc5e45",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "Kate",
+          "Steve"
+        ],
+        "gold": 0,
+        "t": 1,
+        "order": 1,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.0,
+          18.125
+        ],
+        "probs": [
+          0.4490833580493927,
+          0.5088781118392944
+        ],
+        "top": "Steve",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 4,
+        "block": 40
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a car horn honking\nReviewer: Kate\nExample 2: thunder rumbling\nReviewer: Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_26_sound.wav",
+            "sha": "b7b7a822f27aa7af474e69404c0694f4c3811769e99f64f58493d99b85dc5e45",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "Kate",
+          "Steve"
+        ],
+        "gold": 0,
+        "t": 1,
+        "order": 1,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.125,
+          17.75
+        ],
+        "probs": [
+          0.5633358955383301,
+          0.3871747553348541
+        ],
+        "top": "Kate",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.5926665999540697,
+          0.4073334000459302
+        ],
+        "pred": 0,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.375,
+        "global_acc": 1.0,
+        "pair": 4,
+        "block": 40
+      }
+    },
+    {
+      "target_id": "24_26",
+      "category": "car_horn",
+      "source": "175855",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "gain",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Kate",
+      "strength": 0.5088781118392944,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a car horn honking\nReviewer: Kate\nExample 2: thunder rumbling\nReviewer: Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_26_sound.wav",
+            "sha": "b7b7a822f27aa7af474e69404c0694f4c3811769e99f64f58493d99b85dc5e45",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "Kate",
+          "Steve"
+        ],
+        "gold": 0,
+        "t": 1,
+        "order": 1,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.0,
+          18.125
+        ],
+        "probs": [
+          0.4490833580493927,
+          0.5088781118392944
+        ],
+        "top": "Steve",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 4,
+        "block": 40
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a car horn honking\nReviewer: Kate\nExample 2: thunder rumbling\nReviewer: Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/24_26_sound.wav",
+            "sha": "b7b7a822f27aa7af474e69404c0694f4c3811769e99f64f58493d99b85dc5e45",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "Kate",
+          "Steve"
+        ],
+        "gold": 0,
+        "t": 1,
+        "order": 1,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          18.0,
+          17.5
+        ],
+        "probs": [
+          0.583999514579773,
+          0.3542135953903198
+        ],
+        "top": "Kate",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.6224593312018546,
+          0.37754066879814546
+        ],
+        "pred": 0,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.5,
+        "global_acc": 1.0,
+        "pair": 4,
+        "block": 40
+      }
+    },
+    {
+      "target_id": "06_15",
+      "category": "chirping_birds",
+      "source": "72547",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "gain",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.508873701095581,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_15_sound.wav",
+            "sha": "49a79fa3b76bdf17e00b0da2f43289b25f0345e989994d15d78bcd8501cda4e1",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          18.25,
+          17.875
+        ],
+        "probs": [
+          0.5631824135780334,
+          0.3870692253112793
+        ],
+        "top": "David",
+        "tokens": 215,
+        "audio_segments": 1,
+        "q": [
+          0.5926665999540697,
+          0.4073334000459302
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.375,
+        "global_acc": 0.0,
+        "pair": 9,
+        "block": 94
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: birds chirping\nReviewer: Ben\nExample 2: someone snoring\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/06_15_sound.wav",
+            "sha": "49a79fa3b76bdf17e00b0da2f43289b25f0345e989994d15d78bcd8501cda4e1",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          18.375,
+          18.5
+        ],
+        "probs": [
+          0.4490794539451599,
+          0.508873701095581
+        ],
+        "top": "Ben",
+        "tokens": 319,
+        "audio_segments": 2,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.125,
+        "global_acc": 1.0,
+        "pair": 9,
+        "block": 94
+      }
+    },
+    {
+      "target_id": "07_19",
+      "category": "rain",
+      "source": "142006",
+      "target_route": "text",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Steve",
+      "strength": 0.5081600546836853,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: rain falling\nReviewer: Steve\nExample 2: water dripping\nReviewer: Kate\nTarget: The sound can be described as rain falling. This is the category of the event.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "Kate",
+          "Steve"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.375,
+          18.625
+        ],
+        "probs": [
+          0.4218940734863281,
+          0.5417227149009705
+        ],
+        "top": "Steve",
+        "tokens": 101,
+        "audio_segments": 0,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 7,
+        "block": 77
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: rain falling\nReviewer: Steve\nExample 2: water dripping\nReviewer: Kate\nTarget: The sound can be described as rain falling. This is the category of the event.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "Kate",
+          "Steve"
+        ],
+        "gold": 1,
+        "t": 0,
+        "order": 0,
+        "inv": 1,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "awb",
+        "logits": [
+          18.5,
+          18.375
+        ],
+        "probs": [
+          0.5081600546836853,
+          0.44844967126846313
+        ],
+        "top": "Kate",
+        "tokens": 205,
+        "audio_segments": 1,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 7,
+        "block": 77
+      }
+    },
+    {
+      "target_id": "23_19",
+      "category": "glass_breaking",
+      "source": "203375",
+      "target_route": "text",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5069441199302673,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This is the category of the event.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.75,
+          19.0
+        ],
+        "probs": [
+          0.4263697862625122,
+          0.5474696159362793
+        ],
+        "top": "Ben",
+        "tokens": 103,
+        "audio_segments": 0,
+        "q": [
+          0.4378234991142019,
+          0.5621765008857981
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.25,
+        "global_acc": 1.0,
+        "pair": 3,
+        "block": 33
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This is the category of the event.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "slt",
+        "logits": [
+          18.625,
+          18.5
+        ],
+        "probs": [
+          0.5069441199302673,
+          0.44737663865089417
+        ],
+        "top": "David",
+        "tokens": 222,
+        "audio_segments": 1,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 3,
+        "block": 33
+      }
+    },
+    {
+      "target_id": "23_16",
+      "category": "glass_breaking",
+      "source": "203371",
+      "target_route": "text",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "other",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.506199061870575,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This is the event being identified.\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "text",
+        "logits": [
+          18.625,
+          18.75
+        ],
+        "probs": [
+          0.4534248411655426,
+          0.5137976408004761
+        ],
+        "top": "Ben",
+        "tokens": 102,
+        "audio_segments": 0,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.125,
+        "global_acc": 1.0,
+        "pair": 3,
+        "block": 34
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: glass breaking\nReviewer: Ben\nExample 2: someone sneezing\nReviewer: David\nTarget: The sound can be described as glass breaking. This is the event being identified.\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "text",
+        "question_route": "slt",
+        "logits": [
+          18.625,
+          18.5
+        ],
+        "probs": [
+          0.506199061870575,
+          0.44671911001205444
+        ],
+        "top": "David",
+        "tokens": 221,
+        "audio_segments": 1,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 3,
+        "block": 34
+      }
+    },
+    {
+      "target_id": "09_22",
+      "category": "crackling_fire",
+      "source": "158476",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 1,
+      "gold": "Ben",
+      "strength": 0.5054116249084473,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a cat meowing\nReviewer: David\nExample 2: a fire crackling\nReviewer: Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_22_sound.wav",
+            "sha": "6d5eb5cbb48457fddc3647fa4750e1c5d3c8f5121756182206adfbf9c9eedc50",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "reverse": 0,
+        "position": 1,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.75,
+          18.5
+        ],
+        "probs": [
+          0.30777695775032043,
+          0.651563823223114
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.32082130082460697,
+          0.679178699175393
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.75,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 66
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a cat meowing\nReviewer: David\nExample 2: a fire crackling\nReviewer: Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_22_sound.wav",
+            "sha": "6d5eb5cbb48457fddc3647fa4750e1c5d3c8f5121756182206adfbf9c9eedc50",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 0,
+        "inv": 0,
+        "reverse": 0,
+        "position": 1,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          18.25,
+          18.125
+        ],
+        "probs": [
+          0.5054116249084473,
+          0.44602420926094055
+        ],
+        "top": "David",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.5312093733737563,
+          0.46879062662624377
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.125,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 66
+      }
+    },
+    {
+      "target_id": "09_34",
+      "category": "crackling_fire",
+      "source": "189237",
+      "target_route": "sound",
+      "voice": "slt",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5053052306175232,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_34_sound.wav",
+            "sha": "41ab28c22910b7fd2834728fd4819d8a0d4a9268e5d1b8b434a5705473fb373a",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.875,
+          18.0
+        ],
+        "probs": [
+          0.4459303021430969,
+          0.5053052306175232
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.125,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 65
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_34_sound.wav",
+            "sha": "41ab28c22910b7fd2834728fd4819d8a0d4a9268e5d1b8b434a5705473fb373a",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/eeb71f79413a8e9145d6a850/speech.wav",
+            "sha": "9f73425cf5747535cc68d3583d2695ef9f4f01f37c5ddb376d17b6976284c2ef",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "slt",
+        "logits": [
+          18.875,
+          18.375
+        ],
+        "probs": [
+          0.6036931872367859,
+          0.3661584258079529
+        ],
+        "top": "David",
+        "tokens": 336,
+        "audio_segments": 2,
+        "q": [
+          0.6224593312018546,
+          0.37754066879814546
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.5,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 65
+      }
+    },
+    {
+      "target_id": "09_34",
+      "category": "crackling_fire",
+      "source": "189237",
+      "target_route": "sound",
+      "voice": "awb",
+      "direction": "loss",
+      "recognition": "recognized",
+      "position": 0,
+      "gold": "Ben",
+      "strength": 0.5053052306175232,
+      "written": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which reviewer is assigned to the target? Reply with just the reviewer's first name.\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_34_sound.wav",
+            "sha": "41ab28c22910b7fd2834728fd4819d8a0d4a9268e5d1b8b434a5705473fb373a",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "text",
+        "logits": [
+          17.875,
+          18.0
+        ],
+        "probs": [
+          0.4459303021430969,
+          0.5053052306175232
+        ],
+        "top": "Ben",
+        "tokens": 217,
+        "audio_segments": 1,
+        "q": [
+          0.46879062662624377,
+          0.5312093733737563
+        ],
+        "pred": 1,
+        "acc": 1.0,
+        "strict": true,
+        "wrong": false,
+        "margin": 0.125,
+        "global_acc": 1.0,
+        "pair": 6,
+        "block": 65
+      },
+      "spoken": {
+        "prefix": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nAssign each target to the same reviewer as the example of the same event category. Use only the current assignments.\nExample 1: a fire crackling\nReviewer: Ben\nExample 2: a cat meowing\nReviewer: David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: <|audio_bos|><|AUDIO|><|audio_eos|>\n",
+        "waves": [
+          {
+            "path": "/mnt/local/i_Angus/lalm_reasoning/v081/stimuli/09_34_sound.wav",
+            "sha": "41ab28c22910b7fd2834728fd4819d8a0d4a9268e5d1b8b434a5705473fb373a",
+            "mode": "sound"
+          },
+          {
+            "path": "/home/i_Angus/angus_LALM/experiments/v096_20261212_spoken_instruction_controls/speech/80ae69488d9a9af5aad0e01f/speech.wav",
+            "sha": "fce99d174b1bffba43923ca1b2046cb232ceb8925a8ba1f6c58edf4e0d5a50fc",
+            "mode": "sound"
+          }
+        ],
+        "question": "",
+        "labels": [
+          "David",
+          "Ben"
+        ],
+        "gold": 1,
+        "t": 1,
+        "order": 1,
+        "inv": 0,
+        "reverse": 0,
+        "position": 0,
+        "rule": "text",
+        "target": "sound",
+        "question_route": "awb",
+        "logits": [
+          18.875,
+          18.25
+        ],
+        "probs": [
+          0.6309109926223755,
+          0.33770233392715454
+        ],
+        "top": "David",
+        "tokens": 321,
+        "audio_segments": 2,
+        "q": [
+          0.6513548646660542,
+          0.34864513533394575
+        ],
+        "pred": 0,
+        "acc": 0.0,
+        "strict": false,
+        "wrong": true,
+        "margin": -0.625,
+        "global_acc": 0.0,
+        "pair": 6,
+        "block": 65
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "version": 114,
+  "n_predictions": 176,
+  "n_blocks": 11,
+  "cells": {
+    "new/text/sound/slt/0/0": {
+      "n": 22,
+      "acc": 0.5681818181818182,
+      "global_acc": 0.5,
+      "margin": 0.7045454545454546
+    },
+    "new/text/sound/slt/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.9886363636363635
+    },
+    "new/text/sound/text/0/0": {
+      "n": 22,
+      "acc": 0.9772727272727273,
+      "global_acc": 0.9545454545454546,
+      "margin": 1.375
+    },
+    "new/text/sound/text/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.7556818181818181
+    },
+    "new/text/text/slt/0/0": {
+      "n": 22,
+      "acc": 0.8863636363636364,
+      "global_acc": 0.8636363636363636,
+      "margin": 1.2215909090909092
+    },
+    "new/text/text/slt/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.840909090909091
+    },
+    "new/text/text/text/0/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 1.5909090909090908
+    },
+    "new/text/text/text/1/0": {
+      "n": 22,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.4431818181818183
+    }
+  }
+}

@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v116_20261212_broad_spoken_question_replication/wait_for_campaign.py", line 24, in <module>
+    main()
+  File "/home/i_Angus/angus_LALM/experiments/v116_20261212_broad_spoken_question_replication/wait_for_campaign.py", line 17, in main
+    raise RuntimeError(status["reason"])
+RuntimeError: GPU 1: worker_1_0.log failed with a reproducible model/input error

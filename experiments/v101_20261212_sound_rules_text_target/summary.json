@@ -1,0 +1,79 @@
+{
+  "version": 101,
+  "n_predictions": 744,
+  "n_blocks": 31,
+  "cells": {
+    "new/sound/text/awb/0/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.0014204545454546
+    },
+    "new/sound/text/awb/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.6136363636363638
+    },
+    "new/sound/text/slt/0/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.039772727272727
+    },
+    "new/sound/text/slt/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.205965909090909
+    },
+    "new/sound/text/text/0/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.428977272727273
+    },
+    "new/sound/text/text/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.3394886363636362
+    },
+    "reused/sound/text/awb/0/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.61875
+    },
+    "reused/sound/text/awb/1/0": {
+      "n": 80,
+      "acc": 0.96875,
+      "global_acc": 0.9625,
+      "margin": 2.2609375
+    },
+    "reused/sound/text/slt/0/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.821875
+    },
+    "reused/sound/text/slt/1/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.6984375
+    },
+    "reused/sound/text/text/0/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 2.98828125
+    },
+    "reused/sound/text/text/1/0": {
+      "n": 80,
+      "acc": 0.99375,
+      "global_acc": 0.9875,
+      "margin": 2.09609375
+    }
+  }
+}

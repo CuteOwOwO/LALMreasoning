@@ -97,5 +97,28 @@
 | v093 | [name_option_factorial](v093_20261212_name_option_factorial/README.md) | v085/v086/v087 | 完成 | 只換答案選項順序，David/Ben 原首末差 20.55 點降至 0，Kate/Steve 的相反列法出現 38.16 點。 |
 | v094 | [held_pair_bias_model](v094_20261212_held_pair_bias_model/README.md) | v093 | CPU 分析完成 | 留整對類別，加入事件及提示因子的交互作用後，三組名字的 logit 預測誤差均下降。 |
 | v095 | [sound_rule_name_cross](v095_20261212_sound_rule_name_cross/README.md) | v085/v093 | 完成 | Steve or Kate 在文字／聲音規則皆約 38 點；六配置平均文字超出真聲的列差 5.18 點 [−0.44, 10.20]。 |
+| v096 | [spoken_instruction_controls](v096_20261212_spoken_instruction_controls/README.md) | v085/v093/v095 | 完成 | 兩種 TTS 聲線均 22/22 正確執行指定人名。 |
+| v097 | [spoken_target_recognition](v097_20261212_spoken_target_recognition/README.md) | v085/v093/v095 | 完成 | 口語辨識題 264/264，62 次首選大小寫與格式要求不同。 |
+| v098 | [text_rules_text_target](v098_20261212_text_rules_text_target/README.md) | v085/v093/v095 | 完成 | 744 次作答已核對。 |
+| v099 | [text_rules_sound_target](v099_20261212_text_rules_sound_target/README.md) | v085/v093/v095 | 完成 | 744 次作答已核對。 |
+| v100 | [text_rules_tts_target](v100_20261212_text_rules_tts_target/README.md) | v085/v093/v095 | 完成 | 744 次作答已核對。 |
+| v101 | [sound_rules_text_target](v101_20261212_sound_rules_text_target/README.md) | v085/v093/v095 | 完成 | 744 次作答已核對。 |
+| v102 | [sound_rules_sound_target](v102_20261212_sound_rules_sound_target/README.md) | v085/v093/v095 | 完成 | 744 次作答已核對。 |
+| v103 | [sound_rules_tts_target](v103_20261212_sound_rules_tts_target/README.md) | v085/v093/v095 | 完成 | 744 次作答已核對。 |
+| v104 | [tts_rules_text_target](v104_20261212_tts_rules_text_target/README.md) | v085/v093/v095 | 完成 | 744 次作答已核對。 |
+| v105 | [tts_rules_sound_target](v105_20261212_tts_rules_sound_target/README.md) | v085/v093/v095 | 完成 | 744 次作答已核對。 |
+| v106 | [tts_rules_tts_target](v106_20261212_tts_rules_tts_target/README.md) | v085/v093/v095 | 完成 | 744 次作答已核對。 |
+| v107 | [question_before_target](v107_20261212_question_before_target/README.md) | v085/v093/v095 | 完成 | 176 次作答已核對。 |
+| v108 | [question_before_rules](v108_20261212_question_before_rules/README.md) | v085/v093/v095 | 完成 | 176 次作答已核對。 |
+| v109 | [spoken_answer_options](v109_20261212_spoken_answer_options/README.md) | v085/v093/v095 | 完成 | 352 次作答已核對。 |
+| v110 | [silent_question_span](v110_20261212_silent_question_span/README.md) | v085/v093/v095 | 完成 | 176 次作答已核對。 |
+| v111 | [spoken_question_alias_rules](v111_20261212_spoken_question_alias_rules/README.md) | v085/v093/v095 | 完成 | 176 次作答已核對。 |
+| v112 | [spoken_counterfactual_query](v112_20261212_spoken_counterfactual_query/README.md) | v085/v093/v095 | 完成 | 問另一類的指派，真聲打字／語音問 56.82%／39.77%，文字目標兩者 84.09%。 |
+| v113 | [spoken_full_rule_table](v113_20261212_spoken_full_rule_table/README.md) | v085/v093/v095 | 完成 | 逐字朗讀規則表，六格各 44 次均正確。樣本及難度限制比較。 |
+| v114 | [spoken_symbolic_outputs](v114_20261212_spoken_symbolic_outputs/README.md) | v085/v093/v095 | 完成 | 176 次作答已核對。 |
+| v115 | [spoken_composed_rules](v115_20261212_spoken_composed_rules/README.md) | v085/v093/v095 | 分詞失敗 | Iris、Helen 為多 token，改 v117。 |
+| v116 | [broad_spoken_question_replication](v116_20261212_broad_spoken_question_replication/README.md) | v098/v099 | 完成 | 220 段新來源；文字目標優勢打字 3.30 點，兩 TTS 聲線 4.15／2.78 點。 |
+| v117 | [spoken_composition_single_tokens](v117_20261212_spoken_composition_single_tokens/README.md) | v115 | 完成 | 修正單 token 姓名後完成兩步題；純文字 65.91%。 |
+| v118 | [spoken_question_on_position_failures](v118_20261212_spoken_question_on_position_failures/README.md) | v093/v099 | 完成 | 含人名選項的同稿語音問句，兩聲線對首列的影響隨姓名組而變。 |
 
-下一個實驗版本從 v096 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v119 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

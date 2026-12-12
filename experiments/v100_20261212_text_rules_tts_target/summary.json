@@ -1,0 +1,79 @@
+{
+  "version": 100,
+  "n_predictions": 744,
+  "n_blocks": 31,
+  "cells": {
+    "new/text/tts/awb/0/0": {
+      "n": 44,
+      "acc": 0.9545454545454546,
+      "global_acc": 0.9545454545454546,
+      "margin": 2.03125
+    },
+    "new/text/tts/awb/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.9105113636363638
+    },
+    "new/text/tts/slt/0/0": {
+      "n": 44,
+      "acc": 0.9772727272727273,
+      "global_acc": 0.9772727272727273,
+      "margin": 2.1136363636363638
+    },
+    "new/text/tts/slt/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.821022727272727
+    },
+    "new/text/tts/text/0/0": {
+      "n": 44,
+      "acc": 0.9772727272727273,
+      "global_acc": 0.9772727272727273,
+      "margin": 2.0482954545454546
+    },
+    "new/text/tts/text/1/0": {
+      "n": 44,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.7769886363636362
+    },
+    "reused/text/tts/awb/0/0": {
+      "n": 80,
+      "acc": 0.95,
+      "global_acc": 0.95,
+      "margin": 1.590625
+    },
+    "reused/text/tts/awb/1/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.50859375
+    },
+    "reused/text/tts/slt/0/0": {
+      "n": 80,
+      "acc": 0.95,
+      "global_acc": 0.95,
+      "margin": 1.55625
+    },
+    "reused/text/tts/slt/1/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.396875
+    },
+    "reused/text/tts/text/0/0": {
+      "n": 80,
+      "acc": 0.9375,
+      "global_acc": 0.95,
+      "margin": 1.634375
+    },
+    "reused/text/tts/text/1/0": {
+      "n": 80,
+      "acc": 1.0,
+      "global_acc": 1.0,
+      "margin": 3.53984375
+    }
+  }
+}

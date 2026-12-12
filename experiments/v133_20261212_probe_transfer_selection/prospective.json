@@ -1,0 +1,758 @@
+{
+  "operations": {
+    "direct": {
+      "all": {
+        "direct_probe": {
+          "pairwise": 0.6762626262626262,
+          "n": 990,
+          "macro_by_event_pair": 0.6762626262626262,
+          "event_pair_interval": [
+            0.6121212121212122,
+            0.7398989898989897
+          ],
+          "pairwise_gain_log_odds": 0.14055105898649806,
+          "rescue_gain": 0.04490740740740741,
+          "n_rescue_pairs": 900
+        },
+        "minimum_probe": {
+          "pairwise": 0.6808080808080809,
+          "n": 990,
+          "macro_by_event_pair": 0.6808080808080808,
+          "event_pair_interval": [
+            0.651010101010101,
+            0.7095959595959597
+          ],
+          "pairwise_gain_log_odds": 0.14106090078253086,
+          "rescue_gain": 0.04773148148148148,
+          "n_rescue_pairs": 900
+        },
+        "four_way_recognition": {
+          "pairwise": 0.6646464646464646,
+          "n": 990,
+          "macro_by_event_pair": 0.6646464646464646,
+          "event_pair_interval": [
+            0.6120959595959595,
+            0.7202020202020202
+          ],
+          "pairwise_gain_log_odds": 0.13483224955488693,
+          "rescue_gain": 0.04055555555555555,
+          "n_rescue_pairs": 900
+        },
+        "two_way_recognition": {
+          "pairwise": 0.7383838383838384,
+          "n": 990,
+          "macro_by_event_pair": 0.7383838383838384,
+          "event_pair_interval": [
+            0.6782828282828284,
+            0.7909090909090909
+          ],
+          "pairwise_gain_log_odds": 0.17606383919530982,
+          "rescue_gain": 0.06185185185185186,
+          "n_rescue_pairs": 900
+        },
+        "rec_acoustics": {
+          "pairwise": 0.7474747474747475,
+          "n": 990,
+          "macro_by_event_pair": 0.7474747474747475,
+          "event_pair_interval": [
+            0.6858585858585858,
+            0.8060606060606061
+          ],
+          "pairwise_gain_log_odds": 0.18226705559616727,
+          "rescue_gain": 0.06203703703703705,
+          "n_rescue_pairs": 900
+        },
+        "rec_acoustics_probe": {
+          "pairwise": 0.7585858585858586,
+          "n": 990,
+          "macro_by_event_pair": 0.7585858585858586,
+          "event_pair_interval": [
+            0.7191919191919192,
+            0.796969696969697
+          ],
+          "pairwise_gain_log_odds": 0.18990628536847037,
+          "rescue_gain": 0.0676851851851852,
+          "n_rescue_pairs": 900
+        },
+        "probe_only": {
+          "pairwise": 0.701010101010101,
+          "n": 990,
+          "macro_by_event_pair": 0.701010101010101,
+          "event_pair_interval": [
+            0.6585858585858586,
+            0.7444444444444444
+          ],
+          "pairwise_gain_log_odds": 0.15259251356540737,
+          "rescue_gain": 0.049444444444444444,
+          "n_rescue_pairs": 900
+        }
+      },
+      "strong": {
+        "direct_probe": {
+          "pairwise": 0.6376582278481012,
+          "n": 632,
+          "macro_by_event_pair": 0.6251636693445239,
+          "event_pair_interval": [
+            0.5461054884350445,
+            0.7014417930123628
+          ],
+          "pairwise_gain_log_odds": 0.07336957810829514,
+          "rescue_gain": 0.003319209039548022,
+          "n_rescue_pairs": 590
+        },
+        "minimum_probe": {
+          "pairwise": 0.634493670886076,
+          "n": 632,
+          "macro_by_event_pair": 0.6161470695763325,
+          "event_pair_interval": [
+            0.5595735411641312,
+            0.6667059802613498
+          ],
+          "pairwise_gain_log_odds": 0.07323559190141082,
+          "rescue_gain": 0.013206214689265538,
+          "n_rescue_pairs": 590
+        },
+        "four_way_recognition": {
+          "pairwise": 0.625,
+          "n": 632,
+          "macro_by_event_pair": 0.6106902270604647,
+          "event_pair_interval": [
+            0.5512333091497345,
+            0.6754446268990488
+          ],
+          "pairwise_gain_log_odds": 0.07248770921122621,
+          "rescue_gain": 0.0012005649717514119,
+          "n_rescue_pairs": 590
+        },
+        "two_way_recognition": {
+          "pairwise": 0.6811708860759493,
+          "n": 632,
+          "macro_by_event_pair": 0.6583650163865913,
+          "event_pair_interval": [
+            0.589196655600545,
+            0.7209087804600238
+          ],
+          "pairwise_gain_log_odds": 0.11173564857801746,
+          "rescue_gain": 0.03142655367231638,
+          "n_rescue_pairs": 590
+        },
+        "rec_acoustics": {
+          "pairwise": 0.6977848101265823,
+          "n": 632,
+          "macro_by_event_pair": 0.6639970209854885,
+          "event_pair_interval": [
+            0.5806029926464028,
+            0.7381575534717031
+          ],
+          "pairwise_gain_log_odds": 0.12178831971141296,
+          "rescue_gain": 0.031991525423728816,
+          "n_rescue_pairs": 590
+        },
+        "rec_acoustics_probe": {
+          "pairwise": 0.7231012658227848,
+          "n": 632,
+          "macro_by_event_pair": 0.6925177328845941,
+          "event_pair_interval": [
+            0.6108197904480934,
+            0.7499915015920863
+          ],
+          "pairwise_gain_log_odds": 0.13345146494422708,
+          "rescue_gain": 0.040466101694915255,
+          "n_rescue_pairs": 590
+        },
+        "probe_only": {
+          "pairwise": 0.6598101265822784,
+          "n": 632,
+          "macro_by_event_pair": 0.6606889073724909,
+          "event_pair_interval": [
+            0.6078268247356201,
+            0.7061113546077717
+          ],
+          "pairwise_gain_log_odds": 0.08852755404665044,
+          "rescue_gain": 0.01094632768361582,
+          "n_rescue_pairs": 590
+        }
+      },
+      "oracle_rescue_gain": 0.11537037037037039,
+      "oracle_rescue_gain_strong": 0.09060734463276837,
+      "oracle_log_odds_gain": 0.24749649609066596
+    },
+    "opposite": {
+      "all": {
+        "direct_probe": {
+          "pairwise": 0.5611111111111111,
+          "n": 990,
+          "macro_by_event_pair": 0.5611111111111111,
+          "event_pair_interval": [
+            0.5171717171717172,
+            0.6060606060606061
+          ],
+          "pairwise_gain_log_odds": 0.02136803224801431,
+          "rescue_gain": 0.008333333333333333,
+          "n_rescue_pairs": 900
+        },
+        "minimum_probe": {
+          "pairwise": 0.5868686868686869,
+          "n": 990,
+          "macro_by_event_pair": 0.5868686868686868,
+          "event_pair_interval": [
+            0.547979797979798,
+            0.6328282828282829
+          ],
+          "pairwise_gain_log_odds": 0.025775962980558387,
+          "rescue_gain": 0.010138888888888887,
+          "n_rescue_pairs": 900
+        },
+        "four_way_recognition": {
+          "pairwise": 0.5717171717171717,
+          "n": 990,
+          "macro_by_event_pair": 0.5717171717171716,
+          "event_pair_interval": [
+            0.508080808080808,
+            0.6363636363636362
+          ],
+          "pairwise_gain_log_odds": 0.024516484706851117,
+          "rescue_gain": 0.006898148148148149,
+          "n_rescue_pairs": 900
+        },
+        "two_way_recognition": {
+          "pairwise": 0.5565656565656566,
+          "n": 990,
+          "macro_by_event_pair": 0.5565656565656566,
+          "event_pair_interval": [
+            0.49343434343434345,
+            0.6186868686868686
+          ],
+          "pairwise_gain_log_odds": 0.02052855884913094,
+          "rescue_gain": 0.0043981481481481476,
+          "n_rescue_pairs": 900
+        },
+        "rec_acoustics": {
+          "pairwise": 0.5202020202020202,
+          "n": 990,
+          "macro_by_event_pair": 0.5202020202020201,
+          "event_pair_interval": [
+            0.4777777777777778,
+            0.5646464646464646
+          ],
+          "pairwise_gain_log_odds": 0.006185655635037654,
+          "rescue_gain": -0.006712962962962963,
+          "n_rescue_pairs": 900
+        },
+        "rec_acoustics_probe": {
+          "pairwise": 0.4868686868686869,
+          "n": 990,
+          "macro_by_event_pair": 0.4868686868686869,
+          "event_pair_interval": [
+            0.4323232323232324,
+            0.5484848484848485
+          ],
+          "pairwise_gain_log_odds": 0.003275173784327007,
+          "rescue_gain": -0.0015277777777777779,
+          "n_rescue_pairs": 900
+        },
+        "probe_only": {
+          "pairwise": 0.5303030303030303,
+          "n": 990,
+          "macro_by_event_pair": 0.5303030303030304,
+          "event_pair_interval": [
+            0.4828282828282829,
+            0.5808080808080809
+          ],
+          "pairwise_gain_log_odds": 0.014500951374125303,
+          "rescue_gain": 0.010694444444444444,
+          "n_rescue_pairs": 900
+        }
+      },
+      "strong": {
+        "direct_probe": {
+          "pairwise": 0.5490506329113924,
+          "n": 632,
+          "macro_by_event_pair": 0.5323837712713859,
+          "event_pair_interval": [
+            0.47476245184233407,
+            0.5883329138552945
+          ],
+          "pairwise_gain_log_odds": 0.014372693930188994,
+          "rescue_gain": -0.002268602540834846,
+          "n_rescue_pairs": 551
+        },
+        "minimum_probe": {
+          "pairwise": 0.5838607594936709,
+          "n": 632,
+          "macro_by_event_pair": 0.5742051088262051,
+          "event_pair_interval": [
+            0.5101291327809739,
+            0.6283078535811577
+          ],
+          "pairwise_gain_log_odds": 0.02124130286249976,
+          "rescue_gain": -0.0006805807622504537,
+          "n_rescue_pairs": 551
+        },
+        "four_way_recognition": {
+          "pairwise": 0.5822784810126582,
+          "n": 632,
+          "macro_by_event_pair": 0.5776715875733051,
+          "event_pair_interval": [
+            0.5086970988634677,
+            0.643506683937242
+          ],
+          "pairwise_gain_log_odds": 0.023040273208940937,
+          "rescue_gain": -0.0026467029643073197,
+          "n_rescue_pairs": 551
+        },
+        "two_way_recognition": {
+          "pairwise": 0.5545886075949367,
+          "n": 632,
+          "macro_by_event_pair": 0.5521539189902995,
+          "event_pair_interval": [
+            0.4912341628716075,
+            0.6109826216766211
+          ],
+          "pairwise_gain_log_odds": 0.014653495613971331,
+          "rescue_gain": -0.007637628554143982,
+          "n_rescue_pairs": 551
+        },
+        "rec_acoustics": {
+          "pairwise": 0.5363924050632911,
+          "n": 632,
+          "macro_by_event_pair": 0.5092960333704007,
+          "event_pair_interval": [
+            0.4558283245296565,
+            0.5600161093695575
+          ],
+          "pairwise_gain_log_odds": 0.00342759442460098,
+          "rescue_gain": -0.012326073805202663,
+          "n_rescue_pairs": 551
+        },
+        "rec_acoustics_probe": {
+          "pairwise": 0.48575949367088606,
+          "n": 632,
+          "macro_by_event_pair": 0.48029572552411925,
+          "event_pair_interval": [
+            0.42980443818812475,
+            0.5291711756561993
+          ],
+          "pairwise_gain_log_odds": -0.0032037352501032984,
+          "rescue_gain": -0.0037053841500302486,
+          "n_rescue_pairs": 551
+        },
+        "probe_only": {
+          "pairwise": 0.5015822784810127,
+          "n": 632,
+          "macro_by_event_pair": 0.4781005447668049,
+          "event_pair_interval": [
+            0.42272713859303424,
+            0.5342276680847646
+          ],
+          "pairwise_gain_log_odds": 0.0022944004518519233,
+          "rescue_gain": -7.562008469449459e-05,
+          "n_rescue_pairs": 551
+        }
+      },
+      "oracle_rescue_gain": 0.05032407407407407,
+      "oracle_rescue_gain_strong": 0.04181790683605565,
+      "oracle_log_odds_gain": 0.09056749066927543
+    },
+    "compose": {
+      "all": {
+        "direct_probe": {
+          "pairwise": 0.7075757575757575,
+          "n": 990,
+          "macro_by_event_pair": 0.7075757575757575,
+          "event_pair_interval": [
+            0.651010101010101,
+            0.7631313131313131
+          ],
+          "pairwise_gain_log_odds": 0.12532307477010982,
+          "rescue_gain": 0.05489417989417989,
+          "n_rescue_pairs": 945
+        },
+        "minimum_probe": {
+          "pairwise": 0.6989898989898989,
+          "n": 990,
+          "macro_by_event_pair": 0.6989898989898989,
+          "event_pair_interval": [
+            0.6717171717171718,
+            0.7277777777777779
+          ],
+          "pairwise_gain_log_odds": 0.11948394955132494,
+          "rescue_gain": 0.055864197530864204,
+          "n_rescue_pairs": 945
+        },
+        "four_way_recognition": {
+          "pairwise": 0.6767676767676768,
+          "n": 990,
+          "macro_by_event_pair": 0.6767676767676767,
+          "event_pair_interval": [
+            0.6242424242424243,
+            0.7333333333333333
+          ],
+          "pairwise_gain_log_odds": 0.11814923347276704,
+          "rescue_gain": 0.056040564373897706,
+          "n_rescue_pairs": 945
+        },
+        "two_way_recognition": {
+          "pairwise": 0.7434343434343434,
+          "n": 990,
+          "macro_by_event_pair": 0.7434343434343436,
+          "event_pair_interval": [
+            0.6883712121212121,
+            0.7934343434343435
+          ],
+          "pairwise_gain_log_odds": 0.13637519613146107,
+          "rescue_gain": 0.061155202821869495,
+          "n_rescue_pairs": 945
+        },
+        "rec_acoustics": {
+          "pairwise": 0.7535353535353535,
+          "n": 990,
+          "macro_by_event_pair": 0.7535353535353536,
+          "event_pair_interval": [
+            0.703030303030303,
+            0.8010101010101011
+          ],
+          "pairwise_gain_log_odds": 0.1443061235137622,
+          "rescue_gain": 0.06380070546737214,
+          "n_rescue_pairs": 945
+        },
+        "rec_acoustics_probe": {
+          "pairwise": 0.7676767676767676,
+          "n": 990,
+          "macro_by_event_pair": 0.7676767676767677,
+          "event_pair_interval": [
+            0.7151515151515153,
+            0.82020202020202
+          ],
+          "pairwise_gain_log_odds": 0.14984942093462125,
+          "rescue_gain": 0.06697530864197532,
+          "n_rescue_pairs": 945
+        },
+        "probe_only": {
+          "pairwise": 0.7181818181818181,
+          "n": 990,
+          "macro_by_event_pair": 0.7181818181818181,
+          "event_pair_interval": [
+            0.6656565656565656,
+            0.7666666666666667
+          ],
+          "pairwise_gain_log_odds": 0.128295094514851,
+          "rescue_gain": 0.056922398589065254,
+          "n_rescue_pairs": 945
+        }
+      },
+      "strong": {
+        "direct_probe": {
+          "pairwise": 0.6677215189873418,
+          "n": 632,
+          "macro_by_event_pair": 0.6650038576516233,
+          "event_pair_interval": [
+            0.5906525254750764,
+            0.7338631400983391
+          ],
+          "pairwise_gain_log_odds": 0.07520719988827365,
+          "rescue_gain": 0.017971246006389777,
+          "n_rescue_pairs": 626
+        },
+        "minimum_probe": {
+          "pairwise": 0.6487341772151899,
+          "n": 632,
+          "macro_by_event_pair": 0.635857218344374,
+          "event_pair_interval": [
+            0.5704330017332689,
+            0.704379861647301
+          ],
+          "pairwise_gain_log_odds": 0.06417773517289752,
+          "rescue_gain": 0.017039403620873268,
+          "n_rescue_pairs": 626
+        },
+        "four_way_recognition": {
+          "pairwise": 0.6360759493670886,
+          "n": 632,
+          "macro_by_event_pair": 0.6125546229033363,
+          "event_pair_interval": [
+            0.5256216402440689,
+            0.7001250401763972
+          ],
+          "pairwise_gain_log_odds": 0.06995364358941611,
+          "rescue_gain": 0.020101171458998937,
+          "n_rescue_pairs": 626
+        },
+        "two_way_recognition": {
+          "pairwise": 0.7096518987341772,
+          "n": 632,
+          "macro_by_event_pair": 0.6921352452718833,
+          "event_pair_interval": [
+            0.604566024660874,
+            0.7697767242424387
+          ],
+          "pairwise_gain_log_odds": 0.08749668645699045,
+          "rescue_gain": 0.035809371671991476,
+          "n_rescue_pairs": 626
+        },
+        "rec_acoustics": {
+          "pairwise": 0.7199367088607594,
+          "n": 632,
+          "macro_by_event_pair": 0.7062897618763249,
+          "event_pair_interval": [
+            0.6321513105354062,
+            0.7743883961673687
+          ],
+          "pairwise_gain_log_odds": 0.09603672799376939,
+          "rescue_gain": 0.03580937167199148,
+          "n_rescue_pairs": 626
+        },
+        "rec_acoustics_probe": {
+          "pairwise": 0.7515822784810127,
+          "n": 632,
+          "macro_by_event_pair": 0.7406296652458032,
+          "event_pair_interval": [
+            0.6556250470440859,
+            0.8214405157220681
+          ],
+          "pairwise_gain_log_odds": 0.10792237810930536,
+          "rescue_gain": 0.04140042598509052,
+          "n_rescue_pairs": 626
+        },
+        "probe_only": {
+          "pairwise": 0.6772151898734177,
+          "n": 632,
+          "macro_by_event_pair": 0.667756472442256,
+          "event_pair_interval": [
+            0.5929602189819588,
+            0.7379837632501621
+          ],
+          "pairwise_gain_log_odds": 0.07745462964937261,
+          "rescue_gain": 0.019036208732694355,
+          "n_rescue_pairs": 626
+        }
+      },
+      "oracle_rescue_gain": 0.09043209876543211,
+      "oracle_rescue_gain_strong": 0.0656283280085197,
+      "oracle_log_odds_gain": 0.19538821912260584
+    }
+  },
+  "n_strong": 169,
+  "source_hashes": {
+    "21_29": "8f30bc845811c6fedf76ef2036ad5da8619b569d3dbdabbc8963a9b0b9290b1f",
+    "17_08": "67933abe00218817852a61b1028a930683bef0686fe62f49c082a4b0be96561a",
+    "21_20": "65b1cee3f56eeda6b805bdc1a6f7f075b89ea82f4e74716e9959f1c4856c74a8",
+    "17_18": "4d5db69921aade64a33b122eb110bdfee2f83bb87c26f552c228979597a7b57f",
+    "21_23": "dbb5052510fa635cf8bcf47a30c642b24379254a4177b030d11e9b6db2a254de",
+    "17_10": "52223d3faaee0e6e24dabeec9a6f6ac3347f3c989d0184620fe3d1e465d46d7b",
+    "21_28": "cbbcf090d996612cd833e23c7c1bce403bef0944b8f29e593ea3e1bb5a0a0f3f",
+    "17_39": "bb8f818d2f1fac8e4731f02709ac298da5b709a6392dd7ef87188653425acb22",
+    "21_31": "16d57c3f1b3cd1d5d41facc7406b340618ac797d3979f4230aa538ca534b2420",
+    "17_36": "8136a9a64f1ab0361ad2e961a44b05bd2d5e675fade077b60128863f863491da",
+    "21_10": "262619480719c9d4ab83dbd85980a0142f670a22fa2a01eaff904af03ebbabd4",
+    "17_38": "81886f147203745752923b9fa25051e54cc2df0e70741d21a83dd34160af6b61",
+    "21_18": "4d262406a8c1196eec5f393a612c72b621e9ec46bea9e32d0ca11790e9243065",
+    "17_27": "5e54084721c56bb6c4958c75355a2e70f9133d9ea9951dcace608e1372a9ec5a",
+    "21_11": "c7d61c5a78b059f0a078078e5ef49471919dff570323dca35e80c9c1a52dd8b3",
+    "17_14": "2c624dea4b5747f8c57b47793634ded17b4e20dd2f94478b1327094ac5d1da1d",
+    "21_17": "9fba95de4cfb7b7366d306d23bb0b4dfaf97457b10cfe8f40ea8ff5ba6fec127",
+    "17_35": "17b462a2b0a4251d5719a5d7be8e38d1d51d8290abdf13e37e410014d35db341",
+    "21_36": "0fbbab99e72b4e5a414c8722bf7cd780b82e5e44052ab6ab29f21b6c6b6956a3",
+    "17_28": "90ba05e43017ef4a3e0d738df2c67102c86da2b52e263ee35427b54f574297bd",
+    "22_35": "0bcf514276878f2f4de916288e3e08b93f139f90520df8af3f90ee000fe016a2",
+    "12_16": "7541b22a16084991312a695ca8f33a5012a0a49e1b85aeb3584d1e5b53104b62",
+    "22_29": "82e88c971280110ec2c23338b6bd20401f6f82fbbd8e69cb6727fbb08493a32b",
+    "12_23": "ab1722621b56619a3d0828c8faaba0d460e3cfd970d9965349cb7f3dd47cfc94",
+    "22_27": "62ad0b0ad0564c03fb45ecbda67a6a37165122900e222201ae3a9a508f607d86",
+    "12_36": "c31fb323c1b5ca8b8f6bb1f133ed3fe1a6f6dfee7d4e86a0d63cee4572448c4e",
+    "22_15": "4e76327126e07edc05780e8c4afc8696251268fadf377a22c4e0ddb04d6fa8c0",
+    "12_29": "6bc7d2c7cd325af32120ca65f131dbf51d20659ec2fcb43267fef6c806aa45ca",
+    "22_36": "186409312a5131880f251098fa43d95490d644e2609c06909846b391927a4fa0",
+    "12_14": "c949e502f1fba142539d4282902e863143d8036960504565364177287435449a",
+    "22_31": "1a1728bad7f34ed6548ce4a417ecf617e1b124f1ed721edb890e433eeb2bcedb",
+    "12_08": "f628772a2dd91da1b3c0044e938073b0907154757d544f1633dc978197f411d3",
+    "22_34": "503b949f8a5d447c23c887fe7c8bbf836258a5deed730e0bcabcb1498bfef206",
+    "12_26": "ef9e8fda3f4a0c8ff39ef901ca655b46628fca45137d0c06a2dd24b2fc760284",
+    "22_38": "bc92adf5754cdae23087bf1269dab836cef7719a4666ca38ae017f1dc3579c09",
+    "12_13": "33cb423aeec532c86515ba8d0c4fadca9d26f8a01f076d71c17c326227e9126d",
+    "22_19": "63ae78663caab817c6b78756aab406e4987c41617fc353f71c3bce06fab45d1c",
+    "12_25": "0b3b06147e80ab7fced462d4f5af91a40e62cc46fa9e89f1fe7312db44f67f8c",
+    "22_39": "77c3fc61d082e9f8959354baca358171ff1137474920fdea21dad33f2fb0434c",
+    "12_18": "a467343ef6af1199c4aad86d3240a10fb8939f26ac5d1a85c56ee52f54eb2ac6",
+    "00_39": "11948e8e03f66fbd068e8920d276f5587b316efe910dcdf2defd20398ce01578",
+    "19_35": "376d4873c41d06168b4c8224bd01460c39defee47e8b1aadedceafca92a30693",
+    "00_36": "233a3c7535c16d8d5111ea3e801d8e9c1fde65532d66fd37ed32321cd85daf15",
+    "19_28": "902703dd8967d54c9d9cd496a8ac9d89efc796778d1b91eaf2fda8bf330eac80",
+    "00_21": "35e54aa884dc689dcf1343ef2daaaacca0f2fe0ba88cd4a16868f8b976903663",
+    "19_22": "942e198c0ee113c017ade1e6a7e9a91364052dd005885c72e08eaa6acd9a1d6b",
+    "00_30": "cb473b5bb0fccb76b5bf80467bb0bdba207f7318890195c8e46d12c6e44a131e",
+    "19_38": "1d7df15a065a3a0926f6cfe11cf09855a39f234847b05d3edaba65b38142452f",
+    "00_37": "d974f2859e87b206038fc945361ab753f25b000ebf88ec354c139f45fa70b6b9",
+    "19_30": "1bd3aceec341c85d79c80474c93a4b2923242fc2f0e2584b0cb51dd59ceb3aff",
+    "00_09": "25060deb1ad227e4504380d285284c6cca80cf95aa803b0361c558126520181b",
+    "19_20": "ee88156179866ac2fa611f6e2c9c87006553e0a2bbd9b7d8855f2c150626fd47",
+    "00_11": "4c7afc07c36f08cc57758cac794e7f8a0abcb7b024b4136ca37b81edc491d35f",
+    "19_18": "c3adf37974e650567f2eaa0c702c7a849f9af3f750d29d9417d02dac2a0538dc",
+    "00_24": "da122ffe34baff625327227a925194ae3d4eb5700e86010e80b3f7737bbe3484",
+    "19_23": "ff0f0c58a6503d9879cf692cd1bafad4b065cb5ac312796347101cf0f453a3f7",
+    "00_16": "90b2c7e8d6db273816816f5df60b12a7ac168bfd819ba6d66b1da4901cc06edb",
+    "19_27": "f31915aa2c93e4e032eb7e0c45660ce6dc4749d1975c46c9eaf5da308c8e2a0c",
+    "00_26": "c767540e5aae34f893523653079a00bc6998ac6f462fe116dcef8828f775c42b",
+    "19_14": "ccd30c482985f007af1a8895ae6e2fd5b27d7b456b9607575c6bc9c6ebc3db8e",
+    "15_23": "29195ec7f4c5667bb12454554babe5c4e5a737117ce0c3393019b0c0e8471f8f",
+    "23_08": "8de216d7058ea945dff5100346ea09423b14808542f7cbf2a35c9f9b88b10211",
+    "15_08": "74e891541dc08dea55acce9602873bbbca9e8d264b947e90238ca0cc04980486",
+    "23_29": "bd0e44181df8a15617c54d933b69adee6e6db2a3382728eb1999d2609832ff2b",
+    "15_31": "8236a7ae163b945197ac8d573b9b89551282e1c13e98d25b613b86c1203dc5b4",
+    "23_27": "a945ab4b0bf9b65e0fff7d3e9b8f6a5363014d27e609a19cb9737f91fe8545e2",
+    "15_25": "82e20643de68503742d5cb04ebe923f3fb563bf4587647b2f44fd98ab5b9261d",
+    "23_19": "2c4768f6fe991a03b386f832e0305175fbdde2d3d53890c6cd9d9a2c7d29e40b",
+    "15_16": "20ab603ba774e8e5be19c7184a7da8a8a417c7330de3126d87c0e16289990884",
+    "23_16": "354b05913c1ad9d07c35aaff33133032290a770151e6f0748f0cdb1c0fd3a83b",
+    "15_39": "87225ddb93cd283ac2b506106c10ded1c8c0be1e188c22264a9e53352b4436cf",
+    "23_25": "0e19e16fc5f9c3e7809397723b2af14af58fdece2f529193ac476ba1088717f0",
+    "15_38": "379af79c45424a77324892a18b0d761930900d4939cc3e73c5d4b48f3f5d0862",
+    "23_39": "366c437fb74e33a6093288f430fee8c1ab1ffba8454670f213f6a722acecef75",
+    "15_18": "6177df98115d4ac790b0e93d1e028d29ca2b2c1bdb1e21b13ea3a6959402b728",
+    "23_17": "dbc5c6ee20514b455331f9a41724fa2c437b77bca86f80929a40104f3315a5a3",
+    "15_29": "72968d818dbe29403b84b24f381e63ab301c3daaa07bcde8203deb8115ee6415",
+    "23_13": "0451f8ff7bb9c1e419837884ab13ec423edc9491f0b19b6c4323ac882fff107a",
+    "15_14": "82411922d0d3d9d2ccdb033f2c311aabaac1dc8d754898f40fd81b577356d283",
+    "23_18": "916649916adc23f86ddd13615c1e88ed39aa9a8d23e0ee59600b91436b8cf607",
+    "13_39": "123870a9c399aff1e65c2089582ea2debaef9d75907ac159b81e96f9be0784bd",
+    "24_26": "2b9ada9dbf30305bab63feafaa9ad6f303ad8ab9d5b89f7b610084df45adba78",
+    "13_12": "dc681769d3465a5ba5640776814e1017705f259a3508921526e833e0c024e511",
+    "24_22": "4d0d259cf8f0f073bf401579c26af49960b6bdbcddd5df4f46ed8b1ba27d81e6",
+    "13_24": "23bc8503c5a2c85267533f23e910dfef207f667039155142d11c7391fdb051ea",
+    "24_18": "1c7772cc4b0c6b7e082b76ff987c16338e0e228a09542afe4543df472be7a7a4",
+    "13_09": "4189788c4b2cc3139cc5daf50699f65ad541f529ddbcf892b13f01315661c17b",
+    "24_09": "1ccd43383b22df5a4e4c6e56cfceabedc5bdff5907736542fb0bedd2452a7176",
+    "13_29": "eafc10e3a8914a6df05711afabeffa6770066e8891d00ef65707508c9530d955",
+    "24_17": "557ac444ddeb9950efbcd65d25956d5747774ce6ca07e911bdc791148b5f2ff0",
+    "13_21": "6891596202564ea3a11d17c2a3f66ed1b4ea84814fe3ce6eed19662ec03e9087",
+    "24_29": "b10b327de38e97c17fcf0fdc50ae0dac730bba9d0190843ede52c390a0bed803",
+    "13_10": "4e7f2fd69983960a9052dcb51c4dbd2223d9b71c4a75c536d030c273e734af49",
+    "24_12": "2d02dd50774220cba0f740212e0fece6565eb49f4fc7bf855f8cef6a9eaf4021",
+    "13_28": "13b0b1c51ccf4dcc7fbde4beeae7c1ab46216233f5451cd4b65cf4234291e197",
+    "24_32": "305b08b2d35a2afc9de7ac52d16cc6687d47468fbbc8ec62fff866385058076d",
+    "13_31": "b2243deb75c2fe8887a3ddf343e856ca4e56016cd320d489a2bee28648c04c08",
+    "24_15": "35ab3fabc70623123ba07ccc2b89cd1469331ba573b3ca8fa4076198a00d315b",
+    "13_16": "59e3a232141be8e3762b92f274240d3fe32435b983732f1b875bdbaed0b39353",
+    "24_10": "ef54f590184dc711d72dae2ad32aa488f89eaea87f85a145b913ed6a15ac2d75",
+    "03_12": "a4a57e2ecd42f3c2bdac3dee3ea27e30cc088d884df1d7e0443c5ab23db51336",
+    "08_10": "4a6105906489a985596101a8ce2cf12b655490750580b73b3db4edb71c46964f",
+    "03_24": "a1ae752911c1a80f8e6938341de2dd93b8ba1235e816e7d4de3efc6da4d0bde2",
+    "08_21": "b7b65f7fe3a8ae0a8d24cea626d956a55fcf5efb7c2ba9ed67320eee9cc64e18",
+    "03_27": "739a29458d1b1af30bbc9c6791eae20c53e735d40b5dbb41ad733e60aacd18b8",
+    "08_18": "c2d096d69ef01df4b93d3ccd702e6d37defce3a85e447a987a7474a8bf07ac22",
+    "03_18": "5634800fc1c152146aa27bfa9c28fe0785d47b4c037afbe5875e41fc7f725730",
+    "08_29": "1261108749acb7579b47b3bac4832c19dc3d91e987c6a14875270849dcc6e3a4",
+    "03_38": "4bc343d31130579231c180437fd937611ec918093578ae7d5f744a7365fc0b3e",
+    "08_22": "482d149363d7c58ff9c2faa41064dbaaec48b8cd889d78487bdd9ddcd11bc91c",
+    "03_28": "e5e7ce91abd7969e7717c22522737ebcc03e5945ba0d6a3f974702f5f899b9e6",
+    "08_11": "ce9043019fa17690af7e303c770042e4ccfe59209d3ee95c8be01554fd4344f1",
+    "03_16": "a0b1f30ce86a65ba12968cb8c74d2449ee9f03b38ee887100f193c0ab5d91cee",
+    "08_36": "c696a1b3c18df7935a42b2c9107a8ddf17caaafb0d75effb22b064a227ac5d19",
+    "03_25": "8cb8af6e8ef80e808356e26f31397a2da7e18efc096b3696ba7945e4d1fcbcab",
+    "08_09": "93547de2250d7cd6ea58e09bc8f324eb1ac0d4b6a452fa8d24677549a62b09b5",
+    "03_39": "c729dda251da8d0147190bba0dcc511ea323cf0ba3a8491e570e1448087a8658",
+    "08_20": "8244337f6c74b365d3ceeec82b68ddc50db9f0db45f07d98a6aa8a7d7f78ac34",
+    "03_15": "dc128e4b728826f92ac3ec4ccc17c2bf29dd9c1da5d4477da609de4a6a0889d1",
+    "08_23": "ed6c6dca1f3a0dee389f2bf41c5218b7b15b65476eadeb379dbd93538773493c",
+    "04_26": "630a7f7c0374a190fe510a987af52f04ec68a270c8385d8a9c618cb1d3833847",
+    "09_11": "ff2a1c24e588afbfd28813edc33b6db90a8982a82fe8db7b6c1adf6d3ebc3cdf",
+    "04_17": "748766b418902ae3feb07a33da49481f641632c32cfd305efacfda5ab4803fc9",
+    "09_16": "6d6f23ae035e1bb1e69767a5ba0e9d7104d99a124ee96599442064e8cedc19fb",
+    "04_19": "07d52a5ce743a0713a514cdca3cf62c348d71c74516face1cf048883a719889a",
+    "09_24": "d7322ff9539c5944f7a6ad9cf161349bd3f7618f1acf4d4591bc50080732747b",
+    "04_29": "4c1350d395e6c5bd51275024bc96492a48877533c694d6673250f95d95fddfb5",
+    "09_26": "b2ecd39b5bb9471773cc4894d9ec50e82893dabd2d255422991a614f2cb08aa5",
+    "04_12": "b70d9061121d29197fe9e5900c5649632a9a8ba71dea3579e96830fd44d8d1a6",
+    "09_30": "6f6ce6825133059d19790c3922e10568686641dbe6fa864752bc5cc2a8812728",
+    "04_14": "b08f27e1b9819ab292001baba27a7450505b701565d633d8617f3731a948f170",
+    "09_34": "6418bbc9de1dd0ce0e4329c758399ce874ce55992aa6cee415855737a8e26853",
+    "04_20": "acc94954dd9fbfe6ec784143162eaf652165bd4b754937c4853e3b7134369f09",
+    "09_22": "061ebd68e8a45121692f51083ba0e34837bcae72a07d188687e179e7cb3b44bc",
+    "04_35": "401827e7bbe64f112c64c090e7c3b779f0be6833bb1bc238fecc1375433db63b",
+    "09_14": "e3a4b10a04a1564269ad42a396f696b17f62806e6371e3523f2020f2a54b3a03",
+    "04_10": "f5a1e4ddacad2a9b7e1fe032aa8f13975475e1335c9bbed3bb95cca320f4e746",
+    "09_35": "9bb76abd306ef69617b76d804a52b89f899c7998e7961cf16ea1403187e01646",
+    "04_23": "582c89fff96af26971ebba7b863ab27ddabdf4230082a0d03957b650e2f378d1",
+    "09_12": "0b641f5f91415c2c956cb7780d99cad6eafcbfc1c91520c05fd64384fcfd8524",
+    "07_11": "7c223d7778a75e623261c4b3a1ee4e0126813a548faf6250f6fa04deaefd1fc6",
+    "10_14": "d9269abb2922b8c2612745f5d9bd3b4446beaf71f1989c23b3ad5e8d0aabf0b9",
+    "07_08": "546634588702fcbb52f036de1b94a039e1512027d9a4f89a65521bb69d2bb41b",
+    "10_17": "1a458ca8dc299ffe813370b9960f980b71bbcae38dd0ace670b76931d7baf883",
+    "07_27": "4c14874446715ad642032b2e08801012d65f74d7318094ba23d187a8c9665184",
+    "10_28": "d5c1feebd72c5735bb42bbcd94a803fb83641aba714d83b9610a80859094d026",
+    "07_26": "9ae710efef91d137e003ffcda42e47e78142a3cee7ce2fa8cc4902437d8e377e",
+    "10_36": "ac4073a07b1d331bc3a8743fcae406622dfac11d97501f8604af3b0974aa8fcf",
+    "07_16": "7b93e2afde9887798ca9a4bafadf96c912f21fb7668e44464ad8b7eb1479379d",
+    "10_19": "d4c9a5df06f9fc6d9aedd0ed5d55a1067f9a367d09064f5561b2ba2252e5041f",
+    "07_35": "f8f88b38687b3c40ab133705f401c4b6d84b47021e3932c3706cc7a051c92410",
+    "10_16": "1de3cf1232b47f476dfc396c860dc71755a409a43a91688163bf59e295e8486a",
+    "07_20": "2fd53cdf1d63d09763a9ce86ecef21e0e1ed9d8f7b4a92faa3b2c950ee6efa9d",
+    "10_24": "330ae7d1513f92e85b489b89805d36da7b0a61a232877937b1ae0a89e83624d7",
+    "07_19": "82769a93a7b46a6249d9bfc210db582f6a6a7c58b3defa82217c826c31f893e9",
+    "10_12": "913f4f041416f6cc63ea1e148b1b79ed0a03108a9f67437d11d4df9e8377a093",
+    "07_29": "bc628fc8e6f2e51193b1aa310b5ea88171e65ef2428d1cbc71bbac0c6d1e99eb",
+    "10_08": "7bde66e0546b79ba9cf083e5a305472b17d8b813f4b2e5d79377fbc1cee40e6b",
+    "07_13": "06f3f28d2cc33fcc4911978d00a1f861ee47837e03a6b305b9233f60dc1bd59f",
+    "10_18": "215cf65e223a6ed5e5fea14ccfb4c6bc5e7fda0caccb9162176b65b1c98623d7",
+    "16_24": "cf7bdd05cbc73f76b219915c6ee9d0c809055bd0d5aa0a8f8f44aefa006ba18e",
+    "14_28": "51b0ea8900ef896c8049049b36e159ea4ec9f400908f75f1315d16279aeeaa98",
+    "16_16": "7d4625a38e90c38e5cde70397efded0db27c3562771972f0fcf3ae72fbd1f408",
+    "14_11": "6965f5c2ce73e484fbd7763bde612ea3739da8da09e901cc819659aacab4937e",
+    "16_20": "e0e4e7e83280c1ebff9d89d3bb9215c5b5675abab608bef62082a62dc5ca53c8",
+    "14_21": "ad18e6c3afb8d7e1d92c3829b765540649c4e07b34676c561a4384205f6e7d4b",
+    "16_30": "2fb00eb765c6aaf6c8dd15012f9970842290cad7b350c19d550405104d14cd4c",
+    "14_30": "126adc9794864b4239521f8149af6fd25dbe00d0e9e95978a2591b276246d1ff",
+    "16_34": "930437bfe51a804c57fc4f727c2c3208874c709b0a53b0b27331cddccb6477ff",
+    "14_13": "7a5f73c5cfda7fe1ca031dee90c8ba3eaf8cb2628ca7ff774fab3cf7aa20bf51",
+    "16_19": "5a2031e8b8a05b2f071e59d9e4fe14324f15c691b33d1295a9dad28f86926abc",
+    "14_26": "4830158ad42e0b5498dcbd66991fdf7c602338e1db4e0c4df978dd374358af24",
+    "16_25": "9220e02c2f0c5c935f2adfbbc1b0515bc35fded2a83d06824a8e7fcfcccf20b9",
+    "14_16": "b4ab94c3b0e94ebb8495cb87e75800e737cbd7289d47639fd00ff6e9c0d5c7ce",
+    "16_15": "24c212ea60ca3bcb563ea03a20b019836b3e343aa07af9b305c57833351d9c86",
+    "14_18": "3752af1b5c14cb31f4def735235eaa0fe3a41b708d3cf3485d354af504e323c7",
+    "16_38": "70aace0895949b2eacf29e52e28c5d588477176206179f6f9128c9fbbc419337",
+    "14_15": "0412f2ea69e081a4502f37073c2ebef0e17c68087a71f44cd2e513f80f254829",
+    "16_37": "5a918144960e408d677438c1a9151515014f7391818feb139d3c93fc93dbe37d",
+    "14_10": "87192a5fc945477e345ef9ca5880b92638a6658d56a79444cc65f9ead4d55481",
+    "20_35": "1ac27187cbdc5c894b3bb59b07a425a9ed5ed8a2b8c1756f7d4356e85ce68f8d",
+    "06_26": "53ed9859e4b42ecc0ba8fed178af7bd6b7bb5280ad901643c2fde92b8953a9f8",
+    "20_24": "c3f6c648c441120b43dd6cb7ada223303d40980ad2d3ea19122c4598030842f6",
+    "06_20": "2311a5d357b050b31218e041465e4196d49df6076924ee155104c72a6cea2029",
+    "20_22": "39f808690db1320256352a177afe375f11710b015b35b34da1b8d591b8834ef3",
+    "06_18": "a77d0f2be00931068507aab27df885d45261dd8e219948d8f35ad3385739ccfe",
+    "20_13": "5c1242512401c65477e7aa69d28fbe592f81968ad1bb4a9685633e3f1f6b414c",
+    "06_11": "9d8d9ee712ba1d74ca6ba9b58565684687c12b6953f77aa2d9f19fdb50c59eab",
+    "20_37": "1331959146ef49289471843199a4234de95165f23ee05d65b26a71aa6949b379",
+    "06_15": "576240f3b1be6ff7f59d7a98c45be34947c056a54f393b420e50e3009831af49",
+    "20_30": "604be8afbe78efd3d4a45c9a3fa3d1caf95e52c59f4caf67ce8fc3bb1e7d055e",
+    "06_38": "0b5412c56e3e80d419276816f32fce5991e1b5ac3b7a9c5cae22456aa2bd58c7",
+    "20_28": "c2a6c99290c1e23247d440698e255bcea0cf5a124d65fa08a302d77660f9f2dd",
+    "06_19": "a401abdce2f9e92543546782ee2ea07a1f63a648b81f35cfdc167e3485b1a4e6",
+    "20_09": "ed36eea11713628ac7f944bb83f26fb15d0a18989cfd105daa66fd906f4750f0",
+    "06_10": "adc693bfd9cadf76603cc00768899b9f43bb7653b95df845a416ce9a43db19ae",
+    "20_34": "4309a778236580f7b923a395e2136e813b04a2b29a50cd77abcdcedb88f4956a",
+    "06_31": "09621219dc8ee6ff6c03563925b0c387cd696ff96bf0f5a92eed7f27b390a202",
+    "20_26": "2abc520d69dd2a84e594687009f57b82df655928a2a91793d0c47e8cf77dff0d",
+    "06_35": "6ed43a6814031c2f7503593e7ae6829ab228abee14edfeb33421f0420784d3a0",
+    "02_15": "aef0afc51784ea5652f62fc07d29138b7eb90c135155cd174982011fa84a0b66",
+    "05_25": "6e7938c7c17fd8b3ab4b19dcd57cd5c0dc8652babc90f1748314ba9407b4adbf",
+    "02_18": "2690f9f277dc22e8fccb981b05c565acf4ff63252233ebbe8225748c955d60fc",
+    "05_16": "88207f030a8add2d0707430cf3fad438086c782d0446d9d2ecde37ba3f5a2a4c",
+    "02_27": "1f6b2bef4ae1d232788a750803b180e50054134e2ec5d4157af9caf1cd8dc934",
+    "05_14": "3fda8e642b80bb25bde1b535a6a98d8e40c6242177645efa25dd68e0ed188f28",
+    "02_16": "bc6df04d3f9e926a35a1c42b8940eaf0df340a0f2d3361f1a9e248f59b75dc6c",
+    "05_39": "dd2ec638ab433bf255cd5e0e13fde9e78cf82e9275b651587d472c467a5412d3",
+    "02_23": "058f2e585476762f4c3051c44c49d05ce38d928b6433bcbaef605d97d4e65a61",
+    "05_22": "3dea5b8938b62ef83ac4d7ffa3e462981a4593406154bee424172502130aea2c",
+    "02_37": "cd3ad5605e3e86e5db5297c75575c2bb48aa8131d62077cbb3529a5d0be4afa6",
+    "05_29": "cf595774b3f035cb2e2c115ff5c00cec98ab593e549fb7f2515611b7e764f6ba",
+    "02_21": "af8a64bf492f2ae516e1337b191c0274a8f94742ebbfc94f88da5224a11f64c8",
+    "05_31": "d6881091df568a0f245d1e7b4f42f3bd819e5509cf11b48b679bf477fb831a60",
+    "02_38": "38a4b9836b0049555315389357209c1e6a05fe6e46f08ece7226ed5f34e7338f",
+    "05_11": "d88fd54de21661bd592207f692d03753946b45701d56fd887814b76800116bd7",
+    "02_31": "dea336a813c00e44145505be47547fac3d1ea1a1f81faeba878c785eb964b65a",
+    "05_30": "ae0903142303d8fb53275293c7a0e4b0e244ba716fad52493fbce31d592de875",
+    "02_12": "c0f0b4b7620bf005ff4040ad7ff0cedc7a94366045882a756e1bacfce517493b",
+    "05_09": "b7da956ef92a9941b0ddb252cbc873161e399707ed7774c4ec46329017fec7da"
+  }
+}

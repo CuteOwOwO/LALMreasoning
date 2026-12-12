@@ -135,4 +135,18 @@
 
 | v128 | [predict_sound_answers](v128_20261212_predict_sound_answers/README.md) | v121/v126 | 完成（CPU 重分析） | 留一事件對，辨識與靜音混合改善 Omni 的整體分布預測；7B 近乎單用靜音。 |
 
-下一個實驗版本從 v129 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v129 | [sound_rule_transfer](v129_20261212_sound_rule_transfer/README.md) | v121/v124/v126/v128 | 完成 | 新表下的正問、反問、兩步。 |
+| v130 | [same_caption_intervention](v130_20261212_same_caption_intervention/README.md) | v123/v124/v129 | 執行中 | 相同描述、原音加描述、自然詞／借名／新代號。 |
+| v131 | [prequestion_audio_selection](v131_20261212_prequestion_audio_selection/README.md) | v081/v126/v128/v129 | 完成 | 用題前向量挑同類錄音。 |
+| v132 | [silence_evidence_transfer](v132_20261212_silence_evidence_transfer/README.md) | v128/v129 | 完成 | 靜音偏好與固定聲音增益的跨操作預測。 |
+| v133 | [probe_transfer_selection](v133_20261212_probe_transfer_selection/README.md) | v081/v126/v129/v131 | 完成 | 舊查表診斷能否預測新題。 |
+| v134 | [alias_grounding_and_carrier](v134_20261212_alias_grounding_and_carrier/README.md) | v126/v129/v130 | 排程 | 自選代號與文字、TTS、真聲。 |
+| v135 | [concept_geometry_selection](v135_20261212_concept_geometry_selection/README.md) | v081/v129/v131/v133 | 完成 | 概念典型性與文字方向檢驗。 |
+| v136 | [explicit_rule_transfer](v136_20261212_explicit_rule_transfer/README.md) | v129/v132 | 排程 | 對調規則的明示措辭檢查。 |
+| v137 | [operation_specific_ranking](v137_20261212_operation_specific_ranking/README.md) | v129/v131/v133/v136 | 等待資料 | 固定同分數或依操作挑錄音。 |
+| v138 | [recognition_under_conflict](v138_20261212_recognition_under_conflict/README.md) | v126/v129/v131/v132 | 排程 | 抗文字誤導的辨識是否預測下游。 |
+| v139 | [learn_use_from_other_recordings](v139_20261212_learn_use_from_other_recordings/README.md) | v081/v129/v131/v135 | 完成 | 用其他原始來源學排序器。 |
+
+| v140 | [high_confidence_audio_examples](v140_20261212_high_confidence_audio_examples/README.md) | v126/v129/v133 | 完成 | 545 對嚴配錄音，事件分差排序 71.6%，選錄音姓名正答 +1.67 點。 |
+
+下一個實驗版本從 v141 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

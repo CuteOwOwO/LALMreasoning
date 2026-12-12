@@ -1,0 +1,280 @@
+{
+  "input_hashes": {
+    "features_sound.npz": "8846a8739ecde6c3f6aa30206dc21af6c37a8e9e0eedd3f9811f3d8a4bd9d8ea",
+    "features_text.npz": "73c584360728bf6f5f19e5eed049cdbaed3fc730cc2652bdb004e5a06f3df886",
+    "features_tts.npz": "22c6422c62a0123a0e1aba2ebbd95f093e20b1b1a0447f6852734068f9006bba"
+  },
+  "n_reference": 702,
+  "operations": {
+    "direct": {
+      "all": {
+        "recognition": {
+          "pairwise": 0.6232323232323232,
+          "n": 990,
+          "macro_by_event_pair": 0.6232323232323232,
+          "event_pair_interval": [
+            0.5661616161616161,
+            0.679810606060606
+          ],
+          "pairwise_gain_log_odds": 0.20932578560932127,
+          "rescue_gain": 0.03754208754208755,
+          "n_rescue_pairs": 990
+        },
+        "entrance/sound_typicality": {
+          "pairwise": 0.5666666666666667,
+          "n": 990,
+          "macro_by_event_pair": 0.5666666666666665,
+          "event_pair_interval": [
+            0.5202020202020202,
+            0.6131313131313131
+          ],
+          "pairwise_gain_log_odds": 0.10896332298598706,
+          "rescue_gain": 0.03013468013468013,
+          "n_rescue_pairs": 990
+        },
+        "entrance/text_typicality": {
+          "pairwise": 0.5484848484848485,
+          "n": 990,
+          "macro_by_event_pair": 0.5484848484848485,
+          "event_pair_interval": [
+            0.4777777777777778,
+            0.6222222222222222
+          ],
+          "pairwise_gain_log_odds": 0.030680909284501495,
+          "rescue_gain": 0.004040404040404036,
+          "n_rescue_pairs": 990
+        },
+        "entrance/text_alignment": {
+          "pairwise": 0.4494949494949495,
+          "n": 990,
+          "macro_by_event_pair": 0.44949494949494945,
+          "event_pair_interval": [
+            0.4222222222222223,
+            0.4777777777777778
+          ],
+          "pairwise_gain_log_odds": -0.07010966029548678,
+          "rescue_gain": -0.025757575757575757,
+          "n_rescue_pairs": 990
+        },
+        "entrance/tts_typicality": {
+          "pairwise": 0.4898989898989899,
+          "n": 990,
+          "macro_by_event_pair": 0.48989898989898994,
+          "event_pair_interval": [
+            0.4474747474747474,
+            0.5303030303030303
+          ],
+          "pairwise_gain_log_odds": -0.011790166764299805,
+          "rescue_gain": 0.005723905723905725,
+          "n_rescue_pairs": 990
+        },
+        "entrance/tts_alignment": {
+          "pairwise": 0.4353535353535353,
+          "n": 990,
+          "macro_by_event_pair": 0.4353535353535353,
+          "event_pair_interval": [
+            0.3939393939393939,
+            0.47679292929292894
+          ],
+          "pairwise_gain_log_odds": -0.11168580281944254,
+          "rescue_gain": -0.015319865319865317,
+          "n_rescue_pairs": 990
+        },
+        "final_content/sound_typicality": {
+          "pairwise": 0.591919191919192,
+          "n": 990,
+          "macro_by_event_pair": 0.591919191919192,
+          "event_pair_interval": [
+            0.5494949494949495,
+            0.6323232323232323
+          ],
+          "pairwise_gain_log_odds": 0.14374982470188066,
+          "rescue_gain": 0.044781144781144776,
+          "n_rescue_pairs": 990
+        },
+        "final_content/text_typicality": {
+          "pairwise": 0.5464646464646464,
+          "n": 990,
+          "macro_by_event_pair": 0.5464646464646464,
+          "event_pair_interval": [
+            0.5131313131313131,
+            0.5838383838383838
+          ],
+          "pairwise_gain_log_odds": 0.08397261052000131,
+          "rescue_gain": 0.03821548821548821,
+          "n_rescue_pairs": 990
+        },
+        "final_content/text_alignment": {
+          "pairwise": 0.42525252525252527,
+          "n": 990,
+          "macro_by_event_pair": 0.4252525252525252,
+          "event_pair_interval": [
+            0.3929292929292929,
+            0.45555555555555555
+          ],
+          "pairwise_gain_log_odds": -0.0988002894954144,
+          "rescue_gain": -0.015993265993265993,
+          "n_rescue_pairs": 990
+        },
+        "final_content/tts_typicality": {
+          "pairwise": 0.5545454545454546,
+          "n": 990,
+          "macro_by_event_pair": 0.5545454545454546,
+          "event_pair_interval": [
+            0.509090909090909,
+            0.604040404040404
+          ],
+          "pairwise_gain_log_odds": 0.10608238913806166,
+          "rescue_gain": 0.032323232323232316,
+          "n_rescue_pairs": 990
+        },
+        "final_content/tts_alignment": {
+          "pairwise": 0.43232323232323233,
+          "n": 990,
+          "macro_by_event_pair": 0.43232323232323233,
+          "event_pair_interval": [
+            0.39494949494949494,
+            0.46969696969696967
+          ],
+          "pairwise_gain_log_odds": -0.10463387402237495,
+          "rescue_gain": -0.01127946127946128,
+          "n_rescue_pairs": 990
+        }
+      },
+      "high": {
+        "recognition": {
+          "pairwise": 0.6007509386733417,
+          "n": 799,
+          "macro_by_event_pair": 0.598916080576735,
+          "event_pair_interval": [
+            0.5443881721114305,
+            0.6604588824636396
+          ],
+          "pairwise_gain_log_odds": 0.16412091743282417,
+          "rescue_gain": 0.02221526908635795,
+          "n_rescue_pairs": 799
+        },
+        "entrance/sound_typicality": {
+          "pairwise": 0.55819774718398,
+          "n": 799,
+          "macro_by_event_pair": 0.5706152040328565,
+          "event_pair_interval": [
+            0.5184371737298263,
+            0.6221107704929116
+          ],
+          "pairwise_gain_log_odds": 0.07954642704189774,
+          "rescue_gain": 0.019294952023362535,
+          "n_rescue_pairs": 799
+        },
+        "entrance/text_typicality": {
+          "pairwise": 0.5406758448060075,
+          "n": 799,
+          "macro_by_event_pair": 0.5470474378032313,
+          "event_pair_interval": [
+            0.4721233683414906,
+            0.6242528983011937
+          ],
+          "pairwise_gain_log_odds": 0.012207031622152894,
+          "rescue_gain": -0.004276178556528996,
+          "n_rescue_pairs": 799
+        },
+        "entrance/text_alignment": {
+          "pairwise": 0.4618272841051314,
+          "n": 799,
+          "macro_by_event_pair": 0.4476571853135283,
+          "event_pair_interval": [
+            0.38005031704778575,
+            0.5191589811155027
+          ],
+          "pairwise_gain_log_odds": -0.03746071951045345,
+          "rescue_gain": -0.020963704630788487,
+          "n_rescue_pairs": 799
+        },
+        "entrance/tts_typicality": {
+          "pairwise": 0.4856070087609512,
+          "n": 799,
+          "macro_by_event_pair": 0.47814695188114836,
+          "event_pair_interval": [
+            0.4334853407101497,
+            0.5237596941038519
+          ],
+          "pairwise_gain_log_odds": -0.02320271793415415,
+          "rescue_gain": -0.005736337088026701,
+          "n_rescue_pairs": 799
+        },
+        "entrance/tts_alignment": {
+          "pairwise": 0.43178973717146435,
+          "n": 799,
+          "macro_by_event_pair": 0.3993416059315336,
+          "event_pair_interval": [
+            0.32355856614564615,
+            0.4609104746091047
+          ],
+          "pairwise_gain_log_odds": -0.09722100834540927,
+          "rescue_gain": -0.01095118898623279,
+          "n_rescue_pairs": 799
+        },
+        "final_content/sound_typicality": {
+          "pairwise": 0.5794743429286608,
+          "n": 799,
+          "macro_by_event_pair": 0.5797454928569905,
+          "event_pair_interval": [
+            0.5426362869312542,
+            0.6164750497660288
+          ],
+          "pairwise_gain_log_odds": 0.11902621231927912,
+          "rescue_gain": 0.03639966624947852,
+          "n_rescue_pairs": 799
+        },
+        "final_content/text_typicality": {
+          "pairwise": 0.5456821026282853,
+          "n": 799,
+          "macro_by_event_pair": 0.5441769080293433,
+          "event_pair_interval": [
+            0.5106313062521228,
+            0.5815208742324703
+          ],
+          "pairwise_gain_log_odds": 0.07547367913970689,
+          "rescue_gain": 0.03535669586983729,
+          "n_rescue_pairs": 799
+        },
+        "final_content/text_alignment": {
+          "pairwise": 0.4117647058823529,
+          "n": 799,
+          "macro_by_event_pair": 0.4264920493991843,
+          "event_pair_interval": [
+            0.38909344054752404,
+            0.47011784544542556
+          ],
+          "pairwise_gain_log_odds": -0.1254123866774016,
+          "rescue_gain": -0.022632457238214432,
+          "n_rescue_pairs": 799
+        },
+        "final_content/tts_typicality": {
+          "pairwise": 0.5431789737171464,
+          "n": 799,
+          "macro_by_event_pair": 0.538945761420584,
+          "event_pair_interval": [
+            0.49444518004781146,
+            0.5903250633671712
+          ],
+          "pairwise_gain_log_odds": 0.08721910744321028,
+          "rescue_gain": 0.026804338756779303,
+          "n_rescue_pairs": 799
+        },
+        "final_content/tts_alignment": {
+          "pairwise": 0.41551939924906134,
+          "n": 799,
+          "macro_by_event_pair": 0.4312401230207757,
+          "event_pair_interval": [
+            0.38343913442727673,
+            0.4820975610373046
+          ],
+          "pairwise_gain_log_odds": -0.13519054304610986,
+          "rescue_gain": -0.020546516478931996,
+          "n_rescue_pairs": 799
+        }
+      }
+    }
+  }
+}

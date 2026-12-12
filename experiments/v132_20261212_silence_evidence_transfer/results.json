@@ -1,0 +1,562 @@
+{
+  "silence": {
+    "folds": {
+      "0": [
+        0.0,
+        0.0
+      ],
+      "1": [
+        0.0,
+        0.0
+      ],
+      "2": [
+        0.0,
+        0.0
+      ],
+      "3": [
+        0.0,
+        0.0
+      ],
+      "4": [
+        0.0,
+        0.0
+      ],
+      "5": [
+        0.0,
+        0.0
+      ],
+      "6": [
+        0.0,
+        0.0
+      ],
+      "7": [
+        0.0,
+        0.0
+      ],
+      "8": [
+        0.0,
+        0.0
+      ],
+      "9": [
+        0.0,
+        0.0
+      ],
+      "10": [
+        0.0,
+        0.0
+      ]
+    },
+    "scored": {
+      "compose/all": {
+        "n": 880,
+        "mse": 0.06585220655121968,
+        "agreement": 0.7488636363636364,
+        "observed_gold_rate": 0.7420454545454546,
+        "predicted_gold_rate": 0.5,
+        "recall": 0.667687595712098,
+        "specificity": 0.9823788546255506,
+        "mean_gold_probability_shift": 0.19251043530060802
+      },
+      "compose/quiet_wrong": {
+        "n": 440,
+        "mse": 0.10887875381500368,
+        "agreement": 0.5068181818181818,
+        "observed_gold_rate": 0.49318181818181817,
+        "predicted_gold_rate": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "mean_gold_probability_shift": 0.2727290658291431
+      },
+      "compose/quiet_wrong_small": {
+        "n": 150,
+        "mse": 0.14313923391022124,
+        "agreement": 0.22,
+        "observed_gold_rate": 0.78,
+        "predicted_gold_rate": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "mean_gold_probability_shift": 0.3312378177764594
+      },
+      "direct/all": {
+        "n": 880,
+        "mse": 0.10458608001841889,
+        "agreement": 0.6772727272727272,
+        "observed_gold_rate": 0.8068181818181818,
+        "predicted_gold_rate": 0.5,
+        "recall": 0.6098591549295774,
+        "specificity": 0.9588235294117647,
+        "mean_gold_probability_shift": 0.2455596415056921
+      },
+      "direct/quiet_wrong": {
+        "n": 440,
+        "mse": 0.17868454543226042,
+        "agreement": 0.3704545454545455,
+        "observed_gold_rate": 0.6295454545454545,
+        "predicted_gold_rate": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "mean_gold_probability_shift": 0.3630963372195334
+      },
+      "direct/quiet_wrong_small": {
+        "n": 180,
+        "mse": 0.1707700881962354,
+        "agreement": 0.13333333333333333,
+        "observed_gold_rate": 0.8666666666666667,
+        "predicted_gold_rate": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "mean_gold_probability_shift": 0.36631420966359884
+      },
+      "opposite/all": {
+        "n": 880,
+        "mse": 0.018695852304394897,
+        "agreement": 0.8193181818181818,
+        "observed_gold_rate": 0.5625,
+        "predicted_gold_rate": 0.5,
+        "recall": 0.7838383838383839,
+        "specificity": 0.8649350649350649,
+        "mean_gold_probability_shift": 0.0409908945330729
+      },
+      "opposite/quiet_wrong": {
+        "n": 440,
+        "mse": 0.023655001490335593,
+        "agreement": 0.7568181818181818,
+        "observed_gold_rate": 0.2431818181818182,
+        "predicted_gold_rate": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "mean_gold_probability_shift": 0.036651786691432424
+      },
+      "opposite/quiet_wrong_small": {
+        "n": 350,
+        "mse": 0.025325783641914488,
+        "agreement": 0.7142857142857143,
+        "observed_gold_rate": 0.2857142857142857,
+        "predicted_gold_rate": 0.0,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "mean_gold_probability_shift": 0.030298412227329874
+      }
+    }
+  },
+  "constant": {
+    "folds": {
+      "0": [
+        1.6,
+        0.0
+      ],
+      "1": [
+        1.6,
+        0.0
+      ],
+      "2": [
+        1.6,
+        0.0
+      ],
+      "3": [
+        1.6,
+        0.0
+      ],
+      "4": [
+        1.6,
+        0.0
+      ],
+      "5": [
+        1.6,
+        0.0
+      ],
+      "6": [
+        1.7000000000000002,
+        0.0
+      ],
+      "7": [
+        1.7000000000000002,
+        0.0
+      ],
+      "8": [
+        1.6,
+        0.0
+      ],
+      "9": [
+        1.7000000000000002,
+        0.0
+      ],
+      "10": [
+        1.6,
+        0.0
+      ]
+    },
+    "scored": {
+      "compose/all": {
+        "n": 880,
+        "mse": 0.02108685641873466,
+        "agreement": 0.8875,
+        "observed_gold_rate": 0.7420454545454546,
+        "predicted_gold_rate": 0.7954545454545454,
+        "recall": 0.9601837672281777,
+        "specificity": 0.6784140969162996,
+        "mean_gold_probability_shift": 0.19251043530060802
+      },
+      "compose/quiet_wrong": {
+        "n": 440,
+        "mse": 0.03247768444454901,
+        "agreement": 0.7840909090909091,
+        "observed_gold_rate": 0.49318181818181817,
+        "predicted_gold_rate": 0.5909090909090909,
+        "recall": 0.880184331797235,
+        "specificity": 0.6905829596412556,
+        "mean_gold_probability_shift": 0.2727290658291431
+      },
+      "compose/quiet_wrong_small": {
+        "n": 150,
+        "mse": 0.03672785887196607,
+        "agreement": 0.78,
+        "observed_gold_rate": 0.78,
+        "predicted_gold_rate": 1.0,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "mean_gold_probability_shift": 0.3312378177764594
+      },
+      "direct/all": {
+        "n": 880,
+        "mse": 0.03174761071495824,
+        "agreement": 0.825,
+        "observed_gold_rate": 0.8068181818181818,
+        "predicted_gold_rate": 0.75,
+        "recall": 0.856338028169014,
+        "specificity": 0.6941176470588235,
+        "mean_gold_probability_shift": 0.2455596415056921
+      },
+      "direct/quiet_wrong": {
+        "n": 440,
+        "mse": 0.05355113960517643,
+        "agreement": 0.6659090909090909,
+        "observed_gold_rate": 0.6295454545454545,
+        "predicted_gold_rate": 0.5,
+        "recall": 0.631768953068592,
+        "specificity": 0.7239263803680982,
+        "mean_gold_probability_shift": 0.3630963372195334
+      },
+      "direct/quiet_wrong_small": {
+        "n": 180,
+        "mse": 0.03551212979237449,
+        "agreement": 0.8666666666666667,
+        "observed_gold_rate": 0.8666666666666667,
+        "predicted_gold_rate": 1.0,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "mean_gold_probability_shift": 0.36631420966359884
+      },
+      "opposite/all": {
+        "n": 880,
+        "mse": 0.09361867178763349,
+        "agreement": 0.5852272727272727,
+        "observed_gold_rate": 0.5625,
+        "predicted_gold_rate": 0.9772727272727273,
+        "recall": 1.0,
+        "specificity": 0.05194805194805195,
+        "mean_gold_probability_shift": 0.0409908945330729
+      },
+      "opposite/quiet_wrong": {
+        "n": 440,
+        "mse": 0.13035797172685706,
+        "agreement": 0.28863636363636364,
+        "observed_gold_rate": 0.2431818181818182,
+        "predicted_gold_rate": 0.9545454545454546,
+        "recall": 1.0,
+        "specificity": 0.06006006006006006,
+        "mean_gold_probability_shift": 0.036651786691432424
+      },
+      "opposite/quiet_wrong_small": {
+        "n": 350,
+        "mse": 0.13900133892927294,
+        "agreement": 0.2857142857142857,
+        "observed_gold_rate": 0.2857142857142857,
+        "predicted_gold_rate": 1.0,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "mean_gold_probability_shift": 0.030298412227329874
+      }
+    }
+  },
+  "recognition": {
+    "folds": {
+      "0": [
+        0.0,
+        0.35000000000000003
+      ],
+      "1": [
+        0.0,
+        0.35000000000000003
+      ],
+      "2": [
+        0.0,
+        0.35000000000000003
+      ],
+      "3": [
+        0.0,
+        0.35000000000000003
+      ],
+      "4": [
+        0.0,
+        0.35000000000000003
+      ],
+      "5": [
+        0.0,
+        0.35000000000000003
+      ],
+      "6": [
+        0.0,
+        0.4
+      ],
+      "7": [
+        0.0,
+        0.35000000000000003
+      ],
+      "8": [
+        0.0,
+        0.35000000000000003
+      ],
+      "9": [
+        0.0,
+        0.35000000000000003
+      ],
+      "10": [
+        0.0,
+        0.35000000000000003
+      ]
+    },
+    "scored": {
+      "compose/all": {
+        "n": 880,
+        "mse": 0.015546171819785562,
+        "agreement": 0.9034090909090909,
+        "observed_gold_rate": 0.7420454545454546,
+        "predicted_gold_rate": 0.7613636363636364,
+        "recall": 0.9479326186830015,
+        "specificity": 0.775330396475771,
+        "mean_gold_probability_shift": 0.19251043530060802
+      },
+      "compose/quiet_wrong": {
+        "n": 440,
+        "mse": 0.024006342904195635,
+        "agreement": 0.8159090909090909,
+        "observed_gold_rate": 0.49318181818181817,
+        "predicted_gold_rate": 0.5227272727272727,
+        "recall": 0.8433179723502304,
+        "specificity": 0.7892376681614349,
+        "mean_gold_probability_shift": 0.2727290658291431
+      },
+      "compose/quiet_wrong_small": {
+        "n": 150,
+        "mse": 0.020602455646661706,
+        "agreement": 0.8466666666666667,
+        "observed_gold_rate": 0.78,
+        "predicted_gold_rate": 0.92,
+        "recall": 0.9914529914529915,
+        "specificity": 0.3333333333333333,
+        "mean_gold_probability_shift": 0.3312378177764594
+      },
+      "direct/all": {
+        "n": 880,
+        "mse": 0.023026303921699888,
+        "agreement": 0.8704545454545455,
+        "observed_gold_rate": 0.8068181818181818,
+        "predicted_gold_rate": 0.7568181818181818,
+        "recall": 0.8887323943661972,
+        "specificity": 0.7941176470588235,
+        "mean_gold_probability_shift": 0.2455596415056921
+      },
+      "direct/quiet_wrong": {
+        "n": 440,
+        "mse": 0.03735289811129817,
+        "agreement": 0.7545454545454545,
+        "observed_gold_rate": 0.6295454545454545,
+        "predicted_gold_rate": 0.5159090909090909,
+        "recall": 0.7148014440433214,
+        "specificity": 0.8220858895705522,
+        "mean_gold_probability_shift": 0.3630963372195334
+      },
+      "direct/quiet_wrong_small": {
+        "n": 180,
+        "mse": 0.021277227118990518,
+        "agreement": 0.8777777777777778,
+        "observed_gold_rate": 0.8666666666666667,
+        "predicted_gold_rate": 0.9777777777777777,
+        "recall": 0.9935897435897436,
+        "specificity": 0.125,
+        "mean_gold_probability_shift": 0.36631420966359884
+      },
+      "opposite/all": {
+        "n": 880,
+        "mse": 0.09257177147604065,
+        "agreement": 0.6102272727272727,
+        "observed_gold_rate": 0.5625,
+        "predicted_gold_rate": 0.9409090909090909,
+        "recall": 0.98989898989899,
+        "specificity": 0.12207792207792208,
+        "mean_gold_probability_shift": 0.0409908945330729
+      },
+      "opposite/quiet_wrong": {
+        "n": 440,
+        "mse": 0.12877533939936178,
+        "agreement": 0.3409090909090909,
+        "observed_gold_rate": 0.2431818181818182,
+        "predicted_gold_rate": 0.884090909090909,
+        "recall": 0.9626168224299065,
+        "specificity": 0.14114114114114115,
+        "mean_gold_probability_shift": 0.036651786691432424
+      },
+      "opposite/quiet_wrong_small": {
+        "n": 350,
+        "mse": 0.1420327351287761,
+        "agreement": 0.3,
+        "observed_gold_rate": 0.2857142857142857,
+        "predicted_gold_rate": 0.9685714285714285,
+        "recall": 0.97,
+        "specificity": 0.032,
+        "mean_gold_probability_shift": 0.030298412227329874
+      }
+    }
+  },
+  "constant_and_recognition": {
+    "folds": {
+      "0": [
+        0.0,
+        0.35000000000000003
+      ],
+      "1": [
+        0.0,
+        0.35000000000000003
+      ],
+      "2": [
+        0.0,
+        0.35000000000000003
+      ],
+      "3": [
+        0.0,
+        0.35000000000000003
+      ],
+      "4": [
+        0.0,
+        0.35000000000000003
+      ],
+      "5": [
+        0.0,
+        0.35000000000000003
+      ],
+      "6": [
+        0.0,
+        0.4
+      ],
+      "7": [
+        0.30000000000000004,
+        0.30000000000000004
+      ],
+      "8": [
+        0.0,
+        0.35000000000000003
+      ],
+      "9": [
+        0.0,
+        0.35000000000000003
+      ],
+      "10": [
+        0.0,
+        0.35000000000000003
+      ]
+    },
+    "scored": {
+      "compose/all": {
+        "n": 880,
+        "mse": 0.01589835183244819,
+        "agreement": 0.8943181818181818,
+        "observed_gold_rate": 0.7420454545454546,
+        "predicted_gold_rate": 0.7727272727272727,
+        "recall": 0.9494640122511485,
+        "specificity": 0.73568281938326,
+        "mean_gold_probability_shift": 0.19251043530060802
+      },
+      "compose/quiet_wrong": {
+        "n": 440,
+        "mse": 0.024640218119245567,
+        "agreement": 0.7977272727272727,
+        "observed_gold_rate": 0.49318181818181817,
+        "predicted_gold_rate": 0.5454545454545454,
+        "recall": 0.847926267281106,
+        "specificity": 0.7488789237668162,
+        "mean_gold_probability_shift": 0.2727290658291431
+      },
+      "compose/quiet_wrong_small": {
+        "n": 150,
+        "mse": 0.021863133476169222,
+        "agreement": 0.8066666666666666,
+        "observed_gold_rate": 0.78,
+        "predicted_gold_rate": 0.9733333333333334,
+        "recall": 1.0,
+        "specificity": 0.12121212121212122,
+        "mean_gold_probability_shift": 0.3312378177764594
+      },
+      "direct/all": {
+        "n": 880,
+        "mse": 0.023145006625734762,
+        "agreement": 0.8681818181818182,
+        "observed_gold_rate": 0.8068181818181818,
+        "predicted_gold_rate": 0.759090909090909,
+        "recall": 0.8887323943661972,
+        "specificity": 0.7823529411764706,
+        "mean_gold_probability_shift": 0.2455596415056921
+      },
+      "direct/quiet_wrong": {
+        "n": 440,
+        "mse": 0.03753096983546745,
+        "agreement": 0.75,
+        "observed_gold_rate": 0.6295454545454545,
+        "predicted_gold_rate": 0.5204545454545455,
+        "recall": 0.7148014440433214,
+        "specificity": 0.8098159509202454,
+        "mean_gold_probability_shift": 0.3630963372195334
+      },
+      "direct/quiet_wrong_small": {
+        "n": 180,
+        "mse": 0.0218174247810862,
+        "agreement": 0.8777777777777778,
+        "observed_gold_rate": 0.8666666666666667,
+        "predicted_gold_rate": 0.9777777777777777,
+        "recall": 0.9935897435897436,
+        "specificity": 0.125,
+        "mean_gold_probability_shift": 0.36631420966359884
+      },
+      "opposite/all": {
+        "n": 880,
+        "mse": 0.0934356058410747,
+        "agreement": 0.6045454545454545,
+        "observed_gold_rate": 0.5625,
+        "predicted_gold_rate": 0.946590909090909,
+        "recall": 0.98989898989899,
+        "specificity": 0.10909090909090909,
+        "mean_gold_probability_shift": 0.0409908945330729
+      },
+      "opposite/quiet_wrong": {
+        "n": 440,
+        "mse": 0.13028850229378647,
+        "agreement": 0.32954545454545453,
+        "observed_gold_rate": 0.2431818181818182,
+        "predicted_gold_rate": 0.8954545454545455,
+        "recall": 0.9626168224299065,
+        "specificity": 0.12612612612612611,
+        "mean_gold_probability_shift": 0.036651786691432424
+      },
+      "opposite/quiet_wrong_small": {
+        "n": 350,
+        "mse": 0.14302140367143162,
+        "agreement": 0.2885714285714286,
+        "observed_gold_rate": 0.2857142857142857,
+        "predicted_gold_rate": 0.98,
+        "recall": 0.97,
+        "specificity": 0.016,
+        "mean_gold_probability_shift": 0.030298412227329874
+      }
+    }
+  }
+}

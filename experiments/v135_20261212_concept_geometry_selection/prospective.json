@@ -1,0 +1,820 @@
+{
+  "input_hashes": {
+    "features_sound.npz": "8846a8739ecde6c3f6aa30206dc21af6c37a8e9e0eedd3f9811f3d8a4bd9d8ea",
+    "features_text.npz": "73c584360728bf6f5f19e5eed049cdbaed3fc730cc2652bdb004e5a06f3df886",
+    "features_tts.npz": "22c6422c62a0123a0e1aba2ebbd95f093e20b1b1a0447f6852734068f9006bba"
+  },
+  "n_reference": 702,
+  "operations": {
+    "direct": {
+      "all": {
+        "recognition": {
+          "pairwise": 0.7383838383838384,
+          "n": 990,
+          "macro_by_event_pair": 0.7383838383838384,
+          "event_pair_interval": [
+            0.6782828282828284,
+            0.7909090909090909
+          ],
+          "pairwise_gain_log_odds": 0.17606383919530982,
+          "rescue_gain": 0.06185185185185186,
+          "n_rescue_pairs": 900
+        },
+        "entrance/sound_typicality": {
+          "pairwise": 0.592929292929293,
+          "n": 990,
+          "macro_by_event_pair": 0.592929292929293,
+          "event_pair_interval": [
+            0.5242424242424243,
+            0.6515151515151515
+          ],
+          "pairwise_gain_log_odds": 0.103810093364311,
+          "rescue_gain": 0.06592592592592593,
+          "n_rescue_pairs": 900
+        },
+        "entrance/text_typicality": {
+          "pairwise": 0.5565656565656566,
+          "n": 990,
+          "macro_by_event_pair": 0.5565656565656565,
+          "event_pair_interval": [
+            0.4777777777777778,
+            0.6363888888888886
+          ],
+          "pairwise_gain_log_odds": 0.033033669933538824,
+          "rescue_gain": 0.010925925925925924,
+          "n_rescue_pairs": 900
+        },
+        "entrance/text_alignment": {
+          "pairwise": 0.4313131313131313,
+          "n": 990,
+          "macro_by_event_pair": 0.4313131313131313,
+          "event_pair_interval": [
+            0.3656565656565656,
+            0.5121212121212121
+          ],
+          "pairwise_gain_log_odds": -0.07166502312972563,
+          "rescue_gain": -0.03925925925925925,
+          "n_rescue_pairs": 900
+        },
+        "entrance/tts_typicality": {
+          "pairwise": 0.5464646464646464,
+          "n": 990,
+          "macro_by_event_pair": 0.5464646464646465,
+          "event_pair_interval": [
+            0.4838383838383838,
+            0.6141666666666664
+          ],
+          "pairwise_gain_log_odds": 0.06178635764933985,
+          "rescue_gain": 0.010185185185185183,
+          "n_rescue_pairs": 900
+        },
+        "entrance/tts_alignment": {
+          "pairwise": 0.41919191919191917,
+          "n": 990,
+          "macro_by_event_pair": 0.4191919191919192,
+          "event_pair_interval": [
+            0.37373737373737376,
+            0.47070707070707063
+          ],
+          "pairwise_gain_log_odds": -0.06808620728905822,
+          "rescue_gain": -0.028518518518518523,
+          "n_rescue_pairs": 900
+        },
+        "final_content/sound_typicality": {
+          "pairwise": 0.6343434343434343,
+          "n": 990,
+          "macro_by_event_pair": 0.6343434343434343,
+          "event_pair_interval": [
+            0.5555555555555555,
+            0.702020202020202
+          ],
+          "pairwise_gain_log_odds": 0.1211238454144084,
+          "rescue_gain": 0.07351851851851851,
+          "n_rescue_pairs": 900
+        },
+        "final_content/text_typicality": {
+          "pairwise": 0.5949494949494949,
+          "n": 990,
+          "macro_by_event_pair": 0.5949494949494949,
+          "event_pair_interval": [
+            0.5252525252525252,
+            0.6575757575757576
+          ],
+          "pairwise_gain_log_odds": 0.0917358544052995,
+          "rescue_gain": 0.027592592592592596,
+          "n_rescue_pairs": 900
+        },
+        "final_content/text_alignment": {
+          "pairwise": 0.44747474747474747,
+          "n": 990,
+          "macro_by_event_pair": 0.4474747474747475,
+          "event_pair_interval": [
+            0.39797979797979804,
+            0.502020202020202
+          ],
+          "pairwise_gain_log_odds": -0.03259178366086291,
+          "rescue_gain": -0.020648148148148148,
+          "n_rescue_pairs": 900
+        },
+        "final_content/tts_typicality": {
+          "pairwise": 0.6151515151515151,
+          "n": 990,
+          "macro_by_event_pair": 0.6151515151515151,
+          "event_pair_interval": [
+            0.5535353535353535,
+            0.6787878787878788
+          ],
+          "pairwise_gain_log_odds": 0.11254919597033214,
+          "rescue_gain": 0.03166666666666667,
+          "n_rescue_pairs": 900
+        },
+        "final_content/tts_alignment": {
+          "pairwise": 0.4444444444444444,
+          "n": 990,
+          "macro_by_event_pair": 0.4444444444444444,
+          "event_pair_interval": [
+            0.40202020202020206,
+            0.4878787878787879
+          ],
+          "pairwise_gain_log_odds": -0.03609906256588125,
+          "rescue_gain": -0.03,
+          "n_rescue_pairs": 900
+        }
+      },
+      "high": {
+        "recognition": {
+          "pairwise": 0.6933667083854819,
+          "n": 799,
+          "macro_by_event_pair": 0.6905110207877683,
+          "event_pair_interval": [
+            0.64069331984636,
+            0.7375152930811991
+          ],
+          "pairwise_gain_log_odds": 0.12648934558806665,
+          "rescue_gain": 0.03836245519713262,
+          "n_rescue_pairs": 744
+        },
+        "entrance/sound_typicality": {
+          "pairwise": 0.5682102628285357,
+          "n": 799,
+          "macro_by_event_pair": 0.5968894796276152,
+          "event_pair_interval": [
+            0.5163549653364004,
+            0.6775058390226374
+          ],
+          "pairwise_gain_log_odds": 0.06278542954049134,
+          "rescue_gain": 0.04060259856630825,
+          "n_rescue_pairs": 744
+        },
+        "entrance/text_typicality": {
+          "pairwise": 0.5356695869837297,
+          "n": 799,
+          "macro_by_event_pair": 0.5596824852838309,
+          "event_pair_interval": [
+            0.4684953383529376,
+            0.6530104341338282
+          ],
+          "pairwise_gain_log_odds": 0.008623104512673781,
+          "rescue_gain": 0.003976254480286738,
+          "n_rescue_pairs": 744
+        },
+        "entrance/text_alignment": {
+          "pairwise": 0.44180225281602004,
+          "n": 799,
+          "macro_by_event_pair": 0.42899469203377105,
+          "event_pair_interval": [
+            0.34454176148840177,
+            0.5164647400387269
+          ],
+          "pairwise_gain_log_odds": -0.05041379547793377,
+          "rescue_gain": -0.025817652329749106,
+          "n_rescue_pairs": 744
+        },
+        "entrance/tts_typicality": {
+          "pairwise": 0.5331664580725908,
+          "n": 799,
+          "macro_by_event_pair": 0.5315927101569597,
+          "event_pair_interval": [
+            0.47392009358023357,
+            0.5985242538548077
+          ],
+          "pairwise_gain_log_odds": 0.03830287676326157,
+          "rescue_gain": 0.002632168458781363,
+          "n_rescue_pairs": 744
+        },
+        "entrance/tts_alignment": {
+          "pairwise": 0.4292866082603254,
+          "n": 799,
+          "macro_by_event_pair": 0.42044501029844716,
+          "event_pair_interval": [
+            0.3700395105660263,
+            0.47391859605311876
+          ],
+          "pairwise_gain_log_odds": -0.04330585886460158,
+          "rescue_gain": -0.0168570788530466,
+          "n_rescue_pairs": 744
+        },
+        "final_content/sound_typicality": {
+          "pairwise": 0.6120150187734669,
+          "n": 799,
+          "macro_by_event_pair": 0.6289863412948041,
+          "event_pair_interval": [
+            0.546259214184183,
+            0.7033057851239669
+          ],
+          "pairwise_gain_log_odds": 0.07539347828460104,
+          "rescue_gain": 0.049115143369175635,
+          "n_rescue_pairs": 744
+        },
+        "final_content/text_typicality": {
+          "pairwise": 0.5682102628285357,
+          "n": 799,
+          "macro_by_event_pair": 0.579090284580058,
+          "event_pair_interval": [
+            0.5049216928082737,
+            0.6492490180532516
+          ],
+          "pairwise_gain_log_odds": 0.051781416184020455,
+          "rescue_gain": 0.008008512544802868,
+          "n_rescue_pairs": 744
+        },
+        "final_content/text_alignment": {
+          "pairwise": 0.43178973717146435,
+          "n": 799,
+          "macro_by_event_pair": 0.45097986846372656,
+          "event_pair_interval": [
+            0.39707221361340683,
+            0.5068570006196568
+          ],
+          "pairwise_gain_log_odds": -0.04637248186522659,
+          "rescue_gain": -0.02861783154121864,
+          "n_rescue_pairs": 744
+        },
+        "final_content/tts_typicality": {
+          "pairwise": 0.5857321652065082,
+          "n": 799,
+          "macro_by_event_pair": 0.5934418225243392,
+          "event_pair_interval": [
+            0.5203542272035423,
+            0.6667760917693912
+          ],
+          "pairwise_gain_log_odds": 0.06914193344313653,
+          "rescue_gain": 0.015288978494623656,
+          "n_rescue_pairs": 744
+        },
+        "final_content/tts_alignment": {
+          "pairwise": 0.425531914893617,
+          "n": 799,
+          "macro_by_event_pair": 0.4283748658686054,
+          "event_pair_interval": [
+            0.3897506699818724,
+            0.46876186980804846
+          ],
+          "pairwise_gain_log_odds": -0.0478442537692738,
+          "rescue_gain": -0.03522625448028674,
+          "n_rescue_pairs": 744
+        }
+      }
+    },
+    "opposite": {
+      "all": {
+        "recognition": {
+          "pairwise": 0.5565656565656566,
+          "n": 990,
+          "macro_by_event_pair": 0.5565656565656566,
+          "event_pair_interval": [
+            0.49343434343434345,
+            0.6186868686868686
+          ],
+          "pairwise_gain_log_odds": 0.02052855884913094,
+          "rescue_gain": 0.0043981481481481476,
+          "n_rescue_pairs": 900
+        },
+        "entrance/sound_typicality": {
+          "pairwise": 0.4696969696969697,
+          "n": 990,
+          "macro_by_event_pair": 0.46969696969696967,
+          "event_pair_interval": [
+            0.4131313131313131,
+            0.5252525252525252
+          ],
+          "pairwise_gain_log_odds": -0.01597239820606857,
+          "rescue_gain": -0.006805555555555555,
+          "n_rescue_pairs": 900
+        },
+        "entrance/text_typicality": {
+          "pairwise": 0.5242424242424243,
+          "n": 990,
+          "macro_by_event_pair": 0.5242424242424243,
+          "event_pair_interval": [
+            0.47373737373737373,
+            0.5747727272727271
+          ],
+          "pairwise_gain_log_odds": 0.0013255243587968766,
+          "rescue_gain": -0.0038425925925925923,
+          "n_rescue_pairs": 900
+        },
+        "entrance/text_alignment": {
+          "pairwise": 0.4393939393939394,
+          "n": 990,
+          "macro_by_event_pair": 0.4393939393939394,
+          "event_pair_interval": [
+            0.40303030303030307,
+            0.47373737373737373
+          ],
+          "pairwise_gain_log_odds": -0.016845469546128995,
+          "rescue_gain": -0.01513888888888889,
+          "n_rescue_pairs": 900
+        },
+        "entrance/tts_typicality": {
+          "pairwise": 0.4777777777777778,
+          "n": 990,
+          "macro_by_event_pair": 0.4777777777777777,
+          "event_pair_interval": [
+            0.4120959595959595,
+            0.5464646464646464
+          ],
+          "pairwise_gain_log_odds": -0.007101764753069277,
+          "rescue_gain": -0.004675925925925925,
+          "n_rescue_pairs": 900
+        },
+        "entrance/tts_alignment": {
+          "pairwise": 0.4414141414141414,
+          "n": 990,
+          "macro_by_event_pair": 0.4414141414141415,
+          "event_pair_interval": [
+            0.4111111111111111,
+            0.4696969696969697
+          ],
+          "pairwise_gain_log_odds": -0.016165164808769266,
+          "rescue_gain": -0.0043981481481481476,
+          "n_rescue_pairs": 900
+        },
+        "final_content/sound_typicality": {
+          "pairwise": 0.4727272727272727,
+          "n": 990,
+          "macro_by_event_pair": 0.4727272727272727,
+          "event_pair_interval": [
+            0.4292929292929292,
+            0.5151767676767673
+          ],
+          "pairwise_gain_log_odds": -0.012700116547121174,
+          "rescue_gain": -0.009305555555555555,
+          "n_rescue_pairs": 900
+        },
+        "final_content/text_typicality": {
+          "pairwise": 0.4777777777777778,
+          "n": 990,
+          "macro_by_event_pair": 0.4777777777777778,
+          "event_pair_interval": [
+            0.4161616161616161,
+            0.5353535353535354
+          ],
+          "pairwise_gain_log_odds": -0.00482552984348851,
+          "rescue_gain": -0.007361111111111111,
+          "n_rescue_pairs": 900
+        },
+        "final_content/text_alignment": {
+          "pairwise": 0.4494949494949495,
+          "n": 990,
+          "macro_by_event_pair": 0.4494949494949495,
+          "event_pair_interval": [
+            0.41212121212121217,
+            0.48686868686868684
+          ],
+          "pairwise_gain_log_odds": -0.014887670690855363,
+          "rescue_gain": -0.008935185185185185,
+          "n_rescue_pairs": 900
+        },
+        "final_content/tts_typicality": {
+          "pairwise": 0.502020202020202,
+          "n": 990,
+          "macro_by_event_pair": 0.502020202020202,
+          "event_pair_interval": [
+            0.4282575757575756,
+            0.5797979797979798
+          ],
+          "pairwise_gain_log_odds": 0.00047657874471574173,
+          "rescue_gain": -0.0006018518518518522,
+          "n_rescue_pairs": 900
+        },
+        "final_content/tts_alignment": {
+          "pairwise": 0.4505050505050505,
+          "n": 990,
+          "macro_by_event_pair": 0.4505050505050505,
+          "event_pair_interval": [
+            0.4262626262626263,
+            0.4767676767676768
+          ],
+          "pairwise_gain_log_odds": -0.014139867274443751,
+          "rescue_gain": -0.004212962962962963,
+          "n_rescue_pairs": 900
+        }
+      },
+      "high": {
+        "recognition": {
+          "pairwise": 0.5569461827284106,
+          "n": 799,
+          "macro_by_event_pair": 0.5701143852981054,
+          "event_pair_interval": [
+            0.5020921218195409,
+            0.6345942584704455
+          ],
+          "pairwise_gain_log_odds": 0.017540095708704823,
+          "rescue_gain": 0.0005803156917363049,
+          "n_rescue_pairs": 718
+        },
+        "entrance/sound_typicality": {
+          "pairwise": 0.4618272841051314,
+          "n": 799,
+          "macro_by_event_pair": 0.44833469754942895,
+          "event_pair_interval": [
+            0.3948284724717531,
+            0.5065015975445614
+          ],
+          "pairwise_gain_log_odds": -0.014539787730245338,
+          "rescue_gain": -0.008588672237697308,
+          "n_rescue_pairs": 718
+        },
+        "entrance/text_typicality": {
+          "pairwise": 0.5118898623279099,
+          "n": 799,
+          "macro_by_event_pair": 0.5219373810113699,
+          "event_pair_interval": [
+            0.4698930960137407,
+            0.5763850835429392
+          ],
+          "pairwise_gain_log_odds": -0.0003199428665834717,
+          "rescue_gain": -0.0012766945218198704,
+          "n_rescue_pairs": 718
+        },
+        "entrance/text_alignment": {
+          "pairwise": 0.4455569461827284,
+          "n": 799,
+          "macro_by_event_pair": 0.46613861146523977,
+          "event_pair_interval": [
+            0.41275491801440695,
+            0.5269787662208746
+          ],
+          "pairwise_gain_log_odds": -0.015818726904925893,
+          "rescue_gain": -0.01404363974001857,
+          "n_rescue_pairs": 718
+        },
+        "entrance/tts_typicality": {
+          "pairwise": 0.47684605757196497,
+          "n": 799,
+          "macro_by_event_pair": 0.519606965958792,
+          "event_pair_interval": [
+            0.4282964392524245,
+            0.6206296476408596
+          ],
+          "pairwise_gain_log_odds": -0.006126163609207117,
+          "rescue_gain": -0.002901578458681522,
+          "n_rescue_pairs": 718
+        },
+        "entrance/tts_alignment": {
+          "pairwise": 0.44806007509386736,
+          "n": 799,
+          "macro_by_event_pair": 0.4669695441747597,
+          "event_pair_interval": [
+            0.42159550537284424,
+            0.5150365746471974
+          ],
+          "pairwise_gain_log_odds": -0.015335825395110164,
+          "rescue_gain": -0.004062209842154133,
+          "n_rescue_pairs": 718
+        },
+        "final_content/sound_typicality": {
+          "pairwise": 0.4655819774718398,
+          "n": 799,
+          "macro_by_event_pair": 0.4596184378847219,
+          "event_pair_interval": [
+            0.40002894558230523,
+            0.5074428280312464
+          ],
+          "pairwise_gain_log_odds": -0.016460422395179794,
+          "rescue_gain": -0.014507892293407612,
+          "n_rescue_pairs": 718
+        },
+        "final_content/text_typicality": {
+          "pairwise": 0.44430538172715894,
+          "n": 799,
+          "macro_by_event_pair": 0.4649362742564527,
+          "event_pair_interval": [
+            0.3662339083772507,
+            0.5629593697325055
+          ],
+          "pairwise_gain_log_odds": -0.012158670160955542,
+          "rescue_gain": -0.014507892293407612,
+          "n_rescue_pairs": 718
+        },
+        "final_content/text_alignment": {
+          "pairwise": 0.47309136420525655,
+          "n": 799,
+          "macro_by_event_pair": 0.49562094324314115,
+          "event_pair_interval": [
+            0.44167458952853567,
+            0.5521865998087978
+          ],
+          "pairwise_gain_log_odds": -0.008261725879731938,
+          "rescue_gain": -0.004410399257195915,
+          "n_rescue_pairs": 718
+        },
+        "final_content/tts_typicality": {
+          "pairwise": 0.47684605757196497,
+          "n": 799,
+          "macro_by_event_pair": 0.5009074446889162,
+          "event_pair_interval": [
+            0.40939603545334763,
+            0.5985746522564973
+          ],
+          "pairwise_gain_log_odds": -0.005090950687703126,
+          "rescue_gain": -0.0039461467038068715,
+          "n_rescue_pairs": 718
+        },
+        "final_content/tts_alignment": {
+          "pairwise": 0.4693366708385482,
+          "n": 799,
+          "macro_by_event_pair": 0.4766168285130803,
+          "event_pair_interval": [
+            0.44872534203334713,
+            0.5058220408645445
+          ],
+          "pairwise_gain_log_odds": -0.007132503606523312,
+          "rescue_gain": 0.0008124419684308269,
+          "n_rescue_pairs": 718
+        }
+      }
+    },
+    "compose": {
+      "all": {
+        "recognition": {
+          "pairwise": 0.7434343434343434,
+          "n": 990,
+          "macro_by_event_pair": 0.7434343434343436,
+          "event_pair_interval": [
+            0.6883712121212121,
+            0.7934343434343435
+          ],
+          "pairwise_gain_log_odds": 0.13637519613146107,
+          "rescue_gain": 0.061155202821869495,
+          "n_rescue_pairs": 945
+        },
+        "entrance/sound_typicality": {
+          "pairwise": 0.5808080808080808,
+          "n": 990,
+          "macro_by_event_pair": 0.5808080808080809,
+          "event_pair_interval": [
+            0.49694444444444436,
+            0.6505050505050505
+          ],
+          "pairwise_gain_log_odds": 0.0762060836478061,
+          "rescue_gain": 0.04501763668430335,
+          "n_rescue_pairs": 945
+        },
+        "entrance/text_typicality": {
+          "pairwise": 0.5606060606060606,
+          "n": 990,
+          "macro_by_event_pair": 0.5606060606060607,
+          "event_pair_interval": [
+            0.4959595959595959,
+            0.6252525252525252
+          ],
+          "pairwise_gain_log_odds": 0.03468394826933822,
+          "rescue_gain": 0.022795414462081127,
+          "n_rescue_pairs": 945
+        },
+        "entrance/text_alignment": {
+          "pairwise": 0.4070707070707071,
+          "n": 990,
+          "macro_by_event_pair": 0.4070707070707071,
+          "event_pair_interval": [
+            0.34444444444444444,
+            0.4777777777777778
+          ],
+          "pairwise_gain_log_odds": -0.0596672055359154,
+          "rescue_gain": -0.02993827160493827,
+          "n_rescue_pairs": 945
+        },
+        "entrance/tts_typicality": {
+          "pairwise": 0.5606060606060606,
+          "n": 990,
+          "macro_by_event_pair": 0.5606060606060606,
+          "event_pair_interval": [
+            0.501010101010101,
+            0.6303030303030304
+          ],
+          "pairwise_gain_log_odds": 0.045629945404256377,
+          "rescue_gain": 0.007539682539682541,
+          "n_rescue_pairs": 945
+        },
+        "entrance/tts_alignment": {
+          "pairwise": 0.396969696969697,
+          "n": 990,
+          "macro_by_event_pair": 0.3969696969696969,
+          "event_pair_interval": [
+            0.34444444444444444,
+            0.45757575757575747
+          ],
+          "pairwise_gain_log_odds": -0.061526699705941525,
+          "rescue_gain": -0.02861552028218695,
+          "n_rescue_pairs": 945
+        },
+        "final_content/sound_typicality": {
+          "pairwise": 0.6202020202020202,
+          "n": 990,
+          "macro_by_event_pair": 0.6202020202020203,
+          "event_pair_interval": [
+            0.5383838383838384,
+            0.6969949494949493
+          ],
+          "pairwise_gain_log_odds": 0.08512007098959308,
+          "rescue_gain": 0.04625220458553792,
+          "n_rescue_pairs": 945
+        },
+        "final_content/text_typicality": {
+          "pairwise": 0.5909090909090909,
+          "n": 990,
+          "macro_by_event_pair": 0.5909090909090909,
+          "event_pair_interval": [
+            0.5292929292929294,
+            0.6474999999999997
+          ],
+          "pairwise_gain_log_odds": 0.06708450037136174,
+          "rescue_gain": 0.022883597883597884,
+          "n_rescue_pairs": 945
+        },
+        "final_content/text_alignment": {
+          "pairwise": 0.45555555555555555,
+          "n": 990,
+          "macro_by_event_pair": 0.45555555555555555,
+          "event_pair_interval": [
+            0.4070707070707071,
+            0.5040404040404041
+          ],
+          "pairwise_gain_log_odds": -0.03457647692090145,
+          "rescue_gain": -0.02208994708994709,
+          "n_rescue_pairs": 945
+        },
+        "final_content/tts_typicality": {
+          "pairwise": 0.6252525252525253,
+          "n": 990,
+          "macro_by_event_pair": 0.6252525252525253,
+          "event_pair_interval": [
+            0.5686868686868687,
+            0.6787878787878788
+          ],
+          "pairwise_gain_log_odds": 0.08661805039839979,
+          "rescue_gain": 0.030731922398589066,
+          "n_rescue_pairs": 945
+        },
+        "final_content/tts_alignment": {
+          "pairwise": 0.4444444444444444,
+          "n": 990,
+          "macro_by_event_pair": 0.4444444444444445,
+          "event_pair_interval": [
+            0.4090909090909091,
+            0.4808080808080808
+          ],
+          "pairwise_gain_log_odds": -0.032883241149051244,
+          "rescue_gain": -0.023412698412698413,
+          "n_rescue_pairs": 945
+        }
+      },
+      "high": {
+        "recognition": {
+          "pairwise": 0.7196495619524406,
+          "n": 799,
+          "macro_by_event_pair": 0.7089304846614393,
+          "event_pair_interval": [
+            0.6317194663758161,
+            0.7753408502973314
+          ],
+          "pairwise_gain_log_odds": 0.10264595236863523,
+          "rescue_gain": 0.045521757498943806,
+          "n_rescue_pairs": 789
+        },
+        "entrance/sound_typicality": {
+          "pairwise": 0.5619524405506884,
+          "n": 799,
+          "macro_by_event_pair": 0.5892069877807804,
+          "event_pair_interval": [
+            0.49272260308154925,
+            0.6822961845429224
+          ],
+          "pairwise_gain_log_odds": 0.046254798363429356,
+          "rescue_gain": 0.024926066751161807,
+          "n_rescue_pairs": 789
+        },
+        "entrance/text_typicality": {
+          "pairwise": 0.5369211514392991,
+          "n": 799,
+          "macro_by_event_pair": 0.5417502253298045,
+          "event_pair_interval": [
+            0.47703852237246036,
+            0.6041177702357923
+          ],
+          "pairwise_gain_log_odds": 0.013778197220663422,
+          "rescue_gain": 0.01732150401351922,
+          "n_rescue_pairs": 789
+        },
+        "entrance/text_alignment": {
+          "pairwise": 0.41802252816020025,
+          "n": 799,
+          "macro_by_event_pair": 0.39262684099099165,
+          "event_pair_interval": [
+            0.28481064793393895,
+            0.4888556706884208
+          ],
+          "pairwise_gain_log_odds": -0.046301280368231286,
+          "rescue_gain": -0.023024926066751165,
+          "n_rescue_pairs": 789
+        },
+        "entrance/tts_typicality": {
+          "pairwise": 0.5519399249061326,
+          "n": 799,
+          "macro_by_event_pair": 0.5259750487576507,
+          "event_pair_interval": [
+            0.4559869299740461,
+            0.6093232200774188
+          ],
+          "pairwise_gain_log_odds": 0.029044711199024742,
+          "rescue_gain": -0.005069708491761723,
+          "n_rescue_pairs": 789
+        },
+        "entrance/tts_alignment": {
+          "pairwise": 0.4030037546933667,
+          "n": 799,
+          "macro_by_event_pair": 0.3771725474600901,
+          "event_pair_interval": [
+            0.3004716289625504,
+            0.44935449018516427
+          ],
+          "pairwise_gain_log_odds": -0.04589770758860844,
+          "rescue_gain": -0.019856358259400082,
+          "n_rescue_pairs": 789
+        },
+        "final_content/sound_typicality": {
+          "pairwise": 0.5957446808510638,
+          "n": 799,
+          "macro_by_event_pair": 0.6144207896004825,
+          "event_pair_interval": [
+            0.5265068709353812,
+            0.6966526125233876
+          ],
+          "pairwise_gain_log_odds": 0.050903361325754876,
+          "rescue_gain": 0.028939585973806504,
+          "n_rescue_pairs": 789
+        },
+        "final_content/text_typicality": {
+          "pairwise": 0.574468085106383,
+          "n": 799,
+          "macro_by_event_pair": 0.5729711037085896,
+          "event_pair_interval": [
+            0.5048354025938087,
+            0.6420260731314854
+          ],
+          "pairwise_gain_log_odds": 0.03794225061733057,
+          "rescue_gain": 0.006337135614702153,
+          "n_rescue_pairs": 789
+        },
+        "final_content/text_alignment": {
+          "pairwise": 0.44806007509386736,
+          "n": 799,
+          "macro_by_event_pair": 0.4469216827843107,
+          "event_pair_interval": [
+            0.39595077192378325,
+            0.4945985109637717
+          ],
+          "pairwise_gain_log_odds": -0.04404874720634062,
+          "rescue_gain": -0.026615969581749048,
+          "n_rescue_pairs": 789
+        },
+        "final_content/tts_typicality": {
+          "pairwise": 0.6070087609511889,
+          "n": 799,
+          "macro_by_event_pair": 0.602946204286626,
+          "event_pair_interval": [
+            0.5424292193689563,
+            0.6659680612947658
+          ],
+          "pairwise_gain_log_odds": 0.054821485343277625,
+          "rescue_gain": 0.01668779045204901,
+          "n_rescue_pairs": 789
+        },
+        "final_content/tts_alignment": {
+          "pairwise": 0.43429286608260326,
+          "n": 799,
+          "macro_by_event_pair": 0.4509368842056386,
+          "event_pair_interval": [
+            0.40906090740332834,
+            0.49623382698061896
+          ],
+          "pairwise_gain_log_odds": -0.04235872505292798,
+          "rescue_gain": -0.024081115335868188,
+          "n_rescue_pairs": 789
+        }
+      }
+    }
+  }
+}

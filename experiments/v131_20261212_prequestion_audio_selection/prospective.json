@@ -1,0 +1,3574 @@
+{
+  "n_sources": 220,
+  "n_high_recognition": 188,
+  "text_event_accuracy": {
+    "0/direct": 0.9454545454545454,
+    "0/opposite": 0.6090909090909091,
+    "0/compose": 0.8409090909090909,
+    "1/direct": 0.9659090909090909,
+    "1/opposite": 0.6818181818181818,
+    "1/compose": 0.9454545454545454
+  },
+  "operations": {
+    "direct": {
+      "retest_pearson": 0.786344784143886,
+      "all": {
+        "retest_A": {
+          "pairwise": 0.7434343434343434,
+          "n": 990,
+          "macro_by_event_pair": 0.7434343434343433,
+          "event_pair_interval": [
+            0.6989898989898989,
+            0.7858585858585858
+          ],
+          "pairwise_gain_log_odds": 0.18649816352444462,
+          "rescue_gain": 0.06638888888888889,
+          "n_rescue_pairs": 900
+        },
+        "recognition_mean": {
+          "pairwise": 0.7383838383838384,
+          "n": 990,
+          "macro_by_event_pair": 0.7383838383838384,
+          "event_pair_interval": [
+            0.6782828282828284,
+            0.7909090909090909
+          ],
+          "pairwise_gain_log_odds": 0.17606383919530982,
+          "rescue_gain": 0.06185185185185186,
+          "n_rescue_pairs": 900
+        },
+        "recognition": {
+          "pairwise": 0.7338383838383838,
+          "n": 990,
+          "macro_by_event_pair": 0.7338383838383838,
+          "event_pair_interval": [
+            0.674229797979798,
+            0.7868686868686868
+          ],
+          "pairwise_gain_log_odds": 0.17533198342706127,
+          "rescue_gain": 0.061342592592592594,
+          "n_rescue_pairs": 900
+        },
+        "acoustic": {
+          "pairwise": 0.7494949494949495,
+          "n": 990,
+          "macro_by_event_pair": 0.7494949494949495,
+          "event_pair_interval": [
+            0.6888888888888889,
+            0.8040404040404041
+          ],
+          "pairwise_gain_log_odds": 0.18251730874333358,
+          "rescue_gain": 0.06175925925925927,
+          "n_rescue_pairs": 900
+        },
+        "embedding": {
+          "pairwise": 0.6131313131313131,
+          "n": 990,
+          "macro_by_event_pair": 0.6131313131313132,
+          "event_pair_interval": [
+            0.5525252525252525,
+            0.6767676767676768
+          ],
+          "pairwise_gain_log_odds": 0.09984528434059511,
+          "rescue_gain": 0.03611111111111111,
+          "n_rescue_pairs": 900
+        },
+        "all": {
+          "pairwise": 0.7171717171717171,
+          "n": 990,
+          "macro_by_event_pair": 0.7171717171717171,
+          "event_pair_interval": [
+            0.6737121212121211,
+            0.7606060606060606
+          ],
+          "pairwise_gain_log_odds": 0.17707927804533793,
+          "rescue_gain": 0.06296296296296296,
+          "n_rescue_pairs": 900
+        }
+      },
+      "high_recognition": {
+        "retest_A": {
+          "pairwise": 0.7122762148337596,
+          "n": 782,
+          "macro_by_event_pair": 0.7306091192393915,
+          "event_pair_interval": [
+            0.6826599185312434,
+            0.7806722488434072
+          ],
+          "pairwise_gain_log_odds": 0.13943092633316126,
+          "rescue_gain": 0.04178129298486933,
+          "n_rescue_pairs": 727
+        },
+        "recognition_mean": {
+          "pairwise": 0.6892583120204604,
+          "n": 782,
+          "macro_by_event_pair": 0.6878266427609245,
+          "event_pair_interval": [
+            0.639884947804976,
+            0.7340964787569231
+          ],
+          "pairwise_gain_log_odds": 0.12485287959013153,
+          "rescue_gain": 0.03857175607519486,
+          "n_rescue_pairs": 727
+        },
+        "recognition": {
+          "pairwise": 0.6847826086956522,
+          "n": 782,
+          "macro_by_event_pair": 0.6822802480651443,
+          "event_pair_interval": [
+            0.6309584009459477,
+            0.7319970823857995
+          ],
+          "pairwise_gain_log_odds": 0.1236446773594794,
+          "rescue_gain": 0.038629069234296196,
+          "n_rescue_pairs": 727
+        },
+        "acoustic": {
+          "pairwise": 0.7007672634271099,
+          "n": 782,
+          "macro_by_event_pair": 0.6960119666807224,
+          "event_pair_interval": [
+            0.642896161466443,
+            0.749025550885568
+          ],
+          "pairwise_gain_log_odds": 0.13073534797447892,
+          "rescue_gain": 0.03914488766620817,
+          "n_rescue_pairs": 727
+        },
+        "embedding": {
+          "pairwise": 0.6074168797953964,
+          "n": 782,
+          "macro_by_event_pair": 0.6116957380398822,
+          "event_pair_interval": [
+            0.5534009992720534,
+            0.6734758366599559
+          ],
+          "pairwise_gain_log_odds": 0.0748002696510975,
+          "rescue_gain": 0.019658413571756076,
+          "n_rescue_pairs": 727
+        },
+        "all": {
+          "pairwise": 0.6815856777493606,
+          "n": 782,
+          "macro_by_event_pair": 0.6771257194009509,
+          "event_pair_interval": [
+            0.6423310785312653,
+            0.7157202512358957
+          ],
+          "pairwise_gain_log_odds": 0.13217164561072509,
+          "rescue_gain": 0.04063502980284273,
+          "n_rescue_pairs": 727
+        }
+      }
+    },
+    "opposite": {
+      "retest_pearson": 0.06799897527546472,
+      "all": {
+        "retest_A": {
+          "pairwise": 0.5363636363636364,
+          "n": 990,
+          "macro_by_event_pair": 0.5363636363636364,
+          "event_pair_interval": [
+            0.46969696969696967,
+            0.603030303030303
+          ],
+          "pairwise_gain_log_odds": 0.008559050582333019,
+          "rescue_gain": 0.01050925925925926,
+          "n_rescue_pairs": 900
+        },
+        "recognition_mean": {
+          "pairwise": 0.5565656565656566,
+          "n": 990,
+          "macro_by_event_pair": 0.5565656565656566,
+          "event_pair_interval": [
+            0.49343434343434345,
+            0.6186868686868686
+          ],
+          "pairwise_gain_log_odds": 0.02052855884913094,
+          "rescue_gain": 0.0043981481481481476,
+          "n_rescue_pairs": 900
+        },
+        "recognition": {
+          "pairwise": 0.5510101010101011,
+          "n": 990,
+          "macro_by_event_pair": 0.5510101010101011,
+          "event_pair_interval": [
+            0.5020202020202021,
+            0.5969696969696969
+          ],
+          "pairwise_gain_log_odds": 0.013234211956218376,
+          "rescue_gain": -0.004953703703703704,
+          "n_rescue_pairs": 900
+        },
+        "acoustic": {
+          "pairwise": 0.5323232323232323,
+          "n": 990,
+          "macro_by_event_pair": 0.5323232323232322,
+          "event_pair_interval": [
+            0.48888888888888893,
+            0.5777777777777778
+          ],
+          "pairwise_gain_log_odds": 0.009782603932671686,
+          "rescue_gain": -0.0025462962962962965,
+          "n_rescue_pairs": 900
+        },
+        "embedding": {
+          "pairwise": 0.48484848484848486,
+          "n": 990,
+          "macro_by_event_pair": 0.48484848484848475,
+          "event_pair_interval": [
+            0.41919191919191917,
+            0.5535353535353535
+          ],
+          "pairwise_gain_log_odds": -0.00680893853370261,
+          "rescue_gain": 0.005324074074074075,
+          "n_rescue_pairs": 900
+        },
+        "all": {
+          "pairwise": 0.5252525252525253,
+          "n": 990,
+          "macro_by_event_pair": 0.5252525252525252,
+          "event_pair_interval": [
+            0.4696969696969698,
+            0.5858585858585857
+          ],
+          "pairwise_gain_log_odds": 0.00963691023055296,
+          "rescue_gain": 0.009305555555555555,
+          "n_rescue_pairs": 900
+        }
+      },
+      "high_recognition": {
+        "retest_A": {
+          "pairwise": 0.551150895140665,
+          "n": 782,
+          "macro_by_event_pair": 0.564968487667842,
+          "event_pair_interval": [
+            0.4931355402015445,
+            0.6390811227375411
+          ],
+          "pairwise_gain_log_odds": 0.00946781332732626,
+          "rescue_gain": 0.013231197771587743,
+          "n_rescue_pairs": 718
+        },
+        "recognition_mean": {
+          "pairwise": 0.5601023017902813,
+          "n": 782,
+          "macro_by_event_pair": 0.5691596322885579,
+          "event_pair_interval": [
+            0.5001798484004182,
+            0.6343807524132029
+          ],
+          "pairwise_gain_log_odds": 0.0183712283596024,
+          "rescue_gain": 0.0005803156917363049,
+          "n_rescue_pairs": 718
+        },
+        "recognition": {
+          "pairwise": 0.5415601023017903,
+          "n": 782,
+          "macro_by_event_pair": 0.5465949819134548,
+          "event_pair_interval": [
+            0.5050063799150063,
+            0.5885211057492735
+          ],
+          "pairwise_gain_log_odds": 0.007579731565507629,
+          "rescue_gain": -0.008704735376044569,
+          "n_rescue_pairs": 718
+        },
+        "acoustic": {
+          "pairwise": 0.5345268542199488,
+          "n": 782,
+          "macro_by_event_pair": 0.5282484801860174,
+          "event_pair_interval": [
+            0.4950317785696452,
+            0.5682612154902209
+          ],
+          "pairwise_gain_log_odds": 0.006021303085022651,
+          "rescue_gain": -0.0049907149489322195,
+          "n_rescue_pairs": 718
+        },
+        "embedding": {
+          "pairwise": 0.5063938618925832,
+          "n": 782,
+          "macro_by_event_pair": 0.5044219128312745,
+          "event_pair_interval": [
+            0.4466639105468021,
+            0.5636051355301349
+          ],
+          "pairwise_gain_log_odds": 0.0005913208999724193,
+          "rescue_gain": 0.01125812441968431,
+          "n_rescue_pairs": 718
+        },
+        "all": {
+          "pairwise": 0.5319693094629157,
+          "n": 782,
+          "macro_by_event_pair": 0.5210310301564566,
+          "event_pair_interval": [
+            0.4662110475456827,
+            0.5797374306167419
+          ],
+          "pairwise_gain_log_odds": 0.006645071772474765,
+          "rescue_gain": 0.010329619312906222,
+          "n_rescue_pairs": 718
+        }
+      }
+    },
+    "compose": {
+      "retest_pearson": 0.8368728020812454,
+      "all": {
+        "retest_A": {
+          "pairwise": 0.7868686868686868,
+          "n": 990,
+          "macro_by_event_pair": 0.7868686868686868,
+          "event_pair_interval": [
+            0.7494949494949494,
+            0.8252525252525253
+          ],
+          "pairwise_gain_log_odds": 0.15823878456592377,
+          "rescue_gain": 0.07094356261022929,
+          "n_rescue_pairs": 945
+        },
+        "recognition_mean": {
+          "pairwise": 0.7434343434343434,
+          "n": 990,
+          "macro_by_event_pair": 0.7434343434343436,
+          "event_pair_interval": [
+            0.6883712121212121,
+            0.7934343434343435
+          ],
+          "pairwise_gain_log_odds": 0.13637519613146107,
+          "rescue_gain": 0.061155202821869495,
+          "n_rescue_pairs": 945
+        },
+        "recognition": {
+          "pairwise": 0.748989898989899,
+          "n": 990,
+          "macro_by_event_pair": 0.748989898989899,
+          "event_pair_interval": [
+            0.6929292929292928,
+            0.798989898989899
+          ],
+          "pairwise_gain_log_odds": 0.13707412091769755,
+          "rescue_gain": 0.061155202821869495,
+          "n_rescue_pairs": 945
+        },
+        "acoustic": {
+          "pairwise": 0.7454545454545455,
+          "n": 990,
+          "macro_by_event_pair": 0.7454545454545454,
+          "event_pair_interval": [
+            0.6848484848484848,
+            0.8
+          ],
+          "pairwise_gain_log_odds": 0.1412913478261742,
+          "rescue_gain": 0.062037037037037036,
+          "n_rescue_pairs": 945
+        },
+        "embedding": {
+          "pairwise": 0.6070707070707071,
+          "n": 990,
+          "macro_by_event_pair": 0.6070707070707071,
+          "event_pair_interval": [
+            0.5525252525252525,
+            0.6616161616161617
+          ],
+          "pairwise_gain_log_odds": 0.07197694025313468,
+          "rescue_gain": 0.048544973544973544,
+          "n_rescue_pairs": 945
+        },
+        "all": {
+          "pairwise": 0.7181818181818181,
+          "n": 990,
+          "macro_by_event_pair": 0.7181818181818181,
+          "event_pair_interval": [
+            0.6646464646464647,
+            0.7727272727272727
+          ],
+          "pairwise_gain_log_odds": 0.1366923795045664,
+          "rescue_gain": 0.06962081128747796,
+          "n_rescue_pairs": 945
+        }
+      },
+      "high_recognition": {
+        "retest_A": {
+          "pairwise": 0.7698209718670077,
+          "n": 782,
+          "macro_by_event_pair": 0.7588255586346982,
+          "event_pair_interval": [
+            0.707701094203172,
+            0.8077182424439315
+          ],
+          "pairwise_gain_log_odds": 0.12844509086646455,
+          "rescue_gain": 0.05397236614853196,
+          "n_rescue_pairs": 772
+        },
+        "recognition_mean": {
+          "pairwise": 0.7186700767263428,
+          "n": 782,
+          "macro_by_event_pair": 0.7089719956618542,
+          "event_pair_interval": [
+            0.6317194663758161,
+            0.7753418880723417
+          ],
+          "pairwise_gain_log_odds": 0.10224803646026398,
+          "rescue_gain": 0.046524179620034536,
+          "n_rescue_pairs": 772
+        },
+        "recognition": {
+          "pairwise": 0.7244245524296675,
+          "n": 782,
+          "macro_by_event_pair": 0.7145370402273863,
+          "event_pair_interval": [
+            0.6365466621381939,
+            0.7816745402205498
+          ],
+          "pairwise_gain_log_odds": 0.1029788554169661,
+          "rescue_gain": 0.04684801381692573,
+          "n_rescue_pairs": 772
+        },
+        "acoustic": {
+          "pairwise": 0.7161125319693095,
+          "n": 782,
+          "macro_by_event_pair": 0.7112396212244269,
+          "event_pair_interval": [
+            0.6401207388072753,
+            0.7740621324546837
+          ],
+          "pairwise_gain_log_odds": 0.10652262246174338,
+          "rescue_gain": 0.04727979274611399,
+          "n_rescue_pairs": 772
+        },
+        "embedding": {
+          "pairwise": 0.5997442455242967,
+          "n": 782,
+          "macro_by_event_pair": 0.593492649914052,
+          "event_pair_interval": [
+            0.5284712945142584,
+            0.6577567040402399
+          ],
+          "pairwise_gain_log_odds": 0.06062452341200006,
+          "rescue_gain": 0.038860103626943004,
+          "n_rescue_pairs": 772
+        },
+        "all": {
+          "pairwise": 0.6930946291560103,
+          "n": 782,
+          "macro_by_event_pair": 0.6892652070955919,
+          "event_pair_interval": [
+            0.6207909172280085,
+            0.750714100598751
+          ],
+          "pairwise_gain_log_odds": 0.10309522054653435,
+          "rescue_gain": 0.05332469775474957,
+          "n_rescue_pairs": 772
+        }
+      }
+    }
+  },
+  "input_sha256": {
+    "features_sound.npz": "8846a8739ecde6c3f6aa30206dc21af6c37a8e9e0eedd3f9811f3d8a4bd9d8ea",
+    "acoustic_style_features.json": "0ea918e06207396a21804f1ca85f819450a2758fc580edfb4ce7d079e68ab3e6",
+    "manifest.json": "9cfab1c2a646b6f1b400b1e3ddbe3628fbe98e18387879a8cb8c428b8ec3a386"
+  },
+  "per_source": {
+    "21_29": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.5187164054146791,
+        "opposite": 1.6754795523332628,
+        "compose": 0.7068233043670169
+      },
+      "predicted": {
+        "direct": 0.17221680078113044,
+        "opposite": 0.013034661582166374,
+        "compose": 0.0024834333881154635
+      }
+    },
+    "17_08": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 2.9191609055472307,
+        "opposite": -0.6474348496719102,
+        "compose": 2.6543855154634923
+      },
+      "predicted": {
+        "direct": 0.21814350831186502,
+        "opposite": -0.05345887233818891,
+        "compose": 0.3537116168571258
+      }
+    },
+    "21_20": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.34731840614623977,
+        "opposite": 1.498981375559759,
+        "compose": 0.34008804525636815
+      },
+      "predicted": {
+        "direct": 0.18167300445200557,
+        "opposite": 0.03576674964714788,
+        "compose": 0.12740192209042597
+      }
+    },
+    "17_18": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 2.8849906395855403,
+        "opposite": -0.6068891562354901,
+        "compose": 2.376656902696443
+      },
+      "predicted": {
+        "direct": 0.030516868791848006,
+        "opposite": 0.05917150915183472,
+        "compose": -0.020488493473515196
+      }
+    },
+    "21_23": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.6059310285993966,
+        "opposite": 1.7955779898884527,
+        "compose": 0.6063586541295267
+      },
+      "predicted": {
+        "direct": -9.16499527954806e-05,
+        "opposite": 0.05525192002847125,
+        "compose": -0.0344118775673998
+      }
+    },
+    "17_10": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 2.998272205279304,
+        "opposite": -0.751044895826972,
+        "compose": 2.4723256733858303
+      },
+      "predicted": {
+        "direct": -0.23523613071442084,
+        "opposite": -0.031924647968205766,
+        "compose": -0.16646076568228102
+      }
+    },
+    "21_28": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.1833793091881546,
+        "opposite": 1.3781004429887558,
+        "compose": 0.12829118105967385
+      },
+      "predicted": {
+        "direct": 0.170590161377567,
+        "opposite": -0.056180249389671394,
+        "compose": 0.09035199427574164
+      }
+    },
+    "17_39": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 2.8660414525712605,
+        "opposite": -0.7889073433062173,
+        "compose": 2.6138189484691656
+      },
+      "predicted": {
+        "direct": 0.44400626258212744,
+        "opposite": -0.03277439509799446,
+        "compose": 0.378299553964377
+      }
+    },
+    "21_31": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.1443256326943123,
+        "opposite": 1.173471418752099,
+        "compose": 0.06755689666786235
+      },
+      "predicted": {
+        "direct": 0.06546091554115771,
+        "opposite": -0.02857139109557366,
+        "compose": 0.08897683166021697
+      }
+    },
+    "17_36": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 2.658927692837117,
+        "opposite": -0.5005741255925455,
+        "compose": 2.22562172446995
+      },
+      "predicted": {
+        "direct": -0.1351927947579945,
+        "opposite": 0.0974633152101097,
+        "compose": -0.24213441388327073
+      }
+    },
+    "21_10": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.12028602904799524,
+        "opposite": 1.316414365503225,
+        "compose": 0.17997388723436902
+      },
+      "predicted": {
+        "direct": -0.13417454880814694,
+        "opposite": 0.019425902951336116,
+        "compose": -0.06801858046557407
+      }
+    },
+    "17_38": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 2.6081040269529243,
+        "opposite": -0.6744159735386255,
+        "compose": 2.150947782788566
+      },
+      "predicted": {
+        "direct": -0.2325899243801714,
+        "opposite": -0.0015961963024102577,
+        "compose": -0.2707098992849016
+      }
+    },
+    "21_18": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.4952889703455874,
+        "opposite": 1.661389426337264,
+        "compose": 0.6153856189981814
+      },
+      "predicted": {
+        "direct": 0.08166842511494316,
+        "opposite": 0.010115070721196717,
+        "compose": 0.11563293168206612
+      }
+    },
+    "17_27": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 2.963174893048447,
+        "opposite": -0.7207686397276767,
+        "compose": 2.495801079537004
+      },
+      "predicted": {
+        "direct": -0.1519970667942057,
+        "opposite": -0.06288448156181842,
+        "compose": -0.2543238251544898
+      }
+    },
+    "21_11": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.47342700970078955,
+        "opposite": 1.477004008114525,
+        "compose": 0.5686122845698911
+      },
+      "predicted": {
+        "direct": -0.10218447798081925,
+        "opposite": -0.025867394438286784,
+        "compose": -0.02200678007722706
+      }
+    },
+    "17_14": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 2.7602550501508247,
+        "opposite": -0.8038713983265948,
+        "compose": 2.494961647007403
+      },
+      "predicted": {
+        "direct": -0.07386770889136085,
+        "opposite": 0.002560118319151372,
+        "compose": 0.08737672354478754
+      }
+    },
+    "21_17": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.7190368164369572,
+        "opposite": 1.5941333666031499,
+        "compose": 0.5563396370509688
+      },
+      "predicted": {
+        "direct": 0.06588721037388676,
+        "opposite": 0.014104910813604876,
+        "compose": 0.026406559617860842
+      }
+    },
+    "17_35": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 3.1875476846665007,
+        "opposite": -0.8901541834024504,
+        "compose": 2.7125379375586696
+      },
+      "predicted": {
+        "direct": 0.20438718083511564,
+        "opposite": -0.07249652193498833,
+        "compose": 0.19256954606230625
+      }
+    },
+    "21_36": {
+      "concept": "door_wood_knock",
+      "pair": 0,
+      "observed": {
+        "direct": 0.26564972383567564,
+        "opposite": 1.0693514703185665,
+        "compose": 0.14630480898348264
+      },
+      "predicted": {
+        "direct": -0.5010458408989268,
+        "opposite": -0.03708018082039122,
+        "compose": -0.32681643460422777
+      }
+    },
+    "17_28": {
+      "concept": "coughing",
+      "pair": 0,
+      "observed": {
+        "direct": 2.8193049442918925,
+        "opposite": -0.8297130265262158,
+        "compose": 2.546908560769539
+      },
+      "predicted": {
+        "direct": -0.06817019498279986,
+        "opposite": 0.0959401725225057,
+        "compose": -0.05784004295013215
+      }
+    },
+    "22_35": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 1.6840746633311046,
+        "opposite": -0.5771686600352615,
+        "compose": 1.3044890419505943
+      },
+      "predicted": {
+        "direct": 0.5099035201565962,
+        "opposite": -0.055821413052976165,
+        "compose": 0.32817461492440503
+      }
+    },
+    "12_16": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 3.333637935646909,
+        "opposite": 0.6023255493517743,
+        "compose": 2.408588465550453
+      },
+      "predicted": {
+        "direct": 0.13998469892795917,
+        "opposite": 0.007017508991522536,
+        "compose": 0.0836693122921961
+      }
+    },
+    "22_29": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 1.2667159889019928,
+        "opposite": -0.5441362447388141,
+        "compose": 1.0729513889440714
+      },
+      "predicted": {
+        "direct": 0.4490186597857459,
+        "opposite": 0.014860461914475265,
+        "compose": 0.1743459997221489
+      }
+    },
+    "12_23": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 2.739585896544498,
+        "opposite": 0.727764075562658,
+        "compose": 1.8451454182462688
+      },
+      "predicted": {
+        "direct": 0.23284078598155977,
+        "opposite": 0.005565623869454583,
+        "compose": 0.06890293022002514
+      }
+    },
+    "22_27": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 1.2225920436074356,
+        "opposite": -0.5725783614850659,
+        "compose": 0.840001798562767
+      },
+      "predicted": {
+        "direct": 0.1413381404585159,
+        "opposite": -0.0018227628247382555,
+        "compose": 0.2199753812108956
+      }
+    },
+    "12_36": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 3.285108798106924,
+        "opposite": 0.49050371134795867,
+        "compose": 2.3198833506093894
+      },
+      "predicted": {
+        "direct": 0.1843145912609847,
+        "opposite": 0.03866869328722482,
+        "compose": 0.19913930279269187
+      }
+    },
+    "22_15": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 1.3651703196303115,
+        "opposite": -0.4350161011383351,
+        "compose": 1.0857095204969314
+      },
+      "predicted": {
+        "direct": -0.05259646311508803,
+        "opposite": 0.06694749634003772,
+        "compose": 0.020767238710865943
+      }
+    },
+    "12_29": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 3.7007264602987746,
+        "opposite": 0.6662294329672696,
+        "compose": 2.7531673923149445
+      },
+      "predicted": {
+        "direct": 0.1286435231447297,
+        "opposite": -0.03815262904086675,
+        "compose": 0.07301541758382557
+      }
+    },
+    "22_36": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 0.445126920597974,
+        "opposite": -0.3236508441548329,
+        "compose": 0.34480248376446454
+      },
+      "predicted": {
+        "direct": -0.7669536390611211,
+        "opposite": -0.011664140412887214,
+        "compose": -0.42123327937788146
+      }
+    },
+    "12_14": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 2.691470411390063,
+        "opposite": 0.8330031599570695,
+        "compose": 1.7182563407584484
+      },
+      "predicted": {
+        "direct": -0.12632197090273634,
+        "opposite": 0.052754726403647034,
+        "compose": -0.1077955581702843
+      }
+    },
+    "22_31": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 1.5568412029777194,
+        "opposite": -0.5305437795684149,
+        "compose": 1.1236684339799887
+      },
+      "predicted": {
+        "direct": -0.13947994369619965,
+        "opposite": -0.01684918585192008,
+        "compose": -0.06318204195253799
+      }
+    },
+    "12_08": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 3.152546658053553,
+        "opposite": 0.7027824546142112,
+        "compose": 2.1490677622278476
+      },
+      "predicted": {
+        "direct": -0.019944933631184436,
+        "opposite": -0.06298700296947934,
+        "compose": -0.010679893208920432
+      }
+    },
+    "22_34": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 1.172528112304522,
+        "opposite": -0.5172792101703179,
+        "compose": 0.9509657590060883
+      },
+      "predicted": {
+        "direct": -0.2727422433408341,
+        "opposite": -0.08750240034852103,
+        "compose": -0.24061795561642776
+      }
+    },
+    "12_26": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 2.271186217769789,
+        "opposite": 0.6515983587936063,
+        "compose": 1.5112095985040437
+      },
+      "predicted": {
+        "direct": -0.7779988563485478,
+        "opposite": -0.1168558188815767,
+        "compose": -0.5973021589292572
+      }
+    },
+    "22_38": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 1.473133823196057,
+        "opposite": -0.46955772386650363,
+        "compose": 1.0995705589814104
+      },
+      "predicted": {
+        "direct": -0.21937637168463586,
+        "opposite": -0.04405281535702443,
+        "compose": -0.15551578047738834
+      }
+    },
+    "12_13": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 3.2305513397920613,
+        "opposite": 0.7491400028568886,
+        "compose": 2.3893506754032727
+      },
+      "predicted": {
+        "direct": 0.17859671417536094,
+        "opposite": 0.06574933610450148,
+        "compose": 0.17973018366873655
+      }
+    },
+    "22_19": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 1.0980771350677232,
+        "opposite": -0.39396745689698776,
+        "compose": 0.7929412241634681
+      },
+      "predicted": {
+        "direct": 0.2659222314053188,
+        "opposite": 0.08744356331467457,
+        "compose": 0.151130710703885
+      }
+    },
+    "12_25": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 3.3177761366391127,
+        "opposite": 0.7431815422004151,
+        "compose": 2.3344590094223014
+      },
+      "predicted": {
+        "direct": 0.1535801300878934,
+        "opposite": 0.008505243216404362,
+        "compose": 0.09973296733344345
+      }
+    },
+    "22_39": {
+      "concept": "keyboard_typing",
+      "pair": 1,
+      "observed": {
+        "direct": 1.3467850548446707,
+        "opposite": -0.5161608598748808,
+        "compose": 0.9800832384635401
+      },
+      "predicted": {
+        "direct": 0.08496610909170149,
+        "opposite": 0.04846119627887402,
+        "compose": -0.013844887847969833
+      }
+    },
+    "12_18": {
+      "concept": "toilet_flush",
+      "pair": 1,
+      "observed": {
+        "direct": 2.6492504797504495,
+        "opposite": 0.7849676343011804,
+        "compose": 2.1345374359215294
+      },
+      "predicted": {
+        "direct": -0.0936946826960097,
+        "opposite": 0.03973431901916405,
+        "compose": 0.011587496417549671
+      }
+    },
+    "00_39": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": -1.4361340087937027,
+        "opposite": 1.4703904624546915,
+        "compose": -1.5630772818191971
+      },
+      "predicted": {
+        "direct": -0.7781769369436677,
+        "opposite": -0.04017963904714117,
+        "compose": -0.5755497150603146
+      }
+    },
+    "19_35": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 3.746084859302522,
+        "opposite": -0.44486616973646775,
+        "compose": 3.001672378081018
+      },
+      "predicted": {
+        "direct": 0.3006369515840994,
+        "opposite": 0.028695199589690745,
+        "compose": 0.2723100556221295
+      }
+    },
+    "00_36": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": 0.9036520375790928,
+        "opposite": 1.2312869420880075,
+        "compose": 0.21810470940461624
+      },
+      "predicted": {
+        "direct": 0.22358601119785323,
+        "opposite": -0.04335037962049798,
+        "compose": 0.17240650695700188
+      }
+    },
+    "19_28": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 3.5476590755659836,
+        "opposite": -0.4717957179549721,
+        "compose": 2.8922245480013715
+      },
+      "predicted": {
+        "direct": 0.3031797259749066,
+        "opposite": 0.04400874125269827,
+        "compose": 0.11187968053503816
+      }
+    },
+    "00_21": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": -0.34645559786085744,
+        "opposite": 1.0843872624126698,
+        "compose": -0.30401201344727635
+      },
+      "predicted": {
+        "direct": -0.3406680415725295,
+        "opposite": -0.053615203518995014,
+        "compose": -0.23881797261976662
+      }
+    },
+    "19_22": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 3.178919424869843,
+        "opposite": -0.521082169466677,
+        "compose": 2.850514426341057
+      },
+      "predicted": {
+        "direct": -0.062243874463032756,
+        "opposite": 0.012929045265806294,
+        "compose": -0.04570569861319379
+      }
+    },
+    "00_30": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": 1.1956463959657038,
+        "opposite": 1.195910355540395,
+        "compose": 0.7679639036640493
+      },
+      "predicted": {
+        "direct": 0.5483432064009652,
+        "opposite": 0.15417452263968046,
+        "compose": 0.36081327387369
+      }
+    },
+    "19_38": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 3.2033102335295336,
+        "opposite": -0.6972401262732406,
+        "compose": 2.6082559644010233
+      },
+      "predicted": {
+        "direct": -0.2770369024373771,
+        "opposite": 0.05673564093925988,
+        "compose": -0.22328055757502696
+      }
+    },
+    "00_37": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": 1.404943599163233,
+        "opposite": 1.284174520213698,
+        "compose": 0.44136226738833084
+      },
+      "predicted": {
+        "direct": 0.559289236679219,
+        "opposite": -0.08661276262408335,
+        "compose": 0.3035305743580098
+      }
+    },
+    "19_30": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 2.7579227066289596,
+        "opposite": -0.6836283914032917,
+        "compose": 2.4638751344278442
+      },
+      "predicted": {
+        "direct": 0.16636678693952323,
+        "opposite": -0.0383342595090779,
+        "compose": 0.2212141315026614
+      }
+    },
+    "00_09": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": 0.614122805743218,
+        "opposite": 1.1005031353246313,
+        "compose": -0.13191394107920384
+      },
+      "predicted": {
+        "direct": -0.022878567575537467,
+        "opposite": 0.10362562886192894,
+        "compose": 0.026156126110666394
+      }
+    },
+    "19_20": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 3.443695914028879,
+        "opposite": -0.3788720750483936,
+        "compose": 2.961939883258735
+      },
+      "predicted": {
+        "direct": -0.13976658713766116,
+        "opposite": -0.15075189430045866,
+        "compose": -0.25521269231678767
+      }
+    },
+    "00_11": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": 0.9571046404794776,
+        "opposite": 0.9984193480987296,
+        "compose": 0.40770260600403496
+      },
+      "predicted": {
+        "direct": -0.004035741907597146,
+        "opposite": 0.0643186386362332,
+        "compose": 0.16711863699430551
+      }
+    },
+    "19_18": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 3.8418663096712278,
+        "opposite": -0.5738090182622209,
+        "compose": 3.0188533746325468
+      },
+      "predicted": {
+        "direct": 0.021387061862214063,
+        "opposite": 0.023993026321570965,
+        "compose": 0.03746405881621884
+      }
+    },
+    "00_24": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": -0.2656806396333975,
+        "opposite": 1.138024667969856,
+        "compose": -0.277192483653411
+      },
+      "predicted": {
+        "direct": -0.31615537887674383,
+        "opposite": -0.11156739985255615,
+        "compose": -0.27684387055763654
+      }
+    },
+    "19_23": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 3.8010462978255464,
+        "opposite": -0.7856781167305158,
+        "compose": 3.28399106809656
+      },
+      "predicted": {
+        "direct": -0.34850572490166576,
+        "opposite": 0.07678033749988876,
+        "compose": -0.1461677046623472
+      }
+    },
+    "00_16": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": -0.39265937907842563,
+        "opposite": 1.2720823219012827,
+        "compose": -0.7804751740600961
+      },
+      "predicted": {
+        "direct": -0.4393644430696833,
+        "opposite": -0.12005640349480773,
+        "compose": -0.3306933368889702
+      }
+    },
+    "19_27": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 3.577879687541956,
+        "opposite": -0.7908854151128892,
+        "compose": 2.8863794222319092
+      },
+      "predicted": {
+        "direct": -0.1244106846481291,
+        "opposite": -0.22789847584367118,
+        "compose": -0.18359143708193137
+      }
+    },
+    "00_26": {
+      "concept": "dog",
+      "pair": 2,
+      "observed": {
+        "direct": 0.8103333964670778,
+        "opposite": 1.153984784376271,
+        "compose": 0.2337784140207697
+      },
+      "predicted": {
+        "direct": 0.5700606556677227,
+        "opposite": 0.13326299802024266,
+        "compose": 0.391879776833014
+      }
+    },
+    "19_14": {
+      "concept": "laughing",
+      "pair": 2,
+      "observed": {
+        "direct": 3.686348887864937,
+        "opposite": -0.8061550801227098,
+        "compose": 2.9741205649770035
+      },
+      "predicted": {
+        "direct": 0.16039324722711973,
+        "opposite": 0.17384263878429296,
+        "compose": 0.21109016377324152
+      }
+    },
+    "15_23": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": 0.3916172141366454,
+        "opposite": -0.7471415317802563,
+        "compose": 0.5744861483919816
+      },
+      "predicted": {
+        "direct": -0.5959114150887823,
+        "opposite": -0.08715939315693799,
+        "compose": -0.42413742610663085
+      }
+    },
+    "23_08": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 3.8412141552679113,
+        "opposite": 1.0452564238699082,
+        "compose": 2.7877097549583785
+      },
+      "predicted": {
+        "direct": -0.09321572373953624,
+        "opposite": 0.01762264916541481,
+        "compose": -0.135297466321199
+      }
+    },
+    "15_08": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": 1.4174379346060868,
+        "opposite": 0.14928758853355273,
+        "compose": 1.5036605949199933
+      },
+      "predicted": {
+        "direct": 0.5951993294317469,
+        "opposite": 0.016403405360202017,
+        "compose": 0.4595449238754377
+      }
+    },
+    "23_29": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 3.9571337045789527,
+        "opposite": 1.2303163642684476,
+        "compose": 2.9839228718749773
+      },
+      "predicted": {
+        "direct": 0.2760050553569702,
+        "opposite": -0.08953674241938725,
+        "compose": 0.4012961817944196
+      }
+    },
+    "15_31": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": 0.6985598872010064,
+        "opposite": -0.5560979142005653,
+        "compose": 0.6396546122580062
+      },
+      "predicted": {
+        "direct": -0.11314699306653386,
+        "opposite": 0.027679483068422203,
+        "compose": -0.05662669470491363
+      }
+    },
+    "23_27": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 3.15590226274706,
+        "opposite": 1.2756841811141824,
+        "compose": 2.463875888250516
+      },
+      "predicted": {
+        "direct": -0.28713100905246436,
+        "opposite": -0.0343985421250573,
+        "compose": -0.241425995870706
+      }
+    },
+    "15_25": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": 1.0887274273170426,
+        "opposite": -0.29211105663707215,
+        "compose": 1.5363401706292028
+      },
+      "predicted": {
+        "direct": 0.852776403223558,
+        "opposite": 0.15037888319344972,
+        "compose": 0.6391950684615924
+      }
+    },
+    "23_19": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 4.343797259723811,
+        "opposite": 1.2826818478378295,
+        "compose": 3.4948858571504857
+      },
+      "predicted": {
+        "direct": 0.5846220676693124,
+        "opposite": 0.1146968568506268,
+        "compose": 0.42367228221342024
+      }
+    },
+    "15_16": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": -0.06087867677413339,
+        "opposite": -0.4506268993396505,
+        "compose": 0.4856502077510316
+      },
+      "predicted": {
+        "direct": -0.8040026719231108,
+        "opposite": -0.07242243633058199,
+        "compose": -0.5609451567088329
+      }
+    },
+    "23_16": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 3.0863211765806247,
+        "opposite": 1.4452979141123778,
+        "compose": 2.43730132144329
+      },
+      "predicted": {
+        "direct": -0.07137381142134483,
+        "opposite": -0.05576111619725846,
+        "compose": 0.027406283410517547
+      }
+    },
+    "15_39": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": 0.483062136186752,
+        "opposite": -0.15939368610053872,
+        "compose": 0.6844645799815736
+      },
+      "predicted": {
+        "direct": 0.13315834742984584,
+        "opposite": 0.001177579073034507,
+        "compose": 0.1122522122257173
+      }
+    },
+    "23_25": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 1.6759282416349581,
+        "opposite": 1.1142087254885986,
+        "compose": 1.1779313391800912
+      },
+      "predicted": {
+        "direct": -1.4098457542136231,
+        "opposite": -0.18945916486277548,
+        "compose": -1.005717666779827
+      }
+    },
+    "15_38": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": 1.116697526555393,
+        "opposite": -0.12496762847766707,
+        "compose": 1.2114335380489694
+      },
+      "predicted": {
+        "direct": 0.603053224510331,
+        "opposite": -0.018250700783226104,
+        "compose": 0.39260357261641743
+      }
+    },
+    "23_39": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 4.095648036850056,
+        "opposite": 0.9721115814389654,
+        "compose": 3.2704518907093743
+      },
+      "predicted": {
+        "direct": 0.23309250248705937,
+        "opposite": 0.08189575417607659,
+        "compose": 0.08669942367174788
+      }
+    },
+    "15_18": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": 0.6778655505788542,
+        "opposite": -0.36807419007752706,
+        "compose": 1.0185573031573583
+      },
+      "predicted": {
+        "direct": 0.3866773183748848,
+        "opposite": 0.07229285493457016,
+        "compose": 0.22606044102820966
+      }
+    },
+    "23_17": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 4.081267627102383,
+        "opposite": 1.2261816912425534,
+        "compose": 3.2866112640980285
+      },
+      "predicted": {
+        "direct": 0.3745642023493424,
+        "opposite": 0.07692406074669178,
+        "compose": 0.23809029916067082
+      }
+    },
+    "15_29": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": -0.20236819016981933,
+        "opposite": -1.0099597397235858,
+        "compose": 0.1463986037408107
+      },
+      "predicted": {
+        "direct": -1.1109034908582602,
+        "opposite": -0.08577933820981198,
+        "compose": -0.8737251579426448
+      }
+    },
+    "23_13": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 3.2319737414262852,
+        "opposite": 1.379623575136101,
+        "compose": 2.506605695359725
+      },
+      "predicted": {
+        "direct": 0.13820743559495008,
+        "opposite": 0.015905525381024438,
+        "compose": 0.013323844018154785
+      }
+    },
+    "15_14": {
+      "concept": "sneezing",
+      "pair": 3,
+      "observed": {
+        "direct": 0.594784586075348,
+        "opposite": 0.04422253179009061,
+        "compose": 0.7559726703881471
+      },
+      "predicted": {
+        "direct": 0.053099947966330774,
+        "opposite": -0.004320337149126968,
+        "compose": 0.08577821725564988
+      }
+    },
+    "23_18": {
+      "concept": "glass_breaking",
+      "pair": 3,
+      "observed": {
+        "direct": 3.971172471791178,
+        "opposite": 1.4998420971348292,
+        "compose": 3.1257677840670812
+      },
+      "predicted": {
+        "direct": 0.2550750349693326,
+        "opposite": 0.0621107192846449,
+        "compose": 0.19195281470280356
+      }
+    },
+    "13_39": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 1.1240531939155316,
+        "opposite": 0.43262094133257456,
+        "compose": 0.6714813002219504
+      },
+      "predicted": {
+        "direct": 0.2833087091699462,
+        "opposite": 0.029957653321274702,
+        "compose": 0.2607879209470206
+      }
+    },
+    "24_26": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 3.4708560447352785,
+        "opposite": -0.6309474795495094,
+        "compose": 2.416769889686762
+      },
+      "predicted": {
+        "direct": 0.9847872822750126,
+        "opposite": 0.1922271333082075,
+        "compose": 0.7910332808659608
+      }
+    },
+    "13_12": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 0.8903810765357516,
+        "opposite": 0.4278161214603573,
+        "compose": 0.6917490004398523
+      },
+      "predicted": {
+        "direct": -0.29664852994132573,
+        "opposite": -0.010956116056762832,
+        "compose": -0.24607555811806958
+      }
+    },
+    "24_22": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 2.845348561219774,
+        "opposite": -0.5834119853445259,
+        "compose": 1.7791645486661354
+      },
+      "predicted": {
+        "direct": 0.05909476827690538,
+        "opposite": 0.0570823413817198,
+        "compose": -0.03456779600256682
+      }
+    },
+    "13_24": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 0.7537696094035073,
+        "opposite": 0.7423585810945461,
+        "compose": 0.6326810160719809
+      },
+      "predicted": {
+        "direct": 0.032649844159091224,
+        "opposite": 0.08491007073953483,
+        "compose": -0.07418690074119969
+      }
+    },
+    "24_18": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 3.2485678222752066,
+        "opposite": -0.8223324291476484,
+        "compose": 2.324356683753221
+      },
+      "predicted": {
+        "direct": 0.38367723690125777,
+        "opposite": 0.08007201351929227,
+        "compose": 0.36480571050318744
+      }
+    },
+    "13_09": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 1.2870225853504609,
+        "opposite": 0.39812992798755875,
+        "compose": 0.6791114259642503
+      },
+      "predicted": {
+        "direct": 0.17763766249113397,
+        "opposite": -0.021887493266342317,
+        "compose": 0.17444327370082058
+      }
+    },
+    "24_09": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 3.4317900199521594,
+        "opposite": -0.742563421206702,
+        "compose": 2.416895242022779
+      },
+      "predicted": {
+        "direct": 0.4910412725283826,
+        "opposite": 0.053659687949818125,
+        "compose": 0.4045271937949835
+      }
+    },
+    "13_29": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 0.6291460332720211,
+        "opposite": 0.8952367086690218,
+        "compose": 0.3857040796751594
+      },
+      "predicted": {
+        "direct": 0.30640865314291293,
+        "opposite": 0.01963966381436555,
+        "compose": 0.3352934656290865
+      }
+    },
+    "24_17": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 1.2753833287392746,
+        "opposite": -0.39922779612955317,
+        "compose": 0.8996492342580993
+      },
+      "predicted": {
+        "direct": -1.1836125121177572,
+        "opposite": -0.3169015345531996,
+        "compose": -0.9943768097751176
+      }
+    },
+    "13_21": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 0.48765105407629594,
+        "opposite": 0.4482755293143308,
+        "compose": 0.030324584424845646
+      },
+      "predicted": {
+        "direct": -0.052219340093601185,
+        "opposite": 0.028832157241582612,
+        "compose": 0.001275915321813481
+      }
+    },
+    "24_29": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 3.5066828222611752,
+        "opposite": -0.684661929423493,
+        "compose": 2.237184613550337
+      },
+      "predicted": {
+        "direct": 0.6360847121688988,
+        "opposite": 0.07175840666703381,
+        "compose": 0.44829462279077803
+      }
+    },
+    "13_10": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 0.6703108513742722,
+        "opposite": 0.48215435507725424,
+        "compose": 0.37103442723792757
+      },
+      "predicted": {
+        "direct": -0.2437946524930471,
+        "opposite": -0.0684376285791228,
+        "compose": -0.1843840826174326
+      }
+    },
+    "24_12": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 1.3586580822181569,
+        "opposite": -0.2859269924613468,
+        "compose": 0.8067488930918874
+      },
+      "predicted": {
+        "direct": -1.098982615973527,
+        "opposite": -0.24895991676899865,
+        "compose": -0.8792801157428598
+      }
+    },
+    "13_28": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 0.6793230745544214,
+        "opposite": 0.533684052709094,
+        "compose": 0.7115031213966994
+      },
+      "predicted": {
+        "direct": -0.32553151105103084,
+        "opposite": -0.013640422046400813,
+        "compose": -0.38669715177364883
+      }
+    },
+    "24_32": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 3.0638073928666216,
+        "opposite": -0.5274905738125231,
+        "compose": 2.185447218932736
+      },
+      "predicted": {
+        "direct": 0.513248888041034,
+        "opposite": 0.15055200335310293,
+        "compose": 0.5177760909854929
+      }
+    },
+    "13_31": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 0.6997706984058576,
+        "opposite": 0.6815019325038234,
+        "compose": 0.591204624897486
+      },
+      "predicted": {
+        "direct": -0.023258271502373362,
+        "opposite": 0.0035499902940363537,
+        "compose": -0.023722259011356606
+      }
+    },
+    "24_15": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 3.210331286881077,
+        "opposite": -0.516969857644181,
+        "compose": 2.4367719782936588
+      },
+      "predicted": {
+        "direct": 0.617064135363838,
+        "opposite": 0.23844844886521255,
+        "compose": 0.48987276472634855
+      }
+    },
+    "13_16": {
+      "concept": "thunderstorm",
+      "pair": 4,
+      "observed": {
+        "direct": 0.7060724397814697,
+        "opposite": 0.6868511716919459,
+        "compose": 0.383369235423201
+      },
+      "predicted": {
+        "direct": 0.14144743611829336,
+        "opposite": -0.051967875462164415,
+        "compose": 0.14326537666296602
+      }
+    },
+    "24_10": {
+      "concept": "car_horn",
+      "pair": 4,
+      "observed": {
+        "direct": 0.9302689424108737,
+        "opposite": -0.5931442358864443,
+        "compose": 0.2669330388360356
+      },
+      "predicted": {
+        "direct": -1.4024031674640351,
+        "opposite": -0.27793858372219304,
+        "compose": -1.1080849421462071
+      }
+    },
+    "03_12": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 1.9704818475000057,
+        "opposite": 1.1525054608309677,
+        "compose": 1.353193044985768
+      },
+      "predicted": {
+        "direct": 0.2239920468351413,
+        "opposite": -0.02473937107469565,
+        "compose": 0.24226477154090775
+      }
+    },
+    "08_10": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 1.7611223694690983,
+        "opposite": -0.3713962547331544,
+        "compose": 1.798192272969863
+      },
+      "predicted": {
+        "direct": -0.008924067621737974,
+        "opposite": 0.018036796072539274,
+        "compose": -0.05559907329928681
+      }
+    },
+    "03_24": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 1.8556319817560833,
+        "opposite": 1.130957728758986,
+        "compose": 1.2109605114755562
+      },
+      "predicted": {
+        "direct": 0.44814390456653813,
+        "opposite": -0.12225150355813952,
+        "compose": 0.3479764522065804
+      }
+    },
+    "08_21": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 1.569399326208739,
+        "opposite": -0.39298068717555523,
+        "compose": 1.5979437264071068
+      },
+      "predicted": {
+        "direct": -0.29206795070245917,
+        "opposite": -0.06830551960815545,
+        "compose": -0.23077290507337592
+      }
+    },
+    "03_27": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 2.06675206826276,
+        "opposite": 1.0929681783849006,
+        "compose": 1.307419745489831
+      },
+      "predicted": {
+        "direct": -0.14730495807613406,
+        "opposite": 0.01976340605398816,
+        "compose": -0.130772251975371
+      }
+    },
+    "08_18": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 2.1879796669050524,
+        "opposite": -0.5273036939182374,
+        "compose": 2.067857176507463
+      },
+      "predicted": {
+        "direct": -0.0026356547576109335,
+        "opposite": 0.01743759696891961,
+        "compose": 0.0915610974083237
+      }
+    },
+    "03_18": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 1.268396828664443,
+        "opposite": 0.6497082407130801,
+        "compose": 0.8175875381864515
+      },
+      "predicted": {
+        "direct": -0.29306326924448606,
+        "opposite": 0.07819985254323913,
+        "compose": -0.25931682643354564
+      }
+    },
+    "08_29": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 2.3638979557885476,
+        "opposite": -0.7578727218789325,
+        "compose": 2.2236203123469718
+      },
+      "predicted": {
+        "direct": 0.6195900305685943,
+        "opposite": 0.05686685702393646,
+        "compose": 0.42784491194648805
+      }
+    },
+    "03_38": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 2.015531112848084,
+        "opposite": 0.9550020817604059,
+        "compose": 1.1780138504174387
+      },
+      "predicted": {
+        "direct": -0.0732162065949109,
+        "opposite": -0.034388704615003846,
+        "compose": -0.08186000267245713
+      }
+    },
+    "08_22": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 2.2656920635395394,
+        "opposite": -0.676102310262312,
+        "compose": 2.052147387094749
+      },
+      "predicted": {
+        "direct": 0.0732810428497257,
+        "opposite": -0.0767502850579066,
+        "compose": -0.017042731530116817
+      }
+    },
+    "03_28": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 2.0439318604682883,
+        "opposite": 1.2627794262993852,
+        "compose": 1.1589230001637167
+      },
+      "predicted": {
+        "direct": 0.28385237558581666,
+        "opposite": 0.09121738493516474,
+        "compose": 0.21546711870641516
+      }
+    },
+    "08_11": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 1.8862523992714282,
+        "opposite": -0.4894729949430845,
+        "compose": 2.001390967520809
+      },
+      "predicted": {
+        "direct": 0.11762089871811798,
+        "opposite": -0.009735919416536738,
+        "compose": 0.0875895538576005
+      }
+    },
+    "03_16": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 2.086592723712026,
+        "opposite": 0.8191466556837002,
+        "compose": 1.5513393475315391
+      },
+      "predicted": {
+        "direct": 0.19846257508961523,
+        "opposite": 0.09051530523632623,
+        "compose": 0.06681660506787329
+      }
+    },
+    "08_36": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 1.7802252838822668,
+        "opposite": -0.6902157522290961,
+        "compose": 1.622417088713446
+      },
+      "predicted": {
+        "direct": -0.45398804148625527,
+        "opposite": -0.02416797206850485,
+        "compose": -0.28615082634722844
+      }
+    },
+    "03_25": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 1.8687309004091022,
+        "opposite": 0.9745647773287107,
+        "compose": 0.9930321287452601
+      },
+      "predicted": {
+        "direct": -0.661450817190453,
+        "opposite": -0.06670116718980668,
+        "compose": -0.4114006031571342
+      }
+    },
+    "08_09": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 1.9640536765444692,
+        "opposite": -0.7766561627533317,
+        "compose": 2.031332258553048
+      },
+      "predicted": {
+        "direct": 0.3341130691023348,
+        "opposite": 0.11539088037368467,
+        "compose": 0.18478529901721608
+      }
+    },
+    "03_39": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 1.7306338968690076,
+        "opposite": 1.1763101756966892,
+        "compose": 1.3869779658292183
+      },
+      "predicted": {
+        "direct": 0.04264794251230275,
+        "opposite": 0.1326379815060741,
+        "compose": 0.06978338400742587
+      }
+    },
+    "08_20": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 2.176618916073898,
+        "opposite": -0.6611111830387602,
+        "compose": 1.9416454650377526
+      },
+      "predicted": {
+        "direct": 0.03428899653619988,
+        "opposite": -0.011397273665158969,
+        "compose": 0.05573153294092964
+      }
+    },
+    "03_15": {
+      "concept": "frog",
+      "pair": 5,
+      "observed": {
+        "direct": 1.3688622231073255,
+        "opposite": 0.8442520082838181,
+        "compose": 0.7242999559912509
+      },
+      "predicted": {
+        "direct": -0.022063593483431898,
+        "opposite": -0.16425318383714704,
+        "compose": -0.05895864729069511
+      }
+    },
+    "08_23": {
+      "concept": "sea_waves",
+      "pair": 5,
+      "observed": {
+        "direct": 1.6186251146431019,
+        "opposite": -0.8170376064950542,
+        "compose": 1.7628620342349883
+      },
+      "predicted": {
+        "direct": -0.42127832320690983,
+        "opposite": -0.01737516062281752,
+        "compose": -0.2579468589205484
+      }
+    },
+    "04_26": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 0.22984919080545296,
+        "opposite": 0.5001555858454791,
+        "compose": 0.037275274402879255
+      },
+      "predicted": {
+        "direct": -0.756585151553707,
+        "opposite": -0.11632846631947513,
+        "compose": -0.43653524424534473
+      }
+    },
+    "09_11": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 3.3081603726642,
+        "opposite": -0.22461507098856082,
+        "compose": 2.7219271848414426
+      },
+      "predicted": {
+        "direct": -0.051313108632447535,
+        "opposite": 0.06497344196053256,
+        "compose": 0.035389058396285644
+      }
+    },
+    "04_17": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 1.795735883028108,
+        "opposite": 0.6077119470789683,
+        "compose": 1.3058934368400346
+      },
+      "predicted": {
+        "direct": -0.05218808819018034,
+        "opposite": 0.08389671781824659,
+        "compose": -0.08435425429399812
+      }
+    },
+    "09_16": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 2.6385056736067125,
+        "opposite": 0.021702527886746203,
+        "compose": 2.0206282096695922
+      },
+      "predicted": {
+        "direct": -0.16759966286256628,
+        "opposite": 0.08325748133705582,
+        "compose": -0.08181776462947954
+      }
+    },
+    "04_19": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 0.93453040397329,
+        "opposite": 0.8237843870975121,
+        "compose": 0.6202074317355759
+      },
+      "predicted": {
+        "direct": 0.2797333908865801,
+        "opposite": -0.016856719401068088,
+        "compose": 0.23302414225121776
+      }
+    },
+    "09_24": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 3.699778686364769,
+        "opposite": -0.13531807987256705,
+        "compose": 2.903437213098682
+      },
+      "predicted": {
+        "direct": 0.29840987698217325,
+        "opposite": -0.18072935791380657,
+        "compose": 0.14827749588180023
+      }
+    },
+    "04_29": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 1.342088389937727,
+        "opposite": 0.6887142632757959,
+        "compose": 0.9818093683393831
+      },
+      "predicted": {
+        "direct": 0.3121399205705597,
+        "opposite": 0.008850710691295172,
+        "compose": 0.1673858300654098
+      }
+    },
+    "09_26": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 3.6353226312717313,
+        "opposite": -0.2071499069692413,
+        "compose": 2.8440843085656775
+      },
+      "predicted": {
+        "direct": 0.07984619545273453,
+        "opposite": -0.04508285089826558,
+        "compose": -0.09427000407515049
+      }
+    },
+    "04_12": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 1.4318986781072942,
+        "opposite": 0.9437065868949448,
+        "compose": 0.6663065120971039
+      },
+      "predicted": {
+        "direct": 0.23543093530921436,
+        "opposite": 0.08145312143883904,
+        "compose": 0.12742122825938096
+      }
+    },
+    "09_30": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 3.1535148332211786,
+        "opposite": -0.11910538014067473,
+        "compose": 2.5536397593517774
+      },
+      "predicted": {
+        "direct": -0.3141911525170189,
+        "opposite": -0.06463114638651424,
+        "compose": -0.18900304888801578
+      }
+    },
+    "04_14": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 0.8584135829975539,
+        "opposite": 0.9268264026254229,
+        "compose": 0.29258103402679847
+      },
+      "predicted": {
+        "direct": -0.5705930711611822,
+        "opposite": -0.0346364777429099,
+        "compose": -0.5525533469346866
+      }
+    },
+    "09_34": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 3.8288379258627048,
+        "opposite": -0.3425908434649534,
+        "compose": 2.8424711015968
+      },
+      "predicted": {
+        "direct": 0.21781333590168955,
+        "opposite": 0.1298914054657534,
+        "compose": 0.21943155717103752
+      }
+    },
+    "04_20": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 0.7040904492124236,
+        "opposite": 1.0042338780595763,
+        "compose": 0.6468196157372859
+      },
+      "predicted": {
+        "direct": -0.23395323395175532,
+        "opposite": -0.1361006652080221,
+        "compose": -0.17758117873976192
+      }
+    },
+    "09_22": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 3.0592951010607043,
+        "opposite": -0.4190117341947355,
+        "compose": 2.6364612442977355
+      },
+      "predicted": {
+        "direct": -0.24727884261517616,
+        "opposite": -0.014958959591879317,
+        "compose": -0.10181907514556965
+      }
+    },
+    "04_35": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 1.0654594330448344,
+        "opposite": 1.1485715084508854,
+        "compose": 0.5779613247989879
+      },
+      "predicted": {
+        "direct": 0.30341389716495937,
+        "opposite": -0.010036997456249974,
+        "compose": 0.3237061923859329
+      }
+    },
+    "09_14": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 3.422006785843281,
+        "opposite": -0.36993406084756586,
+        "compose": 2.65563697195497
+      },
+      "predicted": {
+        "direct": -0.2648220366811554,
+        "opposite": 0.03722200932558034,
+        "compose": -0.11156016595423984
+      }
+    },
+    "04_10": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 1.4166180631756085,
+        "opposite": 0.8707501777121607,
+        "compose": 0.676998546328929
+      },
+      "predicted": {
+        "direct": 0.4252381219461321,
+        "opposite": 0.0893612424643121,
+        "compose": 0.3216226940806736
+      }
+    },
+    "09_35": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 4.0247043155880755,
+        "opposite": -0.2109667273628304,
+        "compose": 3.071427534932199
+      },
+      "predicted": {
+        "direct": 0.10476611917947798,
+        "opposite": 0.05644134481649865,
+        "compose": -0.005439817764196109
+      }
+    },
+    "04_23": {
+      "concept": "cat",
+      "pair": 6,
+      "observed": {
+        "direct": 1.0585700740102695,
+        "opposite": 1.0938245103935893,
+        "compose": 0.93095158704336
+      },
+      "predicted": {
+        "direct": 0.057363278979380206,
+        "opposite": 0.05039753371503275,
+        "compose": 0.07786393717117629
+      }
+    },
+    "09_12": {
+      "concept": "crackling_fire",
+      "pair": 6,
+      "observed": {
+        "direct": 3.701516893642643,
+        "opposite": -0.1867877394688371,
+        "compose": 2.7986822034325645
+      },
+      "predicted": {
+        "direct": 0.3443692757923016,
+        "opposite": -0.06638336811495213,
+        "compose": 0.18081176500753693
+      }
+    },
+    "07_11": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -1.2022370815712051,
+        "opposite": 1.2796476434561317,
+        "compose": -1.2562870172541913
+      },
+      "predicted": {
+        "direct": 0.34234076238978983,
+        "opposite": -0.009401492878332918,
+        "compose": 0.19283267842488483
+      }
+    },
+    "10_14": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 3.777349085571531,
+        "opposite": -1.250397448948016,
+        "compose": 2.950229897961927
+      },
+      "predicted": {
+        "direct": 0.5317113172056105,
+        "opposite": 0.08232986022715139,
+        "compose": 0.3550964025415311
+      }
+    },
+    "07_08": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -1.2848879057622717,
+        "opposite": 1.2262006822378044,
+        "compose": -1.2604037172304157
+      },
+      "predicted": {
+        "direct": -0.19265495664400595,
+        "opposite": -0.0029117946761330615,
+        "compose": -0.1412660229736688
+      }
+    },
+    "10_17": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 2.689624297626592,
+        "opposite": -1.2791139598916592,
+        "compose": 2.665165380274377
+      },
+      "predicted": {
+        "direct": 0.23610084049091928,
+        "opposite": 0.03721804697440245,
+        "compose": 0.20728417553368594
+      }
+    },
+    "07_27": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -1.1162367334916095,
+        "opposite": 1.276565481218543,
+        "compose": -1.3198378658671555
+      },
+      "predicted": {
+        "direct": 0.22336586242141454,
+        "opposite": 0.006314008235033808,
+        "compose": 0.1945219402382531
+      }
+    },
+    "10_28": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 3.2274766387261176,
+        "opposite": -1.1600957886940755,
+        "compose": 2.8309557078908343
+      },
+      "predicted": {
+        "direct": 0.4714583773367953,
+        "opposite": 0.056807334022899614,
+        "compose": 0.35125877215677637
+      }
+    },
+    "07_26": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -1.2117180107703387,
+        "opposite": 1.298306199699712,
+        "compose": -1.2598655676424526
+      },
+      "predicted": {
+        "direct": -0.11151946783482475,
+        "opposite": 0.002703036119902802,
+        "compose": -0.09971186441972761
+      }
+    },
+    "10_36": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 2.0275538810948577,
+        "opposite": -1.1552448943373044,
+        "compose": 2.0312497552838797
+      },
+      "predicted": {
+        "direct": -0.4642232157616688,
+        "opposite": -0.04411770127865755,
+        "compose": -0.3591916615366123
+      }
+    },
+    "07_16": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -0.9547221170658196,
+        "opposite": 1.1099179982220253,
+        "compose": -1.0660590948745163
+      },
+      "predicted": {
+        "direct": 0.09160246488979362,
+        "opposite": 0.06142302641891406,
+        "compose": 0.11874086110035728
+      }
+    },
+    "10_19": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 2.5919194172170608,
+        "opposite": -1.3261659391696865,
+        "compose": 2.450251737783475
+      },
+      "predicted": {
+        "direct": -0.3725816615358135,
+        "opposite": -0.02505172655221699,
+        "compose": -0.21461375612286238
+      }
+    },
+    "07_35": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -1.158115440457002,
+        "opposite": 1.163231900530878,
+        "compose": -1.311749195373066
+      },
+      "predicted": {
+        "direct": 0.4196884365116463,
+        "opposite": 0.004844789806890959,
+        "compose": 0.26910148688743774
+      }
+    },
+    "10_16": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 1.9155164465214876,
+        "opposite": -1.2288433245031811,
+        "compose": 1.893921743209444
+      },
+      "predicted": {
+        "direct": -0.3144545604750746,
+        "opposite": -0.1541958811591737,
+        "compose": -0.11735782848084553
+      }
+    },
+    "07_20": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -1.2609632046989452,
+        "opposite": 1.1114345205447975,
+        "compose": -1.38019475341466
+      },
+      "predicted": {
+        "direct": -0.1618979437798898,
+        "opposite": 0.05895951357943374,
+        "compose": -0.08313162221779968
+      }
+    },
+    "10_24": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 3.3245064571430025,
+        "opposite": -1.1298925303559209,
+        "compose": 2.67559886806054
+      },
+      "predicted": {
+        "direct": 0.4052890118469068,
+        "opposite": 0.06494468852127333,
+        "compose": 0.3146592395196724
+      }
+    },
+    "07_19": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -1.2070202007737665,
+        "opposite": 1.3576602185188813,
+        "compose": -1.2984575355553893
+      },
+      "predicted": {
+        "direct": 0.4114883008259324,
+        "opposite": -0.027063127058839398,
+        "compose": 0.2346317462240362
+      }
+    },
+    "10_12": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 2.9339241677198387,
+        "opposite": -0.8166008131590408,
+        "compose": 2.2863213704109224
+      },
+      "predicted": {
+        "direct": 0.6478158620491338,
+        "opposite": 0.03311412364007604,
+        "compose": 0.358040642354295
+      }
+    },
+    "07_29": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -1.0009714293172678,
+        "opposite": 1.2723764039777041,
+        "compose": -1.1791581019115318
+      },
+      "predicted": {
+        "direct": 0.25484057609752553,
+        "opposite": -0.06241425589463778,
+        "compose": 0.17230723322212338
+      }
+    },
+    "10_08": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 2.0323176396392224,
+        "opposite": -1.0654556867821263,
+        "compose": 1.9928174121996678
+      },
+      "predicted": {
+        "direct": -0.6438086700343167,
+        "opposite": 0.01655868865589394,
+        "compose": -0.6352445357299419
+      }
+    },
+    "07_13": {
+      "concept": "rain",
+      "pair": 7,
+      "observed": {
+        "direct": -1.9194487639138647,
+        "opposite": 1.2129141514661939,
+        "compose": -1.8146167461996274
+      },
+      "predicted": {
+        "direct": -1.2772540348773829,
+        "opposite": -0.03245370365223277,
+        "compose": -0.8580264364858878
+      }
+    },
+    "10_18": {
+      "concept": "water_drops",
+      "pair": 7,
+      "observed": {
+        "direct": 2.5697784666766648,
+        "opposite": -1.4183075675528904,
+        "compose": 2.258071462262977
+      },
+      "predicted": {
+        "direct": -0.4973073011224967,
+        "opposite": -0.06760743305164063,
+        "compose": -0.25993145023570374
+      }
+    },
+    "16_24": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": -0.07532223003906768,
+        "opposite": 0.18850129948484007,
+        "compose": 0.3866130453232568
+      },
+      "predicted": {
+        "direct": 0.07626704224156511,
+        "opposite": 0.05344496697581458,
+        "compose": 0.023358418305517326
+      }
+    },
+    "14_28": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 2.317991542186518,
+        "opposite": 0.5394580029447393,
+        "compose": 1.3204166147627086
+      },
+      "predicted": {
+        "direct": -0.23603560663181056,
+        "opposite": -0.0222607941147126,
+        "compose": -0.09909124401430702
+      }
+    },
+    "16_16": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": 0.9997018246505887,
+        "opposite": 0.21349639174597979,
+        "compose": 0.8566572082184019
+      },
+      "predicted": {
+        "direct": 0.5281655351897274,
+        "opposite": -0.08924594821627391,
+        "compose": 0.4031560917830057
+      }
+    },
+    "14_11": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 2.3193213791407334,
+        "opposite": 0.26733487827983016,
+        "compose": 1.464831218364493
+      },
+      "predicted": {
+        "direct": 0.007728500300750063,
+        "opposite": -0.0860563873250369,
+        "compose": -0.08240709191334561
+      }
+    },
+    "16_20": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": -0.17977473429328494,
+        "opposite": 0.12085146139729908,
+        "compose": 0.18821576139298735
+      },
+      "predicted": {
+        "direct": 0.07634601077686543,
+        "opposite": 0.07814622224757417,
+        "compose": 0.07055812723642785
+      }
+    },
+    "14_21": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 2.7634542169367533,
+        "opposite": 0.14401080933115917,
+        "compose": 1.7756786236246542
+      },
+      "predicted": {
+        "direct": -0.06523949530913598,
+        "opposite": 0.1070963959752726,
+        "compose": -0.1089773390789584
+      }
+    },
+    "16_30": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": -0.5368792767330799,
+        "opposite": 0.1277276411827062,
+        "compose": 0.030051244464663895
+      },
+      "predicted": {
+        "direct": -0.24804840443050968,
+        "opposite": 0.08485996719523808,
+        "compose": -0.1911211896713133
+      }
+    },
+    "14_30": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 2.6071889350730606,
+        "opposite": 0.5825677432683518,
+        "compose": 1.5886430346297704
+      },
+      "predicted": {
+        "direct": 0.34233130836803494,
+        "opposite": -0.03812505361592483,
+        "compose": 0.22049507566983612
+      }
+    },
+    "16_34": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": 0.09619791058100002,
+        "opposite": -0.037105131090303445,
+        "compose": 0.2531553352470919
+      },
+      "predicted": {
+        "direct": -0.4262800160208934,
+        "opposite": -0.16084771540199339,
+        "compose": -0.396538832829722
+      }
+    },
+    "14_13": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 2.4799454695422813,
+        "opposite": 0.35079461428632097,
+        "compose": 1.2738062668363446
+      },
+      "predicted": {
+        "direct": -0.4862796237332403,
+        "opposite": -0.12473639559043193,
+        "compose": -0.3781183142530922
+      }
+    },
+    "16_19": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": 0.058572246252481364,
+        "opposite": 0.1177000953935341,
+        "compose": 0.4540821909537467
+      },
+      "predicted": {
+        "direct": 0.2167848507063707,
+        "opposite": 0.03050541871815876,
+        "compose": 0.17927862403304407
+      }
+    },
+    "14_26": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 2.6057945098087183,
+        "opposite": 0.5026163114763005,
+        "compose": 1.6255733267916472
+      },
+      "predicted": {
+        "direct": 0.10433708041792134,
+        "opposite": 0.05508699157626342,
+        "compose": 0.1138194272432469
+      }
+    },
+    "16_25": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": 0.17211636208180803,
+        "opposite": 0.0002917659768995051,
+        "compose": 0.6446537824151886
+      },
+      "predicted": {
+        "direct": -0.20676957744053281,
+        "opposite": -0.01789456428776759,
+        "compose": -0.0774342283824146
+      }
+    },
+    "14_16": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 2.5789196012953495,
+        "opposite": 0.5310531737477318,
+        "compose": 1.6640866186777128
+      },
+      "predicted": {
+        "direct": 0.2859901358824237,
+        "opposite": -0.018743493747004625,
+        "compose": 0.1979239215226704
+      }
+    },
+    "16_15": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": 1.0724626745182482,
+        "opposite": -0.06978073841327426,
+        "compose": 0.6910223075965227
+      },
+      "predicted": {
+        "direct": 0.15303277848521218,
+        "opposite": -0.002395340864633333,
+        "compose": 0.15656010501131679
+      }
+    },
+    "14_18": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 2.808818189796071,
+        "opposite": 0.38484044871645473,
+        "compose": 1.6860722027208737
+      },
+      "predicted": {
+        "direct": -0.019027135238078086,
+        "opposite": 0.06790401389917933,
+        "compose": 0.11268754923189522
+      }
+    },
+    "16_38": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": 0.09525513496916549,
+        "opposite": 0.12733401129159372,
+        "compose": 0.35593197541824306
+      },
+      "predicted": {
+        "direct": -0.1850631755896428,
+        "opposite": -0.01653555297025855,
+        "compose": -0.20293630092929005
+      }
+    },
+    "14_15": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 3.044909446241479,
+        "opposite": 0.5664707829712423,
+        "compose": 1.9711880317988908
+      },
+      "predicted": {
+        "direct": 0.5062436450209178,
+        "opposite": 0.10185028264113494,
+        "compose": 0.34412023998786834
+      }
+    },
+    "16_37": {
+      "concept": "clapping",
+      "pair": 8,
+      "observed": {
+        "direct": -0.10508365529203534,
+        "opposite": 0.11646663600758433,
+        "compose": 0.3419221308581353
+      },
+      "predicted": {
+        "direct": 0.015564956081840942,
+        "opposite": 0.0399625466041412,
+        "compose": 0.03511918544343251
+      }
+    },
+    "14_10": {
+      "concept": "crying_baby",
+      "pair": 8,
+      "observed": {
+        "direct": 2.483068793099812,
+        "opposite": 0.19258523482163792,
+        "compose": 1.4846558300455763
+      },
+      "predicted": {
+        "direct": -0.44004880907778476,
+        "opposite": -0.04201555969873977,
+        "compose": -0.32045222439581467
+      }
+    },
+    "20_35": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 1.516925324608227,
+        "opposite": 0.4122042729168989,
+        "compose": 1.1223365192722579
+      },
+      "predicted": {
+        "direct": -0.14767292517290193,
+        "opposite": -0.01253453911084304,
+        "compose": -0.1514564066875672
+      }
+    },
+    "06_26": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 1.7379954587881814,
+        "opposite": -0.06176297224402649,
+        "compose": 1.5540674764989464
+      },
+      "predicted": {
+        "direct": 0.3653685248249532,
+        "opposite": 0.09438178592976032,
+        "compose": 0.2608998411968889
+      }
+    },
+    "20_24": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 1.5389767537225207,
+        "opposite": 0.19148771558676714,
+        "compose": 1.015794597989908
+      },
+      "predicted": {
+        "direct": -0.22541867528358056,
+        "opposite": -0.014918091742961326,
+        "compose": -0.1373951153192749
+      }
+    },
+    "06_20": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 1.4817479782113168,
+        "opposite": 0.060604151901280545,
+        "compose": 1.4633641587321495
+      },
+      "predicted": {
+        "direct": -0.15814038410760667,
+        "opposite": -0.07667937410277592,
+        "compose": -0.17563042914441435
+      }
+    },
+    "20_22": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 1.4787506327586604,
+        "opposite": 0.1080910167754805,
+        "compose": 1.130709270223024
+      },
+      "predicted": {
+        "direct": -0.20370773589938762,
+        "opposite": -0.0062967422568374065,
+        "compose": -0.1955546633652998
+      }
+    },
+    "06_18": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 2.2131133559467377,
+        "opposite": 0.00612239813471227,
+        "compose": 1.802669588238607
+      },
+      "predicted": {
+        "direct": 0.5661771311255046,
+        "opposite": 0.1642141560727033,
+        "compose": 0.5562211839759242
+      }
+    },
+    "20_13": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 1.805822204479159,
+        "opposite": -0.12101832972193538,
+        "compose": 1.237367325992345
+      },
+      "predicted": {
+        "direct": -0.26196204034823334,
+        "opposite": -0.03149241739077152,
+        "compose": -0.1930439929957372
+      }
+    },
+    "06_11": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 2.138158644682096,
+        "opposite": -0.0875032904742774,
+        "compose": 1.5985941953678866
+      },
+      "predicted": {
+        "direct": 0.5123647178273176,
+        "opposite": 0.12311101336329366,
+        "compose": 0.4247016759767299
+      }
+    },
+    "20_37": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 1.7585916108240038,
+        "opposite": -0.013782081444247751,
+        "compose": 1.4181948533977886
+      },
+      "predicted": {
+        "direct": 0.156792273574467,
+        "opposite": 0.024783937268257783,
+        "compose": 0.09435435998113617
+      }
+    },
+    "06_15": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 0.5172215470853949,
+        "opposite": -0.08643591740978263,
+        "compose": 0.4830109375486007
+      },
+      "predicted": {
+        "direct": -0.9111345555075757,
+        "opposite": -0.21005500993779647,
+        "compose": -0.7268863579987128
+      }
+    },
+    "20_30": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 1.9330674139112123,
+        "opposite": -0.16843638951419493,
+        "compose": 1.827148088176445
+      },
+      "predicted": {
+        "direct": 0.40727485630249427,
+        "opposite": 0.04539693447864934,
+        "compose": 0.39980479135309654
+      }
+    },
+    "06_38": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 1.7452643634122653,
+        "opposite": -0.0872724186097118,
+        "compose": 1.4587607249427306
+      },
+      "predicted": {
+        "direct": -0.03239102232009605,
+        "opposite": 0.01357702354502513,
+        "compose": -0.09430864359071556
+      }
+    },
+    "20_28": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 2.019994102116403,
+        "opposite": 0.2482097928187379,
+        "compose": 1.5659648907570376
+      },
+      "predicted": {
+        "direct": 0.0528299141019099,
+        "opposite": 0.004230223825802626,
+        "compose": 0.08717017218067039
+      }
+    },
+    "06_19": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 1.2716595863861544,
+        "opposite": 0.09017839311442355,
+        "compose": 1.300900634808178
+      },
+      "predicted": {
+        "direct": -0.3318748686621634,
+        "opposite": -0.06627122780674799,
+        "compose": -0.293177872813555
+      }
+    },
+    "20_09": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 1.2828528820894451,
+        "opposite": -0.012933657692641098,
+        "compose": 1.1235455096939901
+      },
+      "predicted": {
+        "direct": 0.15639900688009378,
+        "opposite": 0.019562417637942087,
+        "compose": 0.06401706814722713
+      }
+    },
+    "06_10": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 1.7998298865178226,
+        "opposite": 0.09750445996575507,
+        "compose": 1.3212128764042248
+      },
+      "predicted": {
+        "direct": 0.3178526602527215,
+        "opposite": -0.06666472790811773,
+        "compose": 0.3027664334362266
+      }
+    },
+    "20_34": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 1.4598895355091948,
+        "opposite": -0.12185843010976605,
+        "compose": 0.8816900600941935
+      },
+      "predicted": {
+        "direct": -0.27815801586110817,
+        "opposite": -0.09002666194138742,
+        "compose": -0.18129734702745023
+      }
+    },
+    "06_31": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 1.4683281771943326,
+        "opposite": 0.051428738868712465,
+        "compose": 1.3793048702550363
+      },
+      "predicted": {
+        "direct": 0.058519760657565145,
+        "opposite": -0.03487046847781844,
+        "compose": 0.04627591633525696
+      }
+    },
+    "20_26": {
+      "concept": "snoring",
+      "pair": 9,
+      "observed": {
+        "direct": 2.1933396473391102,
+        "opposite": 0.01077509053830017,
+        "compose": 1.5686149529707754
+      },
+      "predicted": {
+        "direct": 0.3436233417062442,
+        "opposite": 0.061294939232150486,
+        "compose": 0.21340113373319863
+      }
+    },
+    "06_35": {
+      "concept": "chirping_birds",
+      "pair": 9,
+      "observed": {
+        "direct": 1.4265567536281658,
+        "opposite": -0.1186074985422021,
+        "compose": 1.0251291884259226
+      },
+      "predicted": {
+        "direct": -0.38674196409061146,
+        "opposite": 0.059256829322479665,
+        "compose": -0.3008617473736195
+      }
+    },
+    "02_15": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": -0.26033857542789285,
+        "opposite": -0.1192338299007547,
+        "compose": -0.24605423134383742
+      },
+      "predicted": {
+        "direct": -0.9738851458208151,
+        "opposite": -0.06398910860723461,
+        "compose": -0.7328616485603935
+      }
+    },
+    "05_25": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 2.8184692981120545,
+        "opposite": 0.545557018867818,
+        "compose": 2.3868222244324144
+      },
+      "predicted": {
+        "direct": 0.3289181630974865,
+        "opposite": -0.03138097566521986,
+        "compose": 0.22582395370406366
+      }
+    },
+    "02_18": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": 1.059931053533398,
+        "opposite": 0.08879761588387858,
+        "compose": 0.7855218062729028
+      },
+      "predicted": {
+        "direct": 0.29067508817918764,
+        "opposite": 0.08131719944314453,
+        "compose": 0.204739929486365
+      }
+    },
+    "05_16": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 2.171404567671999,
+        "opposite": 0.4786187971591067,
+        "compose": 1.9408397744003807
+      },
+      "predicted": {
+        "direct": -0.19704543637939897,
+        "opposite": 0.09021935254863053,
+        "compose": -0.19287955462485915
+      }
+    },
+    "02_27": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": 0.9327434622124358,
+        "opposite": -0.19972153549289473,
+        "compose": 0.33839855833590526
+      },
+      "predicted": {
+        "direct": -0.24081861556240036,
+        "opposite": 0.014065629106748412,
+        "compose": -0.17392660534873172
+      }
+    },
+    "05_14": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 2.2708936386893894,
+        "opposite": 0.3717078923805808,
+        "compose": 2.1101092673419437
+      },
+      "predicted": {
+        "direct": 0.06964466530937719,
+        "opposite": 0.040213155961243086,
+        "compose": 0.05430965063321468
+      }
+    },
+    "02_16": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": 0.7142333045790856,
+        "opposite": 0.036713490726207,
+        "compose": 0.8056012488906816
+      },
+      "predicted": {
+        "direct": 0.23181061815541482,
+        "opposite": 0.03788036990774685,
+        "compose": 0.15535182675216813
+      }
+    },
+    "05_39": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 1.9931811082513757,
+        "opposite": 0.40350921977975673,
+        "compose": 1.8616573868345179
+      },
+      "predicted": {
+        "direct": -0.410968582852102,
+        "opposite": -0.14220841289069502,
+        "compose": -0.2438507053979232
+      }
+    },
+    "02_23": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": 1.3683372134807623,
+        "opposite": 0.30015027916602577,
+        "compose": 1.1402854966902778
+      },
+      "predicted": {
+        "direct": 0.4962009523964214,
+        "opposite": 0.01839889911631698,
+        "compose": 0.4010650862102393
+      }
+    },
+    "05_22": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 2.170353221759753,
+        "opposite": 0.3511538651645978,
+        "compose": 1.9195135091802036
+      },
+      "predicted": {
+        "direct": -0.13254431472102426,
+        "opposite": 0.008763814645711854,
+        "compose": -0.146005300487621
+      }
+    },
+    "02_37": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": 1.038656705386078,
+        "opposite": 0.21564368814526702,
+        "compose": 0.41658294294864184
+      },
+      "predicted": {
+        "direct": 0.14851148890076704,
+        "opposite": -0.029239101808437695,
+        "compose": 0.14318490865065747
+      }
+    },
+    "05_29": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 2.256784105116905,
+        "opposite": 0.44215060542356444,
+        "compose": 2.00246945724934
+      },
+      "predicted": {
+        "direct": 0.13025398331425248,
+        "opposite": -0.010297296110116927,
+        "compose": 0.17133894920084278
+      }
+    },
+    "02_21": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": 0.7102659562186329,
+        "opposite": 0.02180783149483645,
+        "compose": 0.5476573475112412
+      },
+      "predicted": {
+        "direct": -0.23107963015254818,
+        "opposite": -0.123186844189906,
+        "compose": -0.16522941446707162
+      }
+    },
+    "05_31": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 2.419358261349177,
+        "opposite": 0.4055087889822966,
+        "compose": 2.0648682210433416
+      },
+      "predicted": {
+        "direct": -0.16664646517554285,
+        "opposite": 0.044556473840398764,
+        "compose": -0.13790403592779926
+      }
+    },
+    "02_38": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": 1.238384394141356,
+        "opposite": 0.09820696377062799,
+        "compose": 0.5921923762648271
+      },
+      "predicted": {
+        "direct": 0.25875612442850104,
+        "opposite": 0.1311485545435025,
+        "compose": 0.21178121653258408
+      }
+    },
+    "05_11": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 2.9764370319575626,
+        "opposite": 0.5649774088918074,
+        "compose": 2.582250415186286
+      },
+      "predicted": {
+        "direct": 0.6922869551581701,
+        "opposite": 0.03815512037128688,
+        "compose": 0.5661380824378486
+      }
+    },
+    "02_31": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": 0.5486297043457506,
+        "opposite": -0.16234786919012745,
+        "compose": -0.03559440377661183
+      },
+      "predicted": {
+        "direct": -0.2566463055674627,
+        "opposite": -0.011323835034758478,
+        "compose": -0.20999162273904703
+      }
+    },
+    "05_30": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 2.115438266665781,
+        "opposite": 0.29213176590714873,
+        "compose": 1.8218259859804435
+      },
+      "predicted": {
+        "direct": 0.07579494764741856,
+        "opposite": 0.026609550986945174,
+        "compose": 0.011529813441705762
+      }
+    },
+    "02_12": {
+      "concept": "cow",
+      "pair": 10,
+      "observed": {
+        "direct": 0.7156943357505403,
+        "opposite": 0.12980376171423647,
+        "compose": 0.2396566601275687
+      },
+      "predicted": {
+        "direct": 0.27647542504293476,
+        "opposite": -0.05507176247711876,
+        "compose": 0.16588632348322585
+      }
+    },
+    "05_09": {
+      "concept": "sheep",
+      "pair": 10,
+      "observed": {
+        "direct": 1.450151698965307,
+        "opposite": 0.3115099194705788,
+        "compose": 1.71409089223874
+      },
+      "predicted": {
+        "direct": -0.38969391539863035,
+        "opposite": -0.0646307836881867,
+        "compose": -0.3085008529794695
+      }
+    }
+  },
+  "crossovers": {
+    "direct/opposite": {
+      "n_A": 431,
+      "confirmed_B": 128,
+      "n_predicted_high": 296,
+      "correct_high": 90
+    },
+    "direct/compose": {
+      "n_A": 141,
+      "confirmed_B": 20,
+      "n_predicted_high": 64,
+      "correct_high": 5
+    },
+    "opposite/compose": {
+      "n_A": 434,
+      "confirmed_B": 157,
+      "n_predicted_high": 298,
+      "correct_high": 91
+    }
+  }
+}

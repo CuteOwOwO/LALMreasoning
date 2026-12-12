@@ -1,0 +1,21 @@
+{
+  "metrics": {
+    "pitch": {
+      "complete": 0,
+      "correct": 12,
+      "full_vocab_correct": 12
+    },
+    "duration": {
+      "complete": 0,
+      "correct": 12,
+      "full_vocab_correct": 12
+    },
+    "count": {
+      "complete": 5,
+      "correct": 23,
+      "full_vocab_correct": 23
+    }
+  },
+  "selected": "count",
+  "dev_pass": true
+}

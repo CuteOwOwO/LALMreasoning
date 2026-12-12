@@ -185,4 +185,6 @@
 | v162 | [electronic_copy_human_gate](v162_20261213_electronic_copy_human_gate/README.md) | v153/v158/v159/v160 | 完成 | 新電子聲原檔 36/72，全部答 A；自然控制 11/12，觸發人測頁。 |
 | v163 | [electronic_listening_pilot](v163_20261213_electronic_listening_pilot/README.md) | v162 | 工具完成，人測待收 | 18 對同音檔的離線盲測頁，JSON 匯出。 |
 
-下一個實驗版本從 v164 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v164 | [electronic_feature_screen](v164_20261213_electronic_feature_screen/README.md) | v155/v162/v163 | 完成 | 電子音三項單段屬性，僅單聲／四聲過開發門檻（23/24）。 |
+
+下一個實驗版本從 v165 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>電子音盲測</title>
+<style>
+:root { color-scheme: dark; --bg:#121319; --panel:#1b1d26; --raised:#242733; --line:#414552; --text:#f8f6ff; --muted:#bebdcc; --accent:#d5f8ad; --ink:#172215; --radius:24px; }
+* { box-sizing:border-box }
+body { margin:0; min-height:100vh; background:var(--bg); color:var(--text); font:16px/1.65 "DM Sans", "Noto Sans TC", system-ui, sans-serif; }
+main { width:min(100% - 32px, 690px); margin:clamp(36px, 9vh, 100px) auto 48px; }
+header { display:flex; justify-content:space-between; align-items:center; gap:14px; margin-bottom:12px; color:var(--accent); font-weight:650; letter-spacing:.05em; }
+#counter { color:var(--muted); letter-spacing:0; font-variant-numeric:tabular-nums; }
+progress { width:100%; height:5px; display:block; accent-color:var(--accent); margin-bottom:24px; }
+.panel { border:1px solid var(--line); border-radius:var(--radius); background:var(--panel); padding:clamp(18px,5vw,36px); box-shadow:0 14px 45px #08090d77; }
+h1 { margin:0; font-size:clamp(26px,6vw,39px); line-height:1.25; letter-spacing:-.04em; }
+p { margin:.65rem 0 1.1rem; color:var(--muted); }
+button, a { touch-action:manipulation; }
+button { border:1px solid var(--line); border-radius:14px; min-height:48px; padding:10px 16px; color:var(--text); background:var(--raised); font:inherit; font-weight:650; cursor:pointer; }
+button:focus-visible, textarea:focus-visible { outline:3px solid var(--accent); outline-offset:4px; }
+button:disabled { opacity:.45; cursor:default; }
+button:not(:disabled):hover { border-color:var(--accent); }
+button.primary { color:var(--ink); background:var(--accent); border-color:var(--accent); }
+.clips { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; margin:22px 0 10px; }
+.clip { padding:12px 7px 11px; text-align:center; min-height:79px; }
+.clip strong { display:block; font-size:22px; line-height:1.2; }
+.clip small { display:block; margin-top:5px; font-weight:500; color:var(--muted); font-size:12px; }
+.clip[aria-pressed=true] { border-color:var(--accent); box-shadow:inset 0 0 0 1px var(--accent); }
+.actions { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+.answers { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:18px; }
+.feedback { min-height:1.65em; margin-top:7px; color:var(--muted); font-size:14px; }
+textarea { width:100%; min-height:100px; margin:16px 0 12px; border-radius:12px; border:1px solid var(--line); color:var(--text); font:inherit; background:var(--raised); padding:12px; }
+[hidden] { display:none !important; }
+@media (max-width:390px) { main { width:calc(100% - 20px); } button { padding-inline:9px; } .clip small { font-size:11px; } }
+</style>
+</head>
+<body>
+<main>
+  <header><span>電子音盲測</span><span id="counter"></span></header>
+  <progress id="progress" aria-label="作答進度" max="18" value="0" hidden></progress>
+  <section class="panel" id="welcome">
+    <h1>聽出同一段聲音</h1>
+    <p>每題有參考 A、參考 B 和目標 X。聽完選出 X 是哪一段。你可以重播。共 18 題，答完可下載結果。</p>
+    <button class="primary" id="begin">開始測試</button>
+  </section>
+  <section class="panel" id="test" hidden>
+    <h1 id="question" tabindex="-1">X 和哪段一樣？</h1>
+    <div class="clips" aria-label="播放聲音">
+      <button class="clip" data-slot="0" aria-pressed="false"><strong>A</strong><small>播放參考</small></button>
+      <button class="clip" data-slot="1" aria-pressed="false"><strong>B</strong><small>播放參考</small></button>
+      <button class="clip" data-slot="2" aria-pressed="false"><strong>X</strong><small>播放目標</small></button>
+    </div>
+    <button id="sequence">依序播放 A、B、X</button>
+    <div class="feedback" id="audio-status" role="status">先聽完三段，再作答。</div>
+    <div class="answers">
+      <button class="primary" data-answer="0" disabled>X 是 A</button>
+      <button class="primary" data-answer="1" disabled>X 是 B</button>
+    </div>
+  </section>
+  <section class="panel" id="done" hidden>
+    <h1 id="done-title" tabindex="-1">配對完成</h1>
+    <p>下載 JSON 後，直接傳回給研究者。你也可以再聽 4 個聲音，各用一句話描述。</p>
+    <div class="actions">
+      <button class="primary" id="download">下載結果 JSON</button>
+      <button id="extra">補做聲音描述</button>
+    </div>
+  </section>
+  <section class="panel" id="description" hidden>
+    <h1 id="describe-title" tabindex="-1">你會怎麼形容這段聲音？</h1>
+    <p id="describe-count"></p>
+    <button id="describe-play">播放聲音</button>
+    <div class="feedback" id="describe-status" role="status"></div>
+    <textarea id="caption" aria-label="這段聲音的描述" placeholder="用一句話描述你聽到的聲音。"></textarea>
+    <div class="actions">
+      <button class="primary" id="describe-next">儲存並繼續</button>
+      <button id="describe-finish">回到下載結果</button>
+    </div>
+  </section>
+</main>
+<script type="application/json" id="stimuli">__PAYLOAD__</script>
+<script>
+"use strict";
+const study = JSON.parse(document.getElementById("stimuli").textContent);
+const $ = id => document.getElementById(id);
+const clips = Array.from(document.querySelectorAll("[data-slot]"));
+const choices = Array.from(document.querySelectorAll("[data-answer]"));
+const panels = ["welcome","test","done","description"];
+const result = { study: study.id, manifest_sha256: study.sha, started: "", trials: [], descriptions: [] };
+let trials = [], extraClips = [], clipIndex = 0, index = 0, shown = 0;
+let played = new Set(), generation = 0, instance = null, delay = null, trialPlays = [];
+const wav = (pair, clip) => "data:audio/wav;base64," + study.pairs[pair].audio[clip];
+
+function shuffle(values) {
+  const list = [...values];
+  for (let i=list.length-1; i>0; i--) {
+    const j = Math.floor(Math.random()*(i+1));
+    [list[i],list[j]] = [list[j],list[i]];
+  }
+  return list;
+}
+
+function show(name, focus) {
+  for (const id of panels) $(id).hidden = id !== name;
+  if (focus) $(focus).focus();
+}
+
+function status(message) {
+  const id = $("description").hidden ? "audio-status" : "describe-status";
+  $(id).textContent = message;
+}
+
+function stop() {
+  generation++;
+  clearTimeout(delay);
+  if (instance) instance.pause();
+  instance = null;
+  clips.forEach(b => b.setAttribute("aria-pressed", "false"));
+}
+
+function enableAnswers() {
+  choices.forEach(button => { button.disabled = played.size !== 3; });
+}
+
+function play(pair, items, at=0, token=generation) {
+  if (at === items.length || token !== generation) return;
+  const [clip, slot] = items[at];
+  const active = new Audio(wav(pair, clip));
+  instance = active;
+  clips.forEach((b, i) => b.setAttribute("aria-pressed", String(i === slot)));
+  status("正在播放 " + (slot === null ? "音檔" : ["A","B","X"][slot]));
+  active.addEventListener("ended", () => {
+    if (token !== generation) return;
+    if (slot !== null) {
+      played.add(slot);
+      trialPlays.push(slot);
+      enableAnswers();
+    }
+    clips.forEach(b => b.setAttribute("aria-pressed", "false"));
+    if (at+1 < items.length) delay = setTimeout(() => play(pair, items, at+1, token), 360);
+    else status(slot === null ? "播放完成" : played.size === 3 ? "可以作答，也可以再聽一次。" : "可繼續播放其他聲音。");
+  }, { once:true });
+  const failed = () => { if (token === generation) status("播放沒有成功，請再按一次播放。"); };
+  active.addEventListener("error", failed, { once:true });
+  active.play().catch(failed);
+}
+
+function playTrial(slots) {
+  stop();
+  const t = trials[index];
+  const order = [t.order, 1-t.order, t.target];
+  play(t.pair, slots.map(slot => [order[slot], slot]));
+}
+
+function nextTrial() {
+  stop();
+  $("progress").value = index;
+  if (index === trials.length) {
+    result.completed = new Date().toISOString();
+    $("counter").textContent = `${index} / ${trials.length}`;
+    show("done","done-title");
+    return;
+  }
+  played = new Set();
+  trialPlays = [];
+  enableAnswers();
+  $("counter").textContent = `第 ${index+1} / ${trials.length} 題`;
+  show("test","question");
+  status("先聽完三段，再作答。");
+  shown = performance.now();
+}
+
+$("begin").addEventListener("click", () => {
+  const pairs = shuffle(study.pairs.map((_,i) => i));
+  const balance = pairs.map((_,i) => i % 2);
+  const orders = shuffle(balance), correct = shuffle(balance);
+  trials = pairs.map((pair,i) => ({pair, order:orders[i], target:orders[i]^correct[i]}));
+  result.started = new Date().toISOString();
+  $("progress").hidden = false;
+  nextTrial();
+});
+
+clips.forEach(button => button.addEventListener("click", () => playTrial([Number(button.dataset.slot)])));
+$("sequence").addEventListener("click", () => playTrial([0,1,2]));
+choices.forEach(button => button.addEventListener("click", () => {
+  if (played.size !== 3) return;
+  result.trials.push({...trials[index], answer:Number(button.dataset.answer),
+    playback_order:[...trialPlays], elapsed_ms:Math.round(performance.now()-shown)});
+  index++;
+  nextTrial();
+}));
+
+$("download").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(result, null, 2)+"\n"], {type:"application/json"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "electronic-listening-"+result.started.replace(/[:.]/g,"-")+".json";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+});
+
+function nextDescription() {
+  stop();
+  if (clipIndex === extraClips.length) {
+    $("extra").hidden = true;
+    show("done","done-title");
+    return;
+  }
+  $("caption").value = "";
+  $("describe-count").textContent = `第 ${clipIndex+1} / ${extraClips.length} 段`;
+  $("describe-status").textContent = "";
+  show("description","describe-title");
+}
+
+$("extra").addEventListener("click", () => {
+  if (!extraClips.length) extraClips = shuffle(study.pairs.map((_,i) => i))
+    .slice(0,4).map(pair => [pair,Math.random() < .5 ? 0 : 1]);
+  nextDescription();
+});
+$("describe-play").addEventListener("click", () => {
+  stop();
+  const [pair,clip] = extraClips[clipIndex];
+  play(pair, [[clip,null]]);
+});
+$("describe-next").addEventListener("click", () => {
+  const [pair,clip] = extraClips[clipIndex];
+  const description = $("caption").value.trim();
+  if (description) result.descriptions.push({pair,clip,description});
+  clipIndex++;
+  nextDescription();
+});
+$("describe-finish").addEventListener("click", () => { stop(); show("done","done-title"); });
+</script>
+</body>
+</html>

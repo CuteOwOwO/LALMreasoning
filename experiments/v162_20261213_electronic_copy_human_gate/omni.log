@@ -1,0 +1,25 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.03it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 15.81it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+v162_20261213_electronic_copy_human_gate 0
+v162_20261213_electronic_copy_human_gate 1
+v162_20261213_electronic_copy_human_gate 2
+v162_20261213_electronic_copy_human_gate 3
+v162_20261213_electronic_copy_human_gate 4
+v162_20261213_electronic_copy_human_gate 5
+v162_20261213_electronic_copy_human_gate 6
+v162_20261213_electronic_copy_human_gate 7
+v162_20261213_electronic_copy_human_gate 8
+v162_20261213_electronic_copy_human_gate 9
+v162_20261213_electronic_copy_human_gate 10
+v162_20261213_electronic_copy_human_gate 11
+v162_20261213_electronic_copy_human_gate 12
+v162_20261213_electronic_copy_human_gate 13
+v162_20261213_electronic_copy_human_gate 14
+v162_20261213_electronic_copy_human_gate 15
+v162_20261213_electronic_copy_human_gate 16
+v162_20261213_electronic_copy_human_gate 17
+v162_20261213_electronic_copy_human_gate 18
+v162_20261213_electronic_copy_human_gate 19
+v162_20261213_electronic_copy_human_gate 20
+v162_20261213_electronic_copy_human_gate completed in 130.4 seconds

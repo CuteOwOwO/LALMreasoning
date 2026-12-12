@@ -1,0 +1,490 @@
+{
+  "summary": {
+    "electronic": {
+      "blocks": 18,
+      "correct": 36,
+      "correct_rate": 0.5,
+      "correct_interval": [
+        0.5,
+        0.5
+      ],
+      "both_rate": 0.0,
+      "both_interval": [
+        0.0,
+        0.0
+      ],
+      "rank_rate": 0.6388888888888888,
+      "rank_interval": [
+        0.5138888888888888,
+        0.7638888888888888
+      ]
+    },
+    "natural_control": {
+      "blocks": 3,
+      "correct": 11,
+      "correct_rate": 0.9166666666666666,
+      "correct_interval": [
+        0.75,
+        1.0
+      ],
+      "both_rate": 0.8333333333333334,
+      "both_interval": [
+        0.5,
+        1.0
+      ],
+      "rank_rate": 1.0,
+      "rank_interval": [
+        1.0,
+        1.0
+      ]
+    },
+    "decision": "build_website"
+  },
+  "pairs": {
+    "electronic": [
+      {
+        "block": 0,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.5,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, continuous, and repetitive tone, often associated with a toy or a device.",
+          "The sound is a descending electronic beep, characterized by its smooth, sweeping tone."
+        ]
+      },
+      {
+        "block": 1,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          1.0,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, descending whistle.",
+          "The sound is a high-pitched, descending whistle."
+        ]
+      },
+      {
+        "block": 2,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.0,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, descending whistle.",
+          "The sound is a high-pitched, descending whistle."
+        ]
+      },
+      {
+        "block": 3,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.5,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, descending whistle, often associated with a cartoon character.",
+          "The sound is a high-pitched, descending tone, often associated with a descending note in music."
+        ]
+      },
+      {
+        "block": 4,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          1.0,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, descending tone, often associated with a siren.",
+          "The sound is a high-pitched, descending tone, often associated with a falling object or a descending note in music."
+        ]
+      },
+      {
+        "block": 5,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.0,
+          0.5
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, descending whistle, often associated with a cartoon character.",
+          "The sound is a high-pitched, descending whistle."
+        ]
+      },
+      {
+        "block": 6,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          1.0,
+          0.5
+        ],
+        "descriptions": [
+          "The sound is a descending electronic beep.",
+          "The sound is a descending electronic beep."
+        ]
+      },
+      {
+        "block": 7,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          1.0,
+          0.5
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, rapidly increasing tone, often associated with a siren.",
+          "The sound is a high-pitched, ascending electronic beep, often associated with a siren."
+        ]
+      },
+      {
+        "block": 8,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          1.0,
+          0.5
+        ],
+        "descriptions": [
+          "The sound is a descending electronic sweep, characterized by a smooth, sweeping tone.",
+          "The sound is a descending electronic sweep, characterized by a distinct pitch change."
+        ]
+      },
+      {
+        "block": 9,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.0,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, descending electronic beep.",
+          "The sound is a descending electronic beep, characteristic of a synthesizer."
+        ]
+      },
+      {
+        "block": 10,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.5,
+          0.0
+        ],
+        "descriptions": [
+          "The sound is a descending electronic beep.",
+          "The sound is a descending electronic beep."
+        ]
+      },
+      {
+        "block": 11,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.0,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a descending electronic beep, characteristic of a futuristic alarm.",
+          "The sound is a descending electronic beep, characterized by a distinct pitch drop."
+        ]
+      },
+      {
+        "block": 12,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.0,
+          0.5
+        ],
+        "descriptions": [
+          "The sound is a descending electronic beep, characterized by a distinct pitch drop.",
+          "The sound is a descending electronic beep, characterized by its smooth, sweeping tone."
+        ]
+      },
+      {
+        "block": 13,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.0,
+          0.5
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, descending tone.",
+          "The sound is a high-pitched, descending electronic beep."
+        ]
+      },
+      {
+        "block": 14,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          1.0,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a descending electronic beep, characterized by a distinct pitch drop.",
+          "The sound is a descending electronic beep, characterized by its smooth, sweeping tone."
+        ]
+      },
+      {
+        "block": 15,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          1.0,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, descending whistle.",
+          "The sound is a descending electronic beep."
+        ]
+      },
+      {
+        "block": 16,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          0.5,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is a descending electronic beep, characterized by a distinct pitch drop.",
+          "The sound is a high-pitched, descending tone, often associated with a falling object or a descending note in music."
+        ]
+      },
+      {
+        "block": 17,
+        "correct": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "both": [
+          false,
+          false
+        ],
+        "rank": [
+          1.0,
+          0.0
+        ],
+        "descriptions": [
+          "The sound is a high-pitched, descending electronic beep.",
+          "The sound is a high-pitched, descending whistle."
+        ]
+      }
+    ],
+    "natural_control": [
+      {
+        "block": 18,
+        "correct": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "both": [
+          true,
+          false
+        ],
+        "rank": [
+          1.0,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is of someone typing on a computer keyboard.",
+          "The sound is thunder, with a distinctive rumbling noise."
+        ]
+      },
+      {
+        "block": 19,
+        "correct": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "both": [
+          true,
+          true
+        ],
+        "rank": [
+          1.0,
+          1.0
+        ],
+        "descriptions": [
+          "The sound is of footsteps on gravel, with a distinct crunching noise.",
+          "A loud, continuous siren is heard, likely from a fire truck."
+        ]
+      },
+      {
+        "block": 20,
+        "correct": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "both": [
+          true,
+          true
+        ],
+        "rank": [
+          1.0,
+          1.0
+        ],
+        "descriptions": [
+          "A baby is crying.",
+          "The sound is of sheep bleating and a pig oinking."
+        ]
+      }
+    ]
+  }
+}

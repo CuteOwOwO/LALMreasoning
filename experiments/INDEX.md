@@ -182,4 +182,7 @@
 | v160 | [description_only_matching](v160_20261212_description_only_matching/README.md) | v159 | 完成 | 語音不同人同詞原音排序 88.8%、描述 63.8%；同事件自然聲原音首選 91.7%、描述 67.7%。 |
 | v161 | [speech_speaker_rule](v161_20261212_speech_speaker_rule/README.md) | v159 | 完成 | 同詞直接辨人 50%；詞、人衝突時問人仍 86.2% 選同詞。 |
 
-下一個實驗版本從 v162 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v162 | [electronic_copy_human_gate](v162_20261213_electronic_copy_human_gate/README.md) | v153/v158/v159/v160 | 完成 | 新電子聲原檔 36/72，全部答 A；自然控制 11/12，觸發人測頁。 |
+| v163 | [electronic_listening_pilot](v163_20261213_electronic_listening_pilot/README.md) | v162 | 工具完成，人測待收 | 18 對同音檔的離線盲測頁，JSON 匯出。 |
+
+下一個實驗版本從 v164 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

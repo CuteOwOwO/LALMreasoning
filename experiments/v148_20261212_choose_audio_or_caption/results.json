@@ -1,0 +1,83 @@
+{
+  "n": 194,
+  "schemes": {
+    "always_sound": {
+      "accuracy": 0.46005154639175255,
+      "delta_vs_caption": -0.13015463917525774,
+      "cluster_ci": [
+        -0.18398359283904953,
+        -0.05570117830733861
+      ],
+      "choices": {
+        "sound": 194,
+        "self_only": 0,
+        "self_plus_sound": 0
+      }
+    },
+    "always_caption": {
+      "accuracy": 0.5902061855670103,
+      "delta_vs_caption": 0.0,
+      "cluster_ci": [
+        0.0,
+        0.0
+      ],
+      "choices": {
+        "sound": 0,
+        "self_only": 194,
+        "self_plus_sound": 0
+      }
+    },
+    "always_both": {
+      "accuracy": 0.520618556701031,
+      "delta_vs_caption": -0.06958762886597938,
+      "cluster_ci": [
+        -0.1323547766576545,
+        -0.0066135212240616215
+      ],
+      "choices": {
+        "sound": 0,
+        "self_only": 0,
+        "self_plus_sound": 194
+      }
+    },
+    "learned": {
+      "accuracy": 0.5850515463917526,
+      "delta_vs_caption": -0.005154639175257732,
+      "cluster_ci": [
+        -0.01363636363636364,
+        0.0
+      ],
+      "choices": {
+        "sound": 8,
+        "self_only": 183,
+        "self_plus_sound": 3
+      }
+    },
+    "caption_if_agree": {
+      "accuracy": 0.5889175257731959,
+      "delta_vs_caption": -0.001288659793814433,
+      "cluster_ci": [
+        -0.017045454545454544,
+        0.029857954545454507
+      ],
+      "choices": {
+        "sound": 29,
+        "self_only": 165,
+        "self_plus_sound": 0
+      }
+    },
+    "oracle": {
+      "accuracy": 0.6275773195876289,
+      "delta_vs_caption": 0.037371134020618556,
+      "cluster_ci": [
+        0.011363636363636364,
+        0.07293388429752067
+      ],
+      "choices": {
+        "sound": 87,
+        "self_only": 94,
+        "self_plus_sound": 13
+      }
+    }
+  }
+}

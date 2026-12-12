@@ -160,4 +160,6 @@
 | v146 | [reverse_error_attribution](v146_20261212_reverse_error_attribution/README.md) | v129/v136/v142/v145 | 完成 | 反問喪失反轉，但多數答成同題正問的答案。 |
 | v147 | [unseen_recording_replication](v147_20261212_unseen_recording_replication/README.md) | v081/v129/v133/v140/v142–144 | 執行中 | 176 個原始來源完全隔離，先凍結預測再執行。 |
 
-下一個實驗版本從 v148 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v148 | [choose_audio_or_caption](v148_20261212_choose_audio_or_caption/README.md) | v121/v123/v130/v140 | 完成 | 逐段選原音或自產描述未勝永遠用自產描述。 |
+
+下一個實驗版本從 v149 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

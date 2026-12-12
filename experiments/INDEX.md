@@ -131,6 +131,6 @@
 | v125 | [in_table_recognition](v125_20261212_in_table_recognition/README.md) | v121/v123 | 完成 | 5,280 次。A/B 讀列連文字也掉到約 73%，續以自由命名診斷。 |
 | v126 | [omni_shift_table](v126_20261212_omni_shift_table/README.md) | v121/v122 | 完成 | 7,480 次。Omni 主要錯事件對班別，偏末列。7B 偏首列。 |
 
-| v127 | [in_table_free_naming](v127_20261212_in_table_free_naming/README.md) | v121/v125 | 執行中 | 保留班表自由命名，並量同格式無表基準。 |
+| v127 | [in_table_free_naming](v127_20261212_in_table_free_naming/README.md) | v121/v125 | 完成 | 1,980 則。同一前綴下，真聲人名錯答中 89% 仍可正確命名事件。 |
 
 下一個實驗版本從 v128 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

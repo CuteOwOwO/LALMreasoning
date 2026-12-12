@@ -1,0 +1,48 @@
+{
+  "words": {
+    "cells_of_32": {
+      "0_0": 32,
+      "0_1": 32,
+      "1_0": 32,
+      "1_1": 0
+    },
+    "quad_correct": 0,
+    "quad_total": 32,
+    "balanced": 0.5,
+    "individual_correct": 96,
+    "units": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "audio": {
+    "cells_of_32": {
+      "0_0": 32,
+      "0_1": 32,
+      "1_0": 32,
+      "1_1": 0
+    },
+    "quad_correct": 0,
+    "quad_total": 32,
+    "balanced": 0.5,
+    "individual_correct": 96,
+    "units": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "read_correct": 27,
+  "read_total": 32
+}

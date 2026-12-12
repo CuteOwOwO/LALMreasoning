@@ -199,4 +199,7 @@
 | v172 | [segmentation_under_masking](v172_20261213_segmentation_under_masking/README.md) | v171 | 完成 | 新背景、兩個負 SNR，對齊相較偏移 +1.04 點，未達門檻。 |
 | v173 | [shared_state_oracle](v173_20261213_shared_state_oracle/README.md) | v170/v167/v169 | 完成 | CPU 枚舉 16 個共同裝置世界，驗證校準與介入範圍均須可見。 |
 
-下一個實驗版本從 v174 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v174 | [acoustic_update_transfer](v174_20261213_acoustic_update_transfer/README.md) | v170/v173 | 完成 | 同裝置、更新範圍交叉；兩載體皆 75% 但四格全對為零。 |
+| v175 | [deterministic_update_witness](v175_20261213_deterministic_update_witness/README.md) | v174 | 完成 | 補齊規則與無校準對照，固定保留舊值策略仍在。 |
+
+下一個實驗版本從 v176 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

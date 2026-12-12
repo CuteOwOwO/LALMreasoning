@@ -1,0 +1,22 @@
+{
+  "read_correct_by_silent": {
+    "0": [
+      11,
+      16
+    ],
+    "1": [
+      16,
+      16
+    ]
+  },
+  "without_witness_change_choice_by_scope": {
+    "0": [
+      0,
+      32
+    ],
+    "1": [
+      0,
+      32
+    ]
+  }
+}

@@ -1,0 +1,1464 @@
+{
+  "manifest": "0096570c93d847062d8fe0486e21d103d0ea0ea249104e7cd528c46f08c7bad1",
+  "summaries": {
+    "contour": {
+      "exact": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.015625,
+          0.0015625,
+          0.0296875
+        ],
+        "target_swap_log_odds": [
+          0.03125,
+          0.003125,
+          0.059375
+        ]
+      },
+      "gain": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.0109375,
+          0.0015625,
+          0.0203125
+        ],
+        "target_swap_log_odds": [
+          0.021875,
+          0.003125,
+          0.0375
+        ]
+      },
+      "neutral": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.003125,
+          -0.0125,
+          0.01875
+        ],
+        "target_swap_log_odds": [
+          0.00625,
+          -0.021875,
+          0.0375
+        ]
+      },
+      "common": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.00703125,
+          -0.00625,
+          0.02109375
+        ],
+        "target_swap_log_odds": [
+          0.0140625,
+          -0.0125,
+          0.040625
+        ]
+      },
+      "detailed": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.0046875,
+          -0.0078125,
+          0.01875
+        ],
+        "target_swap_log_odds": [
+          0.009375,
+          -0.01875,
+          0.034375
+        ]
+      }
+    },
+    "timbre": {
+      "exact": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          -0.003125,
+          -0.0140625,
+          0.0078125
+        ],
+        "target_swap_log_odds": [
+          -0.00625,
+          -0.028125,
+          0.015625
+        ]
+      },
+      "gain": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          -0.009375,
+          -0.0203125,
+          0.0015625
+        ],
+        "target_swap_log_odds": [
+          -0.01875,
+          -0.0375,
+          0.003125
+        ]
+      },
+      "neutral": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.00703125,
+          -0.00390625,
+          0.01796875
+        ],
+        "target_swap_log_odds": [
+          0.0140625,
+          -0.0078125,
+          0.0359375
+        ]
+      },
+      "common": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          -0.00703125,
+          -0.0203125,
+          0.00390625
+        ],
+        "target_swap_log_odds": [
+          -0.0140625,
+          -0.040625,
+          0.0078125
+        ]
+      },
+      "detailed": {
+        "blocks": 20,
+        "questions": 80,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.046875,
+          0.0296875,
+          0.0640625
+        ],
+        "target_swap_log_odds": [
+          0.09375,
+          0.059375,
+          0.128125
+        ]
+      }
+    },
+    "natural_cross": {
+      "exact": {
+        "blocks": 24,
+        "questions": 96,
+        "options": [
+          0.4947916666666667,
+          0.484375,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.46875,
+          0.53125
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.0078125,
+          -0.014322916666666666,
+          0.029947916666666668
+        ],
+        "target_swap_log_odds": [
+          0.015625,
+          -0.026041666666666668,
+          0.059895833333333336
+        ]
+      },
+      "gain": {
+        "blocks": 24,
+        "questions": 96,
+        "options": [
+          0.4947916666666667,
+          0.484375,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.46875,
+          0.53125
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.0078125,
+          -0.014322916666666666,
+          0.028645833333333332
+        ],
+        "target_swap_log_odds": [
+          0.015625,
+          -0.026041666666666668,
+          0.057291666666666664
+        ]
+      },
+      "neutral": {
+        "blocks": 24,
+        "questions": 96,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.028645833333333332,
+          0.005208333333333333,
+          0.055989583333333336
+        ],
+        "target_swap_log_odds": [
+          0.057291666666666664,
+          0.010416666666666666,
+          0.11197916666666667
+        ]
+      }
+    },
+    "natural_within": {
+      "exact": {
+        "blocks": 16,
+        "questions": 64,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          -0.013671875,
+          -0.029296875,
+          0.001953125
+        ],
+        "target_swap_log_odds": [
+          -0.02734375,
+          -0.05859375,
+          0.00390625
+        ]
+      },
+      "gain": {
+        "blocks": 16,
+        "questions": 64,
+        "options": [
+          0.4921875,
+          0.4765625,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.001953125,
+          -0.017578125,
+          0.021484375
+        ],
+        "target_swap_log_odds": [
+          0.00390625,
+          -0.03125,
+          0.04296875
+        ]
+      },
+      "neutral": {
+        "blocks": 16,
+        "questions": 64,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.015625,
+          -0.005859375,
+          0.037109375
+        ],
+        "target_swap_log_odds": [
+          0.03125,
+          -0.0078125,
+          0.0703125
+        ]
+      }
+    },
+    "synthetic": {
+      "exact": {
+        "blocks": 40,
+        "questions": 160,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.00625,
+          -0.003125,
+          0.01640625
+        ],
+        "target_swap_log_odds": [
+          0.0125,
+          -0.00625,
+          0.03125
+        ]
+      },
+      "gain": {
+        "blocks": 40,
+        "questions": 160,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.00078125,
+          -0.00703125,
+          0.00859375
+        ],
+        "target_swap_log_odds": [
+          0.0015625,
+          -0.0140625,
+          0.0171875
+        ]
+      },
+      "neutral": {
+        "blocks": 40,
+        "questions": 160,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.005078125,
+          -0.004296875,
+          0.01484375
+        ],
+        "target_swap_log_odds": [
+          0.01015625,
+          -0.008613281249999993,
+          0.02890625
+        ]
+      },
+      "common": {
+        "blocks": 40,
+        "questions": 160,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.0,
+          -0.009375,
+          0.009765625
+        ],
+        "target_swap_log_odds": [
+          0.0,
+          -0.01953125,
+          0.01875
+        ]
+      },
+      "detailed": {
+        "blocks": 40,
+        "questions": 160,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.02578125,
+          0.01328125,
+          0.0390625
+        ],
+        "target_swap_log_odds": [
+          0.0515625,
+          0.0265625,
+          0.078125
+        ]
+      }
+    }
+  },
+  "paired": {
+    "contour": {
+      "exact_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.0125,
+          -0.00625,
+          0.0328125
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "gain_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.0046875,
+          -0.021875,
+          0.0125
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "gain_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.0078125,
+          -0.0125,
+          0.02660156249999943
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "neutral_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.0125,
+          -0.03125,
+          0.00625
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "common_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.00859375,
+          -0.0265625,
+          0.010175781249999715
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "common_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.00390625,
+          -0.01484375,
+          0.021875
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "detailed_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.0109375,
+          -0.025,
+          0.003125
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "detailed_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.0015625,
+          -0.015625,
+          0.01722656249999943
+        ],
+        "fixed": 0,
+        "regressed": 0
+      }
+    },
+    "timbre": {
+      "exact_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.01015625,
+          -0.02421875,
+          0.00390625
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "gain_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.00625,
+          -0.01875,
+          0.006289062499999432
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "gain_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.01640625,
+          -0.03203125,
+          -0.00078125
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "neutral_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.01015625,
+          -0.00390625,
+          0.02421875
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "common_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.00390625,
+          -0.0234375,
+          0.01328125
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "common_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.0140625,
+          -0.03046875,
+          0.0
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "detailed_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.05,
+          0.0265625,
+          0.071875
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "detailed_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.03984375,
+          0.0171875,
+          0.0625
+        ],
+        "fixed": 0,
+        "regressed": 0
+      }
+    },
+    "natural_cross": {
+      "exact_vs_neutral": {
+        "strict": [
+          0.0,
+          -0.03125,
+          0.03125
+        ],
+        "options": [
+          -0.005208333333333333,
+          -0.015625,
+          0.0
+        ],
+        "margin": [
+          -0.020833333333333332,
+          -0.036458333333333336,
+          -0.00390625
+        ],
+        "fixed": 2,
+        "regressed": 2
+      },
+      "gain_vs_exact": {
+        "strict": [
+          0.0,
+          -0.03125,
+          0.03125
+        ],
+        "options": [
+          0.0,
+          -0.015625,
+          0.015625
+        ],
+        "margin": [
+          0.0,
+          -0.01953125,
+          0.01953125
+        ],
+        "fixed": 1,
+        "regressed": 1
+      },
+      "gain_vs_neutral": {
+        "strict": [
+          0.0,
+          -0.03125,
+          0.03125
+        ],
+        "options": [
+          -0.005208333333333333,
+          -0.015625,
+          0.0
+        ],
+        "margin": [
+          -0.020833333333333332,
+          -0.041666666666666664,
+          -0.00390625
+        ],
+        "fixed": 3,
+        "regressed": 3
+      },
+      "neutral_vs_exact": {
+        "strict": [
+          0.0,
+          -0.03125,
+          0.03125
+        ],
+        "options": [
+          0.005208333333333333,
+          0.0,
+          0.015625
+        ],
+        "margin": [
+          0.020833333333333332,
+          0.00390625,
+          0.036458333333333336
+        ],
+        "fixed": 2,
+        "regressed": 2
+      }
+    },
+    "natural_within": {
+      "exact_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.029296875,
+          -0.05078125,
+          -0.0078125
+        ],
+        "fixed": 1,
+        "regressed": 1
+      },
+      "gain_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          -0.0078125,
+          -0.0234375,
+          0.0
+        ],
+        "margin": [
+          0.015625,
+          -0.00390625,
+          0.037109375
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "gain_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          -0.0078125,
+          -0.0234375,
+          0.0
+        ],
+        "margin": [
+          -0.013671875,
+          -0.0390625,
+          0.013671875
+        ],
+        "fixed": 1,
+        "regressed": 1
+      },
+      "neutral_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.029296875,
+          0.0078125,
+          0.05078125
+        ],
+        "fixed": 1,
+        "regressed": 1
+      }
+    },
+    "synthetic": {
+      "exact_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.001171875,
+          -0.011328125,
+          0.013671875
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "gain_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.00546875,
+          -0.01640625,
+          0.00546875
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "gain_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.004296875,
+          -0.017578125,
+          0.00859375
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "neutral_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.001171875,
+          -0.013671875,
+          0.0109375
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "common_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.00625,
+          -0.01953125,
+          0.006640625
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "common_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          -0.005078125,
+          -0.01796875,
+          0.00703125
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "detailed_vs_exact": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.01953125,
+          0.003125,
+          0.0359375
+        ],
+        "fixed": 0,
+        "regressed": 0
+      },
+      "detailed_vs_neutral": {
+        "strict": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "options": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "margin": [
+          0.020703125,
+          0.005859375,
+          0.036328125
+        ],
+        "fixed": 0,
+        "regressed": 0
+      }
+    }
+  },
+  "descriptions": [
+    {
+      "block": 0,
+      "descriptions": [
+        "It is a fire truck siren, going off at an increasing pitch and then fading out.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 1,
+      "descriptions": [
+        "It is a sound from an emergency vehicle, likely an ambulance, with a wailing siren.",
+        "A human voice saying 'Kids are talking by the door' followed by a dog whining."
+      ]
+    },
+    {
+      "block": 2,
+      "descriptions": [
+        "A siren is going off, repeating the same note.",
+        "A sine wave is playing with a descending pitch."
+      ]
+    },
+    {
+      "block": 3,
+      "descriptions": [
+        "A siren ringing and fading away.",
+        "A siren or civil defense alert sound is heard, likely from a phone or an alarm."
+      ]
+    },
+    {
+      "block": 4,
+      "descriptions": [
+        "A siren ringing and fading away.",
+        "A siren or civil defense alert sound is present, likely indicating an emergency."
+      ]
+    },
+    {
+      "block": 5,
+      "descriptions": [
+        "A siren ringing and fading away.",
+        "A siren or civil defense alert sound is present, likely indicating an emergency situation."
+      ]
+    },
+    {
+      "block": 6,
+      "descriptions": [
+        "A loud, continuous emergency siren.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 7,
+      "descriptions": [
+        "It is a sound from an emergency vehicle, likely an ambulance, with a wailing siren.",
+        "It is an electronic sound with a wailing and descending pitch resembling a siren, produced by a synthesizer or computer"
+      ]
+    },
+    {
+      "block": 8,
+      "descriptions": [
+        "It is a fire truck siren, going off at an increasing pitch and then fading out.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 9,
+      "descriptions": [
+        "It is a continuous, loud alarm that increases in pitch and has a screeching tone.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 10,
+      "descriptions": [
+        "It is a sound from an emergency vehicle, likely an ambulance, with a wailing siren.",
+        "A human voice saying 'Kids are talking by the door' followed by a dog whining."
+      ]
+    },
+    {
+      "block": 11,
+      "descriptions": [
+        "A siren is going off, repeating the same note.",
+        "A sine wave sound, likely from a synthesizer or computer-generated audio."
+      ]
+    },
+    {
+      "block": 12,
+      "descriptions": [
+        "It is a fire truck siren, going off at an increasing pitch and then fading out.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 13,
+      "descriptions": [
+        "A siren ringing and fading away.",
+        "A siren or civil defense alert sound."
+      ]
+    },
+    {
+      "block": 14,
+      "descriptions": [
+        "It is a sound from an emergency vehicle, likely an ambulance, with a wailing siren.",
+        "It is a sound effect with no specific source."
+      ]
+    },
+    {
+      "block": 15,
+      "descriptions": [
+        "It is a fire truck siren, going off at an increasing pitch and then fading out.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 16,
+      "descriptions": [
+        "A siren ringing and fading away.",
+        "A human voice sighing."
+      ]
+    },
+    {
+      "block": 17,
+      "descriptions": [
+        "A siren is going off, repeating and fading in volume before ending abruptly.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 18,
+      "descriptions": [
+        "It is a fire alarm.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 19,
+      "descriptions": [
+        "A siren is going off, repeating the same note.",
+        "A siren or a vehicle horn is sounding in the distance."
+      ]
+    },
+    {
+      "block": 20,
+      "descriptions": [
+        "It is a sound effect with no specific source.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 21,
+      "descriptions": [
+        "A sine wave is playing with a descending pitch.",
+        "A human voice sighing."
+      ]
+    },
+    {
+      "block": 22,
+      "descriptions": [
+        "A siren is going off, repeating the same note.",
+        "A siren ringing and fading away."
+      ]
+    },
+    {
+      "block": 23,
+      "descriptions": [
+        "A siren is going off, repeating the same note.",
+        "It is a sound effect with no specific source."
+      ]
+    },
+    {
+      "block": 24,
+      "descriptions": [
+        "A siren is going off, repeating the same note.",
+        "A siren ringing and fading away."
+      ]
+    },
+    {
+      "block": 25,
+      "descriptions": [
+        "A human voice saying 'Kids are talking by the door' followed by a dog whining.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 26,
+      "descriptions": [
+        "It is a sound effect with no specific source.",
+        "It is an alarm siren, likely from a vehicle or building."
+      ]
+    },
+    {
+      "block": 27,
+      "descriptions": [
+        "A siren or a vehicle horn is sounding in the distance.",
+        "A siren or civil defense alert sound is present, likely indicating an emergency situation."
+      ]
+    },
+    {
+      "block": 28,
+      "descriptions": [
+        "A siren is going off, repeating the same note.",
+        "A siren ringing, growing louder and then fading out."
+      ]
+    },
+    {
+      "block": 29,
+      "descriptions": [
+        "A siren or a vehicle alert sound is present in the background.",
+        "A siren or civil defense alert sound."
+      ]
+    },
+    {
+      "block": 30,
+      "descriptions": [
+        "A human voice sighing.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 31,
+      "descriptions": [
+        "It is a sound from an emergency vehicle, likely an ambulance, with a wailing siren.",
+        "It is a fire truck siren, going off at an increasing pitch and then fading out."
+      ]
+    },
+    {
+      "block": 32,
+      "descriptions": [
+        "A siren or alarm sound is present, likely from a vehicle or a device used for warning purposes.",
+        "A human voice sighing."
+      ]
+    },
+    {
+      "block": 33,
+      "descriptions": [
+        "A siren is going off, repeating the same note.",
+        "A siren ringing and fading away."
+      ]
+    },
+    {
+      "block": 34,
+      "descriptions": [
+        "A siren or a vehicle horn is playing a long note with a descending pattern and effects.",
+        "A siren or civil defense alert sound is present, likely indicating an emergency."
+      ]
+    },
+    {
+      "block": 35,
+      "descriptions": [
+        "A siren is going off, repeating the same note.",
+        "A loud, high-pitched emergency siren is going off."
+      ]
+    },
+    {
+      "block": 36,
+      "descriptions": [
+        "It is a sound effect with no specific source.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 37,
+      "descriptions": [
+        "It is a sound from an emergency vehicle, likely an ambulance, with a wailing siren.",
+        "It is a fire truck siren, going off at an increasing pitch and then fading out."
+      ]
+    },
+    {
+      "block": 38,
+      "descriptions": [
+        "A human voice saying '哦' with an emotional tone.",
+        "A civil defense siren is heard, likely from a car or vehicle."
+      ]
+    },
+    {
+      "block": 39,
+      "descriptions": [
+        "It is a sound from an emergency vehicle, likely an ambulance, with a wailing siren.",
+        "It is a continuous, loud alarm that sounds like a siren and has a descending pitch."
+      ]
+    }
+  ],
+  "caption_by_task_interaction": {}
+}

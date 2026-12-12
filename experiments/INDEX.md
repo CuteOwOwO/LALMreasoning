@@ -169,4 +169,13 @@
 
 | v152 | [full_shift_fair_comparison](v152_20261212_full_shift_fair_comparison/README.md) | v147/v150/v151 | 完成 | 保留日夜班全部姓名，規則置前時真聲 Omni 84.7% → 96.0%，7B 33.5% → 48.9%。 |
 
-下一個實驗版本從 v153 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v153 | [unfamiliar_sound_matching](v153_20261212_unfamiliar_sound_matching/README.md) | v084/v102/v123/v152 | 完成 | 兩模型三段匹配合成原檔均 50%，Omni 跨類真聲初版 52.1%；後續拆題幹。 |
+| v154 | [truthful_caption_tradeoff](v154_20261212_truthful_caption_tradeoff/README.md) | v123/v134/v153 | 完成 | 三段音比較數次數的原音基準接近機會水準；轉單段題。 |
+| v155 | [copy_matching_controls](v155_20261212_copy_matching_controls/README.md) | v153 | 完成 | Omni 改用精確複本問法，跨類自然聲 12/12、合成 12/24；兩段對照方向相同。 |
+| v156 | [single_clip_caption_tradeoff](v156_20261212_single_clip_caption_tradeoff/README.md) | v154/v155 | 完成 | 涵蓋兩項真實標註時單段類別與次數均滿分，但未見可複驗的雙向干擾。 |
+
+| v157 | [copy_task_demonstrations](v157_20261212_copy_task_demonstrations/README.md) | v153/v155 | 完成 | 7B 示範將純文字複本題從 50% 拉至 100%，真聲仍 50%。 |
+
+| v158 | [exact_copy_replication](v158_20261212_exact_copy_replication/README.md) | v153/v155 | 完成 | 留出 68 對；三段精確複本 Omni 合成 50.0%、同類自然聲 88.5%、跨類 97.6%；兩段題重現。 |
+
+下一個實驗版本從 v159 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

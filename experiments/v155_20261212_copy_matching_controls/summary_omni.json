@@ -1,0 +1,492 @@
+{
+  "manifest": "3793a9d804de7e661a80b527bc1a81b31c20f5cf9778b1d7c3d80ce4b51e7767",
+  "summaries": {
+    "contour": {
+      "three_clips": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.03125,
+          -0.03125,
+          0.0625
+        ],
+        "target_swap_log_odds": [
+          0.0625,
+          -0.0625,
+          0.125
+        ]
+      },
+      "two_clips": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.1875,
+          0.09375,
+          0.34375
+        ],
+        "target_swap_log_odds": [
+          0.375,
+          0.1875,
+          0.6875
+        ]
+      },
+      "text": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "strict": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all_strict": 1.0,
+        "both_targets_option": 1.0,
+        "margin": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "target_swap_log_odds": [
+          1.5,
+          1.5,
+          1.5
+        ]
+      },
+      "acoustic": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          0.5416666666666666,
+          0.5,
+          0.625
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.07291666666666667,
+          0.0625,
+          0.09375
+        ],
+        "target_swap_log_odds": [
+          0.14583333333333334,
+          0.125,
+          0.1875
+        ]
+      }
+    },
+    "timbre": {
+      "three_clips": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.13541666666666666,
+          0.09375,
+          0.1875
+        ],
+        "target_swap_log_odds": [
+          0.2708333333333333,
+          0.1875,
+          0.375
+        ]
+      },
+      "two_clips": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          0.5416666666666666,
+          0.5,
+          0.625
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.3020833333333333,
+          0.15625,
+          0.46875
+        ],
+        "target_swap_log_odds": [
+          0.6041666666666666,
+          0.3125,
+          0.9375
+        ]
+      },
+      "text": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "strict": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all_strict": 1.0,
+        "both_targets_option": 1.0,
+        "margin": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "target_swap_log_odds": [
+          1.5,
+          1.5,
+          1.5
+        ]
+      },
+      "acoustic": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.14583333333333334,
+          0.09375,
+          0.1875
+        ],
+        "target_swap_log_odds": [
+          0.2916666666666667,
+          0.1875,
+          0.375
+        ]
+      }
+    },
+    "natural_cross": {
+      "three_clips": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "strict": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all_strict": 1.0,
+        "both_targets_option": 1.0,
+        "margin": [
+          0.8333333333333334,
+          0.71875,
+          0.9375
+        ],
+        "target_swap_log_odds": [
+          1.6666666666666667,
+          1.4375,
+          1.875
+        ]
+      },
+      "two_clips": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          0.875,
+          0.75,
+          1.0
+        ],
+        "strict": [
+          0.9166666666666666,
+          0.75,
+          1.0
+        ],
+        "all_strict": 0.6666666666666666,
+        "both_targets_option": 0.6666666666666666,
+        "margin": [
+          1.2083333333333333,
+          1.125,
+          1.3125
+        ],
+        "target_swap_log_odds": [
+          2.4166666666666665,
+          2.25,
+          2.625
+        ]
+      },
+      "text": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "strict": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all_strict": 1.0,
+        "both_targets_option": 1.0,
+        "margin": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "target_swap_log_odds": [
+          1.5,
+          1.5,
+          1.5
+        ]
+      }
+    },
+    "natural_within": {
+      "three_clips": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          0.75,
+          0.5,
+          1.0
+        ],
+        "strict": [
+          0.6666666666666666,
+          0.5,
+          1.0
+        ],
+        "all_strict": 0.3333333333333333,
+        "both_targets_option": 0.3333333333333333,
+        "margin": [
+          0.22916666666666666,
+          0.0625,
+          0.4375
+        ],
+        "target_swap_log_odds": [
+          0.4583333333333333,
+          0.125,
+          0.875
+        ]
+      },
+      "two_clips": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          0.8333333333333334,
+          0.75,
+          1.0
+        ],
+        "strict": [
+          0.8333333333333334,
+          0.75,
+          1.0
+        ],
+        "all_strict": 0.3333333333333333,
+        "both_targets_option": 0.6666666666666666,
+        "margin": [
+          0.5104166666666666,
+          0.25,
+          0.9375
+        ],
+        "target_swap_log_odds": [
+          1.0208333333333333,
+          0.5,
+          1.875
+        ]
+      },
+      "text": {
+        "blocks": 3,
+        "questions": 12,
+        "options": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "strict": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all_strict": 1.0,
+        "both_targets_option": 1.0,
+        "margin": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "target_swap_log_odds": [
+          1.5,
+          1.5,
+          1.5
+        ]
+      }
+    },
+    "synthetic": {
+      "three_clips": {
+        "blocks": 6,
+        "questions": 24,
+        "options": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.08333333333333333,
+          0.026041666666666668,
+          0.13541666666666666
+        ],
+        "target_swap_log_odds": [
+          0.16666666666666666,
+          0.062239583333333424,
+          0.2708333333333333
+        ]
+      },
+      "two_clips": {
+        "blocks": 6,
+        "questions": 24,
+        "options": [
+          0.5208333333333334,
+          0.5,
+          0.5625
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.24479166666666666,
+          0.14583333333333334,
+          0.3541666666666667
+        ],
+        "target_swap_log_odds": [
+          0.4895833333333333,
+          0.2916666666666667,
+          0.7083333333333334
+        ]
+      },
+      "text": {
+        "blocks": 6,
+        "questions": 24,
+        "options": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "strict": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "all_strict": 1.0,
+        "both_targets_option": 1.0,
+        "margin": [
+          0.75,
+          0.75,
+          0.75
+        ],
+        "target_swap_log_odds": [
+          1.5,
+          1.5,
+          1.5
+        ]
+      },
+      "acoustic": {
+        "blocks": 6,
+        "questions": 24,
+        "options": [
+          0.5208333333333334,
+          0.5,
+          0.5625
+        ],
+        "strict": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "all_strict": 0.0,
+        "both_targets_option": 0.0,
+        "margin": [
+          0.109375,
+          0.07291666666666667,
+          0.14583333333333334
+        ],
+        "target_swap_log_odds": [
+          0.21875,
+          0.14583333333333334,
+          0.3020833333333333
+        ]
+      }
+    }
+  },
+  "paired": {
+    "contour": {},
+    "timbre": {},
+    "natural_cross": {},
+    "natural_within": {},
+    "synthetic": {}
+  },
+  "descriptions": [],
+  "caption_by_task_interaction": {}
+}

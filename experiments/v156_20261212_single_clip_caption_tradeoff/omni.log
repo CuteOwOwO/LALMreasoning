@@ -1,0 +1,28 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  8.17it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 18.55it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+v156_20261212_single_clip_caption_tradeoff 0
+v156_20261212_single_clip_caption_tradeoff 1
+v156_20261212_single_clip_caption_tradeoff 2
+v156_20261212_single_clip_caption_tradeoff 3
+v156_20261212_single_clip_caption_tradeoff 4
+v156_20261212_single_clip_caption_tradeoff 5
+v156_20261212_single_clip_caption_tradeoff 6
+v156_20261212_single_clip_caption_tradeoff 7
+v156_20261212_single_clip_caption_tradeoff 8
+v156_20261212_single_clip_caption_tradeoff 9
+v156_20261212_single_clip_caption_tradeoff 10
+v156_20261212_single_clip_caption_tradeoff 11
+v156_20261212_single_clip_caption_tradeoff 12
+v156_20261212_single_clip_caption_tradeoff 13
+v156_20261212_single_clip_caption_tradeoff 14
+v156_20261212_single_clip_caption_tradeoff 15
+v156_20261212_single_clip_caption_tradeoff 16
+v156_20261212_single_clip_caption_tradeoff 17
+v156_20261212_single_clip_caption_tradeoff 18
+v156_20261212_single_clip_caption_tradeoff 19
+v156_20261212_single_clip_caption_tradeoff 20
+v156_20261212_single_clip_caption_tradeoff 21
+v156_20261212_single_clip_caption_tradeoff 22
+v156_20261212_single_clip_caption_tradeoff 23
+v156_20261212_single_clip_caption_tradeoff completed in 42.2 seconds

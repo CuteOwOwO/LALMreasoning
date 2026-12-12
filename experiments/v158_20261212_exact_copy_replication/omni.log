@@ -1,0 +1,72 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.98it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 15.69it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+v158_20261212_exact_copy_replication 0
+v158_20261212_exact_copy_replication 1
+v158_20261212_exact_copy_replication 2
+v158_20261212_exact_copy_replication 3
+v158_20261212_exact_copy_replication 4
+v158_20261212_exact_copy_replication 5
+v158_20261212_exact_copy_replication 6
+v158_20261212_exact_copy_replication 7
+v158_20261212_exact_copy_replication 8
+v158_20261212_exact_copy_replication 9
+v158_20261212_exact_copy_replication 10
+v158_20261212_exact_copy_replication 11
+v158_20261212_exact_copy_replication 12
+v158_20261212_exact_copy_replication 13
+v158_20261212_exact_copy_replication 14
+v158_20261212_exact_copy_replication 15
+v158_20261212_exact_copy_replication 16
+v158_20261212_exact_copy_replication 17
+v158_20261212_exact_copy_replication 18
+v158_20261212_exact_copy_replication 19
+v158_20261212_exact_copy_replication 20
+v158_20261212_exact_copy_replication 21
+v158_20261212_exact_copy_replication 22
+v158_20261212_exact_copy_replication 23
+v158_20261212_exact_copy_replication 24
+v158_20261212_exact_copy_replication 25
+v158_20261212_exact_copy_replication 26
+v158_20261212_exact_copy_replication 27
+v158_20261212_exact_copy_replication 28
+v158_20261212_exact_copy_replication 29
+v158_20261212_exact_copy_replication 30
+v158_20261212_exact_copy_replication 31
+v158_20261212_exact_copy_replication 32
+v158_20261212_exact_copy_replication 33
+v158_20261212_exact_copy_replication 34
+v158_20261212_exact_copy_replication 35
+v158_20261212_exact_copy_replication 36
+v158_20261212_exact_copy_replication 37
+v158_20261212_exact_copy_replication 38
+v158_20261212_exact_copy_replication 39
+v158_20261212_exact_copy_replication 40
+v158_20261212_exact_copy_replication 41
+v158_20261212_exact_copy_replication 42
+v158_20261212_exact_copy_replication 43
+v158_20261212_exact_copy_replication 44
+v158_20261212_exact_copy_replication 45
+v158_20261212_exact_copy_replication 46
+v158_20261212_exact_copy_replication 47
+v158_20261212_exact_copy_replication 48
+v158_20261212_exact_copy_replication 49
+v158_20261212_exact_copy_replication 50
+v158_20261212_exact_copy_replication 51
+v158_20261212_exact_copy_replication 52
+v158_20261212_exact_copy_replication 53
+v158_20261212_exact_copy_replication 54
+v158_20261212_exact_copy_replication 55
+v158_20261212_exact_copy_replication 56
+v158_20261212_exact_copy_replication 57
+v158_20261212_exact_copy_replication 58
+v158_20261212_exact_copy_replication 59
+v158_20261212_exact_copy_replication 60
+v158_20261212_exact_copy_replication 61
+v158_20261212_exact_copy_replication 62
+v158_20261212_exact_copy_replication 63
+v158_20261212_exact_copy_replication 64
+v158_20261212_exact_copy_replication 65
+v158_20261212_exact_copy_replication 66
+v158_20261212_exact_copy_replication 67
+v158_20261212_exact_copy_replication completed in 427.8 seconds

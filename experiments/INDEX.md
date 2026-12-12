@@ -179,7 +179,7 @@
 | v158 | [exact_copy_replication](v158_20261212_exact_copy_replication/README.md) | v153/v155 | 完成 | 留出 68 對；三段精確複本 Omni 合成 50.0%、同類自然聲 88.5%、跨類 97.6%；兩段題重現。 |
 
 | v159 | [description_and_copy](v159_20261212_description_and_copy/README.md) | v153/v155/v158 | 完成 | 真人同人不同詞原檔 100%，不同人同詞 52.5%，同人同詞 50.0%。 |
-| v160 | [description_only_matching](v160_20261212_description_only_matching/README.md) | v159 | 跑分中 | 把自由描述當文字盲配對。 |
+| v160 | [description_only_matching](v160_20261212_description_only_matching/README.md) | v159 | 完成 | 語音不同人同詞原音排序 88.8%、描述 63.8%；同事件自然聲原音首選 91.7%、描述 67.7%。 |
 | v161 | [speech_speaker_rule](v161_20261212_speech_speaker_rule/README.md) | v159 | 完成 | 同詞直接辨人 50%；詞、人衝突時問人仍 86.2% 選同詞。 |
 
 下一個實驗版本從 v162 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

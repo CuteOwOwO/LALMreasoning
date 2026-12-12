@@ -1,0 +1,6386 @@
+[
+  {
+    "block": 0,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a clear, distinct word 'down' spoken by a male voice.",
+        "I heard the word 'down' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct 'left' spoken by a male voice.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 4.4375,
+        "bias": 0.71875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.5,
+        "bias": 0.4375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.3125,
+        "bias": 0.34375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.6875,
+        "bias": 1.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.625,
+        "bias": 0.34375,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 3.9375,
+        "bias": 1.90625,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 0,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a clear, distinct word 'down' spoken by a male voice.",
+        "I heard the word 'down' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'down' in English.",
+        "I heard the word 'down' spoken by a male voice."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.375,
+        "bias": 0.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.1875,
+        "bias": 1.28125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.75,
+        "paired_rank": 0.75,
+        "contrast": 0.9375,
+        "bias": 0.78125,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.75,
+        "bias": 1.375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.625,
+        "contrast": 0.03125,
+        "bias": 0.203125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 1.71875,
+        "bias": 0.921875,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 0,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a clear, distinct word 'down' spoken by a male voice.",
+        "I heard the word 'down' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'down' in English.",
+        "I heard the word 'down' spoken by a male voice."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 0.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 0.875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.6875,
+        "bias": 0.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 1.125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.625,
+        "contrast": 0.03125,
+        "bias": 0.203125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 1.71875,
+        "bias": 0.921875,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 1,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'up' in English, with a distinct tone and pitch.",
+        "I heard the word \"up\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying \"Down\" in English, with a distinct tone and pitch.",
+        "I heard the word \"down\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 3.125,
+        "bias": 0.5,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.125,
+        "bias": 0.25,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.1875,
+        "bias": 0.09375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.6875,
+        "bias": 1.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.5625,
+        "bias": 0.25,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 3.78125,
+        "bias": 1.671875,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 1,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'up' in English, with a distinct tone and pitch.",
+        "I heard the word \"up\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a brief, sharp beep, likely from a device or machine.",
+        "I heard a brief, unclear sound, possibly a beep or a click."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.25,
+        "bias": 0.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.1875,
+        "bias": 1.09375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.5625,
+        "bias": 0.5,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 3.9375,
+        "bias": 1.5,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 1,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'up' in English, with a distinct tone and pitch.",
+        "I heard the word \"up\" spoken in a neutral tone."
+      ],
+      [
+        "A cat meows, a clear and recognizable sound often associated with a domesticated feline.",
+        "I heard a male voice saying \"up\" in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.25,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 1.40625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": -0.0625,
+        "bias": 1.65625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.4375,
+        "bias": 0.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.25,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.75,
+        "contrast": 0.28125,
+        "bias": 0.421875,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 3.53125,
+        "bias": 1.640625,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 2,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a clear, distinct \"Right\" spoken by a male voice.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct word 'cup' spoken by a male voice.",
+        "I heard a single word, \"cup,\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 3.0625,
+        "bias": 0.65625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.0625,
+        "bias": 0.28125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.5,
+        "bias": 0.125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 2.0625,
+        "bias": 1.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.75,
+        "bias": 0.40625,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 2.84375,
+        "bias": 1.453125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 2,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a clear, distinct \"Right\" spoken by a male voice.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct \"Right\" spoken by a male voice.",
+        "I heard the word \"write\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      true,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.5625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.25,
+        "contrast": -0.0625,
+        "bias": 1.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.1875,
+        "bias": 1.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 0.75,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 0.75,
+        "contrast": 1.4375,
+        "bias": 1.78125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 2,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a clear, distinct \"Right\" spoken by a male voice.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct \"click\" that is easily recognizable as a button being pressed.",
+        "I heard the word \"write\" spoken in a clear, steady voice."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.9375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.25,
+        "contrast": -0.1875,
+        "bias": 1.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.75,
+        "paired_rank": 0.875,
+        "contrast": 0.46875,
+        "bias": 0.296875,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 4.25,
+        "bias": 1.625,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 3,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a clear, distinct 'Right' spoken by a male voice in his twenties.",
+        "I heard the word \"write\" spoken in a clear, steady voice."
+      ],
+      [
+        "The sound is a male voice saying 'left' in English, with a distinct tone and pitch.",
+        "I heard the word 'left' spoken in a clear, neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 3.375,
+        "bias": 0.5,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.0,
+        "bias": 0.1875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.4375,
+        "bias": 0.46875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.625,
+        "bias": 1.5625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.75,
+        "paired_rank": 0.875,
+        "contrast": 1.03125,
+        "bias": 0.171875,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.90625,
+        "bias": 1.859375,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 3,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a clear, distinct 'Right' spoken by a male voice in his twenties.",
+        "I heard the word \"write\" spoken in a clear, steady voice."
+      ],
+      [
+        "The sound is a clear, distinct beep, often associated with a device or system notification.",
+        "I heard a single word, \"write,\" spoken in a clear, steady voice."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.375,
+        "bias": 1.5625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.1875,
+        "bias": 1.71875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.625,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.375,
+        "bias": 1.0,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": -0.1875,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.5,
+        "bias": 0.75,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 3,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a clear, distinct 'Right' spoken by a male voice in his twenties.",
+        "I heard the word \"write\" spoken in a clear, steady voice."
+      ],
+      [
+        "The sound is a clear, distinct 't' sound, likely from a human voice.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.5,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.75,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 0.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.25,
+        "paired_rank": 0.0,
+        "contrast": -0.6875,
+        "bias": 0.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.875,
+        "bias": 1.625,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 4,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' in English.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'Oh' with a clear and recognizable tone.",
+        "I heard a single word, 'oh', spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.75,
+        "bias": 0.1875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 0.625,
+        "bias": 0.125,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.75,
+        "bias": 0.0,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.0625,
+        "bias": 1.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.75,
+        "bias": 0.21875,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.09375,
+        "bias": 1.453125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 4,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' in English.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'left' in English, with a distinctively clear and audible tone.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 1.125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 0.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.25,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.3125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 0.875,
+        "bias": 1.875,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 4,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' in English.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'Left' with a distinct tone.",
+        "I heard the word \"left\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.46875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.25,
+        "contrast": -0.0625,
+        "bias": 2.21875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 1.0,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.375,
+        "contrast": 0.0,
+        "bias": 0.28125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 1.1875,
+        "bias": 1.375,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 5,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a brief, sharp beep, likely from a device or machine.",
+        "I heard a single word, \"up,\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying \"Right\" in English.",
+        "I heard a single word, \"Right,\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.625,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.375,
+        "bias": 0.5625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.375,
+        "bias": 0.1875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.875,
+        "bias": 0.125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.5,
+        "bias": 1.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 0.9375,
+        "bias": 0.15625,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 3.9375,
+        "bias": 1.6875,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 5,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a brief, sharp beep, likely from a device or machine.",
+        "I heard a single word, \"up,\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'up' in a neutral tone.",
+        "I heard a single word, \"up,\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.15625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.75,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 0.9375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.125,
+        "bias": 1.1875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.0,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 2.03125,
+        "bias": 2.234375,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 5,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a brief, sharp beep, likely from a device or machine.",
+        "I heard a single word, \"up,\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying \"up\" in English, with a distinct tone and pitch.",
+        "I heard the word \"up\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.9375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.125,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 0.09375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 2.625,
+        "bias": 0.90625,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 6,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a clear, distinct word spoken by a male voice, likely in a neutral tone.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'Oh' with a distinct tone of surprise or realization.",
+        "I heard a male voice saying 'Oh' in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.5625,
+        "bias": 0.40625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.375,
+        "bias": 0.125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.1875,
+        "bias": 0.03125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.9375,
+        "bias": 1.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.3125,
+        "bias": 0.21875,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 2.90625,
+        "bias": 1.296875,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 6,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a clear, distinct word spoken by a male voice, likely in a neutral tone.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct 'thwack' noise, likely produced by a solid object striking another.",
+        "I heard the word \"write\" spoken in a clear, steady voice."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 1.5,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.5,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 1.15625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 1.125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.75,
+        "contrast": 0.03125,
+        "bias": 0.484375,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 4.15625,
+        "bias": 1.484375,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 6,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a clear, distinct word spoken by a male voice, likely in a neutral tone.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct 'Right' spoken by a male voice.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.25,
+        "contrast": -0.0625,
+        "bias": 1.53125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 1.125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 1.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.5625,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.84375,
+        "bias": 1.859375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 7,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a clear, distinct beep, likely from a device or machine.",
+        "I heard a voice saying \"Right\" in a clear and confident tone."
+      ],
+      [
+        "The sound is a clear, distinct 'up' spoken by a male voice in his fifties.",
+        "I heard the word \"up\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.6875,
+        "bias": 0.34375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.25,
+        "bias": 0.125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.5625,
+        "bias": 0.09375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.0625,
+        "bias": 1.96875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 0.5625,
+        "bias": 0.28125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 4.28125,
+        "bias": 1.734375,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 7,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a clear, distinct beep, likely from a device or machine.",
+        "I heard a voice saying \"Right\" in a clear and confident tone."
+      ],
+      [
+        "The sound is a clear, distinct 'Right' spoken by a female voice.",
+        "I heard the word 'right' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 1.21875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 1.03125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 1.0,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.625,
+        "contrast": 0.0,
+        "bias": 0.28125,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 3.46875,
+        "bias": 1.359375,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 7,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a clear, distinct beep, likely from a device or machine.",
+        "I heard a voice saying \"Right\" in a clear and confident tone."
+      ],
+      [
+        "The sound is a clear, distinct beep, likely from a device or machine.",
+        "I heard a voice saying \"Right\" in a clear and confident tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      true,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": -0.0625,
+        "bias": 1.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.75,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.0,
+        "contrast": -0.1875,
+        "bias": 1.03125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.0,
+        "contrast": -0.125,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": -0.375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 2.0,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 8,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a brief, sharp beep, likely from a device or machine.",
+        "I heard a single word, 'up', spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct word 'right' spoken by a male voice.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.875,
+        "bias": 0.5,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.6875,
+        "bias": 0.09375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.4375,
+        "bias": 0.21875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.8125,
+        "bias": 1.71875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 0.78125,
+        "bias": 0.140625,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.28125,
+        "bias": 1.328125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 8,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a brief, sharp beep, likely from a device or machine.",
+        "I heard a single word, 'up', spoken in a neutral tone."
+      ],
+      [
+        "The sound is a brief, sharp 'up' uttered by a male voice, likely indicating a quick upward motion or action",
+        "I heard a single word, \"up,\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 1.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 0.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.625,
+        "contrast": 0.0,
+        "bias": 0.46875,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 0.875,
+        "contrast": 1.75,
+        "bias": 1.65625,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 8,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a brief, sharp beep, likely from a device or machine.",
+        "I heard a single word, 'up', spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'up' with a distinct tone.",
+        "I heard a single word, \"up,\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 2.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": -0.0625,
+        "bias": 1.34375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.25,
+        "contrast": -0.0625,
+        "bias": 0.71875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.375,
+        "contrast": 0.0,
+        "bias": 0.4375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 0.875,
+        "contrast": 2.40625,
+        "bias": 1.953125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 9,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' in English with a clear and distinct pronunciation.",
+        "I heard the word \"left\" spoken in a clear, neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'ah' with a distinct tone.",
+        "I heard a single word, 'up', spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.1875,
+        "bias": 0.15625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.0625,
+        "bias": 0.03125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.6875,
+        "bias": 0.09375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.25,
+        "bias": 1.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.15625,
+        "bias": 0.109375,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.875,
+        "bias": 1.78125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 9,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' in English with a clear and distinct pronunciation.",
+        "I heard the word \"left\" spoken in a clear, neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'left' in English.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.1875,
+        "bias": 1.21875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 1.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.1875,
+        "bias": 0.96875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.25,
+        "bias": 0.9375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": -0.15625,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 2.0625,
+        "bias": 0.8125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 9,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' in English with a clear and distinct pronunciation.",
+        "I heard the word \"left\" spoken in a clear, neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'left' in English, with a distinct tone and pitch.",
+        "I heard the word \"left\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.34375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.1875,
+        "bias": 0.96875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 1.0,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.875,
+        "contrast": 0.1875,
+        "bias": -0.125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.84375,
+        "bias": 0.734375,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 10,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a clear, distinct word 'down' spoken by a female voice.",
+        "I heard the word \"down\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a brief, sharp click, likely from a mouse click or similar device.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.625,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 3.1875,
+        "bias": 0.40625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.1875,
+        "bias": 0.28125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.1875,
+        "bias": 0.40625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.625,
+        "bias": 1.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 0.625,
+        "bias": 0.3125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 4.15625,
+        "bias": 1.796875,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 10,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a clear, distinct word 'down' spoken by a female voice.",
+        "I heard the word \"down\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'down' in a clear and distinct manner.",
+        "I heard a male voice saying 'down' in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 0.75,
+        "bias": 0.375,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 0.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.5625,
+        "bias": 0.71875,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.0,
+        "bias": 1.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 0.375,
+        "bias": -0.0625,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 2.1875,
+        "bias": 0.9375,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 10,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a clear, distinct word 'down' spoken by a female voice.",
+        "I heard the word \"down\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct word 'down' spoken by a young female voice.",
+        "I heard the word \"down\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 2.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 1.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.1875,
+        "bias": 0.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.3125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 0.6875,
+        "bias": 1.75,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 11,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'up' with a distinct tone.",
+        "I heard a male voice saying \"up\" in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct word 'left' spoken by a male voice.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.8125,
+        "bias": 0.53125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.5625,
+        "bias": 0.34375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.75,
+        "bias": 0.125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.3125,
+        "bias": 1.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.84375,
+        "bias": 0.515625,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 4.0625,
+        "bias": 2.125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 11,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'up' with a distinct tone.",
+        "I heard a male voice saying \"up\" in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying \"up\" in English.",
+        "I heard the word \"up\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.1875,
+        "bias": 1.28125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 1.75,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": -0.0625,
+        "bias": 1.09375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.625,
+        "contrast": 0.0,
+        "bias": -0.0625,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.90625,
+        "bias": 0.921875,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 11,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'up' with a distinct tone.",
+        "I heard a male voice saying \"up\" in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying \"up\" in a clear and distinct manner.",
+        "I heard a single word, \"up,\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 0.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 1.34375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.625,
+        "contrast": 0.03125,
+        "bias": -0.171875,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 1.875,
+        "bias": 0.78125,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 12,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' in English, with a distinct tone and pitch.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'up' in a clear and distinct manner.",
+        "I heard the word 'up' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 3.0,
+        "bias": 0.4375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.875,
+        "bias": 0.3125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.0,
+        "bias": 0.25,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.5625,
+        "bias": 1.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.90625,
+        "bias": 0.296875,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 4.375,
+        "bias": 1.9375,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 12,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' in English, with a distinct tone and pitch.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying \"Left\" in English, with a distinct tone and pitch.",
+        "I heard the word \"left\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.125,
+        "bias": 1.375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.25,
+        "contrast": -0.0625,
+        "bias": 2.09375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 1.40625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 0.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.625,
+        "contrast": 0.03125,
+        "bias": 0.515625,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.40625,
+        "bias": 1.671875,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 12,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' in English, with a distinct tone and pitch.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'left' in English.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 1.4375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 2.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.46875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 0.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.3125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 1.03125,
+        "bias": 1.859375,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 13,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'rice' with a distinctively clear and resonant tone.",
+        "I heard the word 'rice' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'down' with a distinctively clear pronunciation.",
+        "I heard the word 'down' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.875,
+        "bias": 0.3125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 0.9375,
+        "bias": 0.15625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.375,
+        "bias": 0.4375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.9375,
+        "bias": 1.46875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 1.5,
+        "bias": 0.0,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.40625,
+        "bias": 1.546875,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 13,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'rice' with a distinctively clear and resonant tone.",
+        "I heard the word 'rice' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'right' with a distinct echo effect.",
+        "I heard a male voice speaking in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.875,
+        "bias": 0.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.1875,
+        "bias": 0.09375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 2.0625,
+        "bias": -0.21875,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.4375,
+        "bias": 1.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 0.53125,
+        "bias": 0.015625,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 2.84375,
+        "bias": 1.328125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 13,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'rice' with a distinctively clear and resonant tone.",
+        "I heard the word 'rice' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct beep, often associated with a device or system notification.",
+        "I heard a single word, \"write,\" spoken in a clear, steady voice."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.875,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.375,
+        "bias": 1.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 1.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 1.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 0.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 1.03125,
+        "bias": 0.140625,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 4.03125,
+        "bias": 1.640625,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 14,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying \"Right\" in English.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'down' in a clear and distinct manner.",
+        "I heard the word \"down\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.5,
+        "bias": 0.1875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.25,
+        "bias": 0.125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.5,
+        "bias": 0.1875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.4375,
+        "bias": 1.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.0,
+        "bias": 0.34375,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 4.1875,
+        "bias": 1.875,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 14,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying \"Right\" in English.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'Right' with a clear and distinct tone.",
+        "I heard the word 'right' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.75,
+        "bias": 0.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 0.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5625,
+        "bias": 0.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 1.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.40625,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 1.125,
+        "bias": 1.40625,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 14,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying \"Right\" in English.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct human voice saying \"Right.\"",
+        "I heard a single word, \"right,\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.1875,
+        "bias": 1.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.125,
+        "bias": 0.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.15625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.3125,
+        "bias": 0.65625,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 15,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a clear, distinct human voice saying 'left'.",
+        "I heard a single word, \"left,\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct human voice saying 'Right' with a distinct tone.",
+        "I heard the word 'right' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.3125,
+        "bias": 0.28125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.3125,
+        "bias": 0.03125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.875,
+        "bias": 0.1875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.4375,
+        "bias": 1.40625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.875,
+        "bias": 0.4375,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.8125,
+        "bias": 1.75,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 15,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a clear, distinct human voice saying 'left'.",
+        "I heard a single word, \"left,\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a female voice saying 'left' clearly and distinctly.",
+        "I heard the word \"left\" spoken by a female voice with a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 1.53125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 2.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.1875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 0.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.75,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 0.03125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.8125,
+        "bias": 0.875,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 15,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a clear, distinct human voice saying 'left'.",
+        "I heard a single word, \"left,\" spoken in a neutral tone."
+      ],
+      [
+        "The sound is a female voice saying 'left' with a clear and distinct pronunciation.",
+        "I heard a female voice saying \"left\" in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.125,
+        "bias": 1.375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.25,
+        "contrast": -0.0625,
+        "bias": 1.71875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.0,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.5,
+        "contrast": 0.09375,
+        "bias": -0.078125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 1.53125,
+        "bias": 0.609375,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 16,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' with a distinct tone.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'No' with a distinct tone of refusal.",
+        "I heard a male voice saying 'down' in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 3.0,
+        "bias": 0.375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.75,
+        "bias": 0.0625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.75,
+        "bias": -0.1875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.3125,
+        "bias": 1.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 0.8125,
+        "bias": -0.21875,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 4.09375,
+        "bias": 2.109375,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 16,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' with a distinct tone.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct word 'left' spoken by a male voice.",
+        "I heard the word \"left\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.875,
+        "bias": 0.625,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 0.9375,
+        "bias": 0.84375,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.8125,
+        "bias": -0.09375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.375,
+        "bias": 1.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 0.15625,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 0.9375,
+        "bias": 1.28125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 16,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'left' with a distinct tone.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'Left' with a distinct tone.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      true,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.15625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 1.65625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.5,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.6875,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 0.625,
+        "contrast": 0.0625,
+        "bias": 2.5,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 17,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'Left' with a distinctively clear tone.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct 'Right' spoken by a male voice.",
+        "I heard the word \"right\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.75,
+        "bias": 0.5625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.375,
+        "bias": 0.125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.25,
+        "bias": 0.125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.625,
+        "bias": 1.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.4375,
+        "bias": 0.15625,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.96875,
+        "bias": 1.765625,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 17,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'Left' with a distinctively clear tone.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'Left' with a distinct echo effect.",
+        "I heard a male voice saying 'left' in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.1875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.0,
+        "contrast": -0.1875,
+        "bias": 1.71875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 0.71875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.625,
+        "contrast": 0.03125,
+        "bias": -0.046875,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 2.59375,
+        "bias": 1.140625,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 17,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'Left' with a distinctively clear tone.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'la' with a distinct tone.",
+        "I heard a single word, 'la', spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.25,
+        "bias": 1.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 1.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.3125,
+        "bias": 0.71875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 1.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 1.125,
+        "bias": 0.09375,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 2.9375,
+        "bias": 1.4375,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 18,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'Right' with a clear and distinct tone.",
+        "I heard a male voice saying 'right' in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'left' in English.",
+        "I heard the word 'left' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.875,
+        "bias": 0.5625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.6875,
+        "bias": 0.40625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.25,
+        "bias": 0.0,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.0625,
+        "bias": 1.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.65625,
+        "bias": 0.421875,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 4.1875,
+        "bias": 1.8125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 18,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'Right' with a clear and distinct tone.",
+        "I heard a male voice saying 'right' in a neutral tone."
+      ],
+      [
+        "The sound is a clear, distinct 't' sound, likely from a male voice.",
+        "I heard the word \"write\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 0.96875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.125,
+        "bias": 1.1875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.375,
+        "bias": 0.4375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.3125,
+        "bias": 1.40625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.75,
+        "paired_rank": 0.75,
+        "contrast": 0.40625,
+        "bias": -0.078125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 2.625,
+        "bias": 1.25,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 18,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'Right' with a clear and distinct tone.",
+        "I heard a male voice saying 'right' in a neutral tone."
+      ],
+      [
+        "The sound is a male voice saying 'Right' in a clear and distinct manner.",
+        "I heard the word 'right' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 0.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.375,
+        "bias": 0.4375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.375,
+        "bias": 1.5625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.375,
+        "contrast": -0.03125,
+        "bias": -0.078125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 1.5,
+        "bias": 0.78125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 19,
+    "kind": "same_speaker_different_word",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a male voice saying 'Right' in English.",
+        "I heard the word 'write' spoken in a clear, steady voice."
+      ],
+      [
+        "The sound is a male voice saying 'up' in English, with a distinct tone and pitch.",
+        "I heard a male voice saying \"up\" in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.8125,
+        "bias": 0.34375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.125,
+        "bias": 0.25,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.0625,
+        "bias": 0.15625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.6875,
+        "bias": 2.09375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.875,
+        "contrast": 0.96875,
+        "bias": 0.203125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.75,
+        "bias": 1.8125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 19,
+    "kind": "different_speaker_same_word",
+    "pair": 1,
+    "desc": [
+      [
+        "The sound is a male voice saying 'Right' in English.",
+        "I heard the word 'write' spoken in a clear, steady voice."
+      ],
+      [
+        "The sound is a clear, distinct \"Right\" spoken by a male voice.",
+        "I heard the word \"ride\" spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.25,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 1.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0625,
+        "bias": 1.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.0625,
+        "bias": 1.34375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.75,
+        "bias": 0.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.25,
+        "contrast": -0.125,
+        "bias": -0.34375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 3.15625,
+        "bias": 1.453125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 19,
+    "kind": "same_speaker_same_word",
+    "pair": 2,
+    "desc": [
+      [
+        "The sound is a male voice saying 'Right' in English.",
+        "I heard the word 'write' spoken in a clear, steady voice."
+      ],
+      [
+        "The sound is a male voice saying 'Right' in English.",
+        "I heard the word 'right' spoken in a neutral tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      true,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 1.75,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.75,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 1.34375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.1875,
+        "bias": 0.65625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.5625,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 0.75,
+        "contrast": 2.03125,
+        "bias": 2.109375,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 20,
+    "kind": "contour",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a synthesized siren, typically associated with emergency alerts.",
+        "I heard a synthesized, high-pitched, and somewhat eerie sound effect, likely from a futuristic or sci-fi source."
+      ],
+      [
+        "The sound is a descending electronic beep, reminiscent of a futuristic alarm or notification.",
+        "I heard a high-pitched, descending tone, which could be interpreted as a siren or a signal."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.1875,
+        "bias": 0.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.25,
+        "bias": 1.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.875,
+        "bias": 1.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.625,
+        "bias": 0.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.125,
+        "contrast": -0.25,
+        "bias": -0.375,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 3.09375,
+        "bias": 0.921875,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 21,
+    "kind": "contour",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a synthesized siren, typically associated with emergency alerts.",
+        "I heard a synthesized, high-pitched, and somewhat eerie sound effect, likely from a synthesizer or electronic device."
+      ],
+      [
+        "The sound is a descending electronic beep, reminiscent of a futuristic alarm or notification.",
+        "I heard a high-pitched, descending tone, which could be interpreted as a siren or a signal."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 0.96875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.34375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 1.1875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 0.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.25,
+        "contrast": -0.125,
+        "bias": -0.28125,
+        "both_strict": 0.25,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.875,
+        "bias": 0.90625,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 22,
+    "kind": "contour",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a synthesized, high-pitched, and descending tone, characteristic of a futuristic alarm or alert.",
+        "I heard a synthesized, high-pitched, ascending tone, which sounds like a siren."
+      ],
+      [
+        "The sound is a descending electronic beep, reminiscent of a futuristic alarm or alert.",
+        "I heard a high-pitched, continuous siren sound."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.15625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 1.4375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.375,
+        "bias": 1.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 0.53125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.375,
+        "contrast": -0.03125,
+        "bias": -0.734375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.3125,
+        "bias": 0.09375,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 23,
+    "kind": "contour",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a siren, typically associated with an emergency or alert system.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ],
+      [
+        "The sound is a siren, typically associated with an emergency alert.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 0.875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.25,
+        "bias": 1.25,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 0.96875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.375,
+        "bias": 0.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.59375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 24,
+    "kind": "contour",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a civil defense siren, typically used for emergency alerts.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ],
+      [
+        "The sound is a descending electronic siren, typically associated with an alert or warning system.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 1.28125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.1875,
+        "bias": 1.21875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.1875,
+        "bias": 1.03125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.28125,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.78125,
+        "bias": 1.359375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 25,
+    "kind": "contour",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a siren, typically associated with an emergency or alert system.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ],
+      [
+        "The sound is a siren, typically associated with an emergency or alert system.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ]
+    ],
+    "exact_caption_collision": [
+      true,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.4375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 1.09375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.375,
+        "bias": 0.9375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.9375,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 2.0,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 26,
+    "kind": "timbre",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a synthesized, descending tone, characteristic of a theremin.",
+        "I heard a continuous, high-pitched, electronic siren sound."
+      ],
+      [
+        "The sound is a siren, typically associated with an emergency or alert system.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 1.03125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.125,
+        "bias": 1.375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.375,
+        "bias": 1.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.3125,
+        "bias": 0.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.75,
+        "contrast": 0.5,
+        "bias": -0.28125,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 3.03125,
+        "bias": 0.828125,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 27,
+    "kind": "timbre",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a descending electronic whoosh, reminiscent of a futuristic siren or a sci-fi alarm.",
+        "I heard a synthesized, ascending tone, which is characteristic of a sine wave."
+      ],
+      [
+        "The sound is a synthesized siren, typically associated with emergency alerts.",
+        "I heard a synthesized, high-pitched, and somewhat eerie sound effect, likely from a siren or alarm."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.25,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5625,
+        "bias": 1.21875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 1.5625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.1875,
+        "bias": 1.09375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.9375,
+        "bias": 0.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.5,
+        "contrast": 0.46875,
+        "bias": -0.453125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.71875,
+        "bias": 0.796875,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 28,
+    "kind": "timbre",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a descending electronic siren, typically associated with a civil defense alert.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ],
+      [
+        "The sound is a siren, typically associated with an emergency or alert system.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 0.90625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 1.03125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 0.9375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.15625,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 0.75,
+        "contrast": 0.8125,
+        "bias": 1.1875,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 29,
+    "kind": "timbre",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a siren, specifically a civil defense siren, which is a continuous, high-pitched, and",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ],
+      [
+        "The sound is a siren, typically associated with an emergency alert.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      true
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.0625,
+        "bias": 0.84375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.125,
+        "bias": 1.0625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.3125,
+        "bias": 1.09375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.375,
+        "bias": 0.9375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.0,
+        "bias": 0.65625,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 0.71875,
+        "bias": 1.515625,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 30,
+    "kind": "timbre",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a descending electronic beep, characteristic of a synthesizer.",
+        "I heard a continuous, high-pitched, electronic beeping sound."
+      ],
+      [
+        "The sound is a descending electronic beep, reminiscent of a futuristic alarm or alert.",
+        "I heard a high-pitched, descending tone, which could be interpreted as a siren or a signal."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.25,
+        "bias": 0.9375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.75,
+        "contrast": 0.125,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.8125,
+        "bias": 1.28125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.6875,
+        "bias": 0.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.75,
+        "paired_rank": 0.875,
+        "contrast": 0.125,
+        "bias": -0.4375,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.28125,
+        "bias": 0.484375,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 31,
+    "kind": "timbre",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a synthesized, high-pitched, and continuous wailing noise, characteristic of a theremin.",
+        "I heard a continuous, high-pitched, electronic siren sound."
+      ],
+      [
+        "The sound is a synthesized siren, typically used in emergency alerts.",
+        "I heard a siren, which was a high-pitched, continuous sound."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 1.1875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 1.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.8125,
+        "bias": 0.96875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.875,
+        "bias": 0.875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.625,
+        "contrast": 0.09375,
+        "bias": -0.359375,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 2.28125,
+        "bias": 0.734375,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 32,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is of a group of sheep bleating, with a distinct bleat audible throughout.",
+        "I heard a sheep bleating and a man speaking."
+      ],
+      [
+        "The sound is of a sheep bleating, with a clear and recognizable 'baa' sound.",
+        "I heard a loud, echoing sound that resembled a sheep bleating, which was quite loud and resonant."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.125,
+        "bias": 0.125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.25,
+        "bias": 0.4375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.8125,
+        "bias": -0.71875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.875,
+        "bias": 1.8125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.25,
+        "contrast": 0.125,
+        "bias": 0.03125,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 2.375,
+        "bias": 0.84375,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 33,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "A pig is oinking loudly, with a distinct and clear oink sound.",
+        "I heard a woman speaking in a neutral tone, followed by a pig oinking."
+      ],
+      [
+        "A loud burp is heard, likely from a person, with no clear words or identifiable source.",
+        "I heard a loud burp followed by silence."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.0625,
+        "bias": 0.34375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.8125,
+        "bias": 0.71875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.8125,
+        "bias": -0.65625,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.5,
+        "bias": 1.75,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 2.1875,
+        "bias": 0.59375,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 4.25,
+        "bias": 2.03125,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 34,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "A person is coughing and sneezing, with a distinct sound of a sneeze.",
+        "I heard a person coughing and then sneezing, with a male voice speaking in English."
+      ],
+      [
+        "A person coughs loudly, possibly indicating a respiratory issue.",
+        "I heard a single instance of a cough."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.5,
+        "bias": 0.25,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.625,
+        "bias": 0.6875,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.5,
+        "bias": -0.625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.25,
+        "bias": 1.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 0.75,
+        "contrast": 0.71875,
+        "bias": 0.140625,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 2.8125,
+        "bias": 1.40625,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 35,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is of rain falling on a hard surface, with the distinct sound of water dripping.",
+        "I heard a voice saying 'you' in a neutral tone."
+      ],
+      [
+        "The sound is of a large stream flowing, with the distinct audible detail of water rushing.",
+        "I heard a voice saying 'you' in a calm tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.1875,
+        "bias": 0.28125,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.375,
+        "bias": 0.875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.8125,
+        "bias": -0.40625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.875,
+        "bias": 1.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.5,
+        "paired_rank": 0.375,
+        "contrast": -0.0625,
+        "bias": -0.65625,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 2.46875,
+        "bias": 0.765625,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 36,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is of sheep bleating, with a clear and recognizable source being sheep.",
+        "I heard a sheep bleating, and the voice was that of a sheep."
+      ],
+      [
+        "The sound is of several sheep bleating, with a clear and distinct bleat audible.",
+        "I heard a sheep bleating, which was a high-pitched, continuous sound."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 0.625,
+        "bias": 0.375,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.9375,
+        "bias": 0.96875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.875,
+        "bias": -0.5625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.8125,
+        "bias": 1.71875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.75,
+        "paired_rank": 0.75,
+        "contrast": 0.21875,
+        "bias": 0.015625,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 2.0,
+        "bias": 1.125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 37,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "A small dog is barking loudly.",
+        "I heard a dog barking loudly and persistently throughout the audio."
+      ],
+      [
+        "A dog is barking and growling.",
+        "I heard a dog barking and growling, with no spoken words."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.875,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.5,
+        "bias": 0.4375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.75,
+        "bias": 1.3125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.625,
+        "bias": -0.6875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.5625,
+        "bias": 1.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 1.0,
+        "bias": 0.15625,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 3.25,
+        "bias": 1.4375,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 38,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is of waves crashing, with the distinct noise of water splashing.",
+        "I heard the sound of waves crashing, which was continuous throughout the audio."
+      ],
+      [
+        "The sound is of water splashing and gurgling, likely from a boat or water vehicle.",
+        "I heard water splashing and gurgling, with no spoken words."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 0.28125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 0.75,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 0.8125,
+        "bias": -0.40625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.8125,
+        "bias": 1.59375,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 0.5625,
+        "bias": -0.03125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 2.03125,
+        "bias": 0.953125,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 39,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "A cow is mooing in the distance.",
+        "I heard a loud, prolonged mooing sound, likely from a cow."
+      ],
+      [
+        "A cow is mooing loudly.",
+        "I heard a loud moo from a cow, which was the only sound in the audio."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.0,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 0.0,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 0.4375,
+        "bias": 0.21875,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.1875,
+        "bias": -0.46875,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.0625,
+        "bias": 1.40625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.375,
+        "paired_rank": 0.25,
+        "contrast": -0.09375,
+        "bias": 0.109375,
+        "both_strict": 0.0,
+        "correct_count": 3,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 1.15625,
+        "bias": 0.578125,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 40,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "A cat meows, a clear and recognizable sound.",
+        "I heard a cat meowing, and the voice was that of a cat."
+      ],
+      [
+        "A cat is meowing and making a chirping sound.",
+        "I heard a cat meowing and a human voice saying 'oh' in a surprised tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 0.9375,
+        "bias": 0.15625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 0.875,
+        "bias": 0.625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.625,
+        "bias": -0.5625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.4375,
+        "bias": 1.53125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.75,
+        "paired_rank": 0.5,
+        "contrast": 0.3125,
+        "bias": 0.34375,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 2.25,
+        "bias": 1.5,
+        "both_strict": 0.0,
+        "correct_count": 4,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 41,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a group of people laughing, with a distinct sound of a woman laughing.",
+        "I heard laughter from a woman, which was followed by a brief pause."
+      ],
+      [
+        "A child is laughing, with a distinct sound of a baby laughing in the background.",
+        "I heard a child laughing, with a joyful and lively tone."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.75,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 0.5,
+        "bias": 0.0625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 0.5,
+        "contrast": 0.125,
+        "bias": 0.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.3125,
+        "bias": -0.65625,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.3125,
+        "bias": 1.65625,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 0.625,
+        "bias": 0.1875,
+        "both_strict": 0.5,
+        "correct_count": 6,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 2.5,
+        "bias": 1.34375,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 42,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "A baby is crying and sobbing.",
+        "I heard a baby crying and sobbing, with no spoken words."
+      ],
+      [
+        "A baby is crying loudly, possibly due to discomfort or distress.",
+        "I heard a baby crying loudly, with no spoken words."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 1.0,
+    "arms": {
+      "three": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.0625,
+        "bias": 0.21875,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.5,
+        "bias": 0.875,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.3125,
+        "bias": -0.59375,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.1875,
+        "bias": 1.46875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 0.71875,
+        "bias": -0.078125,
+        "both_strict": 1.0,
+        "correct_count": 8,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 1.8125,
+        "bias": 0.59375,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  },
+  {
+    "block": 43,
+    "kind": "natural_within",
+    "pair": 0,
+    "desc": [
+      [
+        "The sound is a goat bleating, with a clear and recognizable 'oink' sound.",
+        "I heard a man speaking in a calm tone, saying '嗯嗯嗯嗯嗯嗯嗯嗯嗯嗯嗯嗯"
+      ],
+      [
+        "A loud, continuous roar of a motorcycle engine is heard.",
+        "I heard a loud, continuous roar, likely from a large animal, with no spoken words."
+      ]
+    ],
+    "exact_caption_collision": [
+      false,
+      false
+    ],
+    "overlap_text_accuracy": 0.5,
+    "arms": {
+      "three": {
+        "strict": 1.0,
+        "paired_rank": 1.0,
+        "contrast": 1.1875,
+        "bias": 0.09375,
+        "both_strict": 1.0,
+        "correct_count": 4,
+        "trials": 4
+      },
+      "gain": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.125,
+        "bias": 0.6875,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "two_0": {
+        "strict": 0.75,
+        "paired_rank": 1.0,
+        "contrast": 1.625,
+        "bias": -0.75,
+        "both_strict": 0.5,
+        "correct_count": 3,
+        "trials": 4
+      },
+      "two_1": {
+        "strict": 0.5,
+        "paired_rank": 1.0,
+        "contrast": 1.4375,
+        "bias": 1.78125,
+        "both_strict": 0.0,
+        "correct_count": 2,
+        "trials": 4
+      },
+      "cross_description": {
+        "strict": 0.625,
+        "paired_rank": 1.0,
+        "contrast": 0.8125,
+        "bias": 0.15625,
+        "both_strict": 0.25,
+        "correct_count": 5,
+        "trials": 8
+      },
+      "identical_description": {
+        "strict": 0.875,
+        "paired_rank": 1.0,
+        "contrast": 3.9375,
+        "bias": 1.8125,
+        "both_strict": 0.75,
+        "correct_count": 7,
+        "trials": 8
+      }
+    }
+  }
+]

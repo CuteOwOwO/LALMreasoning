@@ -12,3 +12,21 @@ ESC-50 revision e3e2a63ffff66b9a9735524551e3818e96af03ee，v121 的真聲及音�
 CUDA_VISIBLE_DEVICES=1 OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 /mnt/local/i_Angus/mai-latent-venv/bin/python -u ../v122_20261212_intro_and_query/run_batches.py . audio 0 1 > audio.log 2>&1
 /home/i_Angus/angus_MAI/.venv-research/bin/python analyze.py
 ```
+
+## 完成結果
+
+RLG00 GPU1 於 Omni 作業正常完成後啟動，資源檢查見 runtime。109 個區塊、194 段、11 類別對、6,208 次作答全數保存。GPU 712.3 秒。分析完成後用 `python3 plot.py` 產生圖。
+
+| 指標 | 194 段三路高信心 | 185 段真聲與文字信心接近 |
+|---|---:|---:|
+| 類別內置中的 A–B 分差 Pearson | 0.426 [0.222, 0.583] | 0.413 [0.221, 0.568] |
+| 類別內平均 Spearman | 0.307 | 0.288 |
+| 同類錄音兩兩排序同向 | 63.98%（794 對） | 63.51%（729 對） |
+| 辨識 margin 對 B 分差相關 | 0.008 | 0.058 |
+| 加入 A 分差前後的留類別對 RMSE | 0.1643 → 0.1515 | 0.1631 → 0.1520 |
+| v121 分差與 B 分差相關 | 0.038 | 0.051 |
+| A、B 首 token 正確率相關（探索） | 0.135 | 0.112 |
+
+分差為金標人名 logit 減其餘三人最大 logit。類別對重抽區間以 5,000 次估計。類別內置換 5,000 次，兩子集單尾 p 約 0.0002。原本 v121 分差與 A 的相關 0.211，與 B 接近零。A、B 的分差有部分可重測的錄音差異，換成更早的 v121 設計時則弱。這裡的重測限於當前 7B 班表家族，且主要訊號發生在連續答案分差。首 token 正確率的重測關聯較弱。留類別對預測為相對同類平均的分差，測試組均值只作評分中心，不宣稱可對單個從未分組音檔預測絕對成功率。基線使用 v081 已算好的 RMS、零交越率、頻譜重心與展寬。下一步可凍結新任務、量前綴狀態並在新來源上驗證是否能從表示預測。
+
+[重測散點圖](recording_retest.png) · [圖 PDF](recording_retest.pdf) · [分錄音資料](summary.json)

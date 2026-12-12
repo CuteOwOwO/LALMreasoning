@@ -59,6 +59,7 @@ def summarize(rows):
     folds=np.array([r['pair'] for r in rows])
     vals=standardize_within([[r['original'],r['a'],r['b'],r['recognition']] for r in rows],labels)
     original,a,b,recognition=vals.T
+    acc_a,acc_b=standardize_within([[r['accuracy_a'],r['accuracy_b']] for r in rows],labels).T
     observed=corr(a,b)
     rng=np.random.default_rng(SEED)
     clusters=[np.flatnonzero(folds==f) for f in np.unique(folds)]
@@ -95,7 +96,7 @@ def summarize(rows):
                 permutation_p=(1+sum(z>=observed for z in permutation))/(1+len(permutation)),
                 within_concept_spearman=float(np.mean(ranks)), ordering_agreement=float(np.mean(agreements)),
                 ordering_pairs=len(agreements), v121_vs_a=corr(original,a), v121_vs_b=corr(original,b),
-                recognition_vs_b=corr(recognition,b),
+                recognition_vs_b=corr(recognition,b), accuracy_pearson_exploratory=corr(acc_a,acc_b),
                 pair_held_out_rmse=dict(baseline=cv_rmse(x,b,folds),plus_a=cv_rmse(np.column_stack([x,a]),b,folds)),
                 per_concept=concepts)
 
@@ -103,6 +104,7 @@ def summarize(rows):
 by_source={}
 data=defaultdict(list)
 correct=defaultdict(list)
+row_position=defaultdict(list)
 old=defaultdict(dict)
 for block,items in load(HERE,'audio'):
     for job,row in items:
@@ -111,6 +113,8 @@ for block,items in load(HERE,'audio'):
         old[k][original_key]=margin(job,job['baseline'])
         data[k,job['repeat']//2].append(margin(job,row))
         correct[k,job['repeat']//2].append(accuracy(job,row))
+        physical_row=job['event']^job['row_order']
+        row_position[k,job['repeat']//2,physical_row].append(margin(job,row))
         by_source[k]=dict(source=k, pair=block['pair'], concept=job['concept'],
                           recognition=job['recognition_margin'],delta=job['recognition_delta'],
                           acoustic=[features[job['recording']+'_sound'][i] for i in (1,2,3,4)])
@@ -118,8 +122,13 @@ for k,row in by_source.items():
     assert len(old[k])==8 and all(len(data[k,i])==16 for i in (0,1))
     row.update(original=float(np.mean(list(old[k].values()))),a=float(np.mean(data[k,0])),b=float(np.mean(data[k,1])),
                accuracy_a=float(np.mean(correct[k,0])),accuracy_b=float(np.mean(correct[k,1])))
+    row['by_gold_row'] = [[float(np.mean(row_position[k,half,position])) for position in (0,1)]
+                          for half in (0,1)]
 rows=list(by_source.values())
+labels=np.array([r['concept'] for r in rows])
+positions=standardize_within([r['by_gold_row'] for r in rows],labels)
+position_correlation=[corr(positions[:,0,p],positions[:,1,p]) for p in (0,1)]
 summary=dict(recognized=summarize(rows),matched=summarize([r for r in rows if r['delta']<=.05]),
-             acoustic_feature_sha256=hashlib.sha256(FEATURES.read_bytes()).hexdigest(), recordings=rows)
+             exploratory_pearson_by_gold_row=position_correlation, acoustic_feature_sha256=hashlib.sha256(FEATURES.read_bytes()).hexdigest(), recordings=rows)
 (HERE/'summary.json').write_text(json.dumps(summary,indent=2)+'\n')
 print({k:{m:v for m,v in summary[k].items() if m!='per_concept'} for k in ('recognized','matched')})

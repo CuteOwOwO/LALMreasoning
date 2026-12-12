@@ -133,4 +133,6 @@
 
 | v127 | [in_table_free_naming](v127_20261212_in_table_free_naming/README.md) | v121/v125 | 完成 | 1,980 則。同一前綴下，真聲人名錯答中 89% 仍可正確命名事件。 |
 
-下一個實驗版本從 v128 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v128 | [predict_sound_answers](v128_20261212_predict_sound_answers/README.md) | v121/v126 | 完成（CPU 重分析） | 留一事件對，辨識與靜音混合改善 Omni 的整體分布預測；7B 近乎單用靜音。 |
+
+下一個實驗版本從 v129 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

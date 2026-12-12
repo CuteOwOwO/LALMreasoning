@@ -151,4 +151,7 @@
 
 | v141 | [cross_model_audio_margin](v141_20261212_cross_model_audio_margin/README.md) | v121/v124/v126/v129 | 完成 | 7B 推理增益不能預測 Omni 的錄音排序，辨識信心可部分轉移。 |
 
-下一個實驗版本從 v142 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v142 | [predeclared_negation_controls](v142_20261212_predeclared_negation_controls/README.md) | v129/v132/v136 | 排程 | 反問與兩種等價改寫，問句前置。 |
+| v143 | [prediction_increment_audit](v143_20261212_prediction_increment_audit/README.md) | v131/v133/v140 | 完成 | 八題額外診斷的姓名收益未明確勝過辨識基線。 |
+
+下一個實驗版本從 v144 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

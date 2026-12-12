@@ -1,0 +1,425 @@
+{
+  "all": {
+    "results": {
+      "text": {
+        "readout": {
+          "n": 1760,
+          "correct": 1286,
+          "both": 411,
+          "physical_row_0_n": 880,
+          "physical_row_0_correct": 822,
+          "physical_row_1_n": 880,
+          "physical_row_1_correct": 464
+        },
+        "readout_top1_ci": [
+          0.7306818181818181,
+          0.7164772727272728,
+          0.7448863636363636
+        ],
+        "candidate": {
+          "n": 1760,
+          "correct": 1276
+        },
+        "paired": {
+          "n": 1760,
+          "wrong_name": 207,
+          "both_readouts_correct": 822,
+          "name_correct_given_readouts": 742,
+          "event_row_correct_given_readouts": 771,
+          "shift_col_correct_given_readouts": 778,
+          "wrong_name_with_both_readouts_correct": 80,
+          "only_shift_correct_given_readouts": 36
+        },
+        "all_eight_ge90": 0
+      },
+      "tts": {
+        "readout": {
+          "n": 1760,
+          "correct": 1279,
+          "both": 402,
+          "physical_row_0_n": 880,
+          "physical_row_0_correct": 834,
+          "physical_row_1_n": 880,
+          "physical_row_1_correct": 445
+        },
+        "readout_top1_ci": [
+          0.7267045454545454,
+          0.7096590909090911,
+          0.740340909090909
+        ],
+        "candidate": {
+          "n": 1760,
+          "correct": 1267
+        },
+        "paired": {
+          "n": 1760,
+          "wrong_name": 347,
+          "both_readouts_correct": 804,
+          "name_correct_given_readouts": 714,
+          "event_row_correct_given_readouts": 725,
+          "shift_col_correct_given_readouts": 786,
+          "wrong_name_with_both_readouts_correct": 90,
+          "only_shift_correct_given_readouts": 72
+        },
+        "all_eight_ge90": 0
+      },
+      "sound": {
+        "readout": {
+          "n": 1760,
+          "correct": 926,
+          "both": 67,
+          "physical_row_0_n": 880,
+          "physical_row_0_correct": 498,
+          "physical_row_1_n": 880,
+          "physical_row_1_correct": 428
+        },
+        "readout_top1_ci": [
+          0.5261363636363636,
+          0.5090909090909089,
+          0.5448863636363636
+        ],
+        "candidate": {
+          "n": 1760,
+          "correct": 910
+        },
+        "paired": {
+          "n": 1760,
+          "wrong_name": 954,
+          "both_readouts_correct": 134,
+          "name_correct_given_readouts": 94,
+          "event_row_correct_given_readouts": 102,
+          "shift_col_correct_given_readouts": 123,
+          "wrong_name_with_both_readouts_correct": 40,
+          "only_shift_correct_given_readouts": 29
+        },
+        "all_eight_ge90": 0
+      }
+    },
+    "examples": []
+  },
+  "recognized": {
+    "results": {
+      "text": {
+        "readout": {
+          "n": 1552,
+          "correct": 1130,
+          "both": 359,
+          "physical_row_0_n": 776,
+          "physical_row_0_correct": 722,
+          "physical_row_1_n": 776,
+          "physical_row_1_correct": 408
+        },
+        "readout_top1_ci": [
+          0.72688883159832,
+          0.7100229732293635,
+          0.7431787500776735
+        ],
+        "candidate": {
+          "n": 1552,
+          "correct": 1123
+        },
+        "paired": {
+          "n": 1552,
+          "wrong_name": 189,
+          "both_readouts_correct": 718,
+          "name_correct_given_readouts": 646,
+          "event_row_correct_given_readouts": 671,
+          "shift_col_correct_given_readouts": 680,
+          "wrong_name_with_both_readouts_correct": 72,
+          "only_shift_correct_given_readouts": 34
+        },
+        "all_eight_ge90": 0
+      },
+      "tts": {
+        "readout": {
+          "n": 1552,
+          "correct": 1133,
+          "both": 360,
+          "physical_row_0_n": 776,
+          "physical_row_0_correct": 740,
+          "physical_row_1_n": 776,
+          "physical_row_1_correct": 393
+        },
+        "readout_top1_ci": [
+          0.7292205266549132,
+          0.7130162912091037,
+          0.7407954350001564
+        ],
+        "candidate": {
+          "n": 1552,
+          "correct": 1123
+        },
+        "paired": {
+          "n": 1552,
+          "wrong_name": 300,
+          "both_readouts_correct": 720,
+          "name_correct_given_readouts": 639,
+          "event_row_correct_given_readouts": 649,
+          "shift_col_correct_given_readouts": 704,
+          "wrong_name_with_both_readouts_correct": 81,
+          "only_shift_correct_given_readouts": 65
+        },
+        "all_eight_ge90": 0
+      },
+      "sound": {
+        "readout": {
+          "n": 1552,
+          "correct": 821,
+          "both": 61,
+          "physical_row_0_n": 776,
+          "physical_row_0_correct": 440,
+          "physical_row_1_n": 776,
+          "physical_row_1_correct": 381
+        },
+        "readout_top1_ci": [
+          0.5283803060154031,
+          0.5091065488831462,
+          0.5486574685604994
+        ],
+        "candidate": {
+          "n": 1552,
+          "correct": 809
+        },
+        "paired": {
+          "n": 1552,
+          "wrong_name": 836,
+          "both_readouts_correct": 122,
+          "name_correct_given_readouts": 85,
+          "event_row_correct_given_readouts": 92,
+          "shift_col_correct_given_readouts": 113,
+          "wrong_name_with_both_readouts_correct": 37,
+          "only_shift_correct_given_readouts": 28
+        },
+        "all_eight_ge90": 0
+      }
+    },
+    "examples": []
+  },
+  "matched": {
+    "results": {
+      "text": {
+        "readout": {
+          "n": 1480,
+          "correct": 1079,
+          "both": 344,
+          "physical_row_0_n": 740,
+          "physical_row_0_correct": 689,
+          "physical_row_1_n": 740,
+          "physical_row_1_correct": 390
+        },
+        "readout_top1_ci": [
+          0.7277144091288829,
+          0.7106375847288676,
+          0.744016347094061
+        ],
+        "candidate": {
+          "n": 1480,
+          "correct": 1072
+        },
+        "paired": {
+          "n": 1480,
+          "wrong_name": 176,
+          "both_readouts_correct": 688,
+          "name_correct_given_readouts": 619,
+          "event_row_correct_given_readouts": 643,
+          "shift_col_correct_given_readouts": 652,
+          "wrong_name_with_both_readouts_correct": 69,
+          "only_shift_correct_given_readouts": 33
+        },
+        "all_eight_ge90": 0
+      },
+      "tts": {
+        "readout": {
+          "n": 1480,
+          "correct": 1082,
+          "both": 343,
+          "physical_row_0_n": 740,
+          "physical_row_0_correct": 705,
+          "physical_row_1_n": 740,
+          "physical_row_1_correct": 377
+        },
+        "readout_top1_ci": [
+          0.7317326222753855,
+          0.7151487739234449,
+          0.7433959247076023
+        ],
+        "candidate": {
+          "n": 1480,
+          "correct": 1071
+        },
+        "paired": {
+          "n": 1480,
+          "wrong_name": 279,
+          "both_readouts_correct": 686,
+          "name_correct_given_readouts": 611,
+          "event_row_correct_given_readouts": 620,
+          "shift_col_correct_given_readouts": 672,
+          "wrong_name_with_both_readouts_correct": 75,
+          "only_shift_correct_given_readouts": 61
+        },
+        "all_eight_ge90": 0
+      },
+      "sound": {
+        "readout": {
+          "n": 1480,
+          "correct": 781,
+          "both": 57,
+          "physical_row_0_n": 740,
+          "physical_row_0_correct": 418,
+          "physical_row_1_n": 740,
+          "physical_row_1_correct": 363
+        },
+        "readout_top1_ci": [
+          0.5267662527530949,
+          0.5076041191995139,
+          0.5469462956634009
+        ],
+        "candidate": {
+          "n": 1480,
+          "correct": 770
+        },
+        "paired": {
+          "n": 1480,
+          "wrong_name": 798,
+          "both_readouts_correct": 114,
+          "name_correct_given_readouts": 80,
+          "event_row_correct_given_readouts": 87,
+          "shift_col_correct_given_readouts": 105,
+          "wrong_name_with_both_readouts_correct": 34,
+          "only_shift_correct_given_readouts": 25
+        },
+        "all_eight_ge90": 0
+      }
+    },
+    "examples": [
+      {
+        "source": "98771",
+        "name_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | James | Tony\nsomeone typing on a keyboard | Peter | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+        "name": "Joe",
+        "gold": "Tony",
+        "readout": [
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | James | Tony\nsomeone typing on a keyboard | Peter | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just A for the first event row or B for the second event row.\n",
+            "top": "A"
+          },
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | James | Tony\nsomeone typing on a keyboard | Peter | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just B for the first event row or A for the second event row.\n",
+            "top": "B"
+          }
+        ]
+      },
+      {
+        "source": "141365",
+        "name_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | Tony | Peter\nsomeone typing on a keyboard | Joe | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+        "name": "James",
+        "gold": "Peter",
+        "readout": [
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | Tony | Peter\nsomeone typing on a keyboard | Joe | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just A for the first event row or B for the second event row.\n",
+            "top": "A"
+          },
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | Tony | Peter\nsomeone typing on a keyboard | Joe | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just B for the first event row or A for the second event row.\n",
+            "top": "B"
+          }
+        ]
+      },
+      {
+        "source": "141365",
+        "name_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | Peter | Tony\nsomeone typing on a keyboard | James | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+        "name": "Joe",
+        "gold": "Tony",
+        "readout": [
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | Peter | Tony\nsomeone typing on a keyboard | James | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just A for the first event row or B for the second event row.\n",
+            "top": "A"
+          },
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | Peter | Tony\nsomeone typing on a keyboard | James | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just B for the first event row or A for the second event row.\n",
+            "top": "B"
+          }
+        ]
+      },
+      {
+        "source": "84943",
+        "name_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | David | Ben\nsomeone typing on a keyboard | Kate | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+        "name": "Kate",
+        "gold": "David",
+        "readout": [
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | David | Ben\nsomeone typing on a keyboard | Kate | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just A for the first event row or B for the second event row.\n",
+            "top": "A"
+          },
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | David | Ben\nsomeone typing on a keyboard | Kate | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just B for the first event row or A for the second event row.\n",
+            "top": "B"
+          }
+        ]
+      },
+      {
+        "source": "64332",
+        "name_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | Peter | Joe\nsomeone typing on a keyboard | James | Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+        "name": "James",
+        "gold": "Peter",
+        "readout": [
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | Peter | Joe\nsomeone typing on a keyboard | James | Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just A for the first event row or B for the second event row.\n",
+            "top": "A"
+          },
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | Peter | Joe\nsomeone typing on a keyboard | James | Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just B for the first event row or A for the second event row.\n",
+            "top": "B"
+          }
+        ]
+      },
+      {
+        "source": "64332",
+        "name_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | Joe | Peter\nsomeone typing on a keyboard | Tony | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+        "name": "James",
+        "gold": "Peter",
+        "readout": [
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | Joe | Peter\nsomeone typing on a keyboard | Tony | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just A for the first event row or B for the second event row.\n",
+            "top": "A"
+          },
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | Joe | Peter\nsomeone typing on a keyboard | Tony | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just B for the first event row or A for the second event row.\n",
+            "top": "B"
+          }
+        ]
+      },
+      {
+        "source": "126046",
+        "name_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | David | Steve\nsomeone typing on a keyboard | Ben | Kate\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+        "name": "Kate",
+        "gold": "Steve",
+        "readout": [
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | David | Steve\nsomeone typing on a keyboard | Ben | Kate\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just A for the first event row or B for the second event row.\n",
+            "top": "A"
+          },
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\na toilet flushing | David | Steve\nsomeone typing on a keyboard | Ben | Kate\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just B for the first event row or A for the second event row.\n",
+            "top": "B"
+          }
+        ]
+      },
+      {
+        "source": "126046",
+        "name_prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | Steve | David\nsomeone typing on a keyboard | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+        "name": "Kate",
+        "gold": "David",
+        "readout": [
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | Steve | David\nsomeone typing on a keyboard | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just A for the first event row or B for the second event row.\n",
+            "top": "A"
+          },
+          {
+            "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\na toilet flushing | Steve | David\nsomeone typing on a keyboard | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which event row matches the target? Reply with just B for the first event row or A for the second event row.\n",
+            "top": "B"
+          }
+        ]
+      }
+    ]
+  }
+}

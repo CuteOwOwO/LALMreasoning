@@ -128,4 +128,9 @@
 | v123 | [event_word_reinsertion](v123_20261212_event_word_reinsertion/README.md) | v121 | 完成 | 6,208 次回填。自產描述將事件列從 48.6% 提高到 81.7%。 |
 | v124 | [recording_retest](v124_20261212_recording_retest/README.md) | v121 | 完成 | 6,208 次。同類錄音的跨表分差 r=0.43，首 token 正確率排序較弱。 |
 
-下一個實驗版本從 v125 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v125 | [in_table_recognition](v125_20261212_in_table_recognition/README.md) | v121/v123 | 完成 | 5,280 次。A/B 讀列連文字也掉到約 73%，續以自由命名診斷。 |
+| v126 | [omni_shift_table](v126_20261212_omni_shift_table/README.md) | v121/v122 | 執行中 | Omni-3B 原題本重跑。 |
+
+| v127 | [in_table_free_naming](v127_20261212_in_table_free_naming/README.md) | v121/v125 | 執行中 | 保留班表自由命名，並量同格式無表基準。 |
+
+下一個實驗版本從 v128 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

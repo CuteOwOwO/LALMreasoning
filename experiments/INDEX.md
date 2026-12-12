@@ -162,4 +162,6 @@
 
 | v148 | [choose_audio_or_caption](v148_20261212_choose_audio_or_caption/README.md) | v121/v123/v130/v140 | 完成 | 逐段選原音或自產描述未勝永遠用自產描述。 |
 
-下一個實驗版本從 v149 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v149 | [reverse_prompt_clarity](v149_20261212_reverse_prompt_clarity/README.md) | v142/v146 | 完成 | 固定原表改三種反問，文字最高 9.7%，真聲最高 28.4%。 |
+
+下一個實驗版本從 v150 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

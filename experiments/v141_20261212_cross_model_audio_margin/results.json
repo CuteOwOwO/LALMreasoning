@@ -1,0 +1,240 @@
+{
+  "n_sources": 220,
+  "n_high_both": 179,
+  "scores": {
+    "7B/sound/Omni_v126": {
+      "all": {
+        "pairwise": 0.5414141414141415,
+        "n": 990,
+        "macro_by_event_pair": 0.5414141414141415,
+        "event_pair_interval": [
+          0.4898737373737373,
+          0.591919191919192
+        ],
+        "pairwise_gain_log_odds": 0.06488563202854217,
+        "rescue_gain": null,
+        "n_rescue_pairs": 0
+      },
+      "high": {
+        "pairwise": 0.5298196948682385,
+        "n": 721,
+        "macro_by_event_pair": 0.5733301651646806,
+        "event_pair_interval": [
+          0.4977101408940233,
+          0.674936919466593
+        ],
+        "pairwise_gain_log_odds": 0.04019348093145148,
+        "rescue_gain": null,
+        "n_rescue_pairs": 0
+      }
+    },
+    "7B/text/Omni_v126": {
+      "all": {
+        "pairwise": 0.49292929292929294,
+        "n": 990,
+        "macro_by_event_pair": 0.4929292929292929,
+        "event_pair_interval": [
+          0.44239898989898985,
+          0.5373737373737374
+        ],
+        "pairwise_gain_log_odds": -0.00736399304402167,
+        "rescue_gain": null,
+        "n_rescue_pairs": 0
+      },
+      "high": {
+        "pairwise": 0.4854368932038835,
+        "n": 721,
+        "macro_by_event_pair": 0.4727547283405524,
+        "event_pair_interval": [
+          0.41426033568876813,
+          0.5259744882057045
+        ],
+        "pairwise_gain_log_odds": -0.010098691330389839,
+        "rescue_gain": null,
+        "n_rescue_pairs": 0
+      }
+    },
+    "7B/recognition/Omni_v126": {
+      "all": {
+        "pairwise": 0.5823232323232324,
+        "n": 990,
+        "macro_by_event_pair": 0.5823232323232324,
+        "event_pair_interval": [
+          0.5328282828282828,
+          0.6338383838383838
+        ],
+        "pairwise_gain_log_odds": 0.13266573628003336,
+        "rescue_gain": null,
+        "n_rescue_pairs": 0
+      },
+      "high": {
+        "pairwise": 0.5332871012482663,
+        "n": 721,
+        "macro_by_event_pair": 0.5064016297002426,
+        "event_pair_interval": [
+          0.41976380090361626,
+          0.578984764892003
+        ],
+        "pairwise_gain_log_odds": 0.05999913672118054,
+        "rescue_gain": null,
+        "n_rescue_pairs": 0
+      }
+    },
+    "7B/sound/Omni_new_table": {
+      "all": {
+        "pairwise": 0.5121212121212121,
+        "n": 990,
+        "macro_by_event_pair": 0.512121212121212,
+        "event_pair_interval": [
+          0.45757575757575747,
+          0.5595959595959595
+        ],
+        "pairwise_gain_log_odds": 0.028319327472101405,
+        "rescue_gain": 0.005555555555555556,
+        "n_rescue_pairs": 900
+      },
+      "high": {
+        "pairwise": 0.4798890429958391,
+        "n": 721,
+        "macro_by_event_pair": 0.5126602886497282,
+        "event_pair_interval": [
+          0.4433148691494997,
+          0.5848146128258327
+        ],
+        "pairwise_gain_log_odds": -0.011556929915685493,
+        "rescue_gain": -0.006156716417910448,
+        "n_rescue_pairs": 670
+      }
+    },
+    "7B/text/Omni_new_table": {
+      "all": {
+        "pairwise": 0.5060606060606061,
+        "n": 990,
+        "macro_by_event_pair": 0.506060606060606,
+        "event_pair_interval": [
+          0.45858585858585865,
+          0.5474747474747474
+        ],
+        "pairwise_gain_log_odds": -0.013100032684549068,
+        "rescue_gain": -0.02101851851851852,
+        "n_rescue_pairs": 900
+      },
+      "high": {
+        "pairwise": 0.49375866851595007,
+        "n": 721,
+        "macro_by_event_pair": 0.4547655937659119,
+        "event_pair_interval": [
+          0.34830622757127555,
+          0.5348122436070187
+        ],
+        "pairwise_gain_log_odds": -0.006921465611738968,
+        "rescue_gain": -0.014241293532338311,
+        "n_rescue_pairs": 670
+      }
+    },
+    "7B/recognition/Omni_new_table": {
+      "all": {
+        "pairwise": 0.6388888888888888,
+        "n": 990,
+        "macro_by_event_pair": 0.6388888888888888,
+        "event_pair_interval": [
+          0.5732323232323232,
+          0.701010101010101
+        ],
+        "pairwise_gain_log_odds": 0.11601165393725976,
+        "rescue_gain": 0.04615740740740741,
+        "n_rescue_pairs": 900
+      },
+      "high": {
+        "pairwise": 0.5901525658807212,
+        "n": 721,
+        "macro_by_event_pair": 0.589967201273478,
+        "event_pair_interval": [
+          0.5275701782247548,
+          0.6589023760900283
+        ],
+        "pairwise_gain_log_odds": 0.060829280904932136,
+        "rescue_gain": 0.023258706467661695,
+        "n_rescue_pairs": 670
+      }
+    },
+    "Omni/sound/Omni_new_table": {
+      "all": {
+        "pairwise": 0.6898989898989899,
+        "n": 990,
+        "macro_by_event_pair": 0.6898989898989899,
+        "event_pair_interval": [
+          0.6353535353535353,
+          0.7373737373737375
+        ],
+        "pairwise_gain_log_odds": 0.14871893995308477,
+        "rescue_gain": 0.05675925925925925,
+        "n_rescue_pairs": 900
+      },
+      "high": {
+        "pairwise": 0.6643550624133149,
+        "n": 721,
+        "macro_by_event_pair": 0.66207735260602,
+        "event_pair_interval": [
+          0.6058760184914385,
+          0.7177758064838105
+        ],
+        "pairwise_gain_log_odds": 0.0995182091507277,
+        "rescue_gain": 0.039863184079601995,
+        "n_rescue_pairs": 670
+      }
+    },
+    "Omni/text/Omni_new_table": {
+      "all": {
+        "pairwise": 0.5050505050505051,
+        "n": 990,
+        "macro_by_event_pair": 0.505050505050505,
+        "event_pair_interval": [
+          0.4656565656565656,
+          0.5393939393939393
+        ],
+        "pairwise_gain_log_odds": 0.005519155945682397,
+        "rescue_gain": 0.003981481481481481,
+        "n_rescue_pairs": 900
+      },
+      "high": {
+        "pairwise": 0.49791955617198336,
+        "n": 721,
+        "macro_by_event_pair": 0.5359628690679483,
+        "event_pair_interval": [
+          0.4643100673881885,
+          0.6399385864667652
+        ],
+        "pairwise_gain_log_odds": -0.015919429116913866,
+        "rescue_gain": 0.002549751243781094,
+        "n_rescue_pairs": 670
+      }
+    },
+    "Omni/recognition/Omni_new_table": {
+      "all": {
+        "pairwise": 0.7383838383838384,
+        "n": 990,
+        "macro_by_event_pair": 0.7383838383838384,
+        "event_pair_interval": [
+          0.6782828282828284,
+          0.7909090909090909
+        ],
+        "pairwise_gain_log_odds": 0.17606383919530982,
+        "rescue_gain": 0.06185185185185185,
+        "n_rescue_pairs": 900
+      },
+      "high": {
+        "pairwise": 0.6768377253814147,
+        "n": 721,
+        "macro_by_event_pair": 0.6567900767409629,
+        "event_pair_interval": [
+          0.5845693838638915,
+          0.7246571655808388
+        ],
+        "pairwise_gain_log_odds": 0.1152443047833225,
+        "rescue_gain": 0.032400497512437815,
+        "n_rescue_pairs": 670
+      }
+    }
+  }
+}

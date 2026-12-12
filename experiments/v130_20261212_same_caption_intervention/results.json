@@ -1,0 +1,426 @@
+{
+  "arms": {
+    "direct/borrowed_concept": {
+      "row_accuracy": 0.7770618556701031,
+      "top_name_accuracy": 0.47036082474226804,
+      "row_log_odds": 1.794484437182533,
+      "n": 776
+    },
+    "direct/borrowed_matched": {
+      "row_accuracy": 0.9626288659793815,
+      "top_name_accuracy": 0.6365979381443299,
+      "row_log_odds": 4.074104636613547,
+      "n": 776
+    },
+    "direct/gold": {
+      "row_accuracy": 0.8891752577319587,
+      "top_name_accuracy": 0.6301546391752577,
+      "row_log_odds": 2.3229988485884348,
+      "n": 776
+    },
+    "direct/natural_concept": {
+      "row_accuracy": 0.9213917525773195,
+      "top_name_accuracy": 0.625,
+      "row_log_odds": 3.3839421459614907,
+      "n": 776
+    },
+    "direct/natural_matched": {
+      "row_accuracy": 0.9213917525773195,
+      "top_name_accuracy": 0.625,
+      "row_log_odds": 3.3839421459614907,
+      "n": 776
+    },
+    "direct/neutral": {
+      "row_accuracy": 0.5695876288659794,
+      "top_name_accuracy": 0.43170103092783507,
+      "row_log_odds": 0.6396215600668339,
+      "n": 776
+    },
+    "direct/novel_concept": {
+      "row_accuracy": 0.7358247422680413,
+      "top_name_accuracy": 0.44716494845360827,
+      "row_log_odds": 1.6595997315019548,
+      "n": 776
+    },
+    "direct/novel_matched": {
+      "row_accuracy": 0.8724226804123711,
+      "top_name_accuracy": 0.5025773195876289,
+      "row_log_odds": 3.1554681123900226,
+      "n": 776
+    },
+    "direct/self_only": {
+      "row_accuracy": 0.8221649484536082,
+      "top_name_accuracy": 0.5902061855670103,
+      "row_log_odds": 1.8367354215366831,
+      "n": 776
+    },
+    "direct/self_plus_sound": {
+      "row_accuracy": 0.7461340206185567,
+      "top_name_accuracy": 0.520618556701031,
+      "row_log_odds": 1.6079623346654344,
+      "n": 776
+    },
+    "direct/sound": {
+      "row_accuracy": 0.5966494845360825,
+      "top_name_accuracy": 0.46005154639175255,
+      "row_log_odds": 0.6238314130711189,
+      "n": 776
+    },
+    "opposite/borrowed_concept": {
+      "row_accuracy": 0.42396907216494845,
+      "top_name_accuracy": 0.25,
+      "row_log_odds": -0.2671512843278727,
+      "n": 776
+    },
+    "opposite/borrowed_matched": {
+      "row_accuracy": 0.3711340206185567,
+      "top_name_accuracy": 0.21649484536082475,
+      "row_log_odds": -0.7338064057928467,
+      "n": 776
+    },
+    "opposite/gold": {
+      "row_accuracy": 0.4896907216494845,
+      "top_name_accuracy": 0.31829896907216493,
+      "row_log_odds": -0.11601089092546463,
+      "n": 776
+    },
+    "opposite/natural_concept": {
+      "row_accuracy": 0.4484536082474227,
+      "top_name_accuracy": 0.30670103092783507,
+      "row_log_odds": -0.11488334494511716,
+      "n": 776
+    },
+    "opposite/natural_matched": {
+      "row_accuracy": 0.4484536082474227,
+      "top_name_accuracy": 0.30670103092783507,
+      "row_log_odds": -0.11488334494511716,
+      "n": 776
+    },
+    "opposite/neutral": {
+      "row_accuracy": 0.5115979381443299,
+      "top_name_accuracy": 0.3402061855670103,
+      "row_log_odds": 0.010087960288987447,
+      "n": 776
+    },
+    "opposite/novel_concept": {
+      "row_accuracy": 0.5193298969072165,
+      "top_name_accuracy": 0.2860824742268041,
+      "row_log_odds": 0.16935229180239017,
+      "n": 776
+    },
+    "opposite/novel_matched": {
+      "row_accuracy": 0.5051546391752577,
+      "top_name_accuracy": 0.28737113402061853,
+      "row_log_odds": 0.0662364730254889,
+      "n": 776
+    },
+    "opposite/self_only": {
+      "row_accuracy": 0.4793814432989691,
+      "top_name_accuracy": 0.32087628865979384,
+      "row_log_odds": -0.10738117396027072,
+      "n": 776
+    },
+    "opposite/self_plus_sound": {
+      "row_accuracy": 0.4574742268041237,
+      "top_name_accuracy": 0.32603092783505155,
+      "row_log_odds": -0.29100412755576294,
+      "n": 776
+    },
+    "opposite/sound": {
+      "row_accuracy": 0.5180412371134021,
+      "top_name_accuracy": 0.34536082474226804,
+      "row_log_odds": 0.02181309343556422,
+      "n": 776
+    }
+  },
+  "same_caption": {
+    "n_groups": 37,
+    "n_sources": 148,
+    "matches": {
+      "door_wood_knock/Someone knocking on a door": [
+        "120218",
+        "188878",
+        "261068"
+      ],
+      "coughing/a cough": [
+        "108017",
+        "142604",
+        "155650",
+        "207681",
+        "211197",
+        "251489",
+        "85292"
+      ],
+      "coughing/cough and throat clearing": [
+        "208761",
+        "87799"
+      ],
+      "keyboard_typing/Typing on a keyboard": [
+        "144120",
+        "172742",
+        "181707",
+        "185613",
+        "216131",
+        "222894",
+        "234923",
+        "244178",
+        "99796"
+      ],
+      "toilet_flush/A toilet is being flushed": [
+        "100018",
+        "141365",
+        "197913",
+        "64332"
+      ],
+      "toilet_flush/A toilet flushing": [
+        "108791",
+        "123680",
+        "84943",
+        "98771"
+      ],
+      "dog/a dog barks": [
+        "117271",
+        "9032"
+      ],
+      "laughing/human voice laughing": [
+        "126113",
+        "133674",
+        "167571",
+        "244526"
+      ],
+      "dog/A dog barks continuously": [
+        "114587",
+        "136288",
+        "184575",
+        "213855"
+      ],
+      "laughing/laughter": [
+        "155670",
+        "263775",
+        "79769"
+      ],
+      "dog/A dog barking": [
+        "199261",
+        "217158"
+      ],
+      "sneezing/a sneeze": [
+        "109505",
+        "141684",
+        "142605",
+        "156558",
+        "156844",
+        "184434",
+        "185619",
+        "221518",
+        "221593",
+        "82538"
+      ],
+      "glass_breaking/A glass breaking": [
+        "173607",
+        "203373",
+        "204123"
+      ],
+      "glass_breaking/Glass breaking": [
+        "203374",
+        "203375",
+        "260434"
+      ],
+      "thunderstorm/A thunderstorm": [
+        "103050",
+        "104105",
+        "124600",
+        "125070",
+        "156993",
+        "161519",
+        "165813",
+        "195557",
+        "39441",
+        "39443"
+      ],
+      "car_horn/a car honk": [
+        "153057",
+        "175855",
+        "179860",
+        "54086"
+      ],
+      "frog/A frog croaking": [
+        "154793",
+        "32834"
+      ],
+      "frog/a frog croaking": [
+        "130584",
+        "52789"
+      ],
+      "frog/Frog croaking": [
+        "102908",
+        "189795",
+        "237499",
+        "70962",
+        "99193",
+        "99644"
+      ],
+      "sea_waves/Waves crash against shoreline": [
+        "166422",
+        "195497"
+      ],
+      "cat/a cat meowing": [
+        "133047",
+        "146965",
+        "149940",
+        "177614",
+        "69131",
+        "82274",
+        "95695"
+      ],
+      "crackling_fire/A fire crackles": [
+        "189237",
+        "28314",
+        "30322"
+      ],
+      "crackling_fire/a fire crackles": [
+        "104632",
+        "158476",
+        "164661",
+        "170247",
+        "182368",
+        "193473",
+        "61311"
+      ],
+      "cat/A cat meowing": [
+        "83934",
+        "95694"
+      ],
+      "rain/Water flows and falls": [
+        "142006",
+        "73027"
+      ],
+      "clapping/A crowd applauding": [
+        "177082",
+        "177083",
+        "189828",
+        "189838",
+        "249937"
+      ],
+      "crying_baby/a baby cries": [
+        "151080",
+        "151081",
+        "152007",
+        "167077",
+        "185575",
+        "59579"
+      ],
+      "clapping/a person clapping": [
+        "130330",
+        "76408"
+      ],
+      "crying_baby/A baby crying": [
+        "66637",
+        "80482"
+      ],
+      "chirping_birds/Birds chirping": [
+        "108761",
+        "182795"
+      ],
+      "snoring/a person snoring": [
+        "151557",
+        "180337",
+        "183882",
+        "197454",
+        "52001"
+      ],
+      "chirping_birds/Birds chirping and singing": [
+        "155583",
+        "155584",
+        "223127",
+        "243459"
+      ],
+      "snoring/a person sniffing": [
+        "184237",
+        "234145",
+        "236288"
+      ],
+      "sheep/Sheep bleating": [
+        "110614",
+        "119161",
+        "140199",
+        "188703",
+        "196671",
+        "61635"
+      ],
+      "cow/Cattle mooing": [
+        "126358",
+        "181955"
+      ],
+      "sheep/Sheep crying out": [
+        "182508",
+        "250864"
+      ],
+      "sheep/Sheep crying": [
+        "196672",
+        "197408"
+      ]
+    },
+    "outcomes": {
+      "direct/gold": {
+        "mean_abs_delta": 0.0,
+        "row_disagreement": 0.0,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      },
+      "direct/neutral": {
+        "mean_abs_delta": 0.32403899265457814,
+        "row_disagreement": 0.03453028938848266,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      },
+      "direct/self_only": {
+        "mean_abs_delta": 0.0,
+        "row_disagreement": 0.0,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      },
+      "direct/self_plus_sound": {
+        "mean_abs_delta": 0.2999139331519883,
+        "row_disagreement": 0.020507066462948816,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      },
+      "direct/sound": {
+        "mean_abs_delta": 0.34122788114949953,
+        "row_disagreement": 0.05249549314675365,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      },
+      "opposite/gold": {
+        "mean_abs_delta": 0.0,
+        "row_disagreement": 0.0,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      },
+      "opposite/neutral": {
+        "mean_abs_delta": 0.24715079702339673,
+        "row_disagreement": 0.03378414302784051,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      },
+      "opposite/self_only": {
+        "mean_abs_delta": 0.0,
+        "row_disagreement": 0.0,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      },
+      "opposite/self_plus_sound": {
+        "mean_abs_delta": 0.23828354864144607,
+        "row_disagreement": 0.0691275373785878,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      },
+      "opposite/sound": {
+        "mean_abs_delta": 0.26522752747320977,
+        "row_disagreement": 0.03923405026346202,
+        "n_concepts": 21,
+        "n_prompt_pairs": 1288
+      }
+    }
+  }
+}

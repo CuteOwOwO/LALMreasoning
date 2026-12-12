@@ -165,6 +165,6 @@
 | v149 | [reverse_prompt_clarity](v149_20261212_reverse_prompt_clarity/README.md) | v142/v146 | 完成 | 固定原表改三種反問，文字最高 9.7%，真聲最高 28.4%。 |
 
 | v150 | [seven_b_rule_format](v150_20261212_seven_b_rule_format/README.md) | v121/v126/v147 | 完成 | 真聲 46.0% → 67.2%，文字 74.9% → 100%，音訊落差仍在。 |
-| v151 | [rule_format_controls](v151_20261212_rule_format_controls/README.md) | v147/v150 | 執行中 | 交叉規則位置、選欄與自然語言條件。 |
+| v151 | [rule_format_controls](v151_20261212_rule_format_controls/README.md) | v147/v150 | 完成 | 規則前置對兩模型方向相反；單欄與條件句效果可分開。 |
 
 下一個實驗版本從 v152 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

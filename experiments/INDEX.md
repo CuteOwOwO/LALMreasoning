@@ -190,4 +190,9 @@
 | v165 | [electronic_feature_transfer](v165_20261213_electronic_feature_transfer/README.md) | v164/v162/v160 | 完成 | 留出 24 對，直接比 78.1%，提示數聲 63.5%，模型自產屬性記號 95.8%；原音配對排序 97.9%。 |
 | v166 | [feature_in_shared_context](v166_20261213_feature_in_shared_context/README.md) | v165 | 未啟動 | v165 原音超過預設 75% 上限，保留同前綴定位設計。 |
 
-下一個實驗版本從 v167 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v167 | [crossmodal_source_dependence](v167_20261213_crossmodal_source_dependence/README.md) | v123/v159/v165 | 完成 | 四種載體下只換來源 ID。辨詞全對，純文字與來源診斷未過門檻。 |
+| v168 | [deduplication_controls](v168_20261213_deduplication_controls/README.md) | v167 | 完成 | 精確文字＋整數規則仍失敗。強報告在末端時，獨立臂兩載體均 0%。 |
+| v169 | [decision_profile](v169_20261213_decision_profile/README.md) | v121/v126/v128/v137/v148 | 完成 | 新事件類別上依成本選模態未達門檻。解碼器讀取已知班別後收益為零。 |
+| v170 | [boundary_transfer](v170_20261213_boundary_transfer/README.md) | v159/v161/v165 | 完成 | 臨時分類可用，三個房間詞聲來源條件皆 64/64。 |
+
+下一個實驗版本從 v171 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

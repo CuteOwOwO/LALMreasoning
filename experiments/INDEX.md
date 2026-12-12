@@ -202,4 +202,6 @@
 | v174 | [acoustic_update_transfer](v174_20261213_acoustic_update_transfer/README.md) | v170/v173 | 完成 | 同裝置、更新範圍交叉；兩載體皆 75% 但四格全對為零。 |
 | v175 | [deterministic_update_witness](v175_20261213_deterministic_update_witness/README.md) | v174 | 完成 | 補齊規則與無校準對照，固定保留舊值策略仍在。 |
 
-下一個實驗版本從 v176 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v176 | [update_component_checks](v176_20261213_update_component_checks/README.md) | v175 | 完成 | 拆問共用關係與明示關係後更新，兩個組件皆未過門檻。 |
+
+下一個實驗版本從 v177 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

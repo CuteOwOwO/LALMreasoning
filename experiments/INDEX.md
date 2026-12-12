@@ -120,5 +120,8 @@
 | v116 | [broad_spoken_question_replication](v116_20261212_broad_spoken_question_replication/README.md) | v098/v099 | 完成 | 220 段新來源；文字目標優勢打字 3.30 點，兩 TTS 聲線 4.15／2.78 點。 |
 | v117 | [spoken_composition_single_tokens](v117_20261212_spoken_composition_single_tokens/README.md) | v115 | 完成 | 修正單 token 姓名後完成兩步題；純文字 65.91%。 |
 | v118 | [spoken_question_on_position_failures](v118_20261212_spoken_question_on_position_failures/README.md) | v093/v099 | 完成 | 含人名選項的同稿語音問句，兩聲線對首列的影響隨姓名組而變。 |
+| v119 | [qwen2_audio_rule_transfer](v119_20261212_qwen2_audio_rule_transfer/README.md) | v097–100/v109/v112 | 依使用者要求暫停 | 7B 三路直查、反問及前言交叉。 |
+| v120 | [omni_instruction_control](v120_20261212_omni_instruction_control/README.md) | v112/v119 | 依使用者要求暫停 | 3B 補齊同題前言及 TTS 對照。 |
+| v121 | [shift_table_error_analysis](v121_20261212_shift_table_error_analysis/README.md) | v112/v116/v119 | 完成 | 220 段、7,480 次。高辨識真聲多錯事件而保留班別，換列常留物理首列。 |
 
-下一個實驗版本從 v119 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v122 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

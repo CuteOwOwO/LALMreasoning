@@ -1,0 +1,4167 @@
+{
+  "manifest": "9cfab1c2a646b6f1b400b1e3ddbe3628fbe98e18387879a8cb8c428b8ec3a386",
+  "responses": 7480,
+  "cohorts": {
+    "all": 220,
+    "recognized": 194,
+    "matched": 185
+  },
+  "recognition": {
+    "text": {
+      "total": 440,
+      "candidate_correct": 440,
+      "full_vocab_correct": 440
+    },
+    "tts": {
+      "total": 440,
+      "candidate_correct": 437,
+      "full_vocab_correct": 437
+    },
+    "sound": {
+      "total": 440,
+      "candidate_correct": 430,
+      "full_vocab_correct": 430
+    }
+  },
+  "top1": {
+    "all": {
+      "cells": {
+        "text": {
+          "correct": 1553,
+          "both_wrong": 38,
+          "event_only": 100,
+          "shift_only": 68,
+          "outside": 1
+        },
+        "tts": {
+          "correct": 1413,
+          "both_wrong": 29,
+          "shift_only": 254,
+          "event_only": 64
+        },
+        "sound": {
+          "event_only": 108,
+          "both_wrong": 104,
+          "correct": 806,
+          "shift_only": 741,
+          "outside": 1
+        },
+        "silence": {
+          "row_0": 692,
+          "row_1": 188
+        }
+      },
+      "paired": {
+        "text/switch_event": {
+          "total": 880,
+          "mapped": 879,
+          "both_event_rows_correct": 773,
+          "same_row": 106
+        },
+        "text/swap_row_order": {
+          "total": 880,
+          "mapped": 879,
+          "same_event_row": 793,
+          "same_physical_row": 86,
+          "both_event_rows_correct": 783,
+          "both_last_row": 41,
+          "both_first_row": 45,
+          "mapped_with_error": 180,
+          "same_event_row_given_error": 94,
+          "both_event_rows_correct_given_error": 84,
+          "both_last_row_given_error": 41,
+          "both_first_row_given_error": 45
+        },
+        "text/switch_shift": {
+          "total": 880,
+          "mapped": 879,
+          "both_correct": 676,
+          "both_shift_columns_correct": 741,
+          "same_shift_column": 138
+        },
+        "text/swap_column_order": {
+          "total": 880,
+          "mapped": 879,
+          "same_semantic_column": 783,
+          "both_shift_columns_correct": 762
+        },
+        "tts/switch_event": {
+          "total": 880,
+          "mapped": 880,
+          "both_event_rows_correct": 597,
+          "same_row": 283
+        },
+        "tts/swap_row_order": {
+          "total": 880,
+          "mapped": 880,
+          "same_event_row": 713,
+          "same_physical_row": 167,
+          "both_event_rows_correct": 655,
+          "both_last_row": 28,
+          "both_first_row": 139,
+          "mapped_with_error": 281,
+          "same_event_row_given_error": 114,
+          "both_event_rows_correct_given_error": 56,
+          "both_last_row_given_error": 28,
+          "both_first_row_given_error": 139
+        },
+        "tts/switch_shift": {
+          "total": 880,
+          "mapped": 880,
+          "both_correct": 567,
+          "both_shift_columns_correct": 787,
+          "same_shift_column": 93
+        },
+        "tts/swap_column_order": {
+          "total": 880,
+          "mapped": 880,
+          "same_semantic_column": 801,
+          "both_shift_columns_correct": 794
+        },
+        "sound/switch_event": {
+          "total": 880,
+          "mapped": 879,
+          "both_event_rows_correct": 58,
+          "same_row": 797
+        },
+        "sound/swap_row_order": {
+          "total": 880,
+          "mapped": 879,
+          "same_event_row": 399,
+          "same_physical_row": 480,
+          "both_event_rows_correct": 217,
+          "both_last_row": 5,
+          "both_first_row": 475,
+          "mapped_with_error": 693,
+          "same_event_row_given_error": 213,
+          "both_event_rows_correct_given_error": 31,
+          "both_last_row_given_error": 5,
+          "both_first_row_given_error": 475
+        },
+        "sound/switch_shift": {
+          "total": 880,
+          "mapped": 879,
+          "both_correct": 199,
+          "both_shift_columns_correct": 667,
+          "same_shift_column": 212
+        },
+        "sound/swap_column_order": {
+          "total": 880,
+          "mapped": 879,
+          "same_semantic_column": 739,
+          "both_shift_columns_correct": 703
+        },
+        "silence/swap_row_order": {
+          "total": 440,
+          "mapped": 440,
+          "same_event_row": 188,
+          "same_physical_row": 252,
+          "both_last_row": 0,
+          "both_first_row": 252
+        }
+      },
+      "positions": {
+        "text": {
+          "row_0": 884,
+          "col_0": 883,
+          "col_1": 876,
+          "row_1": 875
+        },
+        "tts": {
+          "row_0": 991,
+          "col_0": 867,
+          "col_1": 893,
+          "row_1": 769
+        },
+        "sound": {
+          "row_0": 1350,
+          "col_1": 961,
+          "col_0": 798,
+          "row_1": 409
+        },
+        "silence": {
+          "row_0": 692,
+          "col_1": 482,
+          "col_0": 398,
+          "row_1": 188
+        }
+      },
+      "by_gold_row": {
+        "text/gold_row_0": {
+          "correct": 801,
+          "event_only": 28,
+          "shift_only": 37,
+          "both_wrong": 14
+        },
+        "tts/gold_row_0": {
+          "correct": 781,
+          "event_only": 13,
+          "shift_only": 81,
+          "both_wrong": 5
+        },
+        "sound/gold_row_0": {
+          "event_only": 75,
+          "correct": 617,
+          "shift_only": 164,
+          "both_wrong": 23,
+          "outside": 1
+        },
+        "text/gold_row_1": {
+          "both_wrong": 24,
+          "correct": 752,
+          "event_only": 72,
+          "shift_only": 31,
+          "outside": 1
+        },
+        "tts/gold_row_1": {
+          "both_wrong": 24,
+          "correct": 632,
+          "shift_only": 173,
+          "event_only": 51
+        },
+        "sound/gold_row_1": {
+          "both_wrong": 81,
+          "shift_only": 577,
+          "correct": 189,
+          "event_only": 33
+        }
+      },
+      "differences": {
+        "sound_minus_text/correct": [
+          -0.4244318181818182,
+          -0.45965909090909096,
+          -0.3914772727272728
+        ],
+        "sound_minus_text/event_only": [
+          0.004545454545454546,
+          -0.017613636363636363,
+          0.027840909090909093
+        ],
+        "sound_minus_text/shift_only": [
+          0.38238636363636364,
+          0.3636363636363636,
+          0.402840909090909
+        ],
+        "sound_minus_text/both_wrong": [
+          0.0375,
+          0.02329545454545455,
+          0.05397727272727273
+        ],
+        "sound_minus_text/outside": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sound_minus_text/event_row_correct": [
+          -0.4198863636363636,
+          -0.44090909090909086,
+          -0.39943181818181817
+        ],
+        "sound_minus_text/shift_col_correct": [
+          -0.042045454545454546,
+          -0.07727272727272727,
+          -0.010227272727272741
+        ],
+        "sound_minus_tts/correct": [
+          -0.34488636363636366,
+          -0.3755681818181818,
+          -0.31420454545454546
+        ],
+        "sound_minus_tts/event_only": [
+          0.025,
+          0.007386363636363635,
+          0.04261363636363636
+        ],
+        "sound_minus_tts/shift_only": [
+          0.2767045454545455,
+          0.24886363636363643,
+          0.30284090909090916
+        ],
+        "sound_minus_tts/both_wrong": [
+          0.04261363636363637,
+          0.02670454545454546,
+          0.0596590909090909
+        ],
+        "sound_minus_tts/outside": [
+          0.0005681818181818183,
+          0.0,
+          0.001704545454545455
+        ],
+        "sound_minus_tts/event_row_correct": [
+          -0.31988636363636364,
+          -0.3482954545454545,
+          -0.28750000000000003
+        ],
+        "sound_minus_tts/shift_col_correct": [
+          -0.06818181818181819,
+          -0.09772727272727275,
+          -0.039772727272727286
+        ],
+        "text_minus_silence/first_row_twice": [
+          -0.5220655926352129,
+          -0.5613636363636364,
+          -0.4839039125431531
+        ],
+        "tts_minus_silence/first_row_twice": [
+          -0.4147727272727273,
+          -0.45454545454545453,
+          -0.3795454545454545
+        ],
+        "sound_minus_silence/first_row_twice": [
+          -0.03170310701956272,
+          -0.0659090909090909,
+          0.00818469505178366
+        ]
+      },
+      "pair_counts": {
+        "0/silence": {
+          "row_0": 67,
+          "row_1": 13
+        },
+        "0/sound": {
+          "event_only": 3,
+          "both_wrong": 3,
+          "correct": 90,
+          "shift_only": 64
+        },
+        "0/text": {
+          "correct": 144,
+          "both_wrong": 1,
+          "event_only": 11,
+          "shift_only": 4
+        },
+        "0/tts": {
+          "correct": 141,
+          "both_wrong": 2,
+          "shift_only": 11,
+          "event_only": 6
+        },
+        "1/silence": {
+          "row_0": 64,
+          "row_1": 16
+        },
+        "1/sound": {
+          "correct": 78,
+          "shift_only": 69,
+          "both_wrong": 6,
+          "event_only": 7
+        },
+        "1/text": {
+          "correct": 133,
+          "event_only": 13,
+          "shift_only": 11,
+          "both_wrong": 3
+        },
+        "1/tts": {
+          "correct": 130,
+          "shift_only": 18,
+          "event_only": 11,
+          "both_wrong": 1
+        },
+        "10/silence": {
+          "row_0": 61,
+          "row_1": 19
+        },
+        "10/sound": {
+          "correct": 60,
+          "shift_only": 65,
+          "event_only": 19,
+          "both_wrong": 16
+        },
+        "10/text": {
+          "correct": 149,
+          "shift_only": 6,
+          "event_only": 5
+        },
+        "10/tts": {
+          "correct": 125,
+          "event_only": 6,
+          "shift_only": 28,
+          "both_wrong": 1
+        },
+        "2/silence": {
+          "row_0": 57,
+          "row_1": 23
+        },
+        "2/sound": {
+          "event_only": 8,
+          "both_wrong": 11,
+          "correct": 80,
+          "shift_only": 60,
+          "outside": 1
+        },
+        "2/text": {
+          "event_only": 11,
+          "correct": 144,
+          "both_wrong": 3,
+          "outside": 1,
+          "shift_only": 1
+        },
+        "2/tts": {
+          "event_only": 8,
+          "correct": 139,
+          "shift_only": 11,
+          "both_wrong": 2
+        },
+        "3/silence": {
+          "row_0": 61,
+          "row_1": 19
+        },
+        "3/sound": {
+          "event_only": 11,
+          "shift_only": 67,
+          "correct": 68,
+          "both_wrong": 14
+        },
+        "3/text": {
+          "correct": 141,
+          "both_wrong": 4,
+          "shift_only": 6,
+          "event_only": 9
+        },
+        "3/tts": {
+          "correct": 133,
+          "shift_only": 19,
+          "event_only": 7,
+          "both_wrong": 1
+        },
+        "4/silence": {
+          "row_0": 65,
+          "row_1": 15
+        },
+        "4/sound": {
+          "correct": 68,
+          "shift_only": 71,
+          "both_wrong": 8,
+          "event_only": 13
+        },
+        "4/text": {
+          "correct": 136,
+          "event_only": 10,
+          "shift_only": 9,
+          "both_wrong": 5
+        },
+        "4/tts": {
+          "correct": 111,
+          "event_only": 8,
+          "shift_only": 37,
+          "both_wrong": 4
+        },
+        "5/silence": {
+          "row_0": 65,
+          "row_1": 15
+        },
+        "5/sound": {
+          "event_only": 11,
+          "both_wrong": 10,
+          "correct": 68,
+          "shift_only": 71
+        },
+        "5/text": {
+          "correct": 143,
+          "event_only": 9,
+          "both_wrong": 4,
+          "shift_only": 4
+        },
+        "5/tts": {
+          "correct": 123,
+          "shift_only": 28,
+          "event_only": 6,
+          "both_wrong": 3
+        },
+        "6/silence": {
+          "row_0": 64,
+          "row_1": 16
+        },
+        "6/sound": {
+          "correct": 74,
+          "shift_only": 73,
+          "both_wrong": 7,
+          "event_only": 6
+        },
+        "6/text": {
+          "correct": 143,
+          "event_only": 12,
+          "both_wrong": 4,
+          "shift_only": 1
+        },
+        "6/tts": {
+          "correct": 119,
+          "event_only": 4,
+          "shift_only": 34,
+          "both_wrong": 3
+        },
+        "7/silence": {
+          "row_0": 66,
+          "row_1": 14
+        },
+        "7/sound": {
+          "correct": 76,
+          "shift_only": 68,
+          "event_only": 9,
+          "both_wrong": 7
+        },
+        "7/text": {
+          "correct": 143,
+          "shift_only": 12,
+          "event_only": 1,
+          "both_wrong": 4
+        },
+        "7/tts": {
+          "correct": 121,
+          "shift_only": 36,
+          "both_wrong": 3
+        },
+        "8/silence": {
+          "row_1": 20,
+          "row_0": 60
+        },
+        "8/sound": {
+          "shift_only": 62,
+          "correct": 75,
+          "event_only": 10,
+          "both_wrong": 13
+        },
+        "8/text": {
+          "correct": 136,
+          "event_only": 10,
+          "shift_only": 10,
+          "both_wrong": 4
+        },
+        "8/tts": {
+          "correct": 141,
+          "shift_only": 14,
+          "both_wrong": 2,
+          "event_only": 3
+        },
+        "9/silence": {
+          "row_1": 18,
+          "row_0": 62
+        },
+        "9/sound": {
+          "shift_only": 71,
+          "correct": 69,
+          "both_wrong": 9,
+          "event_only": 11
+        },
+        "9/text": {
+          "correct": 141,
+          "shift_only": 4,
+          "event_only": 9,
+          "both_wrong": 6
+        },
+        "9/tts": {
+          "correct": 130,
+          "shift_only": 18,
+          "event_only": 5,
+          "both_wrong": 7
+        }
+      },
+      "pair_margin": {
+        "0/sound": 0.21796875,
+        "0/text": 3.682421875,
+        "0/tts": 3.6765625,
+        "1/sound": -0.08671875,
+        "1/text": 3.15078125,
+        "1/tts": 3.25078125,
+        "10/sound": -0.53125,
+        "10/text": 3.32578125,
+        "10/tts": 1.91953125,
+        "2/sound": -0.108984375,
+        "2/text": 3.280859375,
+        "2/tts": 3.1703125,
+        "3/sound": -0.471484375,
+        "3/text": 2.913671875,
+        "3/tts": 3.2625,
+        "4/sound": -0.669140625,
+        "4/text": 2.94453125,
+        "4/tts": 1.9265625,
+        "5/sound": -0.562890625,
+        "5/text": 3.059375,
+        "5/tts": 2.265234375,
+        "6/sound": -0.550390625,
+        "6/text": 3.2,
+        "6/tts": 2.225,
+        "7/sound": -0.48828125,
+        "7/text": 2.71484375,
+        "7/tts": 2.40078125,
+        "8/sound": -0.317578125,
+        "8/text": 3.126171875,
+        "8/tts": 3.19765625,
+        "9/sound": -0.575390625,
+        "9/text": 3.4390625,
+        "9/tts": 3.141796875
+      },
+      "switch_event_log_odds": {
+        "text": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            8.45050352264948,
+            7.947247156590922,
+            8.940386702069285
+          ]
+        },
+        "tts": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            6.7533716029726945,
+            5.829234485708873,
+            7.647520548271854
+          ]
+        },
+        "sound": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            0.3287878123668972,
+            0.055981369009552445,
+            0.6537769244067251
+          ]
+        }
+      },
+      "examples": [],
+      "first_row_examples": []
+    },
+    "recognized": {
+      "cells": {
+        "text": {
+          "correct": 1363,
+          "both_wrong": 32,
+          "event_only": 95,
+          "shift_only": 61,
+          "outside": 1
+        },
+        "tts": {
+          "correct": 1252,
+          "both_wrong": 25,
+          "shift_only": 216,
+          "event_only": 59
+        },
+        "sound": {
+          "event_only": 89,
+          "both_wrong": 92,
+          "correct": 716,
+          "shift_only": 654,
+          "outside": 1
+        },
+        "silence": {
+          "row_0": 692,
+          "row_1": 188
+        }
+      },
+      "paired": {
+        "text/switch_event": {
+          "total": 680,
+          "mapped": 679,
+          "both_event_rows_correct": 598,
+          "same_row": 81
+        },
+        "text/swap_row_order": {
+          "total": 776,
+          "mapped": 775,
+          "same_event_row": 702,
+          "same_physical_row": 73,
+          "both_event_rows_correct": 692,
+          "both_last_row": 39,
+          "both_first_row": 34,
+          "mapped_with_error": 162,
+          "same_event_row_given_error": 89,
+          "both_event_rows_correct_given_error": 79,
+          "both_last_row_given_error": 39,
+          "both_first_row_given_error": 34
+        },
+        "text/switch_shift": {
+          "total": 776,
+          "mapped": 775,
+          "both_correct": 588,
+          "both_shift_columns_correct": 648,
+          "same_shift_column": 127
+        },
+        "text/swap_column_order": {
+          "total": 776,
+          "mapped": 775,
+          "same_semantic_column": 688,
+          "both_shift_columns_correct": 668
+        },
+        "tts/switch_event": {
+          "total": 680,
+          "mapped": 680,
+          "both_event_rows_correct": 481,
+          "same_row": 199
+        },
+        "tts/swap_row_order": {
+          "total": 776,
+          "mapped": 776,
+          "same_event_row": 637,
+          "same_physical_row": 139,
+          "both_event_rows_correct": 586,
+          "both_last_row": 24,
+          "both_first_row": 115,
+          "mapped_with_error": 243,
+          "same_event_row_given_error": 104,
+          "both_event_rows_correct_given_error": 53,
+          "both_last_row_given_error": 24,
+          "both_first_row_given_error": 115
+        },
+        "tts/switch_shift": {
+          "total": 776,
+          "mapped": 776,
+          "both_correct": 503,
+          "both_shift_columns_correct": 692,
+          "same_shift_column": 84
+        },
+        "tts/swap_column_order": {
+          "total": 776,
+          "mapped": 776,
+          "same_semantic_column": 706,
+          "both_shift_columns_correct": 699
+        },
+        "sound/switch_event": {
+          "total": 680,
+          "mapped": 680,
+          "both_event_rows_correct": 46,
+          "same_row": 614
+        },
+        "sound/swap_row_order": {
+          "total": 776,
+          "mapped": 775,
+          "same_event_row": 352,
+          "same_physical_row": 423,
+          "both_event_rows_correct": 191,
+          "both_last_row": 4,
+          "both_first_row": 419,
+          "mapped_with_error": 609,
+          "same_event_row_given_error": 186,
+          "both_event_rows_correct_given_error": 25,
+          "both_last_row_given_error": 4,
+          "both_first_row_given_error": 419
+        },
+        "sound/switch_shift": {
+          "total": 776,
+          "mapped": 775,
+          "both_correct": 179,
+          "both_shift_columns_correct": 594,
+          "same_shift_column": 181
+        },
+        "sound/swap_column_order": {
+          "total": 776,
+          "mapped": 775,
+          "same_semantic_column": 652,
+          "both_shift_columns_correct": 623
+        },
+        "silence/swap_row_order": {
+          "total": 440,
+          "mapped": 440,
+          "same_event_row": 188,
+          "same_physical_row": 252,
+          "both_last_row": 0,
+          "both_first_row": 252
+        }
+      },
+      "positions": {
+        "text": {
+          "row_0": 771,
+          "col_0": 776,
+          "col_1": 775,
+          "row_1": 780
+        },
+        "tts": {
+          "row_0": 867,
+          "col_0": 760,
+          "col_1": 792,
+          "row_1": 685
+        },
+        "sound": {
+          "row_0": 1191,
+          "col_1": 846,
+          "col_0": 705,
+          "row_1": 360
+        },
+        "silence": {
+          "row_0": 692,
+          "col_1": 482,
+          "col_0": 398,
+          "row_1": 188
+        }
+      },
+      "by_gold_row": {
+        "text/gold_row_0": {
+          "correct": 703,
+          "event_only": 24,
+          "shift_only": 36,
+          "both_wrong": 13
+        },
+        "tts/gold_row_0": {
+          "correct": 690,
+          "event_only": 11,
+          "shift_only": 71,
+          "both_wrong": 4
+        },
+        "sound/gold_row_0": {
+          "event_only": 63,
+          "correct": 547,
+          "shift_only": 145,
+          "both_wrong": 20,
+          "outside": 1
+        },
+        "text/gold_row_1": {
+          "both_wrong": 19,
+          "correct": 660,
+          "event_only": 71,
+          "shift_only": 25,
+          "outside": 1
+        },
+        "tts/gold_row_1": {
+          "both_wrong": 21,
+          "correct": 562,
+          "shift_only": 145,
+          "event_only": 48
+        },
+        "sound/gold_row_1": {
+          "both_wrong": 72,
+          "shift_only": 509,
+          "correct": 169,
+          "event_only": 26
+        }
+      },
+      "differences": {
+        "sound_minus_text/correct": [
+          -0.41866899108490724,
+          -0.4552316430051795,
+          -0.38680476771504607
+        ],
+        "sound_minus_text/event_only": [
+          -0.0010860122829761158,
+          -0.022330724391394954,
+          0.022174097367035087
+        ],
+        "sound_minus_text/shift_only": [
+          0.38152588188385406,
+          0.3623438599423023,
+          0.4026874003189792
+        ],
+        "sound_minus_text/both_wrong": [
+          0.038229121484029314,
+          0.02215841678667987,
+          0.05774405691892895
+        ],
+        "sound_minus_text/outside": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sound_minus_text/event_row_correct": [
+          -0.41975500336788335,
+          -0.4407793548199873,
+          -0.400161566003812
+        ],
+        "sound_minus_text/shift_col_correct": [
+          -0.037143109201053195,
+          -0.07639807847889048,
+          -0.00477159738949953
+        ],
+        "sound_minus_tts/correct": [
+          -0.339392330714365,
+          -0.3715850858136317,
+          -0.30430494190934315
+        ],
+        "sound_minus_tts/event_only": [
+          0.0206330371789139,
+          0.0019531403887493816,
+          0.04073639652323157
+        ],
+        "sound_minus_tts/shift_only": [
+          0.2763429720336736,
+          0.24782614282437274,
+          0.3041741699670298
+        ],
+        "sound_minus_tts/both_wrong": [
+          0.04178500837046432,
+          0.022159032653948925,
+          0.06256028921736158
+        ],
+        "sound_minus_tts/outside": [
+          0.0006313131313131313,
+          0.0,
+          0.0018939393939393938
+        ],
+        "sound_minus_tts/event_row_correct": [
+          -0.318759293535451,
+          -0.348314903893992,
+          -0.2849067294563179
+        ],
+        "sound_minus_tts/shift_col_correct": [
+          -0.06304935868069136,
+          -0.09904351313890788,
+          -0.032389232987670935
+        ],
+        "text_minus_silence/first_row_twice": [
+          -0.530673625780989,
+          -0.5723837764227048,
+          -0.48787398597763176
+        ],
+        "tts_minus_silence/first_row_twice": [
+          -0.4208872999322972,
+          -0.46054322056863933,
+          -0.3836156848060741
+        ],
+        "sound_minus_silence/first_row_twice": [
+          -0.029567749324027982,
+          -0.06653875046375662,
+          0.012018025841446837
+        ]
+      },
+      "pair_counts": {
+        "0/silence": {
+          "row_0": 67,
+          "row_1": 13
+        },
+        "0/sound": {
+          "event_only": 3,
+          "both_wrong": 3,
+          "correct": 83,
+          "shift_only": 63
+        },
+        "0/text": {
+          "correct": 136,
+          "both_wrong": 1,
+          "event_only": 11,
+          "shift_only": 4
+        },
+        "0/tts": {
+          "correct": 133,
+          "both_wrong": 2,
+          "shift_only": 11,
+          "event_only": 6
+        },
+        "1/silence": {
+          "row_0": 64,
+          "row_1": 16
+        },
+        "1/sound": {
+          "correct": 78,
+          "shift_only": 69,
+          "both_wrong": 6,
+          "event_only": 7
+        },
+        "1/text": {
+          "correct": 133,
+          "event_only": 13,
+          "shift_only": 11,
+          "both_wrong": 3
+        },
+        "1/tts": {
+          "correct": 130,
+          "shift_only": 18,
+          "event_only": 11,
+          "both_wrong": 1
+        },
+        "10/silence": {
+          "row_0": 61,
+          "row_1": 19
+        },
+        "10/sound": {
+          "correct": 47,
+          "shift_only": 51,
+          "event_only": 15,
+          "both_wrong": 15
+        },
+        "10/text": {
+          "correct": 119,
+          "shift_only": 5,
+          "event_only": 4
+        },
+        "10/tts": {
+          "correct": 98,
+          "event_only": 3,
+          "shift_only": 26,
+          "both_wrong": 1
+        },
+        "2/silence": {
+          "row_0": 57,
+          "row_1": 23
+        },
+        "2/sound": {
+          "event_only": 5,
+          "both_wrong": 11,
+          "correct": 75,
+          "shift_only": 52,
+          "outside": 1
+        },
+        "2/text": {
+          "event_only": 10,
+          "correct": 129,
+          "both_wrong": 3,
+          "outside": 1,
+          "shift_only": 1
+        },
+        "2/tts": {
+          "event_only": 7,
+          "correct": 126,
+          "shift_only": 9,
+          "both_wrong": 2
+        },
+        "3/silence": {
+          "row_0": 61,
+          "row_1": 19
+        },
+        "3/sound": {
+          "event_only": 11,
+          "shift_only": 67,
+          "correct": 68,
+          "both_wrong": 14
+        },
+        "3/text": {
+          "correct": 141,
+          "both_wrong": 4,
+          "shift_only": 6,
+          "event_only": 9
+        },
+        "3/tts": {
+          "correct": 133,
+          "shift_only": 19,
+          "event_only": 7,
+          "both_wrong": 1
+        },
+        "4/silence": {
+          "row_0": 65,
+          "row_1": 15
+        },
+        "4/sound": {
+          "correct": 49,
+          "shift_only": 49,
+          "both_wrong": 6,
+          "event_only": 8
+        },
+        "4/text": {
+          "correct": 93,
+          "event_only": 8,
+          "shift_only": 7,
+          "both_wrong": 4
+        },
+        "4/tts": {
+          "correct": 81,
+          "event_only": 7,
+          "shift_only": 22,
+          "both_wrong": 2
+        },
+        "5/silence": {
+          "row_0": 65,
+          "row_1": 15
+        },
+        "5/sound": {
+          "event_only": 10,
+          "correct": 61,
+          "shift_only": 58,
+          "both_wrong": 7
+        },
+        "5/text": {
+          "correct": 120,
+          "event_only": 9,
+          "both_wrong": 3,
+          "shift_only": 4
+        },
+        "5/tts": {
+          "correct": 106,
+          "event_only": 6,
+          "shift_only": 22,
+          "both_wrong": 2
+        },
+        "6/silence": {
+          "row_0": 64,
+          "row_1": 16
+        },
+        "6/sound": {
+          "correct": 68,
+          "shift_only": 71,
+          "both_wrong": 7,
+          "event_only": 6
+        },
+        "6/text": {
+          "correct": 135,
+          "event_only": 12,
+          "both_wrong": 4,
+          "shift_only": 1
+        },
+        "6/tts": {
+          "correct": 111,
+          "event_only": 4,
+          "shift_only": 34,
+          "both_wrong": 3
+        },
+        "7/silence": {
+          "row_0": 66,
+          "row_1": 14
+        },
+        "7/sound": {
+          "correct": 43,
+          "shift_only": 41,
+          "event_only": 3,
+          "both_wrong": 1
+        },
+        "7/text": {
+          "correct": 80,
+          "shift_only": 8
+        },
+        "7/tts": {
+          "correct": 63,
+          "shift_only": 23,
+          "both_wrong": 2
+        },
+        "8/silence": {
+          "row_1": 20,
+          "row_0": 60
+        },
+        "8/sound": {
+          "shift_only": 62,
+          "correct": 75,
+          "event_only": 10,
+          "both_wrong": 13
+        },
+        "8/text": {
+          "correct": 136,
+          "event_only": 10,
+          "shift_only": 10,
+          "both_wrong": 4
+        },
+        "8/tts": {
+          "correct": 141,
+          "shift_only": 14,
+          "both_wrong": 2,
+          "event_only": 3
+        },
+        "9/silence": {
+          "row_1": 18,
+          "row_0": 62
+        },
+        "9/sound": {
+          "shift_only": 71,
+          "correct": 69,
+          "both_wrong": 9,
+          "event_only": 11
+        },
+        "9/text": {
+          "correct": 141,
+          "shift_only": 4,
+          "event_only": 9,
+          "both_wrong": 6
+        },
+        "9/tts": {
+          "correct": 130,
+          "shift_only": 18,
+          "event_only": 5,
+          "both_wrong": 7
+        }
+      },
+      "pair_margin": {
+        "0/sound": 0.15666118421052633,
+        "0/text": 3.617598684210526,
+        "0/tts": 3.546463815789474,
+        "1/sound": -0.08671875,
+        "1/text": 3.15078125,
+        "1/tts": 3.25078125,
+        "10/sound": -0.59521484375,
+        "10/text": 3.3447265625,
+        "10/tts": 1.8955078125,
+        "2/sound": -0.08072916666666667,
+        "2/text": 3.2738715277777777,
+        "2/tts": 3.2430555555555554,
+        "3/sound": -0.471484375,
+        "3/text": 2.913671875,
+        "3/tts": 3.2625,
+        "4/sound": -0.6244419642857143,
+        "4/text": 2.9135044642857144,
+        "4/tts": 2.4363839285714284,
+        "5/sound": -0.4306066176470588,
+        "5/text": 3.024356617647059,
+        "5/tts": 2.331341911764706,
+        "6/sound": -0.6640625,
+        "6/text": 3.1833881578947367,
+        "6/tts": 2.1546052631578947,
+        "7/sound": -0.7734375,
+        "7/text": 2.3224431818181817,
+        "7/tts": 1.8103693181818181,
+        "8/sound": -0.317578125,
+        "8/text": 3.126171875,
+        "8/tts": 3.19765625,
+        "9/sound": -0.575390625,
+        "9/text": 3.4390625,
+        "9/tts": 3.141796875
+      },
+      "switch_event_log_odds": {
+        "text": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            8.546068615111233,
+            8.099817814190963,
+            9.00206199391603
+          ]
+        },
+        "tts": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            6.756262889644702,
+            5.783458404340718,
+            7.678252048009858
+          ]
+        },
+        "sound": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            0.3500222119014669,
+            0.08249107656247419,
+            0.6749468793366072
+          ]
+        }
+      },
+      "examples": [],
+      "first_row_examples": []
+    },
+    "matched": {
+      "cells": {
+        "text": {
+          "correct": 1304,
+          "both_wrong": 31,
+          "event_only": 87,
+          "shift_only": 57,
+          "outside": 1
+        },
+        "tts": {
+          "correct": 1201,
+          "both_wrong": 23,
+          "shift_only": 202,
+          "event_only": 54
+        },
+        "sound": {
+          "event_only": 87,
+          "both_wrong": 90,
+          "correct": 682,
+          "shift_only": 620,
+          "outside": 1
+        },
+        "silence": {
+          "row_0": 692,
+          "row_1": 188
+        }
+      },
+      "paired": {
+        "text/switch_event": {
+          "total": 616,
+          "mapped": 615,
+          "both_event_rows_correct": 540,
+          "same_row": 75
+        },
+        "text/swap_row_order": {
+          "total": 740,
+          "mapped": 739,
+          "same_event_row": 669,
+          "same_physical_row": 70,
+          "both_event_rows_correct": 660,
+          "both_last_row": 37,
+          "both_first_row": 33,
+          "mapped_with_error": 153,
+          "same_event_row_given_error": 83,
+          "both_event_rows_correct_given_error": 74,
+          "both_last_row_given_error": 37,
+          "both_first_row_given_error": 33
+        },
+        "text/switch_shift": {
+          "total": 740,
+          "mapped": 739,
+          "both_correct": 565,
+          "both_shift_columns_correct": 621,
+          "same_shift_column": 118
+        },
+        "text/swap_column_order": {
+          "total": 740,
+          "mapped": 739,
+          "same_semantic_column": 655,
+          "both_shift_columns_correct": 638
+        },
+        "tts/switch_event": {
+          "total": 616,
+          "mapped": 616,
+          "both_event_rows_correct": 434,
+          "same_row": 182
+        },
+        "tts/swap_row_order": {
+          "total": 740,
+          "mapped": 740,
+          "same_event_row": 609,
+          "same_physical_row": 131,
+          "both_event_rows_correct": 562,
+          "both_last_row": 22,
+          "both_first_row": 109,
+          "mapped_with_error": 227,
+          "same_event_row_given_error": 96,
+          "both_event_rows_correct_given_error": 49,
+          "both_last_row_given_error": 22,
+          "both_first_row_given_error": 109
+        },
+        "tts/switch_shift": {
+          "total": 740,
+          "mapped": 740,
+          "both_correct": 485,
+          "both_shift_columns_correct": 663,
+          "same_shift_column": 77
+        },
+        "tts/swap_column_order": {
+          "total": 740,
+          "mapped": 740,
+          "same_semantic_column": 675,
+          "both_shift_columns_correct": 669
+        },
+        "sound/switch_event": {
+          "total": 616,
+          "mapped": 616,
+          "both_event_rows_correct": 41,
+          "same_row": 557
+        },
+        "sound/swap_row_order": {
+          "total": 740,
+          "mapped": 739,
+          "same_event_row": 334,
+          "same_physical_row": 405,
+          "both_event_rows_correct": 182,
+          "both_last_row": 3,
+          "both_first_row": 402,
+          "mapped_with_error": 581,
+          "same_event_row_given_error": 176,
+          "both_event_rows_correct_given_error": 24,
+          "both_last_row_given_error": 3,
+          "both_first_row_given_error": 402
+        },
+        "sound/switch_shift": {
+          "total": 740,
+          "mapped": 739,
+          "both_correct": 171,
+          "both_shift_columns_correct": 562,
+          "same_shift_column": 177
+        },
+        "sound/swap_column_order": {
+          "total": 740,
+          "mapped": 739,
+          "same_semantic_column": 620,
+          "both_shift_columns_correct": 591
+        },
+        "silence/swap_row_order": {
+          "total": 440,
+          "mapped": 440,
+          "same_event_row": 188,
+          "same_physical_row": 252,
+          "both_last_row": 0,
+          "both_first_row": 252
+        }
+      },
+      "positions": {
+        "text": {
+          "row_0": 736,
+          "col_0": 741,
+          "col_1": 738,
+          "row_1": 743
+        },
+        "tts": {
+          "row_0": 827,
+          "col_0": 727,
+          "col_1": 753,
+          "row_1": 653
+        },
+        "sound": {
+          "row_0": 1139,
+          "col_1": 808,
+          "col_0": 671,
+          "row_1": 340
+        },
+        "silence": {
+          "row_0": 692,
+          "col_1": 482,
+          "col_0": 398,
+          "row_1": 188
+        }
+      },
+      "by_gold_row": {
+        "text/gold_row_0": {
+          "correct": 672,
+          "event_only": 22,
+          "shift_only": 34,
+          "both_wrong": 12
+        },
+        "tts/gold_row_0": {
+          "correct": 661,
+          "event_only": 10,
+          "shift_only": 66,
+          "both_wrong": 3
+        },
+        "sound/gold_row_0": {
+          "event_only": 62,
+          "correct": 522,
+          "shift_only": 136,
+          "both_wrong": 19,
+          "outside": 1
+        },
+        "text/gold_row_1": {
+          "both_wrong": 19,
+          "correct": 632,
+          "event_only": 65,
+          "shift_only": 23,
+          "outside": 1
+        },
+        "tts/gold_row_1": {
+          "both_wrong": 20,
+          "correct": 540,
+          "shift_only": 136,
+          "event_only": 44
+        },
+        "sound/gold_row_1": {
+          "both_wrong": 71,
+          "shift_only": 484,
+          "correct": 160,
+          "event_only": 25
+        }
+      },
+      "differences": {
+        "sound_minus_text/correct": [
+          -0.421146853877117,
+          -0.4572868606174528,
+          -0.3899201127819549
+        ],
+        "sound_minus_text/event_only": [
+          0.002979038505354297,
+          -0.017860693993506493,
+          0.025699395861813617
+        ],
+        "sound_minus_text/shift_only": [
+          0.37898332478924585,
+          0.35980057565789475,
+          0.4008961679767601
+        ],
+        "sound_minus_text/both_wrong": [
+          0.0391844905825169,
+          0.022740195659603554,
+          0.058905380757765635
+        ],
+        "sound_minus_text/outside": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sound_minus_text/event_row_correct": [
+          -0.4181678153717627,
+          -0.4399418171375408,
+          -0.39718222224595584
+        ],
+        "sound_minus_text/shift_col_correct": [
+          -0.0421635290878712,
+          -0.08025639975886688,
+          -0.009873286435786454
+        ],
+        "sound_minus_tts/correct": [
+          -0.3449785685805423,
+          -0.37568012716450216,
+          -0.3119370781356801
+        ],
+        "sound_minus_tts/event_only": [
+          0.023737255069491914,
+          0.005042604736272501,
+          0.04337737098427887
+        ],
+        "sound_minus_tts/shift_only": [
+          0.2772260907951698,
+          0.24958870898838006,
+          0.3042380987981317
+        ],
+        "sound_minus_tts/both_wrong": [
+          0.04330499544315333,
+          0.023824155559352935,
+          0.06327069449191157
+        ],
+        "sound_minus_tts/outside": [
+          0.0007102272727272727,
+          0.0,
+          0.002130681818181818
+        ],
+        "sound_minus_tts/event_row_correct": [
+          -0.32124131351105034,
+          -0.3496177766860333,
+          -0.2894611083817499
+        ],
+        "sound_minus_tts/shift_col_correct": [
+          -0.06775247778537252,
+          -0.10286109449760766,
+          -0.03684434808612442
+        ],
+        "text_minus_silence/first_row_twice": [
+          -0.5330717893217893,
+          -0.5780753374914559,
+          -0.48612545805802393
+        ],
+        "tts_minus_silence/first_row_twice": [
+          -0.4252406584643426,
+          -0.4675466364775577,
+          -0.38261041453064487
+        ],
+        "sound_minus_silence/first_row_twice": [
+          -0.029451232247284877,
+          -0.07026149654439127,
+          0.015775144537480038
+        ]
+      },
+      "pair_counts": {
+        "0/silence": {
+          "row_0": 67,
+          "row_1": 13
+        },
+        "0/sound": {
+          "event_only": 3,
+          "both_wrong": 3,
+          "correct": 83,
+          "shift_only": 63
+        },
+        "0/text": {
+          "correct": 136,
+          "both_wrong": 1,
+          "event_only": 11,
+          "shift_only": 4
+        },
+        "0/tts": {
+          "correct": 133,
+          "both_wrong": 2,
+          "shift_only": 11,
+          "event_only": 6
+        },
+        "1/silence": {
+          "row_0": 64,
+          "row_1": 16
+        },
+        "1/sound": {
+          "correct": 73,
+          "shift_only": 67,
+          "both_wrong": 6,
+          "event_only": 6
+        },
+        "1/text": {
+          "correct": 128,
+          "event_only": 10,
+          "shift_only": 11,
+          "both_wrong": 3
+        },
+        "1/tts": {
+          "correct": 124,
+          "shift_only": 18,
+          "event_only": 9,
+          "both_wrong": 1
+        },
+        "10/silence": {
+          "row_0": 61,
+          "row_1": 19
+        },
+        "10/sound": {
+          "correct": 47,
+          "shift_only": 51,
+          "event_only": 15,
+          "both_wrong": 15
+        },
+        "10/text": {
+          "correct": 119,
+          "shift_only": 5,
+          "event_only": 4
+        },
+        "10/tts": {
+          "correct": 98,
+          "event_only": 3,
+          "shift_only": 26,
+          "both_wrong": 1
+        },
+        "2/silence": {
+          "row_0": 57,
+          "row_1": 23
+        },
+        "2/sound": {
+          "both_wrong": 10,
+          "shift_only": 46,
+          "correct": 67,
+          "outside": 1,
+          "event_only": 4
+        },
+        "2/text": {
+          "correct": 117,
+          "outside": 1,
+          "shift_only": 1,
+          "event_only": 7,
+          "both_wrong": 2
+        },
+        "2/tts": {
+          "correct": 113,
+          "shift_only": 8,
+          "both_wrong": 2,
+          "event_only": 5
+        },
+        "3/silence": {
+          "row_0": 61,
+          "row_1": 19
+        },
+        "3/sound": {
+          "event_only": 11,
+          "shift_only": 67,
+          "correct": 68,
+          "both_wrong": 14
+        },
+        "3/text": {
+          "correct": 141,
+          "both_wrong": 4,
+          "shift_only": 6,
+          "event_only": 9
+        },
+        "3/tts": {
+          "correct": 133,
+          "shift_only": 19,
+          "event_only": 7,
+          "both_wrong": 1
+        },
+        "4/silence": {
+          "row_0": 65,
+          "row_1": 15
+        },
+        "4/sound": {
+          "correct": 49,
+          "shift_only": 49,
+          "both_wrong": 6,
+          "event_only": 8
+        },
+        "4/text": {
+          "correct": 93,
+          "event_only": 8,
+          "shift_only": 7,
+          "both_wrong": 4
+        },
+        "4/tts": {
+          "correct": 81,
+          "event_only": 7,
+          "shift_only": 22,
+          "both_wrong": 2
+        },
+        "5/silence": {
+          "row_0": 65,
+          "row_1": 15
+        },
+        "5/sound": {
+          "event_only": 10,
+          "correct": 49,
+          "shift_only": 46,
+          "both_wrong": 7
+        },
+        "5/text": {
+          "correct": 99,
+          "event_only": 8,
+          "both_wrong": 3,
+          "shift_only": 2
+        },
+        "5/tts": {
+          "correct": 87,
+          "event_only": 5,
+          "shift_only": 18,
+          "both_wrong": 2
+        },
+        "6/silence": {
+          "row_0": 64,
+          "row_1": 16
+        },
+        "6/sound": {
+          "correct": 68,
+          "shift_only": 71,
+          "both_wrong": 7,
+          "event_only": 6
+        },
+        "6/text": {
+          "correct": 135,
+          "event_only": 12,
+          "both_wrong": 4,
+          "shift_only": 1
+        },
+        "6/tts": {
+          "correct": 111,
+          "event_only": 4,
+          "shift_only": 34,
+          "both_wrong": 3
+        },
+        "7/silence": {
+          "row_0": 66,
+          "row_1": 14
+        },
+        "7/sound": {
+          "correct": 41,
+          "shift_only": 35,
+          "event_only": 3,
+          "both_wrong": 1
+        },
+        "7/text": {
+          "correct": 73,
+          "shift_only": 7
+        },
+        "7/tts": {
+          "correct": 61,
+          "shift_only": 17,
+          "both_wrong": 2
+        },
+        "8/silence": {
+          "row_1": 20,
+          "row_0": 60
+        },
+        "8/sound": {
+          "shift_only": 62,
+          "correct": 75,
+          "event_only": 10,
+          "both_wrong": 13
+        },
+        "8/text": {
+          "correct": 136,
+          "event_only": 10,
+          "shift_only": 10,
+          "both_wrong": 4
+        },
+        "8/tts": {
+          "correct": 141,
+          "shift_only": 14,
+          "both_wrong": 2,
+          "event_only": 3
+        },
+        "9/silence": {
+          "row_1": 18,
+          "row_0": 62
+        },
+        "9/sound": {
+          "shift_only": 63,
+          "correct": 62,
+          "both_wrong": 8,
+          "event_only": 11
+        },
+        "9/text": {
+          "correct": 127,
+          "shift_only": 3,
+          "event_only": 8,
+          "both_wrong": 6
+        },
+        "9/tts": {
+          "correct": 119,
+          "shift_only": 15,
+          "event_only": 5,
+          "both_wrong": 5
+        }
+      },
+      "pair_margin": {
+        "0/sound": 0.15666118421052633,
+        "0/text": 3.617598684210526,
+        "0/tts": 3.546463815789474,
+        "1/sound": -0.15008223684210525,
+        "1/text": 3.1393914473684212,
+        "1/tts": 3.2232730263157894,
+        "10/sound": -0.59521484375,
+        "10/text": 3.3447265625,
+        "10/tts": 1.8955078125,
+        "2/sound": -0.0966796875,
+        "2/text": 3.3046875,
+        "2/tts": 3.2373046875,
+        "3/sound": -0.471484375,
+        "3/text": 2.913671875,
+        "3/tts": 3.2625,
+        "4/sound": -0.6244419642857143,
+        "4/text": 2.9135044642857144,
+        "4/tts": 2.4363839285714284,
+        "5/sound": -0.5178571428571429,
+        "5/text": 2.943638392857143,
+        "5/tts": 2.2059151785714284,
+        "6/sound": -0.6640625,
+        "6/text": 3.1833881578947367,
+        "6/tts": 2.1546052631578947,
+        "7/sound": -0.72265625,
+        "7/text": 2.30859375,
+        "7/tts": 2.07421875,
+        "8/sound": -0.317578125,
+        "8/text": 3.126171875,
+        "8/tts": 3.19765625,
+        "9/sound": -0.5703125,
+        "9/text": 3.4713541666666665,
+        "9/tts": 3.2113715277777777
+      },
+      "switch_event_log_odds": {
+        "text": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            8.545242364573896,
+            8.120121972887445,
+            8.984204337694663
+          ]
+        },
+        "tts": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            6.694218007516571,
+            5.700222636990372,
+            7.636125862687025
+          ]
+        },
+        "sound": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            0.31407816700697894,
+            0.048120064549749375,
+            0.6415574960084486
+          ]
+        }
+      },
+      "examples": [
+        {
+          "block": 0,
+          "source": "188878",
+          "kind": "event_only",
+          "event": 0,
+          "row_order": 0,
+          "col_order": 0,
+          "shift": 0,
+          "answer": "Kate",
+          "gold": "Ben",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Ben | Kate\nsomeone coughing | David | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 0,
+          "source": "108017",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 0,
+          "col_order": 0,
+          "shift": 1,
+          "answer": "Kate",
+          "gold": "Steve",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Ben | Kate\nsomeone coughing | David | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 0,
+          "source": "108017",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 0,
+          "col_order": 1,
+          "shift": 0,
+          "answer": "Ben",
+          "gold": "David",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Ben\nsomeone coughing | Steve | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 0,
+          "source": "108017",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 0,
+          "col_order": 1,
+          "shift": 1,
+          "answer": "Kate",
+          "gold": "Steve",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Ben\nsomeone coughing | Steve | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 0,
+          "source": "188878",
+          "kind": "shift_only",
+          "event": 0,
+          "row_order": 1,
+          "col_order": 0,
+          "shift": 0,
+          "answer": "David",
+          "gold": "Ben",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone coughing | David | Steve\nsomeone knocking on a door | Ben | Kate\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 0,
+          "source": "188878",
+          "kind": "shift_only",
+          "event": 0,
+          "row_order": 1,
+          "col_order": 1,
+          "shift": 0,
+          "answer": "David",
+          "gold": "Ben",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Steve | David\nsomeone knocking on a door | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 0,
+          "source": "188878",
+          "kind": "shift_only",
+          "event": 0,
+          "row_order": 1,
+          "col_order": 1,
+          "shift": 1,
+          "answer": "Steve",
+          "gold": "Kate",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Steve | David\nsomeone knocking on a door | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 1,
+          "source": "142604",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 0,
+          "col_order": 0,
+          "shift": 0,
+          "answer": "Tony",
+          "gold": "James",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Tony | Joe\nsomeone coughing | James | Peter\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 1,
+          "source": "142604",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 0,
+          "col_order": 0,
+          "shift": 1,
+          "answer": "Joe",
+          "gold": "Peter",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Tony | Joe\nsomeone coughing | James | Peter\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 1,
+          "source": "142604",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 0,
+          "col_order": 1,
+          "shift": 1,
+          "answer": "Joe",
+          "gold": "Peter",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Joe | Tony\nsomeone coughing | Peter | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 1,
+          "source": "170574",
+          "kind": "shift_only",
+          "event": 0,
+          "row_order": 1,
+          "col_order": 0,
+          "shift": 0,
+          "answer": "James",
+          "gold": "Tony",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone coughing | James | Peter\nsomeone knocking on a door | Tony | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 1,
+          "source": "142604",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 1,
+          "col_order": 0,
+          "shift": 1,
+          "answer": "Joe",
+          "gold": "Peter",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone coughing | James | Peter\nsomeone knocking on a door | Tony | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 1,
+          "source": "170574",
+          "kind": "shift_only",
+          "event": 0,
+          "row_order": 1,
+          "col_order": 1,
+          "shift": 0,
+          "answer": "James",
+          "gold": "Tony",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Peter | James\nsomeone knocking on a door | Joe | Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 1,
+          "source": "170574",
+          "kind": "shift_only",
+          "event": 0,
+          "row_order": 1,
+          "col_order": 1,
+          "shift": 1,
+          "answer": "Peter",
+          "gold": "Joe",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Peter | James\nsomeone knocking on a door | Joe | Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 2,
+          "source": "85292",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 0,
+          "col_order": 0,
+          "shift": 0,
+          "answer": "Steve",
+          "gold": "David",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Steve | Kate\nsomeone coughing | David | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 2,
+          "source": "85292",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 0,
+          "col_order": 0,
+          "shift": 1,
+          "answer": "Kate",
+          "gold": "Ben",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Steve | Kate\nsomeone coughing | David | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 2,
+          "source": "85292",
+          "kind": "shift_only",
+          "event": 1,
+          "row_order": 0,
+          "col_order": 1,
+          "shift": 1,
+          "answer": "Kate",
+          "gold": "Ben",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Steve\nsomeone coughing | Ben | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 2,
+          "source": "182025",
+          "kind": "shift_only",
+          "event": 0,
+          "row_order": 1,
+          "col_order": 0,
+          "shift": 0,
+          "answer": "David",
+          "gold": "Steve",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone coughing | David | Ben\nsomeone knocking on a door | Steve | Kate\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 2,
+          "source": "182025",
+          "kind": "shift_only",
+          "event": 0,
+          "row_order": 1,
+          "col_order": 1,
+          "shift": 0,
+          "answer": "David",
+          "gold": "Steve",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Ben | David\nsomeone knocking on a door | Kate | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+        },
+        {
+          "block": 2,
+          "source": "182025",
+          "kind": "shift_only",
+          "event": 0,
+          "row_order": 1,
+          "col_order": 1,
+          "shift": 1,
+          "answer": "Ben",
+          "gold": "Kate",
+          "prompt": "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Ben | David\nsomeone knocking on a door | Kate | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+        }
+      ],
+      "first_row_examples": [
+        {
+          "block": 0,
+          "source": "188878",
+          "gold": "Ben",
+          "answers": [
+            "Ben",
+            "David"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Ben\nsomeone coughing | Steve | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Steve | David\nsomeone knocking on a door | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Kate",
+            "Kate"
+          ]
+        },
+        {
+          "block": 0,
+          "source": "188878",
+          "gold": "Kate",
+          "answers": [
+            "Kate",
+            "Steve"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Ben\nsomeone coughing | Steve | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Steve | David\nsomeone knocking on a door | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Kate",
+            "Kate"
+          ]
+        },
+        {
+          "block": 0,
+          "source": "108017",
+          "gold": "Steve",
+          "answers": [
+            "Kate",
+            "Steve"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Ben | Kate\nsomeone coughing | David | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone coughing | David | Steve\nsomeone knocking on a door | Ben | Kate\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Steve",
+            "Steve"
+          ]
+        },
+        {
+          "block": 0,
+          "source": "108017",
+          "gold": "David",
+          "answers": [
+            "Ben",
+            "David"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Ben\nsomeone coughing | Steve | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Steve | David\nsomeone knocking on a door | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "David",
+            "David"
+          ]
+        },
+        {
+          "block": 0,
+          "source": "108017",
+          "gold": "Steve",
+          "answers": [
+            "Kate",
+            "Steve"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Ben\nsomeone coughing | Steve | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Steve | David\nsomeone knocking on a door | Kate | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Steve",
+            "Steve"
+          ]
+        },
+        {
+          "block": 1,
+          "source": "170574",
+          "gold": "Tony",
+          "answers": [
+            "Tony",
+            "James"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Tony | Joe\nsomeone coughing | James | Peter\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone coughing | James | Peter\nsomeone knocking on a door | Tony | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Tony",
+            "Tony"
+          ]
+        },
+        {
+          "block": 1,
+          "source": "170574",
+          "gold": "Tony",
+          "answers": [
+            "Tony",
+            "James"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Joe | Tony\nsomeone coughing | Peter | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Peter | James\nsomeone knocking on a door | Joe | Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Tony",
+            "Tony"
+          ]
+        },
+        {
+          "block": 1,
+          "source": "170574",
+          "gold": "Joe",
+          "answers": [
+            "Joe",
+            "Peter"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Joe | Tony\nsomeone coughing | Peter | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Peter | James\nsomeone knocking on a door | Joe | Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Joe",
+            "Joe"
+          ]
+        },
+        {
+          "block": 1,
+          "source": "142604",
+          "gold": "James",
+          "answers": [
+            "Tony",
+            "James"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Tony | Joe\nsomeone coughing | James | Peter\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone coughing | James | Peter\nsomeone knocking on a door | Tony | Joe\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "James",
+            "James"
+          ]
+        },
+        {
+          "block": 1,
+          "source": "142604",
+          "gold": "Peter",
+          "answers": [
+            "Joe",
+            "Peter"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Joe | Tony\nsomeone coughing | Peter | James\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Peter | James\nsomeone knocking on a door | Joe | Tony\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Night shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Peter",
+            "Peter"
+          ]
+        },
+        {
+          "block": 2,
+          "source": "182025",
+          "gold": "Steve",
+          "answers": [
+            "Steve",
+            "David"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone knocking on a door | Steve | Kate\nsomeone coughing | David | Ben\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Day | Night\nsomeone coughing | David | Ben\nsomeone knocking on a door | Steve | Kate\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Steve",
+            "Kate"
+          ]
+        },
+        {
+          "block": 2,
+          "source": "182025",
+          "gold": "Steve",
+          "answers": [
+            "Steve",
+            "David"
+          ],
+          "prompts": [
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone knocking on a door | Kate | Steve\nsomeone coughing | Ben | David\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n",
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n<|im_start|>user\nThe table lists who handles each event on each shift.\nEvent | Night | Day\nsomeone coughing | Ben | David\nsomeone knocking on a door | Kate | Steve\nTarget: <|audio_bos|><|AUDIO|><|audio_eos|>\nQuestion: Which person handles the target event on the Day shift? Reply with just the first name.\n"
+          ],
+          "text_answers": [
+            "Steve",
+            "Steve"
+          ]
+        }
+      ]
+    }
+  },
+  "candidate": {
+    "all": {
+      "cells": {
+        "text": {
+          "correct": 1541,
+          "both_wrong": 38,
+          "event_only": 100,
+          "shift_only": 65,
+          "outside": 16
+        },
+        "tts": {
+          "correct": 1400,
+          "both_wrong": 27,
+          "shift_only": 248,
+          "event_only": 63,
+          "outside": 22
+        },
+        "sound": {
+          "event_only": 100,
+          "both_wrong": 98,
+          "correct": 798,
+          "shift_only": 727,
+          "outside": 37
+        },
+        "silence": {
+          "row_0": 683,
+          "row_1": 186,
+          "outside": 11
+        }
+      },
+      "paired": {
+        "text/switch_event": {
+          "total": 880,
+          "mapped": 864,
+          "both_event_rows_correct": 761,
+          "same_row": 103
+        },
+        "text/swap_row_order": {
+          "total": 880,
+          "mapped": 864,
+          "same_event_row": 784,
+          "same_physical_row": 80,
+          "both_event_rows_correct": 774,
+          "both_last_row": 39,
+          "both_first_row": 41,
+          "mapped_with_error": 174,
+          "same_event_row_given_error": 94,
+          "both_event_rows_correct_given_error": 84,
+          "both_last_row_given_error": 39,
+          "both_first_row_given_error": 41
+        },
+        "text/switch_shift": {
+          "total": 880,
+          "mapped": 864,
+          "both_correct": 664,
+          "both_shift_columns_correct": 726,
+          "same_shift_column": 138
+        },
+        "text/swap_column_order": {
+          "total": 880,
+          "mapped": 864,
+          "same_semantic_column": 773,
+          "both_shift_columns_correct": 752
+        },
+        "tts/switch_event": {
+          "total": 880,
+          "mapped": 858,
+          "both_event_rows_correct": 583,
+          "same_row": 275
+        },
+        "tts/swap_row_order": {
+          "total": 880,
+          "mapped": 859,
+          "same_event_row": 699,
+          "same_physical_row": 160,
+          "both_event_rows_correct": 643,
+          "both_last_row": 28,
+          "both_first_row": 132,
+          "mapped_with_error": 269,
+          "same_event_row_given_error": 109,
+          "both_event_rows_correct_given_error": 53,
+          "both_last_row_given_error": 28,
+          "both_first_row_given_error": 132
+        },
+        "tts/switch_shift": {
+          "total": 880,
+          "mapped": 858,
+          "both_correct": 554,
+          "both_shift_columns_correct": 768,
+          "same_shift_column": 90
+        },
+        "tts/swap_column_order": {
+          "total": 880,
+          "mapped": 858,
+          "same_semantic_column": 789,
+          "both_shift_columns_correct": 782
+        },
+        "sound/switch_event": {
+          "total": 880,
+          "mapped": 844,
+          "both_event_rows_correct": 52,
+          "same_row": 774
+        },
+        "sound/swap_row_order": {
+          "total": 880,
+          "mapped": 843,
+          "same_event_row": 392,
+          "same_physical_row": 451,
+          "both_event_rows_correct": 213,
+          "both_last_row": 5,
+          "both_first_row": 446,
+          "mapped_with_error": 659,
+          "same_event_row_given_error": 208,
+          "both_event_rows_correct_given_error": 29,
+          "both_last_row_given_error": 5,
+          "both_first_row_given_error": 446
+        },
+        "sound/switch_shift": {
+          "total": 880,
+          "mapped": 843,
+          "both_correct": 196,
+          "both_shift_columns_correct": 648,
+          "same_shift_column": 195
+        },
+        "sound/swap_column_order": {
+          "total": 880,
+          "mapped": 844,
+          "same_semantic_column": 715,
+          "both_shift_columns_correct": 685
+        },
+        "silence/swap_row_order": {
+          "total": 440,
+          "mapped": 429,
+          "same_event_row": 186,
+          "same_physical_row": 243,
+          "both_last_row": 0,
+          "both_first_row": 243
+        }
+      },
+      "positions": {
+        "text": {
+          "row_0": 876,
+          "col_0": 881,
+          "col_1": 863,
+          "row_1": 868
+        },
+        "tts": {
+          "row_0": 979,
+          "col_0": 858,
+          "col_1": 880,
+          "row_1": 759
+        },
+        "sound": {
+          "row_0": 1320,
+          "col_1": 946,
+          "col_0": 777,
+          "row_1": 403
+        },
+        "silence": {
+          "row_0": 683,
+          "col_1": 477,
+          "col_0": 392,
+          "row_1": 186
+        }
+      },
+      "by_gold_row": {
+        "text/gold_row_0": {
+          "correct": 796,
+          "event_only": 28,
+          "shift_only": 37,
+          "outside": 5,
+          "both_wrong": 14
+        },
+        "tts/gold_row_0": {
+          "correct": 776,
+          "event_only": 13,
+          "shift_only": 80,
+          "both_wrong": 5,
+          "outside": 6
+        },
+        "sound/gold_row_0": {
+          "event_only": 68,
+          "correct": 611,
+          "outside": 17,
+          "shift_only": 162,
+          "both_wrong": 22
+        },
+        "text/gold_row_1": {
+          "both_wrong": 24,
+          "correct": 745,
+          "event_only": 72,
+          "shift_only": 28,
+          "outside": 11
+        },
+        "tts/gold_row_1": {
+          "both_wrong": 22,
+          "correct": 624,
+          "shift_only": 168,
+          "event_only": 50,
+          "outside": 16
+        },
+        "sound/gold_row_1": {
+          "both_wrong": 76,
+          "shift_only": 565,
+          "correct": 187,
+          "outside": 20,
+          "event_only": 32
+        }
+      },
+      "differences": {
+        "sound_minus_text/correct": [
+          -0.4221590909090909,
+          -0.4596732954545455,
+          -0.3875
+        ],
+        "sound_minus_text/event_only": [
+          0.0,
+          -0.020454545454545454,
+          0.022727272727272728
+        ],
+        "sound_minus_text/shift_only": [
+          0.37613636363636355,
+          0.35795454545454547,
+          0.39715909090909096
+        ],
+        "sound_minus_text/both_wrong": [
+          0.03409090909090909,
+          0.02159090909090909,
+          0.04772727272727273
+        ],
+        "sound_minus_text/outside": [
+          0.011931818181818182,
+          0.000568181818181818,
+          0.02443181818181818
+        ],
+        "sound_minus_text/event_row_correct": [
+          -0.4221590909090908,
+          -0.44715909090909084,
+          -0.3982954545454545
+        ],
+        "sound_minus_text/shift_col_correct": [
+          -0.0460227272727273,
+          -0.08637784090909095,
+          -0.011931818181818231
+        ],
+        "sound_minus_tts/correct": [
+          -0.34204545454545454,
+          -0.3721590909090909,
+          -0.31079545454545454
+        ],
+        "sound_minus_tts/event_only": [
+          0.021022727272727273,
+          0.003977272727272727,
+          0.03806818181818183
+        ],
+        "sound_minus_tts/shift_only": [
+          0.2721590909090909,
+          0.2448863636363636,
+          0.29829545454545453
+        ],
+        "sound_minus_tts/both_wrong": [
+          0.040340909090909094,
+          0.026704545454545457,
+          0.05455965909090888
+        ],
+        "sound_minus_tts/outside": [
+          0.008522727272727272,
+          -0.0017045454545454558,
+          0.019886363636363633
+        ],
+        "sound_minus_tts/event_row_correct": [
+          -0.3210227272727273,
+          -0.35,
+          -0.28863636363636364
+        ],
+        "sound_minus_tts/shift_col_correct": [
+          -0.06988636363636364,
+          -0.10227272727272728,
+          -0.03977272727272729
+        ],
+        "text_minus_silence/first_row_twice": [
+          -0.52273823454298,
+          -0.5606992321872704,
+          -0.4809948912484471
+        ],
+        "tts_minus_silence/first_row_twice": [
+          -0.4160454308122529,
+          -0.45341448973177817,
+          -0.38173284646677386
+        ],
+        "sound_minus_silence/first_row_twice": [
+          -0.031915518713857734,
+          -0.06883894440323456,
+          0.010025197504360392
+        ]
+      },
+      "pair_counts": {
+        "0/silence": {
+          "row_0": 65,
+          "row_1": 13,
+          "outside": 2
+        },
+        "0/sound": {
+          "event_only": 3,
+          "both_wrong": 3,
+          "correct": 89,
+          "shift_only": 63,
+          "outside": 2
+        },
+        "0/text": {
+          "correct": 144,
+          "both_wrong": 1,
+          "event_only": 11,
+          "shift_only": 4
+        },
+        "0/tts": {
+          "correct": 141,
+          "both_wrong": 1,
+          "shift_only": 11,
+          "event_only": 6,
+          "outside": 1
+        },
+        "1/silence": {
+          "row_0": 64,
+          "row_1": 16
+        },
+        "1/sound": {
+          "correct": 78,
+          "shift_only": 69,
+          "both_wrong": 6,
+          "event_only": 7
+        },
+        "1/text": {
+          "correct": 131,
+          "event_only": 13,
+          "outside": 2,
+          "shift_only": 11,
+          "both_wrong": 3
+        },
+        "1/tts": {
+          "correct": 129,
+          "shift_only": 18,
+          "event_only": 11,
+          "both_wrong": 1,
+          "outside": 1
+        },
+        "10/silence": {
+          "row_0": 61,
+          "row_1": 19
+        },
+        "10/sound": {
+          "correct": 59,
+          "shift_only": 61,
+          "event_only": 18,
+          "both_wrong": 13,
+          "outside": 9
+        },
+        "10/text": {
+          "correct": 149,
+          "shift_only": 6,
+          "event_only": 5
+        },
+        "10/tts": {
+          "correct": 124,
+          "event_only": 6,
+          "shift_only": 27,
+          "both_wrong": 1,
+          "outside": 2
+        },
+        "2/silence": {
+          "row_0": 57,
+          "row_1": 23
+        },
+        "2/sound": {
+          "event_only": 8,
+          "both_wrong": 12,
+          "correct": 80,
+          "shift_only": 59,
+          "outside": 1
+        },
+        "2/text": {
+          "event_only": 11,
+          "correct": 142,
+          "both_wrong": 3,
+          "outside": 3,
+          "shift_only": 1
+        },
+        "2/tts": {
+          "event_only": 8,
+          "correct": 137,
+          "shift_only": 10,
+          "outside": 4,
+          "both_wrong": 1
+        },
+        "3/silence": {
+          "row_0": 60,
+          "row_1": 19,
+          "outside": 1
+        },
+        "3/sound": {
+          "event_only": 9,
+          "shift_only": 64,
+          "correct": 68,
+          "outside": 6,
+          "both_wrong": 13
+        },
+        "3/text": {
+          "correct": 138,
+          "both_wrong": 4,
+          "shift_only": 6,
+          "event_only": 9,
+          "outside": 3
+        },
+        "3/tts": {
+          "correct": 133,
+          "shift_only": 18,
+          "event_only": 7,
+          "both_wrong": 1,
+          "outside": 1
+        },
+        "4/silence": {
+          "row_0": 65,
+          "row_1": 15
+        },
+        "4/sound": {
+          "correct": 67,
+          "outside": 6,
+          "shift_only": 69,
+          "both_wrong": 7,
+          "event_only": 11
+        },
+        "4/text": {
+          "correct": 134,
+          "event_only": 10,
+          "shift_only": 9,
+          "both_wrong": 5,
+          "outside": 2
+        },
+        "4/tts": {
+          "correct": 110,
+          "event_only": 8,
+          "shift_only": 36,
+          "both_wrong": 4,
+          "outside": 2
+        },
+        "5/silence": {
+          "row_0": 63,
+          "row_1": 15,
+          "outside": 2
+        },
+        "5/sound": {
+          "event_only": 10,
+          "both_wrong": 9,
+          "correct": 67,
+          "shift_only": 70,
+          "outside": 4
+        },
+        "5/text": {
+          "correct": 143,
+          "event_only": 9,
+          "both_wrong": 4,
+          "shift_only": 4
+        },
+        "5/tts": {
+          "correct": 122,
+          "outside": 2,
+          "shift_only": 27,
+          "event_only": 6,
+          "both_wrong": 3
+        },
+        "6/silence": {
+          "row_0": 63,
+          "row_1": 16,
+          "outside": 1
+        },
+        "6/sound": {
+          "correct": 73,
+          "shift_only": 73,
+          "both_wrong": 7,
+          "outside": 1,
+          "event_only": 6
+        },
+        "6/text": {
+          "correct": 143,
+          "event_only": 12,
+          "both_wrong": 4,
+          "shift_only": 1
+        },
+        "6/tts": {
+          "correct": 116,
+          "event_only": 4,
+          "shift_only": 34,
+          "both_wrong": 3,
+          "outside": 3
+        },
+        "7/silence": {
+          "row_0": 66,
+          "row_1": 13,
+          "outside": 1
+        },
+        "7/sound": {
+          "correct": 75,
+          "shift_only": 68,
+          "event_only": 9,
+          "both_wrong": 7,
+          "outside": 1
+        },
+        "7/text": {
+          "correct": 141,
+          "shift_only": 11,
+          "event_only": 1,
+          "outside": 3,
+          "both_wrong": 4
+        },
+        "7/tts": {
+          "correct": 120,
+          "shift_only": 35,
+          "outside": 2,
+          "both_wrong": 3
+        },
+        "8/silence": {
+          "row_1": 20,
+          "row_0": 57,
+          "outside": 3
+        },
+        "8/sound": {
+          "shift_only": 62,
+          "correct": 74,
+          "outside": 2,
+          "event_only": 10,
+          "both_wrong": 12
+        },
+        "8/text": {
+          "correct": 135,
+          "event_only": 10,
+          "shift_only": 9,
+          "both_wrong": 4,
+          "outside": 2
+        },
+        "8/tts": {
+          "correct": 139,
+          "shift_only": 14,
+          "both_wrong": 2,
+          "event_only": 3,
+          "outside": 2
+        },
+        "9/silence": {
+          "row_1": 17,
+          "row_0": 62,
+          "outside": 1
+        },
+        "9/sound": {
+          "shift_only": 69,
+          "correct": 68,
+          "both_wrong": 9,
+          "outside": 5,
+          "event_only": 9
+        },
+        "9/text": {
+          "correct": 141,
+          "shift_only": 3,
+          "event_only": 9,
+          "both_wrong": 6,
+          "outside": 1
+        },
+        "9/tts": {
+          "correct": 129,
+          "shift_only": 18,
+          "event_only": 4,
+          "both_wrong": 7,
+          "outside": 2
+        }
+      },
+      "pair_margin": {
+        "0/sound": 0.21796875,
+        "0/text": 3.682421875,
+        "0/tts": 3.6765625,
+        "1/sound": -0.08671875,
+        "1/text": 3.15078125,
+        "1/tts": 3.25078125,
+        "10/sound": -0.53125,
+        "10/text": 3.32578125,
+        "10/tts": 1.91953125,
+        "2/sound": -0.108984375,
+        "2/text": 3.280859375,
+        "2/tts": 3.1703125,
+        "3/sound": -0.471484375,
+        "3/text": 2.913671875,
+        "3/tts": 3.2625,
+        "4/sound": -0.669140625,
+        "4/text": 2.94453125,
+        "4/tts": 1.9265625,
+        "5/sound": -0.562890625,
+        "5/text": 3.059375,
+        "5/tts": 2.265234375,
+        "6/sound": -0.550390625,
+        "6/text": 3.2,
+        "6/tts": 2.225,
+        "7/sound": -0.48828125,
+        "7/text": 2.71484375,
+        "7/tts": 2.40078125,
+        "8/sound": -0.317578125,
+        "8/text": 3.126171875,
+        "8/tts": 3.19765625,
+        "9/sound": -0.575390625,
+        "9/text": 3.4390625,
+        "9/tts": 3.141796875
+      },
+      "switch_event_log_odds": {
+        "text": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            8.45050352264948,
+            7.947247156590922,
+            8.940386702069285
+          ]
+        },
+        "tts": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            6.7533716029726945,
+            5.829234485708873,
+            7.647520548271854
+          ]
+        },
+        "sound": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            0.3287878123668972,
+            0.055981369009552445,
+            0.6537769244067251
+          ]
+        }
+      },
+      "examples": [],
+      "first_row_examples": []
+    },
+    "recognized": {
+      "cells": {
+        "text": {
+          "correct": 1353,
+          "both_wrong": 32,
+          "event_only": 95,
+          "shift_only": 59,
+          "outside": 13
+        },
+        "tts": {
+          "correct": 1241,
+          "both_wrong": 23,
+          "shift_only": 210,
+          "event_only": 58,
+          "outside": 20
+        },
+        "sound": {
+          "event_only": 83,
+          "both_wrong": 86,
+          "correct": 710,
+          "shift_only": 641,
+          "outside": 32
+        },
+        "silence": {
+          "row_0": 683,
+          "row_1": 186,
+          "outside": 11
+        }
+      },
+      "paired": {
+        "text/switch_event": {
+          "total": 680,
+          "mapped": 670,
+          "both_event_rows_correct": 591,
+          "same_row": 79
+        },
+        "text/swap_row_order": {
+          "total": 776,
+          "mapped": 763,
+          "same_event_row": 694,
+          "same_physical_row": 69,
+          "both_event_rows_correct": 684,
+          "both_last_row": 37,
+          "both_first_row": 32,
+          "mapped_with_error": 158,
+          "same_event_row_given_error": 89,
+          "both_event_rows_correct_given_error": 79,
+          "both_last_row_given_error": 37,
+          "both_first_row_given_error": 32
+        },
+        "text/switch_shift": {
+          "total": 776,
+          "mapped": 763,
+          "both_correct": 578,
+          "both_shift_columns_correct": 636,
+          "same_shift_column": 127
+        },
+        "text/swap_column_order": {
+          "total": 776,
+          "mapped": 763,
+          "same_semantic_column": 680,
+          "both_shift_columns_correct": 660
+        },
+        "tts/switch_event": {
+          "total": 680,
+          "mapped": 662,
+          "both_event_rows_correct": 471,
+          "same_row": 191
+        },
+        "tts/swap_row_order": {
+          "total": 776,
+          "mapped": 757,
+          "same_event_row": 625,
+          "same_physical_row": 132,
+          "both_event_rows_correct": 576,
+          "both_last_row": 24,
+          "both_first_row": 108,
+          "mapped_with_error": 231,
+          "same_event_row_given_error": 99,
+          "both_event_rows_correct_given_error": 50,
+          "both_last_row_given_error": 24,
+          "both_first_row_given_error": 108
+        },
+        "tts/switch_shift": {
+          "total": 776,
+          "mapped": 756,
+          "both_correct": 492,
+          "both_shift_columns_correct": 675,
+          "same_shift_column": 81
+        },
+        "tts/swap_column_order": {
+          "total": 776,
+          "mapped": 756,
+          "same_semantic_column": 695,
+          "both_shift_columns_correct": 688
+        },
+        "sound/switch_event": {
+          "total": 680,
+          "mapped": 655,
+          "both_event_rows_correct": 42,
+          "same_row": 598
+        },
+        "sound/swap_row_order": {
+          "total": 776,
+          "mapped": 744,
+          "same_event_row": 348,
+          "same_physical_row": 396,
+          "both_event_rows_correct": 190,
+          "both_last_row": 4,
+          "both_first_row": 392,
+          "mapped_with_error": 579,
+          "same_event_row_given_error": 183,
+          "both_event_rows_correct_given_error": 25,
+          "both_last_row_given_error": 4,
+          "both_first_row_given_error": 392
+        },
+        "sound/switch_shift": {
+          "total": 776,
+          "mapped": 744,
+          "both_correct": 176,
+          "both_shift_columns_correct": 578,
+          "same_shift_column": 166
+        },
+        "sound/swap_column_order": {
+          "total": 776,
+          "mapped": 745,
+          "same_semantic_column": 630,
+          "both_shift_columns_correct": 606
+        },
+        "silence/swap_row_order": {
+          "total": 440,
+          "mapped": 429,
+          "same_event_row": 186,
+          "same_physical_row": 243,
+          "both_last_row": 0,
+          "both_first_row": 243
+        }
+      },
+      "positions": {
+        "text": {
+          "row_0": 765,
+          "col_0": 774,
+          "col_1": 765,
+          "row_1": 774
+        },
+        "tts": {
+          "row_0": 855,
+          "col_0": 752,
+          "col_1": 780,
+          "row_1": 677
+        },
+        "sound": {
+          "row_0": 1164,
+          "col_1": 833,
+          "col_0": 687,
+          "row_1": 356
+        },
+        "silence": {
+          "row_0": 683,
+          "col_1": 477,
+          "col_0": 392,
+          "row_1": 186
+        }
+      },
+      "by_gold_row": {
+        "text/gold_row_0": {
+          "correct": 699,
+          "event_only": 24,
+          "shift_only": 36,
+          "outside": 4,
+          "both_wrong": 13
+        },
+        "tts/gold_row_0": {
+          "correct": 685,
+          "event_only": 11,
+          "shift_only": 70,
+          "both_wrong": 4,
+          "outside": 6
+        },
+        "sound/gold_row_0": {
+          "event_only": 57,
+          "correct": 542,
+          "outside": 15,
+          "shift_only": 143,
+          "both_wrong": 19
+        },
+        "text/gold_row_1": {
+          "both_wrong": 19,
+          "correct": 654,
+          "event_only": 71,
+          "shift_only": 23,
+          "outside": 9
+        },
+        "tts/gold_row_1": {
+          "both_wrong": 19,
+          "correct": 556,
+          "shift_only": 140,
+          "event_only": 47,
+          "outside": 14
+        },
+        "sound/gold_row_1": {
+          "both_wrong": 67,
+          "shift_only": 498,
+          "correct": 168,
+          "outside": 17,
+          "event_only": 26
+        }
+      },
+      "differences": {
+        "sound_minus_text/correct": [
+          -0.4160479735790213,
+          -0.45512364710999664,
+          -0.3822904486392208
+        ],
+        "sound_minus_text/event_only": [
+          -0.004737416026291625,
+          -0.024589812599681023,
+          0.017408384080034797
+        ],
+        "sound_minus_text/shift_only": [
+          0.3741694295341741,
+          0.3549735752803913,
+          0.3969103087556793
+        ],
+        "sound_minus_text/both_wrong": [
+          0.034113251651247706,
+          0.020107899374408312,
+          0.05045218269452188
+        ],
+        "sound_minus_text/outside": [
+          0.012502708419891083,
+          0.0023051061533066177,
+          0.025033531355125767
+        ],
+        "sound_minus_text/event_row_correct": [
+          -0.42078538960531287,
+          -0.4464308560867256,
+          -0.3969192669909054
+        ],
+        "sound_minus_text/shift_col_correct": [
+          -0.041878544044847185,
+          -0.08614985255737789,
+          -0.007061969878207932
+        ],
+        "sound_minus_tts/correct": [
+          -0.33657948816397665,
+          -0.3685632867807483,
+          -0.3019238964343894
+        ],
+        "sound_minus_tts/event_only": [
+          0.017549815253780212,
+          0.00010309154834907516,
+          0.0363062213521772
+        ],
+        "sound_minus_tts/shift_only": [
+          0.2722730736306411,
+          0.24397234483723895,
+          0.29922850868816425
+        ],
+        "sound_minus_tts/both_wrong": [
+          0.038898537793397775,
+          0.021453567199679644,
+          0.056860927559819766
+        ],
+        "sound_minus_tts/outside": [
+          0.007858061486157461,
+          -0.0018868646940434863,
+          0.01886756706271025
+        ],
+        "sound_minus_tts/event_row_correct": [
+          -0.3190296729101964,
+          -0.34969582629702595,
+          -0.28525961638824004
+        ],
+        "sound_minus_tts/shift_col_correct": [
+          -0.06430641453333547,
+          -0.1033474052499788,
+          -0.031828681704666816
+        ],
+        "text_minus_silence/first_row_twice": [
+          -0.5303267492666621,
+          -0.5718045320820071,
+          -0.4845218440480349
+        ],
+        "tts_minus_silence/first_row_twice": [
+          -0.4222484645499885,
+          -0.45862836746732183,
+          -0.38894609393020696
+        ],
+        "sound_minus_silence/first_row_twice": [
+          -0.031044358770156065,
+          -0.07010800055839708,
+          0.013543093509658925
+        ]
+      },
+      "pair_counts": {
+        "0/silence": {
+          "row_0": 65,
+          "row_1": 13,
+          "outside": 2
+        },
+        "0/sound": {
+          "event_only": 3,
+          "both_wrong": 3,
+          "correct": 82,
+          "shift_only": 62,
+          "outside": 2
+        },
+        "0/text": {
+          "correct": 136,
+          "both_wrong": 1,
+          "event_only": 11,
+          "shift_only": 4
+        },
+        "0/tts": {
+          "correct": 133,
+          "both_wrong": 1,
+          "shift_only": 11,
+          "event_only": 6,
+          "outside": 1
+        },
+        "1/silence": {
+          "row_0": 64,
+          "row_1": 16
+        },
+        "1/sound": {
+          "correct": 78,
+          "shift_only": 69,
+          "both_wrong": 6,
+          "event_only": 7
+        },
+        "1/text": {
+          "correct": 131,
+          "event_only": 13,
+          "outside": 2,
+          "shift_only": 11,
+          "both_wrong": 3
+        },
+        "1/tts": {
+          "correct": 129,
+          "shift_only": 18,
+          "event_only": 11,
+          "both_wrong": 1,
+          "outside": 1
+        },
+        "10/silence": {
+          "row_0": 61,
+          "row_1": 19
+        },
+        "10/sound": {
+          "correct": 46,
+          "shift_only": 48,
+          "event_only": 14,
+          "both_wrong": 12,
+          "outside": 8
+        },
+        "10/text": {
+          "correct": 119,
+          "shift_only": 5,
+          "event_only": 4
+        },
+        "10/tts": {
+          "correct": 97,
+          "event_only": 3,
+          "shift_only": 25,
+          "both_wrong": 1,
+          "outside": 2
+        },
+        "2/silence": {
+          "row_0": 57,
+          "row_1": 23
+        },
+        "2/sound": {
+          "event_only": 5,
+          "both_wrong": 12,
+          "correct": 75,
+          "shift_only": 51,
+          "outside": 1
+        },
+        "2/text": {
+          "event_only": 10,
+          "correct": 128,
+          "both_wrong": 3,
+          "shift_only": 1,
+          "outside": 2
+        },
+        "2/tts": {
+          "event_only": 7,
+          "correct": 125,
+          "shift_only": 8,
+          "outside": 3,
+          "both_wrong": 1
+        },
+        "3/silence": {
+          "row_0": 60,
+          "row_1": 19,
+          "outside": 1
+        },
+        "3/sound": {
+          "event_only": 9,
+          "shift_only": 64,
+          "correct": 68,
+          "outside": 6,
+          "both_wrong": 13
+        },
+        "3/text": {
+          "correct": 138,
+          "both_wrong": 4,
+          "shift_only": 6,
+          "event_only": 9,
+          "outside": 3
+        },
+        "3/tts": {
+          "correct": 133,
+          "shift_only": 18,
+          "event_only": 7,
+          "both_wrong": 1,
+          "outside": 1
+        },
+        "4/silence": {
+          "row_0": 65,
+          "row_1": 15
+        },
+        "4/sound": {
+          "correct": 49,
+          "outside": 3,
+          "shift_only": 47,
+          "both_wrong": 5,
+          "event_only": 8
+        },
+        "4/text": {
+          "correct": 91,
+          "event_only": 8,
+          "shift_only": 7,
+          "both_wrong": 4,
+          "outside": 2
+        },
+        "4/tts": {
+          "correct": 80,
+          "event_only": 7,
+          "shift_only": 21,
+          "both_wrong": 2,
+          "outside": 2
+        },
+        "5/silence": {
+          "row_0": 63,
+          "row_1": 15,
+          "outside": 2
+        },
+        "5/sound": {
+          "event_only": 9,
+          "correct": 61,
+          "shift_only": 57,
+          "both_wrong": 6,
+          "outside": 3
+        },
+        "5/text": {
+          "correct": 120,
+          "event_only": 9,
+          "both_wrong": 3,
+          "shift_only": 4
+        },
+        "5/tts": {
+          "correct": 105,
+          "outside": 2,
+          "event_only": 6,
+          "shift_only": 21,
+          "both_wrong": 2
+        },
+        "6/silence": {
+          "row_0": 63,
+          "row_1": 16,
+          "outside": 1
+        },
+        "6/sound": {
+          "correct": 67,
+          "shift_only": 71,
+          "both_wrong": 7,
+          "outside": 1,
+          "event_only": 6
+        },
+        "6/text": {
+          "correct": 135,
+          "event_only": 12,
+          "both_wrong": 4,
+          "shift_only": 1
+        },
+        "6/tts": {
+          "correct": 108,
+          "event_only": 4,
+          "shift_only": 34,
+          "both_wrong": 3,
+          "outside": 3
+        },
+        "7/silence": {
+          "row_0": 66,
+          "row_1": 13,
+          "outside": 1
+        },
+        "7/sound": {
+          "correct": 42,
+          "shift_only": 41,
+          "event_only": 3,
+          "outside": 1,
+          "both_wrong": 1
+        },
+        "7/text": {
+          "correct": 79,
+          "shift_only": 8,
+          "outside": 1
+        },
+        "7/tts": {
+          "correct": 63,
+          "shift_only": 22,
+          "outside": 1,
+          "both_wrong": 2
+        },
+        "8/silence": {
+          "row_1": 20,
+          "row_0": 57,
+          "outside": 3
+        },
+        "8/sound": {
+          "shift_only": 62,
+          "correct": 74,
+          "outside": 2,
+          "event_only": 10,
+          "both_wrong": 12
+        },
+        "8/text": {
+          "correct": 135,
+          "event_only": 10,
+          "shift_only": 9,
+          "both_wrong": 4,
+          "outside": 2
+        },
+        "8/tts": {
+          "correct": 139,
+          "shift_only": 14,
+          "both_wrong": 2,
+          "event_only": 3,
+          "outside": 2
+        },
+        "9/silence": {
+          "row_1": 17,
+          "row_0": 62,
+          "outside": 1
+        },
+        "9/sound": {
+          "shift_only": 69,
+          "correct": 68,
+          "both_wrong": 9,
+          "outside": 5,
+          "event_only": 9
+        },
+        "9/text": {
+          "correct": 141,
+          "shift_only": 3,
+          "event_only": 9,
+          "both_wrong": 6,
+          "outside": 1
+        },
+        "9/tts": {
+          "correct": 129,
+          "shift_only": 18,
+          "event_only": 4,
+          "both_wrong": 7,
+          "outside": 2
+        }
+      },
+      "pair_margin": {
+        "0/sound": 0.15666118421052633,
+        "0/text": 3.617598684210526,
+        "0/tts": 3.546463815789474,
+        "1/sound": -0.08671875,
+        "1/text": 3.15078125,
+        "1/tts": 3.25078125,
+        "10/sound": -0.59521484375,
+        "10/text": 3.3447265625,
+        "10/tts": 1.8955078125,
+        "2/sound": -0.08072916666666667,
+        "2/text": 3.2738715277777777,
+        "2/tts": 3.2430555555555554,
+        "3/sound": -0.471484375,
+        "3/text": 2.913671875,
+        "3/tts": 3.2625,
+        "4/sound": -0.6244419642857143,
+        "4/text": 2.9135044642857144,
+        "4/tts": 2.4363839285714284,
+        "5/sound": -0.4306066176470588,
+        "5/text": 3.024356617647059,
+        "5/tts": 2.331341911764706,
+        "6/sound": -0.6640625,
+        "6/text": 3.1833881578947367,
+        "6/tts": 2.1546052631578947,
+        "7/sound": -0.7734375,
+        "7/text": 2.3224431818181817,
+        "7/tts": 1.8103693181818181,
+        "8/sound": -0.317578125,
+        "8/text": 3.126171875,
+        "8/tts": 3.19765625,
+        "9/sound": -0.575390625,
+        "9/text": 3.4390625,
+        "9/tts": 3.141796875
+      },
+      "switch_event_log_odds": {
+        "text": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            8.546068615111233,
+            8.099817814190963,
+            9.00206199391603
+          ]
+        },
+        "tts": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            6.756262889644702,
+            5.783458404340718,
+            7.678252048009858
+          ]
+        },
+        "sound": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            0.3500222119014669,
+            0.08249107656247419,
+            0.6749468793366072
+          ]
+        }
+      },
+      "examples": [],
+      "first_row_examples": []
+    },
+    "matched": {
+      "cells": {
+        "text": {
+          "correct": 1294,
+          "both_wrong": 31,
+          "event_only": 87,
+          "shift_only": 55,
+          "outside": 13
+        },
+        "tts": {
+          "correct": 1190,
+          "both_wrong": 21,
+          "shift_only": 196,
+          "event_only": 53,
+          "outside": 20
+        },
+        "sound": {
+          "event_only": 81,
+          "both_wrong": 84,
+          "correct": 676,
+          "shift_only": 608,
+          "outside": 31
+        },
+        "silence": {
+          "row_0": 683,
+          "row_1": 186,
+          "outside": 11
+        }
+      },
+      "paired": {
+        "text/switch_event": {
+          "total": 616,
+          "mapped": 607,
+          "both_event_rows_correct": 534,
+          "same_row": 73
+        },
+        "text/swap_row_order": {
+          "total": 740,
+          "mapped": 727,
+          "same_event_row": 661,
+          "same_physical_row": 66,
+          "both_event_rows_correct": 652,
+          "both_last_row": 35,
+          "both_first_row": 31,
+          "mapped_with_error": 149,
+          "same_event_row_given_error": 83,
+          "both_event_rows_correct_given_error": 74,
+          "both_last_row_given_error": 35,
+          "both_first_row_given_error": 31
+        },
+        "text/switch_shift": {
+          "total": 740,
+          "mapped": 727,
+          "both_correct": 555,
+          "both_shift_columns_correct": 609,
+          "same_shift_column": 118
+        },
+        "text/swap_column_order": {
+          "total": 740,
+          "mapped": 727,
+          "same_semantic_column": 647,
+          "both_shift_columns_correct": 630
+        },
+        "tts/switch_event": {
+          "total": 616,
+          "mapped": 601,
+          "both_event_rows_correct": 427,
+          "same_row": 174
+        },
+        "tts/swap_row_order": {
+          "total": 740,
+          "mapped": 721,
+          "same_event_row": 597,
+          "same_physical_row": 124,
+          "both_event_rows_correct": 552,
+          "both_last_row": 22,
+          "both_first_row": 102,
+          "mapped_with_error": 215,
+          "same_event_row_given_error": 91,
+          "both_event_rows_correct_given_error": 46,
+          "both_last_row_given_error": 22,
+          "both_first_row_given_error": 102
+        },
+        "tts/switch_shift": {
+          "total": 740,
+          "mapped": 720,
+          "both_correct": 474,
+          "both_shift_columns_correct": 646,
+          "same_shift_column": 74
+        },
+        "tts/swap_column_order": {
+          "total": 740,
+          "mapped": 720,
+          "same_semantic_column": 664,
+          "both_shift_columns_correct": 658
+        },
+        "sound/switch_event": {
+          "total": 616,
+          "mapped": 594,
+          "both_event_rows_correct": 38,
+          "same_row": 542
+        },
+        "sound/swap_row_order": {
+          "total": 740,
+          "mapped": 709,
+          "same_event_row": 330,
+          "same_physical_row": 379,
+          "both_event_rows_correct": 181,
+          "both_last_row": 3,
+          "both_first_row": 376,
+          "mapped_with_error": 552,
+          "same_event_row_given_error": 173,
+          "both_event_rows_correct_given_error": 24,
+          "both_last_row_given_error": 3,
+          "both_first_row_given_error": 376
+        },
+        "sound/switch_shift": {
+          "total": 740,
+          "mapped": 709,
+          "both_correct": 168,
+          "both_shift_columns_correct": 547,
+          "same_shift_column": 162
+        },
+        "sound/swap_column_order": {
+          "total": 740,
+          "mapped": 710,
+          "same_semantic_column": 599,
+          "both_shift_columns_correct": 575
+        },
+        "silence/swap_row_order": {
+          "total": 440,
+          "mapped": 429,
+          "same_event_row": 186,
+          "same_physical_row": 243,
+          "both_last_row": 0,
+          "both_first_row": 243
+        }
+      },
+      "positions": {
+        "text": {
+          "row_0": 730,
+          "col_0": 739,
+          "col_1": 728,
+          "row_1": 737
+        },
+        "tts": {
+          "row_0": 815,
+          "col_0": 719,
+          "col_1": 741,
+          "row_1": 645
+        },
+        "sound": {
+          "row_0": 1113,
+          "col_1": 795,
+          "col_0": 654,
+          "row_1": 336
+        },
+        "silence": {
+          "row_0": 683,
+          "col_1": 477,
+          "col_0": 392,
+          "row_1": 186
+        }
+      },
+      "by_gold_row": {
+        "text/gold_row_0": {
+          "correct": 668,
+          "event_only": 22,
+          "shift_only": 34,
+          "outside": 4,
+          "both_wrong": 12
+        },
+        "tts/gold_row_0": {
+          "correct": 656,
+          "event_only": 10,
+          "shift_only": 65,
+          "both_wrong": 3,
+          "outside": 6
+        },
+        "sound/gold_row_0": {
+          "event_only": 56,
+          "correct": 517,
+          "outside": 15,
+          "shift_only": 134,
+          "both_wrong": 18
+        },
+        "text/gold_row_1": {
+          "both_wrong": 19,
+          "correct": 626,
+          "event_only": 65,
+          "shift_only": 21,
+          "outside": 9
+        },
+        "tts/gold_row_1": {
+          "both_wrong": 18,
+          "correct": 534,
+          "shift_only": 131,
+          "event_only": 43,
+          "outside": 14
+        },
+        "sound/gold_row_1": {
+          "both_wrong": 66,
+          "shift_only": 474,
+          "correct": 159,
+          "outside": 16,
+          "event_only": 25
+        }
+      },
+      "differences": {
+        "sound_minus_text/correct": [
+          -0.41845024493050803,
+          -0.45720893141945773,
+          -0.38589654178058785
+        ],
+        "sound_minus_text/event_only": [
+          -0.0009418669780511869,
+          -0.020555887825624664,
+          0.020459861775651234
+        ],
+        "sound_minus_text/shift_only": [
+          0.37215327618288147,
+          0.35317730583561174,
+          0.3953736732930812
+        ],
+        "sound_minus_text/both_wrong": [
+          0.03500429577732209,
+          0.02024925298568391,
+          0.051859404073631044
+        ],
+        "sound_minus_text/outside": [
+          0.012234539948355739,
+          0.0018575202210070634,
+          0.024796840586314244
+        ],
+        "sound_minus_text/event_row_correct": [
+          -0.4193921119085593,
+          -0.4455357231858054,
+          -0.39459080940988844
+        ],
+        "sound_minus_text/shift_col_correct": [
+          -0.04629696874762667,
+          -0.08896413322605759,
+          -0.01216290311479458
+        ],
+        "sound_minus_tts/correct": [
+          -0.34201697425381644,
+          -0.3726547369845067,
+          -0.3100559637730691
+        ],
+        "sound_minus_tts/event_only": [
+          0.02044766271739956,
+          0.003171304207488418,
+          0.03890228945944406
+        ],
+        "sound_minus_tts/shift_only": [
+          0.27394492386268704,
+          0.24642258166723627,
+          0.2999300274834814
+        ],
+        "sound_minus_tts/both_wrong": [
+          0.04043311403508772,
+          0.02305763521018455,
+          0.05783533763385736
+        ],
+        "sound_minus_tts/outside": [
+          0.007191273638642059,
+          -0.0027875085440874914,
+          0.018444815874914554
+        ],
+        "sound_minus_tts/event_row_correct": [
+          -0.3215693115364168,
+          -0.3508465588687628,
+          -0.2898617459842789
+        ],
+        "sound_minus_tts/shift_col_correct": [
+          -0.06807205039112936,
+          -0.10651294429254958,
+          -0.036074926307245486
+        ],
+        "text_minus_silence/first_row_twice": [
+          -0.5315627691148803,
+          -0.5758533754791609,
+          -0.4825743057543445
+        ],
+        "tts_minus_silence/first_row_twice": [
+          -0.4258856104618243,
+          -0.46543728315498695,
+          -0.3876930023220502
+        ],
+        "sound_minus_silence/first_row_twice": [
+          -0.03084721734113542,
+          -0.07365624832877733,
+          0.016705285339113238
+        ]
+      },
+      "pair_counts": {
+        "0/silence": {
+          "row_0": 65,
+          "row_1": 13,
+          "outside": 2
+        },
+        "0/sound": {
+          "event_only": 3,
+          "both_wrong": 3,
+          "correct": 82,
+          "shift_only": 62,
+          "outside": 2
+        },
+        "0/text": {
+          "correct": 136,
+          "both_wrong": 1,
+          "event_only": 11,
+          "shift_only": 4
+        },
+        "0/tts": {
+          "correct": 133,
+          "both_wrong": 1,
+          "shift_only": 11,
+          "event_only": 6,
+          "outside": 1
+        },
+        "1/silence": {
+          "row_0": 64,
+          "row_1": 16
+        },
+        "1/sound": {
+          "correct": 73,
+          "shift_only": 67,
+          "both_wrong": 6,
+          "event_only": 6
+        },
+        "1/text": {
+          "correct": 126,
+          "event_only": 10,
+          "outside": 2,
+          "shift_only": 11,
+          "both_wrong": 3
+        },
+        "1/tts": {
+          "correct": 123,
+          "shift_only": 18,
+          "event_only": 9,
+          "both_wrong": 1,
+          "outside": 1
+        },
+        "10/silence": {
+          "row_0": 61,
+          "row_1": 19
+        },
+        "10/sound": {
+          "correct": 46,
+          "shift_only": 48,
+          "event_only": 14,
+          "both_wrong": 12,
+          "outside": 8
+        },
+        "10/text": {
+          "correct": 119,
+          "shift_only": 5,
+          "event_only": 4
+        },
+        "10/tts": {
+          "correct": 97,
+          "event_only": 3,
+          "shift_only": 25,
+          "both_wrong": 1,
+          "outside": 2
+        },
+        "2/silence": {
+          "row_0": 57,
+          "row_1": 23
+        },
+        "2/sound": {
+          "both_wrong": 11,
+          "shift_only": 45,
+          "correct": 67,
+          "event_only": 4,
+          "outside": 1
+        },
+        "2/text": {
+          "correct": 116,
+          "shift_only": 1,
+          "outside": 2,
+          "event_only": 7,
+          "both_wrong": 2
+        },
+        "2/tts": {
+          "correct": 112,
+          "shift_only": 7,
+          "outside": 3,
+          "event_only": 5,
+          "both_wrong": 1
+        },
+        "3/silence": {
+          "row_0": 60,
+          "row_1": 19,
+          "outside": 1
+        },
+        "3/sound": {
+          "event_only": 9,
+          "shift_only": 64,
+          "correct": 68,
+          "outside": 6,
+          "both_wrong": 13
+        },
+        "3/text": {
+          "correct": 138,
+          "both_wrong": 4,
+          "shift_only": 6,
+          "event_only": 9,
+          "outside": 3
+        },
+        "3/tts": {
+          "correct": 133,
+          "shift_only": 18,
+          "event_only": 7,
+          "both_wrong": 1,
+          "outside": 1
+        },
+        "4/silence": {
+          "row_0": 65,
+          "row_1": 15
+        },
+        "4/sound": {
+          "correct": 49,
+          "outside": 3,
+          "shift_only": 47,
+          "both_wrong": 5,
+          "event_only": 8
+        },
+        "4/text": {
+          "correct": 91,
+          "event_only": 8,
+          "shift_only": 7,
+          "both_wrong": 4,
+          "outside": 2
+        },
+        "4/tts": {
+          "correct": 80,
+          "event_only": 7,
+          "shift_only": 21,
+          "both_wrong": 2,
+          "outside": 2
+        },
+        "5/silence": {
+          "row_0": 63,
+          "row_1": 15,
+          "outside": 2
+        },
+        "5/sound": {
+          "event_only": 9,
+          "correct": 49,
+          "shift_only": 46,
+          "both_wrong": 6,
+          "outside": 2
+        },
+        "5/text": {
+          "correct": 99,
+          "event_only": 8,
+          "both_wrong": 3,
+          "shift_only": 2
+        },
+        "5/tts": {
+          "correct": 86,
+          "outside": 2,
+          "event_only": 5,
+          "shift_only": 17,
+          "both_wrong": 2
+        },
+        "6/silence": {
+          "row_0": 63,
+          "row_1": 16,
+          "outside": 1
+        },
+        "6/sound": {
+          "correct": 67,
+          "shift_only": 71,
+          "both_wrong": 7,
+          "outside": 1,
+          "event_only": 6
+        },
+        "6/text": {
+          "correct": 135,
+          "event_only": 12,
+          "both_wrong": 4,
+          "shift_only": 1
+        },
+        "6/tts": {
+          "correct": 108,
+          "event_only": 4,
+          "shift_only": 34,
+          "both_wrong": 3,
+          "outside": 3
+        },
+        "7/silence": {
+          "row_0": 66,
+          "row_1": 13,
+          "outside": 1
+        },
+        "7/sound": {
+          "correct": 40,
+          "shift_only": 35,
+          "event_only": 3,
+          "outside": 1,
+          "both_wrong": 1
+        },
+        "7/text": {
+          "correct": 72,
+          "shift_only": 7,
+          "outside": 1
+        },
+        "7/tts": {
+          "correct": 61,
+          "shift_only": 16,
+          "outside": 1,
+          "both_wrong": 2
+        },
+        "8/silence": {
+          "row_1": 20,
+          "row_0": 57,
+          "outside": 3
+        },
+        "8/sound": {
+          "shift_only": 62,
+          "correct": 74,
+          "outside": 2,
+          "event_only": 10,
+          "both_wrong": 12
+        },
+        "8/text": {
+          "correct": 135,
+          "event_only": 10,
+          "shift_only": 9,
+          "both_wrong": 4,
+          "outside": 2
+        },
+        "8/tts": {
+          "correct": 139,
+          "shift_only": 14,
+          "both_wrong": 2,
+          "event_only": 3,
+          "outside": 2
+        },
+        "9/silence": {
+          "row_1": 17,
+          "row_0": 62,
+          "outside": 1
+        },
+        "9/sound": {
+          "shift_only": 61,
+          "correct": 61,
+          "both_wrong": 8,
+          "outside": 5,
+          "event_only": 9
+        },
+        "9/text": {
+          "correct": 127,
+          "shift_only": 2,
+          "event_only": 8,
+          "both_wrong": 6,
+          "outside": 1
+        },
+        "9/tts": {
+          "correct": 118,
+          "shift_only": 15,
+          "event_only": 4,
+          "both_wrong": 5,
+          "outside": 2
+        }
+      },
+      "pair_margin": {
+        "0/sound": 0.15666118421052633,
+        "0/text": 3.617598684210526,
+        "0/tts": 3.546463815789474,
+        "1/sound": -0.15008223684210525,
+        "1/text": 3.1393914473684212,
+        "1/tts": 3.2232730263157894,
+        "10/sound": -0.59521484375,
+        "10/text": 3.3447265625,
+        "10/tts": 1.8955078125,
+        "2/sound": -0.0966796875,
+        "2/text": 3.3046875,
+        "2/tts": 3.2373046875,
+        "3/sound": -0.471484375,
+        "3/text": 2.913671875,
+        "3/tts": 3.2625,
+        "4/sound": -0.6244419642857143,
+        "4/text": 2.9135044642857144,
+        "4/tts": 2.4363839285714284,
+        "5/sound": -0.5178571428571429,
+        "5/text": 2.943638392857143,
+        "5/tts": 2.2059151785714284,
+        "6/sound": -0.6640625,
+        "6/text": 3.1833881578947367,
+        "6/tts": 2.1546052631578947,
+        "7/sound": -0.72265625,
+        "7/text": 2.30859375,
+        "7/tts": 2.07421875,
+        "8/sound": -0.317578125,
+        "8/text": 3.126171875,
+        "8/tts": 3.19765625,
+        "9/sound": -0.5703125,
+        "9/text": 3.4713541666666665,
+        "9/tts": 3.2113715277777777
+      },
+      "switch_event_log_odds": {
+        "text": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            8.545242364573896,
+            8.120121972887445,
+            8.984204337694663
+          ]
+        },
+        "tts": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            6.694218007516571,
+            5.700222636990372,
+            7.636125862687025
+          ]
+        },
+        "sound": {
+          "n_pairs": 11,
+          "estimate_and_ci": [
+            0.31407816700697894,
+            0.048120064549749375,
+            0.6415574960084486
+          ]
+        }
+      },
+      "examples": [],
+      "first_row_examples": []
+    }
+  }
+}

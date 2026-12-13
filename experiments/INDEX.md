@@ -240,6 +240,10 @@
 
 | v194 | [pitch_kv_windows](v194_20261214_pitch_kv_windows/README.md) | v188 | 完成 | 4,608 筆。等寬早／中／晚各五層改答 6／93／1 次（各 110）。中段同向保留正分差，只有 K 或 V 未穩定翻向 Y。 |
 
-| v195 | [question_patch](v195_20261214_question_patch/README.md) | v185/v193 | 執行中 | 同一錄音和問題中的規則反事實介入。 |
+| v195 | [question_patch](v195_20261214_question_patch/README.md) | v185/v193 | 完成 | 9,216 筆。32 層問句末尾單一 token 替換不改答，真聲單步供體兩臂均 0。 |
 
-下一個實驗版本從 v196 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v196 | [pitch_kv_holdout](v196_20261214_pitch_kv_holdout/README.md) | v194 | 完成留出複驗 | 32 位新說話者及 up/down；固定早／中／晚各五層改答 4／42／3 次（各 54）。同向中段保留正分差，通過事前判準。 |
+
+| v197 | [question_span](v197_20261214_question_span/README.md) | v195 | 執行中 | 問句整段移植與作答位置正控制。 |
+
+下一個實驗版本從 v198 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

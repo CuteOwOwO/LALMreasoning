@@ -234,7 +234,7 @@
 
 | v191 | [order_independent](v191_20261214_order_independent/README.md) | v189 | 完成 | 13,910 題。新真聲組合減直查分差 r=.913、正確率差 .443、交叉 0/72。題本 B 文字兩步 74.0%。 |
 
-| v192 | [transfer_prediction](v192_20261214_transfer_prediction/README.md) | v081/v189/v191 | 設計完成 | 新錄音與獨立行序題本的離線預測。 |
+| v192 | [transfer_prediction](v192_20261214_transfer_prediction/README.md) | v081/v189/v191 | 完成 | 48 段新音的組合相對直查分差排序為 66.7%，加入口 72.2%，差值區間跨零。 |
 
 | v193 | [composition_control](v193_20261214_composition_control/README.md) | v190/v191 | 執行中 | 交叉問法、題本詞並共用答案空間。 |
 

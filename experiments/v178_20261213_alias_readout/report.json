@@ -1,0 +1,5773 @@
+{
+  "cells": {
+    "direct/letter/name/name/bf": {
+      "both": 48,
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block10": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block11": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block2": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block3": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block4": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block5": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block6": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block7": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/block9": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/pair0": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/pair1": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/pair2": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/name/bf/rev0": {
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp": {
+      "both": 48,
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block10": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block11": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block2": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block3": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block4": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block5": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block6": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block7": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/block9": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/pair0": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/pair1": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/pair2": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/name/fp/rev0": {
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf": {
+      "both": 40,
+      "changed": 0,
+      "correct": 88,
+      "first": 56,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 1
+    },
+    "direct/letter/name/novel/bf/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block10": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block11": {
+      "changed": 0,
+      "correct": 6,
+      "first": 6,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block2": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block3": {
+      "changed": 0,
+      "correct": 6,
+      "first": 6,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block4": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block5": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block6": {
+      "changed": 0,
+      "correct": 6,
+      "first": 6,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/name/novel/bf/block7": {
+      "changed": 0,
+      "correct": 6,
+      "first": 6,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/block9": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/pair0": {
+      "changed": 0,
+      "correct": 30,
+      "first": 18,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/pair1": {
+      "changed": 0,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "direct/letter/name/novel/bf/pair2": {
+      "changed": 0,
+      "correct": 30,
+      "first": 18,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/novel/bf/rev0": {
+      "changed": 0,
+      "correct": 88,
+      "first": 56,
+      "invalid": 0,
+      "n": 96,
+      "tie": 1
+    },
+    "direct/letter/name/novel/fp": {
+      "both": 40,
+      "changed": 0,
+      "correct": 88,
+      "first": 56,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block10": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block11": {
+      "changed": 0,
+      "correct": 6,
+      "first": 6,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block2": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block3": {
+      "changed": 0,
+      "correct": 6,
+      "first": 6,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block4": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block5": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block6": {
+      "changed": 0,
+      "correct": 6,
+      "first": 6,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block7": {
+      "changed": 0,
+      "correct": 6,
+      "first": 6,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/block9": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/pair0": {
+      "changed": 0,
+      "correct": 30,
+      "first": 18,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/pair1": {
+      "changed": 0,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/pair2": {
+      "changed": 0,
+      "correct": 30,
+      "first": 18,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/novel/fp/rev0": {
+      "changed": 0,
+      "correct": 88,
+      "first": 56,
+      "invalid": 0,
+      "n": 96,
+      "tie": 0
+    },
+    "direct/letter/name/sound/bf": {
+      "both": 34,
+      "changed": 0,
+      "correct": 82,
+      "first": 42,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 4
+    },
+    "direct/letter/name/sound/bf/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/bf/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/bf/block10": {
+      "changed": 0,
+      "correct": 5,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/bf/block11": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/bf/block2": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/name/sound/bf/block3": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/bf/block4": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/name/sound/bf/block5": {
+      "changed": 0,
+      "correct": 4,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/bf/block6": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/bf/block7": {
+      "changed": 0,
+      "correct": 5,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/name/sound/bf/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/bf/block9": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/name/sound/bf/pair0": {
+      "changed": 0,
+      "correct": 31,
+      "first": 15,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "direct/letter/name/sound/bf/pair1": {
+      "changed": 0,
+      "correct": 23,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "direct/letter/name/sound/bf/pair2": {
+      "changed": 0,
+      "correct": 28,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "direct/letter/name/sound/bf/rev0": {
+      "changed": 0,
+      "correct": 82,
+      "first": 42,
+      "invalid": 0,
+      "n": 96,
+      "tie": 4
+    },
+    "direct/letter/name/sound/fp": {
+      "both": 32,
+      "changed": 2,
+      "correct": 80,
+      "first": 40,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block10": {
+      "changed": 0,
+      "correct": 5,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block11": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block2": {
+      "changed": 1,
+      "correct": 6,
+      "first": 2,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block3": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block4": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block5": {
+      "changed": 0,
+      "correct": 4,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block6": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block7": {
+      "changed": 0,
+      "correct": 5,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/block9": {
+      "changed": 1,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/pair0": {
+      "changed": 1,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/pair1": {
+      "changed": 0,
+      "correct": 23,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/pair2": {
+      "changed": 1,
+      "correct": 27,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/name/sound/fp/rev0": {
+      "changed": 2,
+      "correct": 80,
+      "first": 40,
+      "invalid": 0,
+      "n": 96,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf": {
+      "both": 48,
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block10": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block11": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block2": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block3": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block4": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block5": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block6": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block7": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/block9": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/pair0": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/pair1": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/pair2": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/name/bf/rev0": {
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp": {
+      "both": 48,
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block10": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block11": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block2": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block3": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block4": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block5": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block6": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block7": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/block9": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/pair0": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/pair1": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/pair2": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/name/fp/rev0": {
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf": {
+      "both": 48,
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block10": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block11": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block2": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block3": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block4": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block5": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block6": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block7": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/block9": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/pair0": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/pair1": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/pair2": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/bf/rev0": {
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp": {
+      "both": 48,
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block10": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block11": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block2": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block3": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block4": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block5": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block6": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block7": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/block9": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/pair0": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/pair1": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/pair2": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/novel/fp/rev0": {
+      "changed": 0,
+      "correct": 96,
+      "first": 48,
+      "invalid": 0,
+      "n": 96,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/bf": {
+      "both": 37,
+      "changed": 0,
+      "correct": 85,
+      "first": 41,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 5
+    },
+    "direct/letter/novel/sound/bf/block0": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/novel/sound/bf/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/bf/block10": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/novel/sound/bf/block11": {
+      "changed": 0,
+      "correct": 6,
+      "first": 2,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/bf/block2": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/novel/sound/bf/block3": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/novel/sound/bf/block4": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 1
+    },
+    "direct/letter/novel/sound/bf/block5": {
+      "changed": 0,
+      "correct": 4,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/bf/block6": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/bf/block7": {
+      "changed": 0,
+      "correct": 6,
+      "first": 2,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/bf/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/bf/block9": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/bf/pair0": {
+      "changed": 0,
+      "correct": 31,
+      "first": 15,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "direct/letter/novel/sound/bf/pair1": {
+      "changed": 0,
+      "correct": 26,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "direct/letter/novel/sound/bf/pair2": {
+      "changed": 0,
+      "correct": 28,
+      "first": 12,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "direct/letter/novel/sound/bf/rev0": {
+      "changed": 0,
+      "correct": 85,
+      "first": 41,
+      "invalid": 0,
+      "n": 96,
+      "tie": 5
+    },
+    "direct/letter/novel/sound/fp": {
+      "both": 34,
+      "changed": 3,
+      "correct": 82,
+      "first": 38,
+      "invalid": 0,
+      "n": 96,
+      "pairs": 48,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block0": {
+      "changed": 1,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block1": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block10": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block11": {
+      "changed": 0,
+      "correct": 6,
+      "first": 2,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block2": {
+      "changed": 1,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block3": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block4": {
+      "changed": 1,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block5": {
+      "changed": 0,
+      "correct": 4,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block6": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block7": {
+      "changed": 0,
+      "correct": 6,
+      "first": 2,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block8": {
+      "changed": 0,
+      "correct": 8,
+      "first": 4,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/block9": {
+      "changed": 0,
+      "correct": 7,
+      "first": 3,
+      "invalid": 0,
+      "n": 8,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/pair0": {
+      "changed": 2,
+      "correct": 29,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/pair1": {
+      "changed": 1,
+      "correct": 25,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/pair2": {
+      "changed": 0,
+      "correct": 28,
+      "first": 12,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "direct/letter/novel/sound/fp/rev0": {
+      "changed": 3,
+      "correct": 82,
+      "first": 38,
+      "invalid": 0,
+      "n": 96,
+      "tie": 0
+    },
+    "gate/letter/name/name/bf": {
+      "both": 68,
+      "changed": 0,
+      "correct": 258,
+      "first": 314,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 77
+    },
+    "gate/letter/name/name/bf/block0": {
+      "changed": 0,
+      "correct": 27,
+      "first": 21,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/name/name/bf/block1": {
+      "changed": 0,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/name/name/bf/block10": {
+      "changed": 0,
+      "correct": 17,
+      "first": 31,
+      "invalid": 0,
+      "n": 32,
+      "tie": 9
+    },
+    "gate/letter/name/name/bf/block11": {
+      "changed": 0,
+      "correct": 17,
+      "first": 31,
+      "invalid": 0,
+      "n": 32,
+      "tie": 10
+    },
+    "gate/letter/name/name/bf/block2": {
+      "changed": 0,
+      "correct": 15,
+      "first": 31,
+      "invalid": 0,
+      "n": 32,
+      "tie": 13
+    },
+    "gate/letter/name/name/bf/block3": {
+      "changed": 0,
+      "correct": 16,
+      "first": 30,
+      "invalid": 0,
+      "n": 32,
+      "tie": 15
+    },
+    "gate/letter/name/name/bf/block4": {
+      "changed": 0,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/name/name/bf/block5": {
+      "changed": 0,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/name/name/bf/block6": {
+      "changed": 0,
+      "correct": 17,
+      "first": 31,
+      "invalid": 0,
+      "n": 32,
+      "tie": 9
+    },
+    "gate/letter/name/name/bf/block7": {
+      "changed": 0,
+      "correct": 18,
+      "first": 30,
+      "invalid": 0,
+      "n": 32,
+      "tie": 7
+    },
+    "gate/letter/name/name/bf/block8": {
+      "changed": 0,
+      "correct": 27,
+      "first": 21,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/letter/name/name/bf/block9": {
+      "changed": 0,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/name/name/bf/pair0": {
+      "changed": 0,
+      "correct": 84,
+      "first": 104,
+      "invalid": 0,
+      "n": 128,
+      "tie": 34
+    },
+    "gate/letter/name/name/bf/pair1": {
+      "changed": 0,
+      "correct": 87,
+      "first": 105,
+      "invalid": 0,
+      "n": 128,
+      "tie": 21
+    },
+    "gate/letter/name/name/bf/pair2": {
+      "changed": 0,
+      "correct": 87,
+      "first": 105,
+      "invalid": 0,
+      "n": 128,
+      "tie": 22
+    },
+    "gate/letter/name/name/bf/rev0": {
+      "changed": 0,
+      "correct": 128,
+      "first": 158,
+      "invalid": 0,
+      "n": 192,
+      "tie": 28
+    },
+    "gate/letter/name/name/bf/rev1": {
+      "changed": 0,
+      "correct": 130,
+      "first": 156,
+      "invalid": 0,
+      "n": 192,
+      "tie": 49
+    },
+    "gate/letter/name/name/fp": {
+      "both": 89,
+      "changed": 25,
+      "correct": 275,
+      "first": 289,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block0": {
+      "changed": 1,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block1": {
+      "changed": 2,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block10": {
+      "changed": 3,
+      "correct": 20,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block11": {
+      "changed": 3,
+      "correct": 18,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block2": {
+      "changed": 3,
+      "correct": 18,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block3": {
+      "changed": 3,
+      "correct": 17,
+      "first": 27,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block4": {
+      "changed": 1,
+      "correct": 27,
+      "first": 21,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block5": {
+      "changed": 2,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block6": {
+      "changed": 3,
+      "correct": 18,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block7": {
+      "changed": 2,
+      "correct": 18,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block8": {
+      "changed": 0,
+      "correct": 27,
+      "first": 21,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/block9": {
+      "changed": 2,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/pair0": {
+      "changed": 9,
+      "correct": 91,
+      "first": 95,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/pair1": {
+      "changed": 8,
+      "correct": 91,
+      "first": 97,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/pair2": {
+      "changed": 8,
+      "correct": 93,
+      "first": 97,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/rev0": {
+      "changed": 8,
+      "correct": 134,
+      "first": 150,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/name/name/fp/rev1": {
+      "changed": 17,
+      "correct": 141,
+      "first": 139,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/name/novel/bf": {
+      "both": 52,
+      "changed": 0,
+      "correct": 230,
+      "first": 302,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 51
+    },
+    "gate/letter/name/novel/bf/block0": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/name/novel/bf/block1": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/name/novel/bf/block10": {
+      "changed": 0,
+      "correct": 13,
+      "first": 27,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/name/novel/bf/block11": {
+      "changed": 0,
+      "correct": 13,
+      "first": 27,
+      "invalid": 0,
+      "n": 32,
+      "tie": 4
+    },
+    "gate/letter/name/novel/bf/block2": {
+      "changed": 0,
+      "correct": 17,
+      "first": 25,
+      "invalid": 0,
+      "n": 32,
+      "tie": 7
+    },
+    "gate/letter/name/novel/bf/block3": {
+      "changed": 0,
+      "correct": 14,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 9
+    },
+    "gate/letter/name/novel/bf/block4": {
+      "changed": 0,
+      "correct": 23,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/name/novel/bf/block5": {
+      "changed": 0,
+      "correct": 23,
+      "first": 25,
+      "invalid": 0,
+      "n": 32,
+      "tie": 4
+    },
+    "gate/letter/name/novel/bf/block6": {
+      "changed": 0,
+      "correct": 17,
+      "first": 25,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/name/novel/bf/block7": {
+      "changed": 0,
+      "correct": 14,
+      "first": 26,
+      "invalid": 0,
+      "n": 32,
+      "tie": 4
+    },
+    "gate/letter/name/novel/bf/block8": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/name/novel/bf/block9": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/name/novel/bf/pair0": {
+      "changed": 0,
+      "correct": 79,
+      "first": 101,
+      "invalid": 0,
+      "n": 128,
+      "tie": 21
+    },
+    "gate/letter/name/novel/bf/pair1": {
+      "changed": 0,
+      "correct": 77,
+      "first": 99,
+      "invalid": 0,
+      "n": 128,
+      "tie": 16
+    },
+    "gate/letter/name/novel/bf/pair2": {
+      "changed": 0,
+      "correct": 74,
+      "first": 102,
+      "invalid": 0,
+      "n": 128,
+      "tie": 14
+    },
+    "gate/letter/name/novel/bf/rev0": {
+      "changed": 0,
+      "correct": 114,
+      "first": 152,
+      "invalid": 0,
+      "n": 192,
+      "tie": 18
+    },
+    "gate/letter/name/novel/bf/rev1": {
+      "changed": 0,
+      "correct": 116,
+      "first": 150,
+      "invalid": 0,
+      "n": 192,
+      "tie": 33
+    },
+    "gate/letter/name/novel/fp": {
+      "both": 49,
+      "changed": 27,
+      "correct": 227,
+      "first": 275,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block0": {
+      "changed": 1,
+      "correct": 23,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block1": {
+      "changed": 1,
+      "correct": 23,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block10": {
+      "changed": 3,
+      "correct": 16,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block11": {
+      "changed": 1,
+      "correct": 14,
+      "first": 26,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block2": {
+      "changed": 5,
+      "correct": 16,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block3": {
+      "changed": 6,
+      "correct": 14,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block4": {
+      "changed": 1,
+      "correct": 22,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block5": {
+      "changed": 3,
+      "correct": 22,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block6": {
+      "changed": 2,
+      "correct": 15,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block7": {
+      "changed": 3,
+      "correct": 15,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block8": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/block9": {
+      "changed": 1,
+      "correct": 23,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/pair0": {
+      "changed": 13,
+      "correct": 76,
+      "first": 88,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/pair1": {
+      "changed": 9,
+      "correct": 74,
+      "first": 90,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/pair2": {
+      "changed": 5,
+      "correct": 77,
+      "first": 97,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/rev0": {
+      "changed": 10,
+      "correct": 114,
+      "first": 142,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/name/novel/fp/rev1": {
+      "changed": 17,
+      "correct": 113,
+      "first": 133,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/name/sound/bf": {
+      "both": 41,
+      "changed": 0,
+      "correct": 222,
+      "first": 128,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 54
+    },
+    "gate/letter/name/sound/bf/block0": {
+      "changed": 0,
+      "correct": 21,
+      "first": 11,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/name/sound/bf/block1": {
+      "changed": 0,
+      "correct": 24,
+      "first": 10,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/name/sound/bf/block10": {
+      "changed": 0,
+      "correct": 19,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 10
+    },
+    "gate/letter/name/sound/bf/block11": {
+      "changed": 0,
+      "correct": 14,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/name/sound/bf/block2": {
+      "changed": 0,
+      "correct": 18,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 4
+    },
+    "gate/letter/name/sound/bf/block3": {
+      "changed": 0,
+      "correct": 19,
+      "first": 11,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/name/sound/bf/block4": {
+      "changed": 0,
+      "correct": 21,
+      "first": 11,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/letter/name/sound/bf/block5": {
+      "changed": 0,
+      "correct": 16,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/name/sound/bf/block6": {
+      "changed": 0,
+      "correct": 16,
+      "first": 12,
+      "invalid": 0,
+      "n": 32,
+      "tie": 7
+    },
+    "gate/letter/name/sound/bf/block7": {
+      "changed": 0,
+      "correct": 14,
+      "first": 10,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/name/sound/bf/block8": {
+      "changed": 0,
+      "correct": 21,
+      "first": 11,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/name/sound/bf/block9": {
+      "changed": 0,
+      "correct": 19,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/name/sound/bf/pair0": {
+      "changed": 0,
+      "correct": 82,
+      "first": 40,
+      "invalid": 0,
+      "n": 128,
+      "tie": 15
+    },
+    "gate/letter/name/sound/bf/pair1": {
+      "changed": 0,
+      "correct": 67,
+      "first": 47,
+      "invalid": 0,
+      "n": 128,
+      "tie": 18
+    },
+    "gate/letter/name/sound/bf/pair2": {
+      "changed": 0,
+      "correct": 73,
+      "first": 41,
+      "invalid": 0,
+      "n": 128,
+      "tie": 21
+    },
+    "gate/letter/name/sound/bf/rev0": {
+      "changed": 0,
+      "correct": 103,
+      "first": 75,
+      "invalid": 0,
+      "n": 192,
+      "tie": 33
+    },
+    "gate/letter/name/sound/bf/rev1": {
+      "changed": 0,
+      "correct": 119,
+      "first": 53,
+      "invalid": 0,
+      "n": 192,
+      "tie": 21
+    },
+    "gate/letter/name/sound/fp": {
+      "both": 39,
+      "changed": 32,
+      "correct": 218,
+      "first": 96,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block0": {
+      "changed": 4,
+      "correct": 23,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block1": {
+      "changed": 2,
+      "correct": 24,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block10": {
+      "changed": 9,
+      "correct": 12,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block11": {
+      "changed": 1,
+      "correct": 15,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block2": {
+      "changed": 3,
+      "correct": 17,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block3": {
+      "changed": 1,
+      "correct": 18,
+      "first": 10,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block4": {
+      "changed": 1,
+      "correct": 22,
+      "first": 10,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block5": {
+      "changed": 3,
+      "correct": 17,
+      "first": 11,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block6": {
+      "changed": 2,
+      "correct": 14,
+      "first": 10,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block7": {
+      "changed": 3,
+      "correct": 13,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block8": {
+      "changed": 2,
+      "correct": 23,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/block9": {
+      "changed": 1,
+      "correct": 20,
+      "first": 12,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/pair0": {
+      "changed": 10,
+      "correct": 82,
+      "first": 30,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/pair1": {
+      "changed": 9,
+      "correct": 66,
+      "first": 38,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/pair2": {
+      "changed": 13,
+      "correct": 70,
+      "first": 28,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/rev0": {
+      "changed": 20,
+      "correct": 103,
+      "first": 55,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/name/sound/fp/rev1": {
+      "changed": 12,
+      "correct": 115,
+      "first": 41,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/novel/name/bf": {
+      "both": 50,
+      "changed": 0,
+      "correct": 223,
+      "first": 311,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 58
+    },
+    "gate/letter/novel/name/bf/block0": {
+      "changed": 0,
+      "correct": 24,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/novel/name/bf/block1": {
+      "changed": 0,
+      "correct": 27,
+      "first": 21,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/novel/name/bf/block10": {
+      "changed": 0,
+      "correct": 13,
+      "first": 29,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/novel/name/bf/block11": {
+      "changed": 0,
+      "correct": 15,
+      "first": 31,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/novel/name/bf/block2": {
+      "changed": 0,
+      "correct": 13,
+      "first": 27,
+      "invalid": 0,
+      "n": 32,
+      "tie": 7
+    },
+    "gate/letter/novel/name/bf/block3": {
+      "changed": 0,
+      "correct": 11,
+      "first": 27,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/novel/name/bf/block4": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/novel/name/bf/block5": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/novel/name/bf/block6": {
+      "changed": 0,
+      "correct": 12,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 8
+    },
+    "gate/letter/novel/name/bf/block7": {
+      "changed": 0,
+      "correct": 13,
+      "first": 29,
+      "invalid": 0,
+      "n": 32,
+      "tie": 9
+    },
+    "gate/letter/novel/name/bf/block8": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/novel/name/bf/block9": {
+      "changed": 0,
+      "correct": 23,
+      "first": 25,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/novel/name/bf/pair0": {
+      "changed": 0,
+      "correct": 75,
+      "first": 97,
+      "invalid": 0,
+      "n": 128,
+      "tie": 17
+    },
+    "gate/letter/novel/name/bf/pair1": {
+      "changed": 0,
+      "correct": 73,
+      "first": 105,
+      "invalid": 0,
+      "n": 128,
+      "tie": 24
+    },
+    "gate/letter/novel/name/bf/pair2": {
+      "changed": 0,
+      "correct": 75,
+      "first": 109,
+      "invalid": 0,
+      "n": 128,
+      "tie": 17
+    },
+    "gate/letter/novel/name/bf/rev0": {
+      "changed": 0,
+      "correct": 104,
+      "first": 156,
+      "invalid": 0,
+      "n": 192,
+      "tie": 28
+    },
+    "gate/letter/novel/name/bf/rev1": {
+      "changed": 0,
+      "correct": 119,
+      "first": 155,
+      "invalid": 0,
+      "n": 192,
+      "tie": 30
+    },
+    "gate/letter/novel/name/fp": {
+      "both": 52,
+      "changed": 31,
+      "correct": 220,
+      "first": 280,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block0": {
+      "changed": 0,
+      "correct": 24,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block1": {
+      "changed": 2,
+      "correct": 25,
+      "first": 19,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block10": {
+      "changed": 1,
+      "correct": 12,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block11": {
+      "changed": 4,
+      "correct": 15,
+      "first": 27,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block2": {
+      "changed": 5,
+      "correct": 12,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block3": {
+      "changed": 1,
+      "correct": 10,
+      "first": 26,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block4": {
+      "changed": 2,
+      "correct": 24,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block5": {
+      "changed": 3,
+      "correct": 23,
+      "first": 21,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block6": {
+      "changed": 6,
+      "correct": 12,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block7": {
+      "changed": 4,
+      "correct": 13,
+      "first": 25,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block8": {
+      "changed": 1,
+      "correct": 25,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/block9": {
+      "changed": 2,
+      "correct": 25,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/pair0": {
+      "changed": 8,
+      "correct": 71,
+      "first": 89,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/pair1": {
+      "changed": 15,
+      "correct": 72,
+      "first": 90,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/pair2": {
+      "changed": 8,
+      "correct": 77,
+      "first": 101,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/rev0": {
+      "changed": 16,
+      "correct": 102,
+      "first": 140,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/novel/name/fp/rev1": {
+      "changed": 15,
+      "correct": 118,
+      "first": 140,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/bf": {
+      "both": 54,
+      "changed": 0,
+      "correct": 246,
+      "first": 330,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 55
+    },
+    "gate/letter/novel/novel/bf/block0": {
+      "changed": 0,
+      "correct": 25,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 4
+    },
+    "gate/letter/novel/novel/bf/block1": {
+      "changed": 0,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 4
+    },
+    "gate/letter/novel/novel/bf/block10": {
+      "changed": 0,
+      "correct": 17,
+      "first": 31,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/novel/novel/bf/block11": {
+      "changed": 0,
+      "correct": 17,
+      "first": 31,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/novel/novel/bf/block2": {
+      "changed": 0,
+      "correct": 17,
+      "first": 31,
+      "invalid": 0,
+      "n": 32,
+      "tie": 7
+    },
+    "gate/letter/novel/novel/bf/block3": {
+      "changed": 0,
+      "correct": 16,
+      "first": 32,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/novel/novel/bf/block4": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/novel/novel/bf/block5": {
+      "changed": 0,
+      "correct": 24,
+      "first": 24,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/novel/novel/bf/block6": {
+      "changed": 0,
+      "correct": 16,
+      "first": 32,
+      "invalid": 0,
+      "n": 32,
+      "tie": 4
+    },
+    "gate/letter/novel/novel/bf/block7": {
+      "changed": 0,
+      "correct": 16,
+      "first": 32,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/novel/novel/bf/block8": {
+      "changed": 0,
+      "correct": 23,
+      "first": 25,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/novel/novel/bf/block9": {
+      "changed": 0,
+      "correct": 25,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/novel/novel/bf/pair0": {
+      "changed": 0,
+      "correct": 84,
+      "first": 108,
+      "invalid": 0,
+      "n": 128,
+      "tie": 21
+    },
+    "gate/letter/novel/novel/bf/pair1": {
+      "changed": 0,
+      "correct": 80,
+      "first": 112,
+      "invalid": 0,
+      "n": 128,
+      "tie": 13
+    },
+    "gate/letter/novel/novel/bf/pair2": {
+      "changed": 0,
+      "correct": 82,
+      "first": 110,
+      "invalid": 0,
+      "n": 128,
+      "tie": 21
+    },
+    "gate/letter/novel/novel/bf/rev0": {
+      "changed": 0,
+      "correct": 120,
+      "first": 168,
+      "invalid": 0,
+      "n": 192,
+      "tie": 23
+    },
+    "gate/letter/novel/novel/bf/rev1": {
+      "changed": 0,
+      "correct": 126,
+      "first": 162,
+      "invalid": 0,
+      "n": 192,
+      "tie": 32
+    },
+    "gate/letter/novel/novel/fp": {
+      "both": 79,
+      "changed": 27,
+      "correct": 269,
+      "first": 303,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block0": {
+      "changed": 1,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block1": {
+      "changed": 2,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block10": {
+      "changed": 3,
+      "correct": 20,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block11": {
+      "changed": 3,
+      "correct": 18,
+      "first": 28,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block2": {
+      "changed": 4,
+      "correct": 21,
+      "first": 27,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block3": {
+      "changed": 2,
+      "correct": 18,
+      "first": 30,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block4": {
+      "changed": 1,
+      "correct": 25,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block5": {
+      "changed": 2,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block6": {
+      "changed": 3,
+      "correct": 17,
+      "first": 29,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block7": {
+      "changed": 1,
+      "correct": 17,
+      "first": 31,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block8": {
+      "changed": 3,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/block9": {
+      "changed": 2,
+      "correct": 27,
+      "first": 21,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/pair0": {
+      "changed": 9,
+      "correct": 93,
+      "first": 99,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/pair1": {
+      "changed": 7,
+      "correct": 85,
+      "first": 105,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/pair2": {
+      "changed": 11,
+      "correct": 91,
+      "first": 99,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/rev0": {
+      "changed": 10,
+      "correct": 130,
+      "first": 158,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/novel/novel/fp/rev1": {
+      "changed": 17,
+      "correct": 139,
+      "first": 145,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/bf": {
+      "both": 33,
+      "changed": 0,
+      "correct": 195,
+      "first": 143,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 54
+    },
+    "gate/letter/novel/sound/bf/block0": {
+      "changed": 0,
+      "correct": 20,
+      "first": 12,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/novel/sound/bf/block1": {
+      "changed": 0,
+      "correct": 22,
+      "first": 10,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/novel/sound/bf/block10": {
+      "changed": 0,
+      "correct": 13,
+      "first": 11,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/novel/sound/bf/block11": {
+      "changed": 0,
+      "correct": 15,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 7
+    },
+    "gate/letter/novel/sound/bf/block2": {
+      "changed": 0,
+      "correct": 11,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/novel/sound/bf/block3": {
+      "changed": 0,
+      "correct": 15,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/letter/novel/sound/bf/block4": {
+      "changed": 0,
+      "correct": 18,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 4
+    },
+    "gate/letter/novel/sound/bf/block5": {
+      "changed": 0,
+      "correct": 18,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/novel/sound/bf/block6": {
+      "changed": 0,
+      "correct": 14,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/novel/sound/bf/block7": {
+      "changed": 0,
+      "correct": 12,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/letter/novel/sound/bf/block8": {
+      "changed": 0,
+      "correct": 19,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/letter/novel/sound/bf/block9": {
+      "changed": 0,
+      "correct": 18,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/letter/novel/sound/bf/pair0": {
+      "changed": 0,
+      "correct": 68,
+      "first": 44,
+      "invalid": 0,
+      "n": 128,
+      "tie": 20
+    },
+    "gate/letter/novel/sound/bf/pair1": {
+      "changed": 0,
+      "correct": 62,
+      "first": 52,
+      "invalid": 0,
+      "n": 128,
+      "tie": 13
+    },
+    "gate/letter/novel/sound/bf/pair2": {
+      "changed": 0,
+      "correct": 65,
+      "first": 47,
+      "invalid": 0,
+      "n": 128,
+      "tie": 21
+    },
+    "gate/letter/novel/sound/bf/rev0": {
+      "changed": 0,
+      "correct": 99,
+      "first": 77,
+      "invalid": 0,
+      "n": 192,
+      "tie": 33
+    },
+    "gate/letter/novel/sound/bf/rev1": {
+      "changed": 0,
+      "correct": 96,
+      "first": 66,
+      "invalid": 0,
+      "n": 192,
+      "tie": 21
+    },
+    "gate/letter/novel/sound/fp": {
+      "both": 44,
+      "changed": 36,
+      "correct": 211,
+      "first": 107,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block0": {
+      "changed": 5,
+      "correct": 23,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block1": {
+      "changed": 2,
+      "correct": 24,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block10": {
+      "changed": 4,
+      "correct": 13,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block11": {
+      "changed": 4,
+      "correct": 13,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block2": {
+      "changed": 2,
+      "correct": 13,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block3": {
+      "changed": 4,
+      "correct": 15,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block4": {
+      "changed": 4,
+      "correct": 22,
+      "first": 10,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block5": {
+      "changed": 1,
+      "correct": 19,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block6": {
+      "changed": 3,
+      "correct": 13,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block7": {
+      "changed": 2,
+      "correct": 14,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block8": {
+      "changed": 4,
+      "correct": 23,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/block9": {
+      "changed": 1,
+      "correct": 19,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/pair0": {
+      "changed": 13,
+      "correct": 75,
+      "first": 31,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/pair1": {
+      "changed": 10,
+      "correct": 68,
+      "first": 42,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/pair2": {
+      "changed": 13,
+      "correct": 68,
+      "first": 34,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/rev0": {
+      "changed": 20,
+      "correct": 105,
+      "first": 57,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/letter/novel/sound/fp/rev1": {
+      "changed": 16,
+      "correct": 106,
+      "first": 50,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/name/name/bf": {
+      "both": 56,
+      "changed": 0,
+      "correct": 248,
+      "first": 70,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 19
+    },
+    "gate/word/name/name/bf/block0": {
+      "changed": 0,
+      "correct": 21,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/bf/block1": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/name/bf/block10": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/name/bf/block11": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/name/bf/block2": {
+      "changed": 0,
+      "correct": 19,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/name/bf/block3": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/name/bf/block4": {
+      "changed": 0,
+      "correct": 21,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/name/bf/block5": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/name/bf/block6": {
+      "changed": 0,
+      "correct": 19,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/word/name/name/bf/block7": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/name/bf/block8": {
+      "changed": 0,
+      "correct": 19,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/name/bf/block9": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/name/bf/pair0": {
+      "changed": 0,
+      "correct": 83,
+      "first": 25,
+      "invalid": 0,
+      "n": 128,
+      "tie": 4
+    },
+    "gate/word/name/name/bf/pair1": {
+      "changed": 0,
+      "correct": 83,
+      "first": 23,
+      "invalid": 0,
+      "n": 128,
+      "tie": 9
+    },
+    "gate/word/name/name/bf/pair2": {
+      "changed": 0,
+      "correct": 82,
+      "first": 22,
+      "invalid": 0,
+      "n": 128,
+      "tie": 6
+    },
+    "gate/word/name/name/bf/rev0": {
+      "changed": 0,
+      "correct": 121,
+      "first": 29,
+      "invalid": 0,
+      "n": 192,
+      "tie": 8
+    },
+    "gate/word/name/name/bf/rev1": {
+      "changed": 0,
+      "correct": 127,
+      "first": 41,
+      "invalid": 0,
+      "n": 192,
+      "tie": 11
+    },
+    "gate/word/name/name/fp": {
+      "both": 52,
+      "changed": 8,
+      "correct": 244,
+      "first": 62,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block0": {
+      "changed": 0,
+      "correct": 21,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block1": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block10": {
+      "changed": 1,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block11": {
+      "changed": 1,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block2": {
+      "changed": 1,
+      "correct": 20,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block3": {
+      "changed": 1,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block4": {
+      "changed": 0,
+      "correct": 21,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block5": {
+      "changed": 1,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block6": {
+      "changed": 2,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block7": {
+      "changed": 1,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block8": {
+      "changed": 0,
+      "correct": 19,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/block9": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/pair0": {
+      "changed": 2,
+      "correct": 83,
+      "first": 23,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/pair1": {
+      "changed": 4,
+      "correct": 81,
+      "first": 19,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/pair2": {
+      "changed": 2,
+      "correct": 80,
+      "first": 20,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/rev0": {
+      "changed": 4,
+      "correct": 119,
+      "first": 25,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/name/name/fp/rev1": {
+      "changed": 4,
+      "correct": 125,
+      "first": 37,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/name/novel/bf": {
+      "both": 53,
+      "changed": 0,
+      "correct": 236,
+      "first": 90,
+      "invalid": 2,
+      "n": 384,
+      "pairs": 192,
+      "tie": 7
+    },
+    "gate/word/name/novel/bf/block0": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 1,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/bf/block1": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/novel/bf/block10": {
+      "changed": 0,
+      "correct": 18,
+      "first": 10,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/novel/bf/block11": {
+      "changed": 0,
+      "correct": 16,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/bf/block2": {
+      "changed": 0,
+      "correct": 17,
+      "first": 9,
+      "invalid": 1,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/bf/block3": {
+      "changed": 0,
+      "correct": 19,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/bf/block4": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/novel/bf/block5": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/bf/block6": {
+      "changed": 0,
+      "correct": 18,
+      "first": 10,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/novel/bf/block7": {
+      "changed": 0,
+      "correct": 19,
+      "first": 11,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/novel/bf/block8": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/novel/bf/block9": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/bf/pair0": {
+      "changed": 0,
+      "correct": 80,
+      "first": 30,
+      "invalid": 2,
+      "n": 128,
+      "tie": 1
+    },
+    "gate/word/name/novel/bf/pair1": {
+      "changed": 0,
+      "correct": 80,
+      "first": 32,
+      "invalid": 0,
+      "n": 128,
+      "tie": 4
+    },
+    "gate/word/name/novel/bf/pair2": {
+      "changed": 0,
+      "correct": 76,
+      "first": 28,
+      "invalid": 0,
+      "n": 128,
+      "tie": 2
+    },
+    "gate/word/name/novel/bf/rev0": {
+      "changed": 0,
+      "correct": 108,
+      "first": 34,
+      "invalid": 1,
+      "n": 192,
+      "tie": 3
+    },
+    "gate/word/name/novel/bf/rev1": {
+      "changed": 0,
+      "correct": 128,
+      "first": 56,
+      "invalid": 1,
+      "n": 192,
+      "tie": 4
+    },
+    "gate/word/name/novel/fp": {
+      "both": 52,
+      "changed": 5,
+      "correct": 233,
+      "first": 85,
+      "invalid": 2,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block0": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 1,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block1": {
+      "changed": 1,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block10": {
+      "changed": 1,
+      "correct": 17,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block11": {
+      "changed": 0,
+      "correct": 16,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block2": {
+      "changed": 0,
+      "correct": 17,
+      "first": 9,
+      "invalid": 1,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block3": {
+      "changed": 0,
+      "correct": 19,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block4": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block5": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block6": {
+      "changed": 1,
+      "correct": 17,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block7": {
+      "changed": 2,
+      "correct": 19,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block8": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/block9": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/pair0": {
+      "changed": 1,
+      "correct": 79,
+      "first": 29,
+      "invalid": 2,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/pair1": {
+      "changed": 3,
+      "correct": 79,
+      "first": 29,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/pair2": {
+      "changed": 1,
+      "correct": 75,
+      "first": 27,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/rev0": {
+      "changed": 3,
+      "correct": 107,
+      "first": 31,
+      "invalid": 1,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/name/novel/fp/rev1": {
+      "changed": 2,
+      "correct": 126,
+      "first": 54,
+      "invalid": 1,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/name/sound/bf": {
+      "both": 31,
+      "changed": 0,
+      "correct": 220,
+      "first": 54,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 20
+    },
+    "gate/word/name/sound/bf/block0": {
+      "changed": 0,
+      "correct": 19,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/sound/bf/block1": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/bf/block10": {
+      "changed": 0,
+      "correct": 17,
+      "first": 1,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/bf/block11": {
+      "changed": 0,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/sound/bf/block2": {
+      "changed": 0,
+      "correct": 20,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "gate/word/name/sound/bf/block3": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/name/sound/bf/block4": {
+      "changed": 0,
+      "correct": 18,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/word/name/sound/bf/block5": {
+      "changed": 0,
+      "correct": 16,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/sound/bf/block6": {
+      "changed": 0,
+      "correct": 18,
+      "first": 2,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/sound/bf/block7": {
+      "changed": 0,
+      "correct": 13,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/word/name/sound/bf/block8": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/bf/block9": {
+      "changed": 0,
+      "correct": 19,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/name/sound/bf/pair0": {
+      "changed": 0,
+      "correct": 80,
+      "first": 20,
+      "invalid": 0,
+      "n": 128,
+      "tie": 9
+    },
+    "gate/word/name/sound/bf/pair1": {
+      "changed": 0,
+      "correct": 65,
+      "first": 21,
+      "invalid": 0,
+      "n": 128,
+      "tie": 8
+    },
+    "gate/word/name/sound/bf/pair2": {
+      "changed": 0,
+      "correct": 75,
+      "first": 13,
+      "invalid": 0,
+      "n": 128,
+      "tie": 3
+    },
+    "gate/word/name/sound/bf/rev0": {
+      "changed": 0,
+      "correct": 105,
+      "first": 23,
+      "invalid": 0,
+      "n": 192,
+      "tie": 12
+    },
+    "gate/word/name/sound/bf/rev1": {
+      "changed": 0,
+      "correct": 115,
+      "first": 31,
+      "invalid": 0,
+      "n": 192,
+      "tie": 8
+    },
+    "gate/word/name/sound/fp": {
+      "both": 29,
+      "changed": 13,
+      "correct": 219,
+      "first": 41,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block0": {
+      "changed": 2,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block1": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block10": {
+      "changed": 0,
+      "correct": 17,
+      "first": 1,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block11": {
+      "changed": 2,
+      "correct": 17,
+      "first": 1,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block2": {
+      "changed": 3,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block3": {
+      "changed": 1,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block4": {
+      "changed": 2,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block5": {
+      "changed": 0,
+      "correct": 16,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block6": {
+      "changed": 1,
+      "correct": 17,
+      "first": 1,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block7": {
+      "changed": 1,
+      "correct": 14,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block8": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/block9": {
+      "changed": 1,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/pair0": {
+      "changed": 6,
+      "correct": 78,
+      "first": 14,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/pair1": {
+      "changed": 4,
+      "correct": 67,
+      "first": 17,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/pair2": {
+      "changed": 3,
+      "correct": 74,
+      "first": 10,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/rev0": {
+      "changed": 8,
+      "correct": 105,
+      "first": 15,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/name/sound/fp/rev1": {
+      "changed": 5,
+      "correct": 114,
+      "first": 26,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/novel/name/bf": {
+      "both": 19,
+      "changed": 0,
+      "correct": 202,
+      "first": 64,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 21
+    },
+    "gate/word/novel/name/bf/block0": {
+      "changed": 0,
+      "correct": 18,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/novel/name/bf/block1": {
+      "changed": 0,
+      "correct": 19,
+      "first": 9,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/novel/name/bf/block10": {
+      "changed": 0,
+      "correct": 13,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/word/novel/name/bf/block11": {
+      "changed": 0,
+      "correct": 17,
+      "first": 1,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/bf/block2": {
+      "changed": 0,
+      "correct": 15,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 6
+    },
+    "gate/word/novel/name/bf/block3": {
+      "changed": 0,
+      "correct": 17,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/name/bf/block4": {
+      "changed": 0,
+      "correct": 17,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/bf/block5": {
+      "changed": 0,
+      "correct": 18,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/name/bf/block6": {
+      "changed": 0,
+      "correct": 14,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 4
+    },
+    "gate/word/novel/name/bf/block7": {
+      "changed": 0,
+      "correct": 16,
+      "first": 0,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/bf/block8": {
+      "changed": 0,
+      "correct": 19,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/bf/block9": {
+      "changed": 0,
+      "correct": 19,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/novel/name/bf/pair0": {
+      "changed": 0,
+      "correct": 69,
+      "first": 27,
+      "invalid": 0,
+      "n": 128,
+      "tie": 11
+    },
+    "gate/word/novel/name/bf/pair1": {
+      "changed": 0,
+      "correct": 65,
+      "first": 21,
+      "invalid": 0,
+      "n": 128,
+      "tie": 5
+    },
+    "gate/word/novel/name/bf/pair2": {
+      "changed": 0,
+      "correct": 68,
+      "first": 16,
+      "invalid": 0,
+      "n": 128,
+      "tie": 5
+    },
+    "gate/word/novel/name/bf/rev0": {
+      "changed": 0,
+      "correct": 102,
+      "first": 28,
+      "invalid": 0,
+      "n": 192,
+      "tie": 9
+    },
+    "gate/word/novel/name/bf/rev1": {
+      "changed": 0,
+      "correct": 100,
+      "first": 36,
+      "invalid": 0,
+      "n": 192,
+      "tie": 12
+    },
+    "gate/word/novel/name/fp": {
+      "both": 18,
+      "changed": 8,
+      "correct": 204,
+      "first": 56,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block0": {
+      "changed": 1,
+      "correct": 19,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block1": {
+      "changed": 2,
+      "correct": 19,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block10": {
+      "changed": 2,
+      "correct": 15,
+      "first": 1,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block11": {
+      "changed": 0,
+      "correct": 17,
+      "first": 1,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block2": {
+      "changed": 1,
+      "correct": 14,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block3": {
+      "changed": 0,
+      "correct": 17,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block4": {
+      "changed": 0,
+      "correct": 17,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block5": {
+      "changed": 1,
+      "correct": 17,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block6": {
+      "changed": 1,
+      "correct": 15,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block7": {
+      "changed": 0,
+      "correct": 16,
+      "first": 0,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block8": {
+      "changed": 0,
+      "correct": 19,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/block9": {
+      "changed": 0,
+      "correct": 19,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/pair0": {
+      "changed": 4,
+      "correct": 69,
+      "first": 23,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/pair1": {
+      "changed": 2,
+      "correct": 65,
+      "first": 19,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/pair2": {
+      "changed": 2,
+      "correct": 70,
+      "first": 14,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/rev0": {
+      "changed": 7,
+      "correct": 105,
+      "first": 21,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/novel/name/fp/rev1": {
+      "changed": 1,
+      "correct": 99,
+      "first": 35,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/novel/novel/bf": {
+      "both": 43,
+      "changed": 0,
+      "correct": 235,
+      "first": 55,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 13
+    },
+    "gate/word/novel/novel/bf/block0": {
+      "changed": 0,
+      "correct": 22,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/novel/bf/block1": {
+      "changed": 0,
+      "correct": 21,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/novel/novel/bf/block10": {
+      "changed": 0,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/novel/bf/block11": {
+      "changed": 0,
+      "correct": 18,
+      "first": 2,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/novel/bf/block2": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/novel/bf/block3": {
+      "changed": 0,
+      "correct": 18,
+      "first": 2,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/bf/block4": {
+      "changed": 0,
+      "correct": 19,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/novel/novel/bf/block5": {
+      "changed": 0,
+      "correct": 20,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/novel/bf/block6": {
+      "changed": 0,
+      "correct": 19,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/word/novel/novel/bf/block7": {
+      "changed": 0,
+      "correct": 18,
+      "first": 2,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/bf/block8": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/bf/block9": {
+      "changed": 0,
+      "correct": 20,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/novel/bf/pair0": {
+      "changed": 0,
+      "correct": 81,
+      "first": 19,
+      "invalid": 0,
+      "n": 128,
+      "tie": 4
+    },
+    "gate/word/novel/novel/bf/pair1": {
+      "changed": 0,
+      "correct": 76,
+      "first": 20,
+      "invalid": 0,
+      "n": 128,
+      "tie": 6
+    },
+    "gate/word/novel/novel/bf/pair2": {
+      "changed": 0,
+      "correct": 78,
+      "first": 16,
+      "invalid": 0,
+      "n": 128,
+      "tie": 3
+    },
+    "gate/word/novel/novel/bf/rev0": {
+      "changed": 0,
+      "correct": 116,
+      "first": 26,
+      "invalid": 0,
+      "n": 192,
+      "tie": 7
+    },
+    "gate/word/novel/novel/bf/rev1": {
+      "changed": 0,
+      "correct": 119,
+      "first": 29,
+      "invalid": 0,
+      "n": 192,
+      "tie": 6
+    },
+    "gate/word/novel/novel/fp": {
+      "both": 44,
+      "changed": 9,
+      "correct": 236,
+      "first": 46,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block0": {
+      "changed": 1,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block1": {
+      "changed": 1,
+      "correct": 20,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block10": {
+      "changed": 0,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block11": {
+      "changed": 0,
+      "correct": 18,
+      "first": 2,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block2": {
+      "changed": 1,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block3": {
+      "changed": 0,
+      "correct": 18,
+      "first": 2,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block4": {
+      "changed": 2,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block5": {
+      "changed": 1,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block6": {
+      "changed": 2,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block7": {
+      "changed": 0,
+      "correct": 18,
+      "first": 2,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block8": {
+      "changed": 0,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/block9": {
+      "changed": 1,
+      "correct": 21,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/pair0": {
+      "changed": 3,
+      "correct": 78,
+      "first": 16,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/pair1": {
+      "changed": 5,
+      "correct": 79,
+      "first": 15,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/pair2": {
+      "changed": 1,
+      "correct": 79,
+      "first": 15,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/rev0": {
+      "changed": 3,
+      "correct": 117,
+      "first": 23,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/novel/novel/fp/rev1": {
+      "changed": 6,
+      "correct": 119,
+      "first": 23,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/novel/sound/bf": {
+      "both": 25,
+      "changed": 0,
+      "correct": 207,
+      "first": 55,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 18
+    },
+    "gate/word/novel/sound/bf/block0": {
+      "changed": 0,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/sound/bf/block1": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/bf/block10": {
+      "changed": 0,
+      "correct": 15,
+      "first": 1,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/sound/bf/block11": {
+      "changed": 0,
+      "correct": 16,
+      "first": 0,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/bf/block2": {
+      "changed": 0,
+      "correct": 17,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/word/novel/sound/bf/block3": {
+      "changed": 0,
+      "correct": 18,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/novel/sound/bf/block4": {
+      "changed": 0,
+      "correct": 18,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/word/novel/sound/bf/block5": {
+      "changed": 0,
+      "correct": 16,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/bf/block6": {
+      "changed": 0,
+      "correct": 13,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/novel/sound/bf/block7": {
+      "changed": 0,
+      "correct": 15,
+      "first": 7,
+      "invalid": 0,
+      "n": 32,
+      "tie": 3
+    },
+    "gate/word/novel/sound/bf/block8": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "gate/word/novel/sound/bf/block9": {
+      "changed": 0,
+      "correct": 20,
+      "first": 6,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "gate/word/novel/sound/bf/pair0": {
+      "changed": 0,
+      "correct": 74,
+      "first": 16,
+      "invalid": 0,
+      "n": 128,
+      "tie": 6
+    },
+    "gate/word/novel/sound/bf/pair1": {
+      "changed": 0,
+      "correct": 62,
+      "first": 28,
+      "invalid": 0,
+      "n": 128,
+      "tie": 8
+    },
+    "gate/word/novel/sound/bf/pair2": {
+      "changed": 0,
+      "correct": 71,
+      "first": 11,
+      "invalid": 0,
+      "n": 128,
+      "tie": 4
+    },
+    "gate/word/novel/sound/bf/rev0": {
+      "changed": 0,
+      "correct": 102,
+      "first": 22,
+      "invalid": 0,
+      "n": 192,
+      "tie": 9
+    },
+    "gate/word/novel/sound/bf/rev1": {
+      "changed": 0,
+      "correct": 105,
+      "first": 33,
+      "invalid": 0,
+      "n": 192,
+      "tie": 9
+    },
+    "gate/word/novel/sound/fp": {
+      "both": 24,
+      "changed": 11,
+      "correct": 210,
+      "first": 44,
+      "invalid": 0,
+      "n": 384,
+      "pairs": 192,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block0": {
+      "changed": 0,
+      "correct": 19,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block1": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block10": {
+      "changed": 0,
+      "correct": 15,
+      "first": 1,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block11": {
+      "changed": 0,
+      "correct": 16,
+      "first": 0,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block2": {
+      "changed": 2,
+      "correct": 17,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block3": {
+      "changed": 1,
+      "correct": 17,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block4": {
+      "changed": 3,
+      "correct": 19,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block5": {
+      "changed": 0,
+      "correct": 16,
+      "first": 8,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block6": {
+      "changed": 2,
+      "correct": 15,
+      "first": 3,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block7": {
+      "changed": 2,
+      "correct": 17,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block8": {
+      "changed": 0,
+      "correct": 20,
+      "first": 4,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/block9": {
+      "changed": 1,
+      "correct": 19,
+      "first": 5,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/pair0": {
+      "changed": 3,
+      "correct": 73,
+      "first": 13,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/pair1": {
+      "changed": 7,
+      "correct": 67,
+      "first": 21,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/pair2": {
+      "changed": 1,
+      "correct": 70,
+      "first": 10,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/rev0": {
+      "changed": 4,
+      "correct": 102,
+      "first": 18,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "gate/word/novel/sound/fp/rev1": {
+      "changed": 7,
+      "correct": 108,
+      "first": 26,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "hint/letter/name/name/bf": {
+      "changed": 0,
+      "correct": 359,
+      "first": 217,
+      "invalid": 0,
+      "n": 384,
+      "tie": 9
+    },
+    "hint/letter/name/name/bf/block0": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/bf/block1": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/bf/block10": {
+      "changed": 0,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/bf/block11": {
+      "changed": 0,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "hint/letter/name/name/bf/block2": {
+      "changed": 0,
+      "correct": 25,
+      "first": 23,
+      "invalid": 0,
+      "n": 32,
+      "tie": 5
+    },
+    "hint/letter/name/name/bf/block3": {
+      "changed": 0,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/bf/block4": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/bf/block5": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/bf/block6": {
+      "changed": 0,
+      "correct": 30,
+      "first": 18,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "hint/letter/name/name/bf/block7": {
+      "changed": 0,
+      "correct": 30,
+      "first": 18,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "hint/letter/name/name/bf/block8": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/bf/block9": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/bf/pair0": {
+      "changed": 0,
+      "correct": 115,
+      "first": 77,
+      "invalid": 0,
+      "n": 128,
+      "tie": 5
+    },
+    "hint/letter/name/name/bf/pair1": {
+      "changed": 0,
+      "correct": 124,
+      "first": 68,
+      "invalid": 0,
+      "n": 128,
+      "tie": 3
+    },
+    "hint/letter/name/name/bf/pair2": {
+      "changed": 0,
+      "correct": 120,
+      "first": 72,
+      "invalid": 0,
+      "n": 128,
+      "tie": 1
+    },
+    "hint/letter/name/name/bf/rev0": {
+      "changed": 0,
+      "correct": 174,
+      "first": 114,
+      "invalid": 0,
+      "n": 192,
+      "tie": 7
+    },
+    "hint/letter/name/name/bf/rev1": {
+      "changed": 0,
+      "correct": 185,
+      "first": 103,
+      "invalid": 0,
+      "n": 192,
+      "tie": 2
+    },
+    "hint/letter/name/name/fp": {
+      "changed": 5,
+      "correct": 364,
+      "first": 212,
+      "invalid": 0,
+      "n": 384,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block0": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block1": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block10": {
+      "changed": 0,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block11": {
+      "changed": 0,
+      "correct": 28,
+      "first": 20,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block2": {
+      "changed": 4,
+      "correct": 29,
+      "first": 19,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block3": {
+      "changed": 0,
+      "correct": 26,
+      "first": 22,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block4": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block5": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block6": {
+      "changed": 1,
+      "correct": 31,
+      "first": 17,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block7": {
+      "changed": 0,
+      "correct": 30,
+      "first": 18,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block8": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/block9": {
+      "changed": 0,
+      "correct": 32,
+      "first": 16,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/pair0": {
+      "changed": 4,
+      "correct": 119,
+      "first": 73,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/pair1": {
+      "changed": 1,
+      "correct": 125,
+      "first": 67,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/pair2": {
+      "changed": 0,
+      "correct": 120,
+      "first": 72,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/rev0": {
+      "changed": 4,
+      "correct": 178,
+      "first": 110,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "hint/letter/name/name/fp/rev1": {
+      "changed": 1,
+      "correct": 186,
+      "first": 102,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "hint/word/name/name/bf": {
+      "changed": 0,
+      "correct": 356,
+      "first": 164,
+      "invalid": 0,
+      "n": 384,
+      "tie": 11
+    },
+    "hint/word/name/name/bf/block0": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "hint/word/name/name/bf/block1": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/bf/block10": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "hint/word/name/name/bf/block11": {
+      "changed": 0,
+      "correct": 29,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/bf/block2": {
+      "changed": 0,
+      "correct": 31,
+      "first": 15,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "hint/word/name/name/bf/block3": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/bf/block4": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "hint/word/name/name/bf/block5": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/bf/block6": {
+      "changed": 0,
+      "correct": 28,
+      "first": 12,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "hint/word/name/name/bf/block7": {
+      "changed": 0,
+      "correct": 29,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "hint/word/name/name/bf/block8": {
+      "changed": 0,
+      "correct": 29,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 1
+    },
+    "hint/word/name/name/bf/block9": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 2
+    },
+    "hint/word/name/name/bf/pair0": {
+      "changed": 0,
+      "correct": 121,
+      "first": 57,
+      "invalid": 0,
+      "n": 128,
+      "tie": 2
+    },
+    "hint/word/name/name/bf/pair1": {
+      "changed": 0,
+      "correct": 117,
+      "first": 53,
+      "invalid": 0,
+      "n": 128,
+      "tie": 5
+    },
+    "hint/word/name/name/bf/pair2": {
+      "changed": 0,
+      "correct": 118,
+      "first": 54,
+      "invalid": 0,
+      "n": 128,
+      "tie": 4
+    },
+    "hint/word/name/name/bf/rev0": {
+      "changed": 0,
+      "correct": 174,
+      "first": 78,
+      "invalid": 0,
+      "n": 192,
+      "tie": 6
+    },
+    "hint/word/name/name/bf/rev1": {
+      "changed": 0,
+      "correct": 182,
+      "first": 86,
+      "invalid": 0,
+      "n": 192,
+      "tie": 5
+    },
+    "hint/word/name/name/fp": {
+      "changed": 3,
+      "correct": 353,
+      "first": 161,
+      "invalid": 0,
+      "n": 384,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block0": {
+      "changed": 1,
+      "correct": 29,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block1": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block10": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block11": {
+      "changed": 0,
+      "correct": 29,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block2": {
+      "changed": 0,
+      "correct": 31,
+      "first": 15,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block3": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block4": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block5": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block6": {
+      "changed": 1,
+      "correct": 27,
+      "first": 11,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block7": {
+      "changed": 0,
+      "correct": 29,
+      "first": 13,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block8": {
+      "changed": 1,
+      "correct": 28,
+      "first": 12,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/block9": {
+      "changed": 0,
+      "correct": 30,
+      "first": 14,
+      "invalid": 0,
+      "n": 32,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/pair0": {
+      "changed": 1,
+      "correct": 120,
+      "first": 56,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/pair1": {
+      "changed": 1,
+      "correct": 116,
+      "first": 52,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/pair2": {
+      "changed": 1,
+      "correct": 117,
+      "first": 53,
+      "invalid": 0,
+      "n": 128,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/rev0": {
+      "changed": 2,
+      "correct": 172,
+      "first": 76,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    },
+    "hint/word/name/name/fp/rev1": {
+      "changed": 1,
+      "correct": 181,
+      "first": 85,
+      "invalid": 0,
+      "n": 192,
+      "tie": 0
+    }
+  },
+  "checks": {
+    "letter_hint": false,
+    "letter_text": false,
+    "name_direct": true,
+    "novel_direct": true,
+    "word_hint": false,
+    "word_text": false
+  },
+  "matched_minus_crossed": {
+    "letter/bf": 0.06640625,
+    "letter/fp": 0.12630208333333337,
+    "word/bf": 0.05859375,
+    "word/fp": 0.055989583333333315
+  },
+  "outputs": {
+    "000.json": "402ea38c56de94bd5d7fe484367fa757746fcf319b07a677459bbe8b1d900f47",
+    "001.json": "83a675af94cd64ba54f8b312e329d1d11e9357d95e1c9b97659f2a1f126a422f",
+    "002.json": "cde5ff55563b655ee84ca9dd950a911e3556e03ca19f3fb92527e45b1fa9782f",
+    "003.json": "39b148e3de1420b8c6fac8615627c47de1fb45865d881c1b51dd06b31e1f5b2f",
+    "004.json": "25b2edd416893451ad3986da8f295ff8191999f297443f39e9b931ccb0ee2b90",
+    "005.json": "6fd80ac65f1377af1f4c33f9f7bd2f7b39fc9049184933fcdfe446acfa33fcca",
+    "006.json": "9d41f34daebb62bb0f0a3a9628e8ec7b3b8f95874cace0b6b83c6542031596f5",
+    "007.json": "1642cca40290a181761bb4375677e36b0fafb00bb8f78b86f9660c09677b55df",
+    "008.json": "9a365dc7414d62a6801b0e61c818443382a3db45a99b6e83b99440eb860ed3d3",
+    "009.json": "0b181e1b3f281c97dce632bd05df22b2d1d95e3238029e17697d04ccb6c4fca7",
+    "010.json": "22c1dcb499664be57d9add7fa2e05da4218f1506035988c6e90462091568b505",
+    "011.json": "4de1c8fb9c5b43bf0c4941b0b6a9c478836d81ed89c7deb715bfe6dcd675a8e1"
+  },
+  "overlap": {
+    "n": 432,
+    "scores": 432,
+    "top": 432
+  }
+}

@@ -1,0 +1,6149 @@
+{
+  "replay": {
+    "exact": 96,
+    "same_top": 96,
+    "max_diff": 0.0
+  },
+  "hashes": {
+    "000.json": "24045179783996a20f31b4c5334f5af93f511b23b1141d6f1ea600391f50d8ab",
+    "001.json": "445ff64506ddc6c9bdd0d46bb2e6debb48c6654198398cfc891bd94ff71d96e0",
+    "002.json": "ea7cfad501ce78799b77f43611af1e021cded1b4571a986361e70cd4ac880fed",
+    "003.json": "9720b146fbe37b6654b3a6dc1539c6e8dea3bdfa07482c3a8a6f510ba823f80b",
+    "004.json": "43818dda5c10c05285c3b809572d2e13712604229e244d5df24ee51c29b0675d",
+    "005.json": "6709912d89bafa780b1a93b376cfccc25cd7ab5cb1f00d106cf564684920fdd2",
+    "006.json": "0d5dbe9e20a32b206c538b376b8394643e1a247633a775a6b95cfc5b65409668",
+    "007.json": "e55affdf40fbf034adb0b9019cdf1c01f2592fb3f4c0cfef620d2dc13f96cccc",
+    "008.json": "ca07bc89d3b325a030af834b74a77be7fd1b2d18124191443fb430a8ff3c627c",
+    "009.json": "3cd69e60f8b123eeba4717a998342c29463de5f51ce67b03cd08a3b651833ebf",
+    "010.json": "b33deddc21de82eae2d1a08801b05b7dc9f8945372658abcea9373497adcbf3d",
+    "011.json": "ac7760f7798a94e7c46d98afd82608605306ab80ada68715c91d0ebce0643440",
+    "012.json": "04d757dadc85861bdface33642da72d3fe0fbe5d1c75743d63defe5d0c30ecb3",
+    "013.json": "8462831b90dd1a3d6428d83e7f47ba1a8ab675817e01a22082a5bd6143bb427d",
+    "014.json": "0cdd8b42b7597ca0709e2f74165bfbd584a623cd64e91570f016f52aae1e7378",
+    "015.json": "f2be0fa816d6a1deb41d41b8b18a622f5fabd3048498e0a4051172007b9c6c4a",
+    "016.json": "03618dfa509fcdc6497e02e693d5286bc993f02232e46569e369560472f06106",
+    "017.json": "63eb98c709dedf9c26f6b56c8c3b6c92ff3d547c8f37c959734ad96162d92d1c",
+    "018.json": "34863eac661c8743d53c9e4949356da4c96d3b61a6b01f0960d5d3f230d189d4",
+    "019.json": "b7451bfcf0d19f11d8e586e405330650b740965b08b912a88b63e2bf176fb19e",
+    "020.json": "e8fc6dbae64cd88bdfedf9dca6e8f7e844fe0b22808087cee390b75e737d66d8",
+    "021.json": "c3b81ad09f1c0143c015247af0bb1d3c4675480ee091b9988dce2e652d5c940b",
+    "022.json": "108550a0a55ffd23a100514fefa79ebe98a00d74f55a31223b542f614e91b2a4",
+    "023.json": "44882b17bd4998b98b5a9d0d43f33afd999dc3c8b214f8898d0edb3d9e7e01b2",
+    "024.json": "f5df732f3a4ebfcaa823e71637826c434eb257066ae5d032ffb156ca4d269b40",
+    "025.json": "3979fdeae6f67c41e07acd60f87bdd1a00f818f1bc6c6213cb9daa137127a993",
+    "026.json": "6808fca32a09748aa5a7082cfd8cfab4108db4e6e4aa5c030b1b5097405b4e0c",
+    "027.json": "594b78c4394a395eb83c91ee0efda8e60c99aa835eae10b5cea517963cee9289",
+    "028.json": "41bf561d9c9b4aa421ebdca0c876063d78583d48b6fb1eb7f69041a9e60fa21b",
+    "029.json": "1b52c29f5cc8f975865428852902fc877c29375da50b215c284e04a7eab6278d",
+    "030.json": "7d3dc6544a7e120acf4d6c67c5235f3be3b49d46921286cca2484eac48e54109",
+    "031.json": "aab2cf90a464afa693a7a88695d2f778f607c31668aa934a6ef4bbe6061fc42c",
+    "032.json": "f38e85ef4ad936ee590863ee1dac2257858dd53e953020b0bd2acbd9d862bb61",
+    "033.json": "c2d547d8732bae2962a6ee16ab67e0e88d40930ff926b1613a2d8ecd865d75a9",
+    "034.json": "7d55a6e216e0085e88fcafd416a1aae8079c9e1395a7e4520430a95c8083a4dd",
+    "035.json": "9cc809f4d122a1d8bef786c79e20e3324f343b0f7b08caa66eecc9c9926ec08d",
+    "036.json": "74a6122fc740d4cf2d8f8f79e69f7d713c2fb73889e0d2855a236a8094b96c6d",
+    "037.json": "277e6afe0985f41a2621f0eec46f2f5d505be936f5a2c0254eee1cd22d6c622e",
+    "038.json": "8aeef969b710502b9fa314a16d53e8fafd1dda4aee58e65e9ad748124bb38849",
+    "039.json": "dc515353acae0eced0ef536545c706551176fe9c07399fc3d0152a9712b0d88d",
+    "040.json": "5453861d2979b56006d8f59ff25063d0b194d4c4f64b48e9773e384ac629d0c4",
+    "041.json": "5d7392563778f90c75995b1bc49eccacb3adacc3cf02ed20a2c0feea5df821f4",
+    "042.json": "f7af86511df6f6fa12ad2a94a9c2a63ccfa8e45f307a8dec7328ad9208b124f4",
+    "043.json": "3c8a0654783424c1164b4bb03f8fe615d3c1c7e50a2f5ce12948a5ac042350ee",
+    "044.json": "f96417b32356b664018de4340525dd229989fb13d65559b18612bf43acd304f7",
+    "045.json": "dc5ed01fa750506a8bc6e063eb600f4ad91ff8554205cdcc5955a1c674f5a1eb",
+    "046.json": "b75702ed06d92265de668177cc819ecafba455b92edc71c446e099306919360c",
+    "047.json": "1c2d59260725f411cd66b75d5aa36561b621025d6f03244beeced43744c0603c",
+    "048.json": "c13033f69f2611246b6639cb2acb89059e8386012eb220c90d25d6824d3be4d6",
+    "049.json": "d3d14ec4ad7810747f9002a2f08cbbcff01abf414035b3fc453b2bcfcf447019",
+    "050.json": "7bc424159e41cbaad30b5c1dc653d185170a064e4df8f9d652f931de05331a22",
+    "051.json": "122bdcb168eee669b6760f377f12e7300a53b12ac6db28fb98ea61e4d720f052",
+    "052.json": "6e58e8586694f15380944af6ea8a799717c3532fb9950b292445b8c1ae4a8381",
+    "053.json": "ac71316d5c6e9f4b019a682891880b92a0d7a32d75b899c4035558e817213989",
+    "054.json": "466e9eddb03954e75cd5bca07c9e745699d90fb0e77c08c404b16a5e44428664",
+    "055.json": "b44dc5eb1b9ec194442e5ceca9e84e81f96696a3704c3abb1b03586e4a173b98",
+    "056.json": "13bda9aeaec5c1090659dd527b622575d13f52b8b20bc19defb75f94e0d06362",
+    "057.json": "658c7784c4830d67b62b7366db24c7b939010824d0d1ef8f4e9c21d174f041e9",
+    "058.json": "eab365b99c6bb5aaad2f2fd0975bdf73ded8bfdee38a9b41d8a0e823a0fcef9e",
+    "059.json": "646bf4f67251874fbb8cfdbb4e80366685c6954edef09da549c3f5baf19f1acf",
+    "060.json": "a5e07ff4f44bf72a46712a5a1d900d666c314d0beb4cefec67a7d07db55ecffb",
+    "061.json": "3e28cf6b857a2f178f7e715e9a5a116c693f179fa8713fb64c489158baf613eb",
+    "062.json": "5f27d4e53d7a05b6922c87da17ee1274fbc8b6f78f11392d09aa0f2dff9d2925",
+    "063.json": "85af5398776d84b29bcd56ded5b33065c59ea1854f616d1b6b514964736911b9",
+    "064.json": "c2056071ce6e99b26872b14afcc444638d74241c1845242753bc92950873d721",
+    "065.json": "db3ee0769067904e74a28358ab5729ddc34ca9998d92d768b5f2b1156bab40aa",
+    "066.json": "c776ddcf411f7f1bd6651954c3934460e806c4dae41e46b0acbdf232dee8ad0a",
+    "067.json": "9d505b1b782328f0f925033fc1dae9bd77e81073d0c1cdaa8b0cbd7ae2bda351",
+    "068.json": "0006b00ab05a0087788db74dab195934933e33be75bcd572395228182c769d1c",
+    "069.json": "20e02672e944e6e6383d3f40b9973f6aeb21df043122b7933eb209f087593304",
+    "070.json": "58b8a9c66bde4ffd33b24c38b5986c169e2482b5ef9bd7bb171078af6731777c",
+    "071.json": "8291d7997cbfaaff90f0f7d8ed284f52a7efce7977fea716e035cb4c75f9a0c5",
+    "072.json": "02a3182f3a0083d5e18414cbfd976414f756ee2c78c44cdca9d4789341f38d26",
+    "073.json": "38236f0d23cd1abd7735e5e05dc51bdda02907a02ddb3f3c4da3a4230fcc4ed4",
+    "074.json": "457d633537f18ef5927c65f623f0aa54bdd441726262f323da3a5bb099cdacd5",
+    "075.json": "e36e2d6664bd50e19dd2191e2bc21b7a364c99dbd48b801be5d2c7ee9df5720d",
+    "076.json": "ca470e6a1a0c6cebc63986d5220213ccd3cad77e6e40a0cc27a97f9aacab5c3d",
+    "077.json": "47bd889438f087e36f02bfccc5d5cbfa70c8c7003093c4f0f04690c7acf2fb98",
+    "078.json": "ebb927ebaeec2835f80902fccf09d93f2f206331bf17a15276530254c71e09db",
+    "079.json": "11ab63ff56397821e515be5a77daca652d656ea4ba95478526012ec1c7211654",
+    "080.json": "ce83a3c27b7a6ac1564eee2d62787a625ada1e2341d7025a1f0c55a9e3ba74d0",
+    "081.json": "f3bd97f396fd97cdbfc6b0dc6ae91cb7973738dfd4243fae46f203733918f24e",
+    "082.json": "5ed57ee58aa6bbc9672c619a095865d8e010b0608595cc466815c4cc5827ceab",
+    "083.json": "9eab0b7552d47725ffb58d14c835493993d15849a0f0d70f6116932159cc73d1",
+    "084.json": "3197ce54a9796d60742e0b21c5959604a7fa23ef4d65bb30a08f713743780978",
+    "085.json": "44b0f543d939468c0c137eeabfc16d61496d0eb7898366ba0203f6c8f5016171",
+    "086.json": "71f317a6a8cdaf10e817516cbf1665548381a6beaba384617b9cadaf1c3128d7",
+    "087.json": "132a7181b22131ed14af7e07c1dc5b78ea15a445f746197c96d41688a152901c",
+    "088.json": "24c3a8c40c8d52dcf66366410d5e511cbe0b9906413d4cc7161c53c7a634d994",
+    "089.json": "42a050e9c439429c1f5a970d10f74e9b85e6ebec9907f7d8b79dddbe634c7704",
+    "090.json": "a0232bcf5adf83fd0ed01ef6c09972a13b7578f37a1a92aa5bfcd65b958cb96a",
+    "091.json": "43b3179469b450b4f0ccad3de3bedf735ef1ff01d39e1b6b623b24772450336e",
+    "092.json": "afd0e3de4ee84272106f093129a2c9659e70be5b4adccd6ed6c71ac4e4edbc05",
+    "093.json": "a4667f6b17d14bf7f68687c62902f8835c8e2dc018eb362b75fcb55750d7e333",
+    "094.json": "b534ee33370aa0354832b0a06db91a063589f453b48946b8a126f17c6998ed19",
+    "095.json": "932426de582e15c00edbaf52c2a9edac553a441f92025dca10063c255f78f761",
+    "096.json": "daeb356a5f62e645270ce69904fe7af557bcd18a089fb2821eac787ed55ca38e",
+    "097.json": "b8ac5781da7912c475be2c35780a7b48bf735ba6178426842a3779e0901e65d1",
+    "098.json": "8bee06749cfdccb45700788f121dcbf8f5576d78f79ccb55c9a55b97e3a30a35",
+    "099.json": "5abe6b00bf430cb724f912839e720b3279a7e6b7a4a52cc2c8735d881d2854eb",
+    "100.json": "52d4424027e3ec7794b7698fec07e213aac7c4d553a926d35ad121e4628ff7bd",
+    "101.json": "32c8b153a0dc53629243e39029509568afc321fe7d0b9c43267e1df74ea20733",
+    "102.json": "9a368c92bd2628804caba84e5ae56c5506feb4e5ce217f5e83436df2e8f75fac",
+    "103.json": "3c53860714fcedab08f1de8df7aa14098c2b31e889da4a1bfc3c0aadcb0a5e52",
+    "104.json": "abaf58e6cefd80f6fae6b9d41d6ab129a3b0d95f6439f1133bb36dfcb5bf6d77",
+    "105.json": "4d578804f3854067ed1a9b210768ef5882545e691657506df783f60c927def4c",
+    "106.json": "4e48d93048f749ae476bcc232977d9872355df0e45cc8910615443a1acfbfe1d",
+    "107.json": "1ea9098f87ae1f5b5705a8617ca6db6b32bbd11e6a87aad09567a12add9d71a4",
+    "108.json": "28ea635d51c10d468602899757b3686dd5a37f0c031049aced93ed2b2e8d5068",
+    "109.json": "c802648016f4c2bbf85a5c6a0aee13138cf1bf184797a1522c93496825327746",
+    "110.json": "d21f81a7a3f79cbf7c15eae39436a9e2091b12ebeba59b6a41f921c70a9b8b10",
+    "111.json": "6ad09733068c1d5de0baad309aef925365d0152f837fea19b0a48bf72bdb49a5",
+    "112.json": "733000c6ffbd679c9b561ef2896f3d20e65b3b5c5c520fd1b5f2b3c9de8e6546",
+    "113.json": "36b9527ce3885678cdf22ad6862a446915ed5d26886c0f85a05082d0b4792107",
+    "114.json": "c8439500f32dcb4f7afed21c78cba2e0186bf937839dfdbd1b33497c21bd9f71",
+    "115.json": "f3f3062a4bedd1a0a6ed1aa070f454678fe406e3e6cc11968e327b795ca2b5fd",
+    "116.json": "fbfcc7944e7b084f01247e7e84d972557064ea206b6e2ae43103d5463f77dc44",
+    "117.json": "de51af29005f01f501b048e5718fe7cf8122f8d7a914ad7ecee7e6eca20869c8",
+    "118.json": "5b4ca3581f62301853cf842e682b3dda527fc7da53f9efdef16cb4abf533ecc1",
+    "119.json": "86c02d9068d4a47f530900c3772ae2a4294c9a167f7be59e9cd0b69e21d9e17d"
+  },
+  "fp": {
+    "old": {
+      "table": {
+        "000AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "mu": 4.839975039164226,
+          "ms": -2.2130537033081055,
+          "invalid": 0,
+          "ties": 0
+        },
+        "000BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.293601830800374,
+          "ms": 3.55195418993632,
+          "invalid": 0,
+          "ties": 0
+        },
+        "001AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 7,
+          "both": 7,
+          "mu": 4.9799502690633135,
+          "ms": -1.1397278308868408,
+          "invalid": 0,
+          "ties": 0
+        },
+        "001BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.781192461649577,
+          "ms": 3.566831429799398,
+          "invalid": 0,
+          "ties": 0
+        },
+        "010AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 18,
+          "both": 18,
+          "mu": 5.60182245572408,
+          "ms": 1.222758452097575,
+          "invalid": 0,
+          "ties": 0
+        },
+        "010BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.521108388900757,
+          "ms": 3.2839258511861167,
+          "invalid": 0,
+          "ties": 0
+        },
+        "011AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 23,
+          "both": 23,
+          "mu": 5.719459851582845,
+          "ms": 2.726365089416504,
+          "invalid": 0,
+          "ties": 0
+        },
+        "011BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.319417397181193,
+          "ms": 3.887143055597941,
+          "invalid": 0,
+          "ties": 0
+        },
+        "100AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 2,
+          "both": 2,
+          "mu": 5.19406795501709,
+          "ms": -2.3162511189778647,
+          "invalid": 0,
+          "ties": 0
+        },
+        "100BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.1243226528167725,
+          "ms": 3.2245301405588784,
+          "invalid": 0,
+          "ties": 0
+        },
+        "101AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 6,
+          "both": 6,
+          "mu": 5.150286356608073,
+          "ms": -1.1385498046875,
+          "invalid": 0,
+          "ties": 0
+        },
+        "101BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.132859945297241,
+          "ms": 3.553629000981649,
+          "invalid": 0,
+          "ties": 0
+        },
+        "110AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 18,
+          "both": 18,
+          "mu": 5.818334102630615,
+          "ms": 0.8358654181162516,
+          "invalid": 0,
+          "ties": 0
+        },
+        "110BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.257414897282918,
+          "ms": 2.836906909942627,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.629420757293701,
+          "ms": 2.5377537409464517,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111AB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.078375895818074,
+          "ms": 3.4965666929880777,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111BA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.269530216852824,
+          "ms": 3.3205583095550537,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.235007206598918,
+          "ms": 3.7641539573669434,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111CA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.928864558537801,
+          "ms": 3.0147016048431396,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111CB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.906988143920898,
+          "ms": 3.7430686155954995,
+          "invalid": 0,
+          "ties": 0
+        }
+      },
+      "animal": {
+        "000AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.004188060760498,
+            "ms": -3.5803184509277344,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.004356861114502,
+            "ms": -0.7114973068237305,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 4.2403340339660645,
+            "ms": -2.2019004821777344,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.18755578994751,
+            "ms": -2.84749698638916,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.449882507324219,
+            "ms": -3.269299030303955,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 5.153532981872559,
+            "ms": -0.6678099632263184,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "000BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.670713901519775,
+            "ms": 3.135193347930908,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.062287330627441,
+            "ms": 3.6269235610961914,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.871216297149658,
+            "ms": 3.413820266723633,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.419272422790527,
+            "ms": 3.7668542861938477,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.517829895019531,
+            "ms": 2.8690552711486816,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.2202911376953125,
+            "ms": 4.499878406524658,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "001AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.640209197998047,
+            "ms": -3.5499048233032227,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 3.8092970848083496,
+            "ms": 0.16128015518188477,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 4.678255558013916,
+            "ms": -0.9316692352294922,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 5.192798137664795,
+            "ms": -0.7103090286254883,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.466550350189209,
+            "ms": -2.132173538208008,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.092591285705566,
+            "ms": 0.32440948486328125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "001BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.245816707611084,
+            "ms": 3.2907629013061523,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.569607734680176,
+            "ms": 3.6322216987609863,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.225783348083496,
+            "ms": 3.5766820907592773,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.833266258239746,
+            "ms": 3.7671456336975098,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.851933479309082,
+            "ms": 2.824312210083008,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.960747241973877,
+            "ms": 4.309864044189453,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "010AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 5.360107898712158,
+            "ms": 0.482637882232666,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.325230598449707,
+            "ms": 2.8050336837768555,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.162774085998535,
+            "ms": 2.1664533615112305,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.71544885635376,
+            "ms": 0.6908483505249023,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 6.1882500648498535,
+            "ms": -0.49275779724121094,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.859123229980469,
+            "ms": 1.6843352317810059,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "010BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.7880682945251465,
+            "ms": 2.844111442565918,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.433854103088379,
+            "ms": 4.164866924285889,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.068000316619873,
+            "ms": 3.405463218688965,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.666627407073975,
+            "ms": 2.8600950241088867,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.517817497253418,
+            "ms": 2.0080957412719727,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.65228271484375,
+            "ms": 4.420922756195068,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "011AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.765324115753174,
+            "ms": 2.1005873680114746,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.402543544769287,
+            "ms": 3.906529426574707,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.546630859375,
+            "ms": 3.6282296180725098,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.718974590301514,
+            "ms": 2.5923428535461426,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.957311630249023,
+            "ms": 1.1209235191345215,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.925974369049072,
+            "ms": 3.009577751159668,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "011BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.532669544219971,
+            "ms": 3.688950538635254,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.243739604949951,
+            "ms": 4.198002815246582,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.914473533630371,
+            "ms": 3.9358205795288086,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.367254734039307,
+            "ms": 3.8444318771362305,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.234420299530029,
+            "ms": 2.85854434967041,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.623946666717529,
+            "ms": 4.797108173370361,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "100AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.267227649688721,
+            "ms": -3.8352274894714355,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.7050862312316895,
+            "ms": 0.22215557098388672,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 4.849226951599121,
+            "ms": -2.6075000762939453,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.540789604187012,
+            "ms": -2.998289108276367,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.418196678161621,
+            "ms": -2.6332292556762695,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.383880615234375,
+            "ms": -2.0454163551330566,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "100BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.225835800170898,
+            "ms": 2.820108413696289,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.9689555168151855,
+            "ms": 3.908507823944092,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.736506462097168,
+            "ms": 3.5160574913024902,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.232698440551758,
+            "ms": 2.7107110023498535,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.43326997756958,
+            "ms": 2.1927337646484375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.148669719696045,
+            "ms": 4.199062347412109,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "101AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.374906063079834,
+            "ms": -3.5258259773254395,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.871422290802002,
+            "ms": 0.8694500923156738,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 4.481184482574463,
+            "ms": -0.9605941772460938,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 5.463757038116455,
+            "ms": -0.6838369369506836,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.45741605758667,
+            "ms": -1.7370643615722656,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 5.253032207489014,
+            "ms": -0.7934274673461914,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "101BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.222105503082275,
+            "ms": 3.2919230461120605,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.873852252960205,
+            "ms": 4.127319812774658,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.746539115905762,
+            "ms": 3.7998666763305664,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.213064670562744,
+            "ms": 2.9810452461242676,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.385946750640869,
+            "ms": 2.6310858726501465,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.355651378631592,
+            "ms": 4.490533351898193,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "110AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 5.689972877502441,
+            "ms": -0.5528378486633301,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.459965229034424,
+            "ms": 3.37539005279541,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.526730060577393,
+            "ms": 1.6262822151184082,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 6.113052845001221,
+            "ms": -0.08809661865234375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 6.089046001434326,
+            "ms": -0.3606534004211426,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 6.031237602233887,
+            "ms": 1.0151081085205078,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "110BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.293916702270508,
+            "ms": 2.2724146842956543,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.311270236968994,
+            "ms": 4.263791561126709,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.891991138458252,
+            "ms": 3.3645248413085938,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.249987602233887,
+            "ms": 1.925363540649414,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.376789093017578,
+            "ms": 1.3833413124084473,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.420534610748291,
+            "ms": 3.8120055198669434,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.729645252227783,
+            "ms": 1.6121649742126465,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.416649341583252,
+            "ms": 3.980164051055908,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.298307418823242,
+            "ms": 2.928722381591797,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.823112487792969,
+            "ms": 2.0607662200927734,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.694440841674805,
+            "ms": 1.8209705352783203,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.814369201660156,
+            "ms": 2.8237342834472656,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111AB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.198034286499023,
+            "ms": 3.6509881019592285,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.999853610992432,
+            "ms": 4.1420440673828125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.6173577308654785,
+            "ms": 3.6773838996887207,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.140160083770752,
+            "ms": 2.7884011268615723,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.0875678062438965,
+            "ms": 2.4517431259155273,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.427281856536865,
+            "ms": 4.2688398361206055,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111BA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.626829147338867,
+            "ms": 3.1181678771972656,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.875781059265137,
+            "ms": 3.9590182304382324,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.200728893280029,
+            "ms": 3.5134410858154297,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.159039497375488,
+            "ms": 3.4099531173706055,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.450334072113037,
+            "ms": 2.644876003265381,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.304468631744385,
+            "ms": 3.277893543243408,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.280948162078857,
+            "ms": 3.603989601135254,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.214576721191406,
+            "ms": 4.39439582824707,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.904214382171631,
+            "ms": 4.003424644470215,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.060990810394287,
+            "ms": 3.2576169967651367,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.420830726623535,
+            "ms": 2.870760917663574,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.528482437133789,
+            "ms": 4.45473575592041,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111CA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.2328877449035645,
+            "ms": 2.9807868003845215,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.765746116638184,
+            "ms": 3.918214797973633,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.690260410308838,
+            "ms": 2.9651951789855957,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.720852375030518,
+            "ms": 2.9994258880615234,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.874453067779541,
+            "ms": 2.117283344268799,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.288987636566162,
+            "ms": 3.1073036193847656,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111CB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.994698524475098,
+            "ms": 3.284755229949951,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.941775321960449,
+            "ms": 4.2237677574157715,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.330810546875,
+            "ms": 3.8073606491088867,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.652819633483887,
+            "ms": 3.5910491943359375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.172056674957275,
+            "ms": 2.700984477996826,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.349768161773682,
+            "ms": 4.850494384765625,
+            "invalid": 0,
+            "ties": 0
+          }
+        }
+      },
+      "compared": {
+        "AA": {
+          "001": {
+            "gain": 4,
+            "loss": 0,
+            "delta": 0.16666666666666666
+          },
+          "010": {
+            "gain": 15,
+            "loss": 0,
+            "delta": 0.625
+          },
+          "100": {
+            "gain": 0,
+            "loss": 1,
+            "delta": -0.041666666666666664
+          },
+          "111": {
+            "gain": 21,
+            "loss": 0,
+            "delta": 0.875
+          }
+        },
+        "BB": {
+          "001": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "010": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "100": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "111": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          }
+        }
+      },
+      "effects": {
+        "AA": {
+          "intro": -0.010416666666666666,
+          "rule": 0.6770833333333333,
+          "query": 0.19791666666666666
+        },
+        "BB": {
+          "intro": 0.0,
+          "rule": 0.0,
+          "query": 0.0
+        }
+      }
+    },
+    "new": {
+      "table": {
+        "000AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 10,
+          "both": 10,
+          "mu": 4.749925374984741,
+          "ms": -0.5120177268981934,
+          "invalid": 0,
+          "ties": 0
+        },
+        "000BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.311864614486694,
+          "ms": 4.147327264149983,
+          "invalid": 0,
+          "ties": 0
+        },
+        "001AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 13,
+          "both": 13,
+          "mu": 4.961430470148723,
+          "ms": 0.5776069164276123,
+          "invalid": 0,
+          "ties": 0
+        },
+        "001BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.770031293233235,
+          "ms": 3.8500951131184897,
+          "invalid": 0,
+          "ties": 0
+        },
+        "010AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 19,
+          "both": 19,
+          "mu": 5.4941948254903155,
+          "ms": 1.8245262304941814,
+          "invalid": 0,
+          "ties": 0
+        },
+        "010BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.558541297912598,
+          "ms": 4.31538454691569,
+          "invalid": 0,
+          "ties": 0
+        },
+        "011AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 20,
+          "both": 20,
+          "mu": 5.719149589538574,
+          "ms": 3.146703561147054,
+          "invalid": 0,
+          "ties": 0
+        },
+        "011BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.365562518437703,
+          "ms": 4.450792233149211,
+          "invalid": 0,
+          "ties": 0
+        },
+        "100AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 14,
+          "both": 14,
+          "mu": 5.065590937932332,
+          "ms": -0.26743372281392414,
+          "invalid": 0,
+          "ties": 0
+        },
+        "100BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.135019858678182,
+          "ms": 3.9027610619862876,
+          "invalid": 0,
+          "ties": 0
+        },
+        "101AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 14,
+          "both": 14,
+          "mu": 5.179789940516154,
+          "ms": 0.7045628229777018,
+          "invalid": 0,
+          "ties": 0
+        },
+        "101BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.156919002532959,
+          "ms": 4.109246571858724,
+          "invalid": 0,
+          "ties": 0
+        },
+        "110AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 17,
+          "both": 17,
+          "mu": 5.8058567841847735,
+          "ms": 1.677374283472697,
+          "invalid": 0,
+          "ties": 0
+        },
+        "110BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.377099911371867,
+          "ms": 4.020974159240723,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 19,
+          "both": 19,
+          "mu": 5.689172029495239,
+          "ms": 2.799989382425944,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111AB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.206255356470744,
+          "ms": 4.005676746368408,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111BA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.526305119196574,
+          "ms": 3.9069294134775796,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.414211273193359,
+          "ms": 4.557094573974609,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111CA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.892029682795207,
+          "ms": 3.4476571083068848,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111CB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.066429773966472,
+          "ms": 4.188685655593872,
+          "invalid": 0,
+          "ties": 0
+        }
+      },
+      "animal": {
+        "000AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.188743591308594,
+            "ms": 0.34641122817993164,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.753093242645264,
+            "ms": -3.4654202461242676,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 4.072633266448975,
+            "ms": 0.5900678634643555,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.2875823974609375,
+            "ms": -3.3991026878356934,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 4.769270420074463,
+            "ms": -0.5323624610900879,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.428229331970215,
+            "ms": 3.3882999420166016,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "000BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.268701553344727,
+            "ms": 4.594979763031006,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.591672420501709,
+            "ms": 3.403059482574463,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.132171630859375,
+            "ms": 4.775738716125488,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5260210037231445,
+            "ms": 4.010724067687988,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.911849021911621,
+            "ms": 3.9864301681518555,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.44077205657959,
+            "ms": 4.113031387329102,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "001AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 4.450549125671387,
+            "ms": 0.7323307991027832,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.840851783752441,
+            "ms": -2.594794273376465,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.21710729598999,
+            "ms": 2.3793578147888184,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.251465797424316,
+            "ms": -1.9278149604797363,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.947850704193115,
+            "ms": 0.6513700485229492,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.060758113861084,
+            "ms": 4.225192070007324,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "001BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.5468058586120605,
+            "ms": 4.134060382843018,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.926751136779785,
+            "ms": 3.141808032989502,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.645194053649902,
+            "ms": 4.238300323486328,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.884482383728027,
+            "ms": 3.88021183013916,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.484732627868652,
+            "ms": 3.6979150772094727,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.132221698760986,
+            "ms": 4.008275032043457,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "010AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.058821678161621,
+            "ms": 2.241572856903076,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 6.267060279846191,
+            "ms": -2.857943534851074,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.933126449584961,
+            "ms": 3.537506580352783,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 6.014443397521973,
+            "ms": 0.7165474891662598,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.288118839263916,
+            "ms": 2.732654094696045,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.403598308563232,
+            "ms": 4.576819896697998,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "010BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.451565742492676,
+            "ms": 4.885733604431152,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.656335353851318,
+            "ms": 3.7021732330322266,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.475892066955566,
+            "ms": 4.757328987121582,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.933434009552002,
+            "ms": 4.228140830993652,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.20428466796875,
+            "ms": 4.0443902015686035,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.629735946655273,
+            "ms": 4.274540424346924,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "011AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.479557991027832,
+            "ms": 3.134021282196045,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 6.2264323234558105,
+            "ms": -0.9085407257080078,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.229104995727539,
+            "ms": 4.418979644775391,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.806766510009766,
+            "ms": 2.6369705200195312,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.665292263031006,
+            "ms": 4.062237739562988,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.907743453979492,
+            "ms": 5.536552906036377,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "011BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.150669097900391,
+            "ms": 4.896501541137695,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.462493896484375,
+            "ms": 3.869246006011963,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.262270450592041,
+            "ms": 4.7145676612854,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.494705677032471,
+            "ms": 4.534067153930664,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.140702247619629,
+            "ms": 4.1303391456604,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.6825337409973145,
+            "ms": 4.560031890869141,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "100AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 4.515416145324707,
+            "ms": 0.23835515975952148,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.991359710693359,
+            "ms": -4.128035545349121,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.085168838500977,
+            "ms": 1.436467170715332,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.569655895233154,
+            "ms": -2.7113466262817383,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.051738262176514,
+            "ms": -0.0906376838684082,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.180206775665283,
+            "ms": 3.650595188140869,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "100BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.913400650024414,
+            "ms": 4.090116024017334,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.155745029449463,
+            "ms": 2.6210379600524902,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.894567966461182,
+            "ms": 4.635279655456543,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.483543395996094,
+            "ms": 4.164456844329834,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.886137962341309,
+            "ms": 3.9032106399536133,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.476724147796631,
+            "ms": 4.00246524810791,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "101AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 4.666872501373291,
+            "ms": 1.0511255264282227,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.817897319793701,
+            "ms": -3.495756149291992,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.186635494232178,
+            "ms": 2.438150405883789,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.616085052490234,
+            "ms": -1.4221062660217285,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.246036529541016,
+            "ms": 1.1336994171142578,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.545212745666504,
+            "ms": 4.522264003753662,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "101BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.774882793426514,
+            "ms": 4.276375770568848,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.0442280769348145,
+            "ms": 2.938023090362549,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.121075630187988,
+            "ms": 4.645938396453857,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.4706315994262695,
+            "ms": 4.309947967529297,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.973233222961426,
+            "ms": 4.044042110443115,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.557462692260742,
+            "ms": 4.441152095794678,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "110AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.526034355163574,
+            "ms": 1.9409422874450684,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 6.392412185668945,
+            "ms": -3.4848928451538086,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.091673374176025,
+            "ms": 4.080360412597656,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 6.24828577041626,
+            "ms": 0.24619340896606445,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.839280605316162,
+            "ms": 2.5002217292785645,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.737454414367676,
+            "ms": 4.781420707702637,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "110BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.25986909866333,
+            "ms": 4.2711710929870605,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.442140579223633,
+            "ms": 2.8858437538146973,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.238677024841309,
+            "ms": 4.749020099639893,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.886188983917236,
+            "ms": 4.310500144958496,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.952476501464844,
+            "ms": 3.8926639556884766,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.48324728012085,
+            "ms": 4.016645908355713,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.4373393058776855,
+            "ms": 2.622136116027832,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 6.086359024047852,
+            "ms": -1.4487504959106445,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.2062835693359375,
+            "ms": 4.497401714324951,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.8359293937683105,
+            "ms": 1.9849662780761719,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.696170806884766,
+            "ms": 3.774925708770752,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.872950077056885,
+            "ms": 5.369256973266602,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111AB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.213817596435547,
+            "ms": 4.144865989685059,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.040340423583984,
+            "ms": 2.984065055847168,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.125079154968262,
+            "ms": 4.290177345275879,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.4105095863342285,
+            "ms": 4.154379367828369,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.7938032150268555,
+            "ms": 4.1397271156311035,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.653982162475586,
+            "ms": 4.320845603942871,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111BA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.166736602783203,
+            "ms": 3.264303207397461,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.639676094055176,
+            "ms": 1.5552234649658203,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.571503162384033,
+            "ms": 4.557550430297852,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.570058345794678,
+            "ms": 4.259603500366211,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.351934909820557,
+            "ms": 4.2961530685424805,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.857921600341797,
+            "ms": 5.508742809295654,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.198627471923828,
+            "ms": 4.746968746185303,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.341047763824463,
+            "ms": 3.423945426940918,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.374286651611328,
+            "ms": 5.0139312744140625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.667770862579346,
+            "ms": 4.989712238311768,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.180992603302002,
+            "ms": 4.405420780181885,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.7225422859191895,
+            "ms": 4.762588977813721,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111CA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.7034173011779785,
+            "ms": 2.6242785453796387,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.99984073638916,
+            "ms": 1.800910472869873,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.452096939086914,
+            "ms": 3.84904146194458,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.752964019775391,
+            "ms": 3.3840537071228027,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.84277868270874,
+            "ms": 3.6845502853393555,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.601080417633057,
+            "ms": 5.343108177185059,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111CB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.53748083114624,
+            "ms": 4.227966785430908,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.223455429077148,
+            "ms": 3.3386435508728027,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.790122032165527,
+            "ms": 4.209287166595459,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.349542617797852,
+            "ms": 4.336310386657715,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.932087421417236,
+            "ms": 4.400882244110107,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.565890312194824,
+            "ms": 4.61902379989624,
+            "invalid": 0,
+            "ties": 0
+          }
+        }
+      },
+      "compared": {
+        "AA": {
+          "001": {
+            "gain": 3,
+            "loss": 0,
+            "delta": 0.125
+          },
+          "010": {
+            "gain": 9,
+            "loss": 0,
+            "delta": 0.375
+          },
+          "100": {
+            "gain": 4,
+            "loss": 0,
+            "delta": 0.16666666666666666
+          },
+          "111": {
+            "gain": 9,
+            "loss": 0,
+            "delta": 0.375
+          }
+        },
+        "BB": {
+          "001": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "010": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "100": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "111": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          }
+        }
+      },
+      "effects": {
+        "AA": {
+          "intro": 0.020833333333333332,
+          "rule": 0.25,
+          "query": 0.0625
+        },
+        "BB": {
+          "intro": 0.0,
+          "rule": 0.0,
+          "query": 0.0
+        }
+      }
+    }
+  },
+  "bf": {
+    "old": {
+      "table": {
+        "000AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "mu": 4.84375,
+          "ms": -2.1875,
+          "invalid": 0,
+          "ties": 0
+        },
+        "000BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.265625,
+          "ms": 3.5364583333333335,
+          "invalid": 0,
+          "ties": 0
+        },
+        "001AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 7,
+          "both": 7,
+          "mu": 4.979166666666667,
+          "ms": -1.140625,
+          "invalid": 0,
+          "ties": 0
+        },
+        "001BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.78125,
+          "ms": 3.578125,
+          "invalid": 0,
+          "ties": 0
+        },
+        "010AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 19,
+          "both": 19,
+          "mu": 5.598958333333333,
+          "ms": 1.2239583333333333,
+          "invalid": 0,
+          "ties": 1
+        },
+        "010BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.510416666666667,
+          "ms": 3.296875,
+          "invalid": 0,
+          "ties": 0
+        },
+        "011AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 23,
+          "both": 23,
+          "mu": 5.729166666666667,
+          "ms": 2.7447916666666665,
+          "invalid": 0,
+          "ties": 0
+        },
+        "011BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.322916666666667,
+          "ms": 3.8854166666666665,
+          "invalid": 0,
+          "ties": 0
+        },
+        "100AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 2,
+          "both": 2,
+          "mu": 5.197916666666667,
+          "ms": -2.3229166666666665,
+          "invalid": 0,
+          "ties": 0
+        },
+        "100BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.130208333333333,
+          "ms": 3.21875,
+          "invalid": 0,
+          "ties": 0
+        },
+        "101AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 6,
+          "both": 6,
+          "mu": 5.161458333333333,
+          "ms": -1.1458333333333333,
+          "invalid": 0,
+          "ties": 1
+        },
+        "101BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.140625,
+          "ms": 3.5520833333333335,
+          "invalid": 0,
+          "ties": 0
+        },
+        "110AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 17,
+          "both": 17,
+          "mu": 5.817708333333333,
+          "ms": 0.828125,
+          "invalid": 0,
+          "ties": 2
+        },
+        "110BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.25,
+          "ms": 2.8385416666666665,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.619791666666667,
+          "ms": 2.5364583333333335,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111AB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.09375,
+          "ms": 3.4947916666666665,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111BA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.270833333333333,
+          "ms": 3.3125,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.229166666666667,
+          "ms": 3.7552083333333335,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111CA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.9375,
+          "ms": 3.0208333333333335,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111CB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.927083333333333,
+          "ms": 3.734375,
+          "invalid": 0,
+          "ties": 0
+        }
+      },
+      "animal": {
+        "000AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.0,
+            "ms": -3.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.03125,
+            "ms": -0.6875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 4.25,
+            "ms": -2.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.1875,
+            "ms": -2.8125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.4375,
+            "ms": -3.21875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 5.15625,
+            "ms": -0.6875,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "000BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.625,
+            "ms": 3.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.03125,
+            "ms": 3.59375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.84375,
+            "ms": 3.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 3.71875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.53125,
+            "ms": 2.84375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.1875,
+            "ms": 4.53125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "001AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.625,
+            "ms": -3.53125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 3.84375,
+            "ms": 0.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 4.65625,
+            "ms": -0.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 5.15625,
+            "ms": -0.71875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.46875,
+            "ms": -2.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.125,
+            "ms": 0.34375,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "001BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 3.25,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.59375,
+            "ms": 3.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.21875,
+            "ms": 3.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.8125,
+            "ms": 3.78125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.84375,
+            "ms": 2.84375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.0,
+            "ms": 4.34375,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "010AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 5.375,
+            "ms": 0.5,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.3125,
+            "ms": 2.75,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 2.1875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.75,
+            "ms": 0.6875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 6.15625,
+            "ms": -0.5,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.84375,
+            "ms": 1.71875,
+            "invalid": 0,
+            "ties": 1
+          }
+        },
+        "010BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.8125,
+            "ms": 2.875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.4375,
+            "ms": 4.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.03125,
+            "ms": 3.4375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.625,
+            "ms": 2.84375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5,
+            "ms": 2.03125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.65625,
+            "ms": 4.4375,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "011AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.8125,
+            "ms": 2.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 3.9375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.59375,
+            "ms": 3.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.6875,
+            "ms": 2.59375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.9375,
+            "ms": 1.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.96875,
+            "ms": 3.03125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "011BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.53125,
+            "ms": 3.65625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.25,
+            "ms": 4.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.90625,
+            "ms": 3.9375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.34375,
+            "ms": 3.875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.28125,
+            "ms": 2.875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.625,
+            "ms": 4.8125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "100AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.28125,
+            "ms": -3.84375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.71875,
+            "ms": 0.1875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 4.8125,
+            "ms": -2.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.5625,
+            "ms": -3.03125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.4375,
+            "ms": -2.65625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.375,
+            "ms": -2.03125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "100BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.25,
+            "ms": 2.84375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.96875,
+            "ms": 3.9375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.75,
+            "ms": 3.5,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 2.65625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.4375,
+            "ms": 2.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 4.21875,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "101AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.40625,
+            "ms": -3.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.84375,
+            "ms": 0.875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 4.46875,
+            "ms": -0.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 5.5,
+            "ms": -0.6875,
+            "invalid": 0,
+            "ties": 1
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.5,
+            "ms": -1.75,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 5.25,
+            "ms": -0.78125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "101BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.25,
+            "ms": 3.3125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.90625,
+            "ms": 4.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.75,
+            "ms": 3.78125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.1875,
+            "ms": 2.9375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 2.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 4.53125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "110AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 5.6875,
+            "ms": -0.59375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.46875,
+            "ms": 3.375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5625,
+            "ms": 1.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 6.09375,
+            "ms": -0.0625,
+            "invalid": 0,
+            "ties": 1
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 6.0625,
+            "ms": -0.375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 6.03125,
+            "ms": 1.0,
+            "invalid": 0,
+            "ties": 1
+          }
+        },
+        "110BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.28125,
+            "ms": 2.28125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.3125,
+            "ms": 4.28125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.90625,
+            "ms": 3.34375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 1.9375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 1.375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.40625,
+            "ms": 3.8125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111AA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.75,
+            "ms": 1.65625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 3.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.3125,
+            "ms": 2.9375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.78125,
+            "ms": 2.0625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.6875,
+            "ms": 1.78125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.8125,
+            "ms": 2.8125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111AB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 3.65625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.0,
+            "ms": 4.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.625,
+            "ms": 3.6875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 2.8125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.09375,
+            "ms": 2.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.46875,
+            "ms": 4.28125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111BA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.625,
+            "ms": 3.09375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.84375,
+            "ms": 4.0,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 3.5,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.1875,
+            "ms": 3.375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.46875,
+            "ms": 2.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.28125,
+            "ms": 3.28125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111BB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.25,
+            "ms": 3.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.28125,
+            "ms": 4.34375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.875,
+            "ms": 4.03125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.03125,
+            "ms": 3.25,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.40625,
+            "ms": 2.90625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.53125,
+            "ms": 4.4375,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111CA": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 3.0,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.8125,
+            "ms": 3.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.71875,
+            "ms": 3.0,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.71875,
+            "ms": 2.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.875,
+            "ms": 2.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.28125,
+            "ms": 3.0625,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111CB": {
+          "cat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.0,
+            "ms": 3.28125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "cow": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.9375,
+            "ms": 4.21875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "dog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.34375,
+            "ms": 3.8125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "frog": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.6875,
+            "ms": 3.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "pig": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 2.6875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "sheep": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 4.84375,
+            "invalid": 0,
+            "ties": 0
+          }
+        }
+      },
+      "compared": {
+        "AA": {
+          "001": {
+            "gain": 4,
+            "loss": 0,
+            "delta": 0.16666666666666666
+          },
+          "010": {
+            "gain": 16,
+            "loss": 0,
+            "delta": 0.6666666666666666
+          },
+          "100": {
+            "gain": 0,
+            "loss": 1,
+            "delta": -0.041666666666666664
+          },
+          "111": {
+            "gain": 21,
+            "loss": 0,
+            "delta": 0.875
+          }
+        },
+        "BB": {
+          "001": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "010": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "100": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "111": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          }
+        }
+      },
+      "effects": {
+        "AA": {
+          "intro": -0.03125,
+          "rule": 0.6770833333333333,
+          "query": 0.19791666666666666
+        },
+        "BB": {
+          "intro": 0.0,
+          "rule": 0.0,
+          "query": 0.0
+        }
+      }
+    },
+    "new": {
+      "table": {
+        "000AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 10,
+          "both": 10,
+          "mu": 4.755208333333333,
+          "ms": -0.5260416666666666,
+          "invalid": 0,
+          "ties": 1
+        },
+        "000BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.317708333333333,
+          "ms": 4.140625,
+          "invalid": 0,
+          "ties": 0
+        },
+        "001AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 13,
+          "both": 13,
+          "mu": 4.963541666666667,
+          "ms": 0.5833333333333334,
+          "invalid": 0,
+          "ties": 0
+        },
+        "001BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.765625,
+          "ms": 3.8541666666666665,
+          "invalid": 0,
+          "ties": 0
+        },
+        "010AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 20,
+          "both": 20,
+          "mu": 5.489583333333333,
+          "ms": 1.8229166666666667,
+          "invalid": 0,
+          "ties": 1
+        },
+        "010BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.578125,
+          "ms": 4.3125,
+          "invalid": 0,
+          "ties": 0
+        },
+        "011AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 20,
+          "both": 20,
+          "mu": 5.713541666666667,
+          "ms": 3.1197916666666665,
+          "invalid": 0,
+          "ties": 0
+        },
+        "011BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.354166666666667,
+          "ms": 4.442708333333333,
+          "invalid": 0,
+          "ties": 0
+        },
+        "100AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 14,
+          "both": 14,
+          "mu": 5.067708333333333,
+          "ms": -0.2760416666666667,
+          "invalid": 0,
+          "ties": 1
+        },
+        "100BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.135416666666667,
+          "ms": 3.8958333333333335,
+          "invalid": 0,
+          "ties": 0
+        },
+        "101AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 14,
+          "both": 14,
+          "mu": 5.166666666666667,
+          "ms": 0.703125,
+          "invalid": 0,
+          "ties": 0
+        },
+        "101BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.161458333333333,
+          "ms": 4.119791666666667,
+          "invalid": 0,
+          "ties": 0
+        },
+        "110AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 17,
+          "both": 17,
+          "mu": 5.8125,
+          "ms": 1.6875,
+          "invalid": 0,
+          "ties": 0
+        },
+        "110BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.375,
+          "ms": 4.020833333333333,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111AA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 19,
+          "both": 19,
+          "mu": 5.6875,
+          "ms": 2.8020833333333335,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111AB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.208333333333333,
+          "ms": 4.020833333333333,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111BA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.536458333333333,
+          "ms": 3.8958333333333335,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111BB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.395833333333333,
+          "ms": 4.567708333333333,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111CA": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 4.890625,
+          "ms": 3.4479166666666665,
+          "invalid": 0,
+          "ties": 0
+        },
+        "111CB": {
+          "n": 24,
+          "usual": 24,
+          "swap": 24,
+          "both": 24,
+          "mu": 5.083333333333333,
+          "ms": 4.1875,
+          "invalid": 0,
+          "ties": 0
+        }
+      },
+      "animal": {
+        "000AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.15625,
+            "ms": 0.34375,
+            "invalid": 0,
+            "ties": 1
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.78125,
+            "ms": -3.5,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 4.09375,
+            "ms": 0.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.28125,
+            "ms": -3.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 1,
+            "both": 1,
+            "mu": 4.78125,
+            "ms": -0.53125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.4375,
+            "ms": 3.375,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "000BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.25,
+            "ms": 4.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.59375,
+            "ms": 3.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 4.8125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5625,
+            "ms": 4.0,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.875,
+            "ms": 3.9375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.46875,
+            "ms": 4.125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "001AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 4.46875,
+            "ms": 0.78125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.8125,
+            "ms": -2.59375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.21875,
+            "ms": 2.375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.25,
+            "ms": -1.9375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 4.9375,
+            "ms": 0.65625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.09375,
+            "ms": 4.21875,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "001BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.5625,
+            "ms": 4.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.875,
+            "ms": 3.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.625,
+            "ms": 4.25,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.875,
+            "ms": 3.875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.5,
+            "ms": 3.6875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 4.03125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "010AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.03125,
+            "ms": 2.21875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 6.25,
+            "ms": -2.84375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.9375,
+            "ms": 3.5,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 6.0,
+            "ms": 0.71875,
+            "invalid": 0,
+            "ties": 1
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.3125,
+            "ms": 2.78125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.40625,
+            "ms": 4.5625,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "010BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.46875,
+            "ms": 4.84375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.65625,
+            "ms": 3.6875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5,
+            "ms": 4.78125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.96875,
+            "ms": 4.21875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 4.0625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.65625,
+            "ms": 4.28125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "011AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.46875,
+            "ms": 3.09375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 6.21875,
+            "ms": -0.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 4.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.78125,
+            "ms": 2.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.6875,
+            "ms": 4.0625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.90625,
+            "ms": 5.5,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "011BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.09375,
+            "ms": 4.875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.4375,
+            "ms": 3.875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.25,
+            "ms": 4.6875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5,
+            "ms": 4.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 4.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.6875,
+            "ms": 4.53125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "100AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 4.5625,
+            "ms": 0.25,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 6.0,
+            "ms": -4.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.03125,
+            "ms": 1.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.59375,
+            "ms": -2.75,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.0625,
+            "ms": -0.09375,
+            "invalid": 0,
+            "ties": 1
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 3.65625,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "100BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.90625,
+            "ms": 4.0625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.1875,
+            "ms": 2.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.90625,
+            "ms": 4.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.40625,
+            "ms": 4.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.90625,
+            "ms": 3.90625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5,
+            "ms": 4.0,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "101AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 4.625,
+            "ms": 1.0625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.78125,
+            "ms": -3.46875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.1875,
+            "ms": 2.375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 5.625,
+            "ms": -1.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.28125,
+            "ms": 1.125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5,
+            "ms": 4.53125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "101BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.78125,
+            "ms": 4.28125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.03125,
+            "ms": 2.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.125,
+            "ms": 4.65625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.46875,
+            "ms": 4.3125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.0,
+            "ms": 4.03125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5625,
+            "ms": 4.46875,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "110AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.5625,
+            "ms": 1.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 6.40625,
+            "ms": -3.46875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.09375,
+            "ms": 4.09375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 2,
+            "both": 2,
+            "mu": 6.25,
+            "ms": 0.28125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.8125,
+            "ms": 2.46875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.75,
+            "ms": 4.78125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "110BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 4.25,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.4375,
+            "ms": 2.875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.25,
+            "ms": 4.71875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.875,
+            "ms": 4.3125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.96875,
+            "ms": 3.90625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5,
+            "ms": 4.0625,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111AA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.4375,
+            "ms": 2.625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 0,
+            "both": 0,
+            "mu": 6.09375,
+            "ms": -1.46875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 4.53125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 3,
+            "both": 3,
+            "mu": 5.8125,
+            "ms": 1.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.6875,
+            "ms": 3.78125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.875,
+            "ms": 5.375,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111AB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 4.1875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.03125,
+            "ms": 2.96875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 4.34375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.40625,
+            "ms": 4.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.75,
+            "ms": 4.15625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.6875,
+            "ms": 4.3125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111BA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 3.25,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.65625,
+            "ms": 1.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.53125,
+            "ms": 4.5625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.59375,
+            "ms": 4.21875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 4.28125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.90625,
+            "ms": 5.5,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111BB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.15625,
+            "ms": 4.75,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.3125,
+            "ms": 3.46875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 5.03125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.625,
+            "ms": 5.0,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.1875,
+            "ms": 4.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.71875,
+            "ms": 4.75,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111CA": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.75,
+            "ms": 2.65625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.0,
+            "ms": 1.78125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.4375,
+            "ms": 3.84375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.75,
+            "ms": 3.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.84375,
+            "ms": 3.6875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.5625,
+            "ms": 5.3125,
+            "invalid": 0,
+            "ties": 0
+          }
+        },
+        "111CB": {
+          "chicken": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.5625,
+            "ms": 4.25,
+            "invalid": 0,
+            "ties": 0
+          },
+          "duck": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.21875,
+            "ms": 3.3125,
+            "invalid": 0,
+            "ties": 0
+          },
+          "goat": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.78125,
+            "ms": 4.1875,
+            "invalid": 0,
+            "ties": 0
+          },
+          "horse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.375,
+            "ms": 4.34375,
+            "invalid": 0,
+            "ties": 0
+          },
+          "lion": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 4.96875,
+            "ms": 4.40625,
+            "invalid": 0,
+            "ties": 0
+          },
+          "mouse": {
+            "n": 4,
+            "usual": 4,
+            "swap": 4,
+            "both": 4,
+            "mu": 5.59375,
+            "ms": 4.625,
+            "invalid": 0,
+            "ties": 0
+          }
+        }
+      },
+      "compared": {
+        "AA": {
+          "001": {
+            "gain": 3,
+            "loss": 0,
+            "delta": 0.125
+          },
+          "010": {
+            "gain": 10,
+            "loss": 0,
+            "delta": 0.4166666666666667
+          },
+          "100": {
+            "gain": 4,
+            "loss": 0,
+            "delta": 0.16666666666666666
+          },
+          "111": {
+            "gain": 9,
+            "loss": 0,
+            "delta": 0.375
+          }
+        },
+        "BB": {
+          "001": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "010": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "100": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          },
+          "111": {
+            "gain": 0,
+            "loss": 0,
+            "delta": 0.0
+          }
+        }
+      },
+      "effects": {
+        "AA": {
+          "intro": 0.010416666666666664,
+          "rule": 0.2604166666666667,
+          "query": 0.05208333333333333
+        },
+        "BB": {
+          "intro": 0.0,
+          "rule": 0.0,
+          "query": 0.0
+        }
+      }
+    }
+  }
+}

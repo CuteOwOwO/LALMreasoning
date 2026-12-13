@@ -1,0 +1,216 @@
+{
+  "arms": {
+    "clean_X": {
+      "margin": {
+        "mean": 0.10821545124053955,
+        "ci": [
+          0.06991804763674736,
+          0.14674309492111204
+        ],
+        "n_positive": 28,
+        "n_negative": 4,
+        "n_zero": 0
+      },
+      "flips": 0,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "clean_Y": {
+      "margin": {
+        "mean": -0.10821545124053955,
+        "ci": [
+          -0.14674309492111207,
+          -0.06991804763674739
+        ],
+        "n_positive": 4,
+        "n_negative": 28,
+        "n_zero": 0
+      },
+      "flips": 54,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "clean_C": {
+      "margin": {
+        "mean": 0.12010662257671356,
+        "ci": [
+          0.07230371907353401,
+          0.1776313357055187
+        ],
+        "n_positive": 27,
+        "n_negative": 5,
+        "n_zero": 0
+      },
+      "flips": 15,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "Y_early": {
+      "margin": {
+        "mean": 0.1074298620223999,
+        "ci": [
+          0.0708015140146017,
+          0.14646764695644376
+        ],
+        "n_positive": 29,
+        "n_negative": 3,
+        "n_zero": 0
+      },
+      "flips": 4,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "Y_mid": {
+      "margin": {
+        "mean": -0.09044423699378967,
+        "ci": [
+          -0.1290327325463295,
+          -0.05400527492165569
+        ],
+        "n_positive": 5,
+        "n_negative": 27,
+        "n_zero": 0
+      },
+      "flips": 42,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "Y_late": {
+      "margin": {
+        "mean": 0.10934694111347198,
+        "ci": [
+          0.071958601847291,
+          0.1476366531103849
+        ],
+        "n_positive": 28,
+        "n_negative": 4,
+        "n_zero": 0
+      },
+      "flips": 3,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "Y_three": {
+      "margin": {
+        "mean": -0.08752979338169098,
+        "ci": [
+          -0.1232155967503786,
+          -0.05438959859311583
+        ],
+        "n_positive": 4,
+        "n_negative": 28,
+        "n_zero": 0
+      },
+      "flips": 40,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "C_early": {
+      "margin": {
+        "mean": 0.11754317581653595,
+        "ci": [
+          0.07960132136940956,
+          0.1575771305710077
+        ],
+        "n_positive": 28,
+        "n_negative": 4,
+        "n_zero": 0
+      },
+      "flips": 3,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "C_mid": {
+      "margin": {
+        "mean": 0.11691813170909882,
+        "ci": [
+          0.0704816672950983,
+          0.169755520299077
+        ],
+        "n_positive": 29,
+        "n_negative": 3,
+        "n_zero": 0
+      },
+      "flips": 12,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "C_late": {
+      "margin": {
+        "mean": 0.10905671119689941,
+        "ci": [
+          0.07029400020837784,
+          0.1478445995599031
+        ],
+        "n_positive": 28,
+        "n_negative": 4,
+        "n_zero": 0
+      },
+      "flips": 3,
+      "eligible": 54,
+      "permutation_count": 128
+    },
+    "C_three": {
+      "margin": {
+        "mean": 0.11656971275806427,
+        "ci": [
+          0.07296110317111015,
+          0.1661534775048494
+        ],
+        "n_positive": 29,
+        "n_negative": 3,
+        "n_zero": 0
+      },
+      "flips": 11,
+      "eligible": 54,
+      "permutation_count": 128
+    }
+  },
+  "contrasts": {
+    "Y_mid_minus_Y_early": {
+      "mean": -0.19787409901618958,
+      "ci": [
+        -0.2738309886306524,
+        -0.12534269951283933
+      ],
+      "n_positive": 4,
+      "n_negative": 28,
+      "n_zero": 0
+    },
+    "Y_mid_minus_Y_late": {
+      "mean": -0.19979117810726166,
+      "ci": [
+        -0.2749088730663061,
+        -0.12728606760501865
+      ],
+      "n_positive": 4,
+      "n_negative": 28,
+      "n_zero": 0
+    },
+    "Y_mid_minus_C_mid": {
+      "mean": -0.2073623687028885,
+      "ci": [
+        -0.28892726823687553,
+        -0.13182521574199202
+      ],
+      "n_positive": 4,
+      "n_negative": 28,
+      "n_zero": 0
+    }
+  },
+  "replicated": true,
+  "end_error": 0.0,
+  "row_count": 1408,
+  "acoustics": {
+    "X": {
+      "observed": 32,
+      "positive": 32,
+      "median_cents": 497.5965435164841
+    },
+    "C": {
+      "observed": 31,
+      "positive": 28,
+      "median_cents": 498.20203428815717
+    }
+  }
+}

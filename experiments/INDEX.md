@@ -228,7 +228,7 @@
 
 | v188 | [pitch_kv_switch](v188_20261214_pitch_kv_switch/README.md) | v182 | 已保留 | 音高 K/V 介入，與本批運算測試分開。 |
 
-| v189 | [operation_matrix](v189_20261214_operation_matrix/README.md) | v081/v180/v185 | 執行中 | 同類真聲的運算交叉、重測與預測。 |
+| v189 | [operation_matrix](v189_20261214_operation_matrix/README.md) | v081/v180/v185 | 完成 | 20,580 題。全運算 350 對交叉，限文字過關後 0 對。聲學與辨識預測優於類別均值，入口 PCA 無誤差增益。 |
 
 | v190 | [operation_diagnostics](v190_20261214_operation_diagnostics/README.md) | v189 | 完成 | 2,304 題。真聲反向 17.7%、單問另一事件 84.9%、交叉規則 78.6%。兩步明示中間顏色 69.3→100%。 |
 

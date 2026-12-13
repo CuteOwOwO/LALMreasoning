@@ -226,7 +226,7 @@
 
 | v187 | [speaker_readout](v187_20261214_speaker_readout/README.md) | v186 | 完成探索性診斷 | Omni 投影音訊向量跨句近鄰 22/24，直接 Yes/No 兩題皆對 34/96，未達辨人前測門檻。 |
 
-| v188 | [pitch_kv_switch](v188_20261214_pitch_kv_switch/README.md) | v182 | 已保留 | 音高 K/V 介入，與本批運算測試分開。 |
+| v188 | [pitch_kv_switch](v188_20261214_pitch_kv_switch/README.md) | v182 | 完成 | 18,944 次固定權重介入。保留前 19 層後換反向音訊仍有 102/110 改答，保留前 22 層剩 15/110；同向控制保留正分差。 |
 
 | v189 | [operation_matrix](v189_20261214_operation_matrix/README.md) | v081/v180/v185 | 完成 | 20,580 題。全運算 350 對交叉，限文字過關後 0 對。聲學與辨識預測優於類別均值，入口 PCA 無誤差增益。 |
 

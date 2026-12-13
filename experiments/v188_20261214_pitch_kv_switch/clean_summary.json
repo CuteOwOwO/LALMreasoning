@@ -1,0 +1,57 @@
+{
+  "clean": {
+    "X": {
+      "mean": 0.10116079449653625,
+      "ci": [
+        0.06522721238434315,
+        0.14635339882224793
+      ],
+      "n_positive": 51,
+      "n_negative": 13,
+      "n_zero": 0
+    },
+    "Y": {
+      "mean": -0.10116079449653625,
+      "ci": [
+        -0.146353398822248,
+        -0.06522721238434319
+      ],
+      "n_positive": 13,
+      "n_negative": 51,
+      "n_zero": 0
+    },
+    "C": {
+      "mean": 0.12158258259296417,
+      "ci": [
+        0.08777497615665197,
+        0.15716972742229698
+      ],
+      "n_positive": 55,
+      "n_negative": 9,
+      "n_zero": 0
+    }
+  },
+  "y_reverse_error": 0.0,
+  "f0": {
+    "X": {
+      "n_sources": 64,
+      "observed_paired_f0": 63,
+      "f0_order_correct": 63,
+      "median_gap_cents": 495.0575367037751
+    },
+    "C": {
+      "n_sources": 64,
+      "observed_paired_f0": 61,
+      "f0_order_correct": 61,
+      "median_gap_cents": 499.96533600803923,
+      "higher_change": {
+        "n": 62,
+        "median_abs_cents": 6.459864429815841
+      },
+      "lower_change": {
+        "n": 61,
+        "median_abs_cents": 11.737224951102094
+      }
+    }
+  }
+}

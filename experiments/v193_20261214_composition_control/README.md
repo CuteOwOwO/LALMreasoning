@@ -36,3 +36,7 @@ ssh rlg00 'cd /home/i_Angus/angus_LALM/experiments/v193_20261214_composition_con
 ssh rlg00 'cd /home/i_Angus/angus_LALM/experiments/v193_20261214_composition_control && nvidia-smi --query-gpu=index,memory.used,utilization.gpu --format=csv && nvidia-smi --query-compute-apps=pid,name --format=csv && CUDA_VISIBLE_DEVICES=0 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 /mnt/local/i_Angus/mai-latent-venv/bin/python -u measure.py 0 > run0.log 2>&1'
 OPENBLAS_NUM_THREADS=1 python3 analyze.py full
 ```
+
+## 追加例子，2026-12-14
+
+CPU 事後用 `python3 stable_pairs.py` 先按題本 A 兩步正確率差至少 12.5 點找配對，再看題本 B。兩個題本在整體分析看過，這是示例及近似重測，不能稱為全盲驗證。48 段來源在 v191 同題兩序辨識均正確。72 個候選中六對過題本 A 差距，B 五對同方向、一對平手。進一步規定兩段四個直查格都滿分只剩一對牛叫 02_32、02_20。A 組合 89.1% 對 75.0%，B 組合 81.3% 對 71.9%。兩者能表達同一類別及完成本批直查，可作比較，以一對探索性結果稱穩定族群仍不夠。完整 [分組統計](stable_pairs.json)。

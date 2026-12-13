@@ -204,4 +204,6 @@
 
 | v176 | [update_component_checks](v176_20261213_update_component_checks/README.md) | v175 | 完成 | 拆問共用關係與明示關係後更新，兩個組件皆未過門檻。 |
 
-下一個實驗版本從 v177 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v177 | [audio_alias_transfer](v177_20261213_audio_alias_transfer/README.md) | v081/v130/v176 | 第一階段完成，未擴跑 | Omni-3B 共 4,508 筆、6 段真聲。純文字直接 24/24，選門 35/48。真聲本名與代號直接題未過門檻，總差距集中一組。 |
+
+下一個實驗版本從 v178 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

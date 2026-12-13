@@ -1,0 +1,446 @@
+{
+  "parent": "5332195accc6287b670cdacc03a6ccc61b481e4dc25a9872e326b4e3053191f8",
+  "blocks": {
+    "audio_block_000.json": "805d1cae3b85383e6ca9ed778ec66c3145c250c7ee94f151ff3fff605e013989",
+    "audio_block_001.json": "ec9a0b5b2f363213298dd6ea9d7651bdb147a9b0ef094fd89ccd25ca3b1d9168",
+    "audio_block_002.json": "8366ba45974f5425f43379f4b197e9398bd8b97d2ab4e463be6a21a8c63efd9b",
+    "audio_block_003.json": "f3e891d583c64dcc96fe85143e255864377df8628310e2760577563ad384a7db",
+    "audio_block_004.json": "9be999ab0b42090137ccacd9bc1145719d85d36092d0fdba52e0732e58f8ac74",
+    "audio_block_005.json": "39c30c0e39ae2470805342f8c5bfdeec02bd8702e0f2a762bf3312a8d286b513",
+    "audio_block_006.json": "c507afadd6f1f1ab178072d07bd3234e18093228a3ff2501cd227f3ffd42526f",
+    "audio_block_007.json": "258e04b962dee19c632718702c17bb6ff79046c111fbeed08bdbb59cf2f20007",
+    "audio_block_008.json": "4ba48107a833d074bffacc3535fc750014c8f3b21b1db285ea9b3aa00420a137",
+    "audio_block_009.json": "9681f5872cef3e822a789c6b448053399afc0581710bf9c39e3149a8cce53039",
+    "audio_block_010.json": "14dd3a0d0f58ec8e731f9d727c6a80760fe26a58f316e98e92abc70c526ead8f",
+    "audio_block_011.json": "5e6d005658fb5bb09f0bd2be139fa6f6678f5f18be9f49626f8bf2b847fecbda",
+    "audio_block_012.json": "7542d813774b882afa35ff34a9b7198eb73a2fe68c746d5a39e5ffc48124d1ba",
+    "audio_block_013.json": "0103e6a067aa1250f887cbac8d434b0dd5ece9c1ef9c3adfffa1a3be398b1dd3",
+    "audio_block_014.json": "307d865b9a963ebc1f86853194e74c163df2e26f8f67718f447e85dc17311602",
+    "audio_block_015.json": "4bb41626f4621532251e68e60294fe8177bf7981e47784e2cecf2b0784a95cff",
+    "audio_block_016.json": "7cb4876a235230e4ce54c98258bd0ea5a17cb82789f4a08df474c02b1da8c40c",
+    "audio_block_017.json": "23f44ef9109a9446ed7484bb74ef93e04a4653d8a38fbe441222f72a8bbb6226",
+    "audio_block_018.json": "9a43cf459e782b9b018d3ac6fda773fb0f9fa3b9ff71cd8d6d324d62ffe5a603",
+    "audio_block_019.json": "0232197848d9d6882bfee3974cc2d9a66928e56277c319863c7ca2829a3691af",
+    "audio_block_020.json": "0068b36ba58cf916b8c382f8aeaa5974407f6024243820b2d0974e1894fc7c89",
+    "audio_block_021.json": "b391c460a0eb50f2baab7717b1c4245148781b24e1640ffa06198958a46d53f2",
+    "audio_block_022.json": "4ca7de1411ffd0876e84cf87e3946e51269d0783dcdf850f37d5b0894642368c",
+    "audio_block_023.json": "a499e2945f6c4492851efcf1ba33f4ef109c7b2971ccbc0396a1324d97827fb0",
+    "audio_block_024.json": "a603823238f4b8a2791356f9e7a20d358f37b6ac67bbbf60478dd3e457d8dff9",
+    "audio_block_025.json": "af44cac381e1801381ec26cd1dcfaae4d9542df97b09d62a2bbd06afcf39e921",
+    "audio_block_026.json": "e37a0bb10498265eca359a56422601da5df2ecad241cec197da532c13d7044e6",
+    "audio_block_027.json": "2cf83238e6749145a78c51710ea5275a496fc46d2c407d956f7fb7ed6b4d424c",
+    "audio_block_028.json": "2f33b9d40e62617472ffc1203f85cfdab2fbc8216dd0e773a711f1d0386bf5bf",
+    "audio_block_029.json": "a2b9c0d2072e0094f151f1cba9337ab9d1b89c44e8a3b0b3677c0c12e085339c",
+    "audio_block_030.json": "ab251aa8460704fa8dfc0195cf8a2c6582e4528f8cb9718f7bd9cd3787f89ed4",
+    "audio_block_031.json": "b491a2f76fa6d2c1f25241f73866840a06561c532bc4f603ab2e87b3502e1e2b",
+    "audio_block_032.json": "5209fc935ef49ea8fb33f5e4e586205016ada5be28d9d126fb94b7160eb26465",
+    "audio_block_033.json": "36c45182611911682b86cd29bf0a0fc41b66b7241d3135686f0642f92622079c",
+    "audio_block_034.json": "c0ac78e0318a04814238a9d87471435f4721b5483a6de8fae4c828fa3746265c",
+    "audio_block_035.json": "3cbb266b06282d1f0b8b59eef6f03dbb1b318063416fe9c2ffb989666d422380",
+    "audio_block_036.json": "1f4c291774794416a4f0886598ea006ed10b3449dea9ab9942e87e8aad2fc683",
+    "audio_block_037.json": "c71647c139f8876c196a45f52521b01f6d492e10409b29b438f6fe9d45e8dc02",
+    "audio_block_038.json": "b02144ec7e5e82eb44084ad55326b7fad17340367d24723277e842260ae62361",
+    "audio_block_039.json": "9c527194361febf9401ee9c3623e41de82b32d238ceb2842b89a74b9f7944139",
+    "audio_block_040.json": "fae5bcfd35194961c990ec5d9979b059ca5f5bf944a3a7e311d85bda296de43e",
+    "audio_block_041.json": "922c4b517428db4947e9ba13a12c789c7249d7854c7742e9fb51648e9ecc5e89",
+    "audio_block_042.json": "21cf15572891a1e4a087ee3e142737370dadf14ffd5ee0fb5fb64d5906a79be8",
+    "audio_block_043.json": "0c7eedf0c447eb74a1fd52f4f8f629b1c6939c9d89065a563e530d840265659a",
+    "audio_block_044.json": "06f81dba767ca45529fb8534086293fd924094600c7af2f646e94f211c26c625",
+    "audio_block_045.json": "9ee6788f8025240c05cdda698a8cb8ed82f5774d9e24222669827a979312872e",
+    "audio_block_046.json": "6b6e6ce106508016bb6fe94795c991561ce747b4da5b08517c6936e281e2120b",
+    "audio_block_047.json": "bf8b4f8e841ef93483fe8e05b24ec5553105c7be074db3ed6e3fa171d7156c1c",
+    "audio_block_048.json": "aa52b80fbe5e6b3651dec51eece6f701e710db1d5b5b61044b36a0fc4aa9b64a",
+    "audio_block_049.json": "129f0bffba78f6b8a221f60be617e974d1e070e81effad81e07416fbf3dad04b",
+    "audio_block_050.json": "687e69c29d62a8349e70d6bac8919c7571920c72f7bebcf894f5ce882ab8f785",
+    "audio_block_051.json": "0133457596dd52276aa4e5cdcdc59d6afe692c0ed4a4c7956269d97b5b7766bc",
+    "audio_block_052.json": "c566e3f48185625ab2e58dd989de8da476f861fb97c3b2982a3836b151251277",
+    "audio_block_053.json": "6f26f67c21ef1bd54248a747955bc16a1e4a4097f21faf6b8c5f5409ceaa5c91",
+    "audio_block_054.json": "322d7c1e6fe8306ce43de7cf1b44698a5b1eae62b0b06326505534ff50713bf1",
+    "audio_block_055.json": "fec31513f329461a01100fa0a4b0cd1e4d93fb24a9f0c6c128662f076c38259e",
+    "audio_block_056.json": "5964d57aca2d64ed719f19dec4676df7abcc15b4dac63fac55e0cb610d4ce5e9",
+    "audio_block_057.json": "fb68cd23722613d4537da8ea10fb2700127fff9381b26c7c66c13f842dd19083",
+    "audio_block_058.json": "2074eb832875b7911718df691f25459835d3d075069dae9c7493fe304885fb5d",
+    "audio_block_059.json": "bf8b24bbac4f4b74ee5635e5284f612645530380ed71383ba8dcc6b401bc38b1",
+    "audio_block_060.json": "7a4c1c5fec247d5fda4a7fdf1e26ef1ddd38cb15db8ef97c5a286f21edeeda65",
+    "audio_block_061.json": "b98c4c92ad3e5c37f83a7c966ea781453b4e25cfa2a22208055cce496b78faf2",
+    "audio_block_062.json": "766014f960a94d093748bf89195833c3272d0213db223bb41c7e65c0dedc6922",
+    "audio_block_063.json": "40e0119e52674edd1327ef445ebbae24c402891dd07b19e1bf64e86eb22ab448",
+    "audio_block_064.json": "b3da7f84aca2e8a04ebb8a5104329ecff999c1e5597676fb4a500c2343bdee0b",
+    "audio_block_065.json": "c3be18dac93a7054d5712a85765b9378bab969e28b3540dc7d3476ec867e3552",
+    "audio_block_066.json": "0a271a449b2702c76fb9359853eb3b405f97f90ec3077447e0508a17ebd29b2d",
+    "audio_block_067.json": "782533822d7dc8f5a89eb2701a6cc4c072dfed726fb10d641c5840ff18c4a603",
+    "audio_block_068.json": "e4f6dfd5510c6864081ab511e73bc56e23bda894efc842e62fc99ad0d29353ce",
+    "audio_block_069.json": "59a123e0863847272865c73ee03b33c57c391c6792c103694a10d6d836d2727d",
+    "audio_block_070.json": "7860d3e37eefd8b0f640bd5954c9b4b572bbd87f1ad60d70c93e79b63d7e120d",
+    "audio_block_071.json": "186b983094f5c81b6b75422c989eb5df5e3f9b9b22156c61d6f0cbb8784384bc",
+    "audio_block_072.json": "1bd54b79f1cf2fd1980b40729c511488b1f1ce8ba73b378845f673cbd058a314",
+    "audio_block_073.json": "ee4d32446ee026c2f89675197757b09f20338e9f332dba9fc8de84c7975ea027",
+    "audio_block_074.json": "4697ef4e34a3358d73f0d9d7f5f7b3080d126734e8956b938e349450c5462ab9",
+    "audio_block_075.json": "cd8ad40404a0f3f5f772132d17b4344f9a08ed3b1e1afc34ac2968831d83a0d1",
+    "audio_block_076.json": "ccf68cb369519db3d933c7c365d44467768a8b636d9cfa7eee1f761295dbba36",
+    "audio_block_077.json": "c91975f7bb5f32f2e131571b230db6f44fc54c0f1a755e093a7d3719e55727f6",
+    "audio_block_078.json": "101b78af432f4f45eb2350868d1f55a945b879a12ea698e1ca9dd8c7d88d55d3",
+    "audio_block_080.json": "263f4743049d1a93123abf1f71a095639f68301e0f572bfeca61d7b0c46c85f9",
+    "audio_block_081.json": "8f18b4875fbf91197976e83ef4e50fef9984313cf04e063bf664e0014902fb6d",
+    "audio_block_082.json": "91f629c9cf39e219620bf45706bdc5cc1aa2e830ef3d5edb6776e833f0bc117a",
+    "audio_block_083.json": "e7f3d893c781fc9f02b6f60d3c59a55baf8c9385c98cd5262ca43ae5b936e767",
+    "audio_block_084.json": "ee0e142e21a1a7af1ce25fe77bb535fdefb6556ba7ca92f665205f3129c37233",
+    "audio_block_085.json": "c2035940f2c8c015f0e34db64d03ad61cdcd00c7b852479f0610fa3b48c622a1",
+    "audio_block_086.json": "e033d1e7ce6d5b16e1ef458127d47ba4dcaec1f65f03555e87830aad8bf7d098",
+    "audio_block_087.json": "76663968fe549fe92b4c58730532a112653244e1e75e67dae314c9ee054561a4",
+    "audio_block_088.json": "a7bc580a82d264c59397a6723bdf193ebeec1a9da7e206aede82e7af7319fa16",
+    "audio_block_089.json": "5a6961182b966add09001fc086ead87100622c5b33398013ade84dd6390eaea1",
+    "audio_block_090.json": "ab01c7498caaa380bea442dafbabde4de5eea99f1fc519341f18072f24ec8284",
+    "audio_block_091.json": "dd6784527bac46bdc8331d7ed02acb140b07c198439ae6d1d3b6b7453e3f0c5f",
+    "audio_block_092.json": "f0ce19982867dc93793861d741871da650b76133f570b51c8cfde8ac78bb44a6",
+    "audio_block_093.json": "6392065a57e4f4fa368e12cacf811ed7dfee7fa83aa13da0ddf31b53e3e1ac09",
+    "audio_block_094.json": "60077d76a8043da8738034749569bc1f32f4e81ef44413c6fed5687d3e3a929e",
+    "audio_block_095.json": "366f75c3c1714113294988351869910222286d848ebfc2cc58eb7d626bedf30a",
+    "audio_block_096.json": "e4b2270582cae035aacfee6d25f1f96585261b0b07ec364d1ad0f14a80087dde",
+    "audio_block_097.json": "2be9facb981f78101116cffa095549c121aca279a02ca7c2a6a5e86a096d7a13",
+    "audio_block_098.json": "6d1c07129ba36ae29dae30b26b634ca32ed8cee6f852e2499369a06b1442d0d0",
+    "audio_block_099.json": "0cfb3371d700e1dffc5cefc2dd0ff5f481e20421b01eb15428ee80b8345268a0",
+    "audio_block_100.json": "607cb70cd1f1ae6e5a7f1e704ca81d5373b0f17fa5efb2ec967caef53b213a39",
+    "audio_block_101.json": "b20fd89a9de677bae5cecb4ff7aaf019c9627fcd4d95a10f314387dbdbef68c8",
+    "audio_block_102.json": "43344393a3c89e7beb648c814dd46a348b3292cdf984dcfe0d6e7ef8ec60b797",
+    "audio_block_103.json": "f6ed8325db0d1ffd3d0c9988effef0ddd4166f6ed5e2bb4dc212a12fdc360367",
+    "audio_block_104.json": "be240d333b8cf57fd574a156195d677fe8c9db667e72619a39b49d505a232ffb",
+    "audio_block_105.json": "3463968d443a2f1e15d2e6f83c88ca1d833cd2ee5284a0317e7b495e7fcf8d04",
+    "audio_block_106.json": "d4f2c98445a08284af3202d3407e531f4c33b7fdad3ba79bc9604deced69b52f",
+    "audio_block_107.json": "8a46fd90d3979a6d32572c45115d8b691eff366cfa1515d2b12ace1f05737829",
+    "audio_block_108.json": "2fa115b8f0c94220d9c5d4282190a14ce6a67f325cf1d9868b5a47609dbe76b5",
+    "audio_block_109.json": "14338f6247597a75126559a3c3aefb4eff4bc59234ce584259b43f8ba98c595a"
+  },
+  "comparison": {
+    "natural": {
+      "raw": 776,
+      "duplicate_disagreements": 0,
+      "name": {
+        "n": 88,
+        "concept": 55,
+        "matched": 55,
+        "gain": 0,
+        "loss": 0,
+        "delta_pp": 0.0
+      },
+      "event": {
+        "n": 88,
+        "concept": 81,
+        "matched": 81,
+        "gain": 0,
+        "loss": 0,
+        "delta_pp": 0.0
+      },
+      "by_pair": {
+        "0": {
+          "n": 8,
+          "concept": 5,
+          "matched": 5,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "1": {
+          "n": 8,
+          "concept": 5,
+          "matched": 5,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "2": {
+          "n": 8,
+          "concept": 7,
+          "matched": 7,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "3": {
+          "n": 8,
+          "concept": 4,
+          "matched": 4,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "4": {
+          "n": 8,
+          "concept": 3,
+          "matched": 3,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "5": {
+          "n": 8,
+          "concept": 6,
+          "matched": 6,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "6": {
+          "n": 8,
+          "concept": 5,
+          "matched": 5,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "7": {
+          "n": 8,
+          "concept": 5,
+          "matched": 5,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "8": {
+          "n": 8,
+          "concept": 3,
+          "matched": 3,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "9": {
+          "n": 8,
+          "concept": 6,
+          "matched": 6,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "10": {
+          "n": 8,
+          "concept": 6,
+          "matched": 6,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        }
+      }
+    },
+    "borrowed": {
+      "raw": 776,
+      "duplicate_disagreements": 0,
+      "name": {
+        "n": 176,
+        "concept": 81,
+        "matched": 112,
+        "gain": 32,
+        "loss": 1,
+        "delta_pp": 17.614
+      },
+      "event": {
+        "n": 176,
+        "concept": 134,
+        "matched": 167,
+        "gain": 35,
+        "loss": 2,
+        "delta_pp": 18.75
+      },
+      "by_pair": {
+        "0": {
+          "n": 16,
+          "concept": 10,
+          "matched": 10,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "1": {
+          "n": 16,
+          "concept": 6,
+          "matched": 12,
+          "gain": 6,
+          "loss": 0,
+          "delta_pp": 37.5
+        },
+        "2": {
+          "n": 16,
+          "concept": 10,
+          "matched": 12,
+          "gain": 3,
+          "loss": 1,
+          "delta_pp": 12.5
+        },
+        "3": {
+          "n": 16,
+          "concept": 8,
+          "matched": 10,
+          "gain": 2,
+          "loss": 0,
+          "delta_pp": 12.5
+        },
+        "4": {
+          "n": 16,
+          "concept": 8,
+          "matched": 10,
+          "gain": 2,
+          "loss": 0,
+          "delta_pp": 12.5
+        },
+        "5": {
+          "n": 16,
+          "concept": 9,
+          "matched": 11,
+          "gain": 2,
+          "loss": 0,
+          "delta_pp": 12.5
+        },
+        "6": {
+          "n": 16,
+          "concept": 3,
+          "matched": 9,
+          "gain": 6,
+          "loss": 0,
+          "delta_pp": 37.5
+        },
+        "7": {
+          "n": 16,
+          "concept": 5,
+          "matched": 9,
+          "gain": 4,
+          "loss": 0,
+          "delta_pp": 25.0
+        },
+        "8": {
+          "n": 16,
+          "concept": 6,
+          "matched": 7,
+          "gain": 1,
+          "loss": 0,
+          "delta_pp": 6.25
+        },
+        "9": {
+          "n": 16,
+          "concept": 6,
+          "matched": 10,
+          "gain": 4,
+          "loss": 0,
+          "delta_pp": 25.0
+        },
+        "10": {
+          "n": 16,
+          "concept": 10,
+          "matched": 12,
+          "gain": 2,
+          "loss": 0,
+          "delta_pp": 12.5
+        }
+      }
+    },
+    "novel": {
+      "raw": 776,
+      "duplicate_disagreements": 0,
+      "name": {
+        "n": 176,
+        "concept": 77,
+        "matched": 88,
+        "gain": 15,
+        "loss": 4,
+        "delta_pp": 6.25
+      },
+      "event": {
+        "n": 176,
+        "concept": 127,
+        "matched": 154,
+        "gain": 29,
+        "loss": 2,
+        "delta_pp": 15.341
+      },
+      "by_pair": {
+        "0": {
+          "n": 16,
+          "concept": 11,
+          "matched": 11,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "1": {
+          "n": 16,
+          "concept": 8,
+          "matched": 6,
+          "gain": 0,
+          "loss": 2,
+          "delta_pp": -12.5
+        },
+        "2": {
+          "n": 16,
+          "concept": 9,
+          "matched": 10,
+          "gain": 1,
+          "loss": 0,
+          "delta_pp": 6.25
+        },
+        "3": {
+          "n": 16,
+          "concept": 8,
+          "matched": 8,
+          "gain": 0,
+          "loss": 0,
+          "delta_pp": 0.0
+        },
+        "4": {
+          "n": 16,
+          "concept": 7,
+          "matched": 10,
+          "gain": 3,
+          "loss": 0,
+          "delta_pp": 18.75
+        },
+        "5": {
+          "n": 16,
+          "concept": 8,
+          "matched": 9,
+          "gain": 1,
+          "loss": 0,
+          "delta_pp": 6.25
+        },
+        "6": {
+          "n": 16,
+          "concept": 0,
+          "matched": 3,
+          "gain": 3,
+          "loss": 0,
+          "delta_pp": 18.75
+        },
+        "7": {
+          "n": 16,
+          "concept": 5,
+          "matched": 6,
+          "gain": 1,
+          "loss": 0,
+          "delta_pp": 6.25
+        },
+        "8": {
+          "n": 16,
+          "concept": 4,
+          "matched": 5,
+          "gain": 1,
+          "loss": 0,
+          "delta_pp": 6.25
+        },
+        "9": {
+          "n": 16,
+          "concept": 7,
+          "matched": 10,
+          "gain": 3,
+          "loss": 0,
+          "delta_pp": 18.75
+        },
+        "10": {
+          "n": 16,
+          "concept": 10,
+          "matched": 10,
+          "gain": 2,
+          "loss": 2,
+          "delta_pp": 0.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "episodes": 12,
+  "sources": 24,
+  "jobs": {
+    "oracle": 8,
+    "direct": 3600,
+    "gate": 7200,
+    "recognize": 3600,
+    "keep": 3600
+  },
+  "total": 18008,
+  "unique_model_inputs": 16208,
+  "parent": "1fcebc8f1846a823ba29fb90b79450f25e6607004a7579dc930af15951281a09",
+  "manifest": "27b708a206a99d762606a9c7e2e8b0287c7398cf6bfd5737b70776071cecc963"
+}

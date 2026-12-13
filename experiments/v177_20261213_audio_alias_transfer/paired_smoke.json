@@ -1,0 +1,559 @@
+{
+  "manifest": "27b708a206a99d762606a9c7e2e8b0287c7398cf6bfd5737b70776071cecc963",
+  "stage": "smoke",
+  "cells": {
+    "name/sound": {
+      "worlds": 12,
+      "both_direct": 5,
+      "all_four_gates": 1,
+      "both_direct_and_four_gates": 1,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 14,
+      "same_letter_despite_flipping_rule": 8
+    },
+    "name/silence": {
+      "worlds": 12,
+      "both_direct": 0,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 24,
+      "same_letter_despite_flipping_rule": 8
+    },
+    "name/name": {
+      "worlds": 12,
+      "both_direct": 12,
+      "all_four_gates": 3,
+      "both_direct_and_four_gates": 3,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 13,
+      "same_letter_despite_flipping_rule": 13
+    },
+    "name/borrowed": {
+      "worlds": 12,
+      "both_direct": 12,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 16,
+      "same_letter_despite_flipping_rule": 10
+    },
+    "name/novel": {
+      "worlds": 12,
+      "both_direct": 12,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 14,
+      "same_letter_despite_flipping_rule": 14
+    },
+    "novel/sound": {
+      "worlds": 12,
+      "both_direct": 7,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 17,
+      "same_letter_despite_flipping_rule": 7
+    },
+    "novel/silence": {
+      "worlds": 12,
+      "both_direct": 0,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 24,
+      "same_letter_despite_flipping_rule": 2
+    },
+    "novel/name": {
+      "worlds": 12,
+      "both_direct": 12,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 16,
+      "same_letter_despite_flipping_rule": 14
+    },
+    "novel/borrowed": {
+      "worlds": 12,
+      "both_direct": 8,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 18,
+      "same_letter_despite_flipping_rule": 14
+    },
+    "novel/novel": {
+      "worlds": 12,
+      "both_direct": 12,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 15,
+      "same_letter_despite_flipping_rule": 15
+    },
+    "borrowed/sound": {
+      "worlds": 12,
+      "both_direct": 4,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 20,
+      "same_letter_despite_flipping_rule": 6
+    },
+    "borrowed/silence": {
+      "worlds": 12,
+      "both_direct": 0,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 24,
+      "same_letter_despite_flipping_rule": 4
+    },
+    "borrowed/name": {
+      "worlds": 12,
+      "both_direct": 8,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 14,
+      "same_letter_despite_flipping_rule": 12
+    },
+    "borrowed/borrowed": {
+      "worlds": 12,
+      "both_direct": 11,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 19,
+      "same_letter_despite_flipping_rule": 17
+    },
+    "borrowed/novel": {
+      "worlds": 12,
+      "both_direct": 12,
+      "all_four_gates": 0,
+      "both_direct_and_four_gates": 0,
+      "all_valid": 12,
+      "same_letter_despite_swapping_target": 15,
+      "same_letter_despite_flipping_rule": 15
+    }
+  },
+  "examples": [
+    {
+      "block": 0,
+      "arm": "name",
+      "first_signal": "bell",
+      "flip": 0,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "A"
+        ],
+        [
+          "B",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    {
+      "block": 0,
+      "arm": "name",
+      "first_signal": "bell",
+      "flip": 1,
+      "answers_rule_by_animal": [
+        [
+          "B",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    {
+      "block": 0,
+      "arm": "name",
+      "first_signal": "flute",
+      "flip": 0,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    {
+      "block": 0,
+      "arm": "name",
+      "first_signal": "flute",
+      "flip": 1,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    {
+      "block": 0,
+      "arm": "novel",
+      "first_signal": "bell",
+      "flip": 0,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "A"
+        ],
+        [
+          "B",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    {
+      "block": 0,
+      "arm": "novel",
+      "first_signal": "bell",
+      "flip": 1,
+      "answers_rule_by_animal": [
+        [
+          "B",
+          "B"
+        ],
+        [
+          "A",
+          "A"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    {
+      "block": 0,
+      "arm": "novel",
+      "first_signal": "flute",
+      "flip": 0,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "A"
+        ],
+        [
+          "B",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    {
+      "block": 0,
+      "arm": "novel",
+      "first_signal": "flute",
+      "flip": 1,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    {
+      "block": 0,
+      "arm": "borrowed",
+      "first_signal": "bell",
+      "flip": 0,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "A"
+        ],
+        [
+          "B",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    {
+      "block": 0,
+      "arm": "borrowed",
+      "first_signal": "flute",
+      "flip": 1,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    {
+      "block": 10,
+      "arm": "name",
+      "first_signal": "bell",
+      "flip": 1,
+      "answers_rule_by_animal": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    {
+      "block": 10,
+      "arm": "novel",
+      "first_signal": "bell",
+      "flip": 0,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "A"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    {
+      "block": 10,
+      "arm": "novel",
+      "first_signal": "bell",
+      "flip": 1,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    {
+      "block": 10,
+      "arm": "novel",
+      "first_signal": "flute",
+      "flip": 0,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ]
+    },
+    {
+      "block": 10,
+      "arm": "borrowed",
+      "first_signal": "bell",
+      "flip": 0,
+      "answers_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "B"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    {
+      "block": 10,
+      "arm": "borrowed",
+      "first_signal": "flute",
+      "flip": 1,
+      "answers_rule_by_animal": [
+        [
+          "B",
+          "B"
+        ],
+        [
+          "A",
+          "A"
+        ]
+      ],
+      "gold_rule_by_animal": [
+        [
+          "A",
+          "B"
+        ],
+        [
+          "B",
+          "A"
+        ]
+      ]
+    }
+  ]
+}

@@ -250,6 +250,8 @@
 
 | v199 | [first_rule_paths](v199_20261214_first_rule_paths/README.md) | v198 | 完成 | 4,608 筆。真聲切第一步→第二表或目標由 85.4% 降至 50.5%／53.6%，只切到答案無損。 |
 
-| v200 | [rule_path_restoration](v200_20261214_rule_path_restoration/README.md) | v193/v199 | 執行中 | 留出錄音與規則中逐組重開注意力。 |
+| v200 | [rule_path_restoration](v200_20261214_rule_path_restoration/README.md) | v193/v199 | 完成 | 3,840 筆。新錄音只開單路徑約 50%，重開第一步到第二表與目標補回 87.5%。 |
 
-下一個實驗版本從 v201 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v201 | [table_order_counterexample](v201_20261214_table_order_counterexample/README.md) | v193/v199/v200 | 執行中 | 倒轉兩張表的順序，以自然題面測路徑是否唯一。 |
+
+下一個實驗版本從 v202 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

@@ -226,4 +226,12 @@
 
 | v187 | [speaker_readout](v187_20261214_speaker_readout/README.md) | v186 | 完成探索性診斷 | Omni 投影音訊向量跨句近鄰 22/24，直接 Yes/No 兩題皆對 34/96，未達辨人前測門檻。 |
 
-下一個實驗版本從 v188 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v188 | [pitch_kv_switch](v188_20261214_pitch_kv_switch/README.md) | v182 | 已保留 | 音高 K/V 介入，與本批運算測試分開。 |
+
+| v189 | [operation_matrix](v189_20261214_operation_matrix/README.md) | v081/v180/v185 | 執行中 | 同類真聲的運算交叉、重測與預測。 |
+
+| v190 | [operation_diagnostics](v190_20261214_operation_diagnostics/README.md) | v189 | 完成 | 2,304 題。真聲反向 17.7%、單問另一事件 84.9%、交叉規則 78.6%。兩步明示中間顏色 69.3→100%。 |
+
+| v191 | [order_independent](v191_20261214_order_independent/README.md) | v189 | 設計完成 | 取消組合規則可能的行序捷徑，檢驗留出錄音。 |
+
+下一個實驗版本從 v192 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

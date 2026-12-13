@@ -244,6 +244,8 @@
 
 | v196 | [pitch_kv_holdout](v196_20261214_pitch_kv_holdout/README.md) | v194 | 完成留出複驗 | 32 位新說話者及 up/down；固定早／中／晚各五層改答 4／42／3 次（各 54）。同向中段保留正分差，通過事前判準。 |
 
-| v197 | [question_span](v197_20261214_question_span/README.md) | v195 | 執行中 | 問句整段移植與作答位置正控制。 |
+| v197 | [question_span](v197_20261214_question_span/README.md) | v195 | 完成 | 8,064 筆。32 層整段問句 0/136、0/142，作答位置 136/136、141/142；末層重現供體。 |
 
-下一個實驗版本從 v198 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v198 | [rule_attention_edges](v198_20261214_rule_attention_edges/README.md) | v193/v197 | 執行中 | 遮掉問句和規則通往作答區的直接注意力。 |
+
+下一個實驗版本從 v199 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

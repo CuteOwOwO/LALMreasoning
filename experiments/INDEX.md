@@ -252,6 +252,12 @@
 
 | v200 | [rule_path_restoration](v200_20261214_rule_path_restoration/README.md) | v193/v199 | 完成 | 3,840 筆。新錄音只開單路徑約 50%，重開第一步到第二表與目標補回 87.5%。 |
 
-| v201 | [table_order_counterexample](v201_20261214_table_order_counterexample/README.md) | v193/v199/v200 | 執行中 | 倒轉兩張表的順序，以自然題面測路徑是否唯一。 |
+| v201 | 改編號後保留原始試跑紀錄 | v193/v199/v200 | 已移至 v202 | 與音高工作撞號，兩條正式目錄使用 v202、v203。 |
 
-下一個實驗版本從 v202 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v202 | [table_order_counterexample](v202_20261214_table_order_counterexample/README.md) | v193/v199/v200 | 完成 | 17,280 題。反表序真聲兩步 82.1→70.2%，第一／二映射皆對 40.8%／49.7%。 |
+
+| v203 | [pitch_query_routes](v203_20261214_pitch_query_routes/README.md) | v188/v194/v196 | 已保留 | 音高 K/V 的作答位置與其他文字位置介入。 |
+
+| v204 | [pitch_query_polarity](v204_20261214_pitch_query_polarity/README.md) | v194/v196 | 已保留 | 固定音高窗口在新語音上交叉測較高與較低問句。 |
+
+下一個實驗版本從 v205 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

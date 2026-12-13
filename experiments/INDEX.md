@@ -260,4 +260,6 @@
 
 | v204 | [pitch_query_polarity](v204_20261214_pitch_query_polarity/README.md) | v194/v196 | 完成 | 960 筆。higher／lower 音訊 K/V 逐位相同，higher 新語音改答 37/44，lower 基線 14/24 與 12/24 未過。 |
 
-下一個實驗版本從 v205 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v205 | [pitch_text_spans](v205_20261214_pitch_text_spans/README.md) | v203 | 完成 | 4,608 筆，整段 97/110 改答，單開問句 46、映射 27；停掉問句讀取後平均分差轉回 X。 |
+
+下一個實驗版本從 v206 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

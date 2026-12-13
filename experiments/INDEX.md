@@ -238,7 +238,7 @@
 
 | v193 | [composition_control](v193_20261214_composition_control/README.md) | v190/v191 | 完成 | 11,904 題。共用答案後真聲直查 96.9%、兩步 82.1%，文字 100%／94.3%，雙向翻轉 0/72。 |
 
-| v194 | [pitch_kv_windows](v194_20261214_pitch_kv_windows/README.md) | v188 | 已保留 | 另一條音高 K/V 工作。 |
+| v194 | [pitch_kv_windows](v194_20261214_pitch_kv_windows/README.md) | v188 | 完成 | 4,608 筆。等寬早／中／晚各五層改答 6／93／1 次（各 110）。中段同向保留正分差，只有 K 或 V 未穩定翻向 Y。 |
 
 | v195 | [question_patch](v195_20261214_question_patch/README.md) | v185/v193 | 執行中 | 同一錄音和問題中的規則反事實介入。 |
 

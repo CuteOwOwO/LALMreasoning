@@ -1,0 +1,197 @@
+{
+  "12": {
+    "n": 384,
+    "regular": 191,
+    "swapped": 197,
+    "difference": 230,
+    "both": 10,
+    "stays_regular": 181,
+    "stays_reversed": 187,
+    "means": [
+      -0.006946920344525057,
+      -0.011822071680898305
+    ],
+    "by_format": [
+      3,
+      7
+    ],
+    "swap_behavior": [
+      {
+        "flip_pos": 2,
+        "flip_neg": 97,
+        "noflip_pos": 6,
+        "noflip_neg": 87,
+        "by_pair": [
+          {
+            "flips": 55,
+            "behavior": 0,
+            "matched": 9
+          },
+          {
+            "flips": 17,
+            "behavior": 8,
+            "matched": 43
+          },
+          {
+            "flips": 27,
+            "behavior": 0,
+            "matched": 37
+          }
+        ]
+      },
+      {
+        "flip_pos": 67,
+        "flip_neg": 31,
+        "noflip_pos": 65,
+        "noflip_neg": 29,
+        "by_pair": [
+          {
+            "flips": 25,
+            "behavior": 18,
+            "matched": 33
+          },
+          {
+            "flips": 56,
+            "behavior": 50,
+            "matched": 46
+          },
+          {
+            "flips": 17,
+            "behavior": 64,
+            "matched": 17
+          }
+        ]
+      }
+    ]
+  },
+  "24": {
+    "n": 384,
+    "regular": 209,
+    "swapped": 205,
+    "difference": 265,
+    "both": 35,
+    "stays_regular": 174,
+    "stays_reversed": 170,
+    "means": [
+      0.035085502025222905,
+      -0.03538815329914482
+    ],
+    "by_format": [
+      30,
+      5
+    ],
+    "swap_behavior": [
+      {
+        "flip_pos": 8,
+        "flip_neg": 68,
+        "noflip_pos": 0,
+        "noflip_neg": 116,
+        "by_pair": [
+          {
+            "flips": 31,
+            "behavior": 0,
+            "matched": 33
+          },
+          {
+            "flips": 43,
+            "behavior": 8,
+            "matched": 29
+          },
+          {
+            "flips": 2,
+            "behavior": 0,
+            "matched": 62
+          }
+        ]
+      },
+      {
+        "flip_pos": 83,
+        "flip_neg": 46,
+        "noflip_pos": 49,
+        "noflip_neg": 14,
+        "by_pair": [
+          {
+            "flips": 49,
+            "behavior": 18,
+            "matched": 31
+          },
+          {
+            "flips": 61,
+            "behavior": 50,
+            "matched": 47
+          },
+          {
+            "flips": 19,
+            "behavior": 64,
+            "matched": 19
+          }
+        ]
+      }
+    ]
+  },
+  "32": {
+    "n": 384,
+    "regular": 383,
+    "swapped": 104,
+    "difference": 380,
+    "both": 103,
+    "stays_regular": 280,
+    "stays_reversed": 1,
+    "means": [
+      17.70197746104366,
+      6.803499867539941
+    ],
+    "by_format": [
+      0,
+      103
+    ],
+    "swap_behavior": [
+      {
+        "flip_pos": 0,
+        "flip_neg": 0,
+        "noflip_pos": 8,
+        "noflip_neg": 184,
+        "by_pair": [
+          {
+            "flips": 0,
+            "behavior": 0,
+            "matched": 64
+          },
+          {
+            "flips": 0,
+            "behavior": 8,
+            "matched": 56
+          },
+          {
+            "flips": 0,
+            "behavior": 0,
+            "matched": 64
+          }
+        ]
+      },
+      {
+        "flip_pos": 87,
+        "flip_neg": 17,
+        "noflip_pos": 45,
+        "noflip_neg": 43,
+        "by_pair": [
+          {
+            "flips": 9,
+            "behavior": 18,
+            "matched": 49
+          },
+          {
+            "flips": 64,
+            "behavior": 50,
+            "matched": 50
+          },
+          {
+            "flips": 31,
+            "behavior": 64,
+            "matched": 31
+          }
+        ]
+      }
+    ]
+  }
+}

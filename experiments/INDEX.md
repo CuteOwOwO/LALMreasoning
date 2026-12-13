@@ -256,8 +256,8 @@
 
 | v202 | [table_order_counterexample](v202_20261214_table_order_counterexample/README.md) | v193/v199/v200 | 完成 | 17,280 題。反表序真聲兩步 82.1→70.2%，第一／二映射皆對 40.8%／49.7%。 |
 
-| v203 | [pitch_query_routes](v203_20261214_pitch_query_routes/README.md) | v188/v194/v196 | 已保留 | 音高 K/V 的作答位置與其他文字位置介入。 |
+| v203 | [pitch_query_routes](v203_20261214_pitch_query_routes/README.md) | v188/v194/v196 | 完成 | 3,072 筆。中段只讓最後位置讀反向音訊改答 2/110；只開音訊後非最後文字位置 97/110，分差反向。 |
 
-| v204 | [pitch_query_polarity](v204_20261214_pitch_query_polarity/README.md) | v194/v196 | 已保留 | 固定音高窗口在新語音上交叉測較高與較低問句。 |
+| v204 | [pitch_query_polarity](v204_20261214_pitch_query_polarity/README.md) | v194/v196 | 完成 | 960 筆。higher／lower 音訊 K/V 逐位相同，higher 新語音改答 37/44，lower 基線 14/24 與 12/24 未過。 |
 
 下一個實驗版本從 v205 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

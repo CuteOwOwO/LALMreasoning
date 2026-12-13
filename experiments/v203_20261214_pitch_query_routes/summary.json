@@ -1,0 +1,202 @@
+{
+  "row_count": 3072,
+  "query_sizes": {
+    "all": 134,
+    "answer": 1,
+    "other_text": 59,
+    "after_audio": 33,
+    "before_or_between_audio": 26,
+    "audio_only": 74,
+    "none": 0
+  },
+  "conds": {
+    "Y_all": {
+      "S": {
+        "mean": -0.07608712464570999,
+        "ci": [
+          -0.11857011187821627,
+          -0.03958704918622973
+        ],
+        "n_positive": 19,
+        "n_negative": 45,
+        "n_zero": 0
+      },
+      "flips": 93,
+      "eligible": 110
+    },
+    "Y_answer": {
+      "S": {
+        "mean": 0.10166343301534653,
+        "ci": [
+          0.06545165199786425,
+          0.1465464560315013
+        ],
+        "n_positive": 51,
+        "n_negative": 13,
+        "n_zero": 0
+      },
+      "flips": 2,
+      "eligible": 110
+    },
+    "Y_other_text": {
+      "S": {
+        "mean": -0.07621584832668304,
+        "ci": [
+          -0.11854087021201849,
+          -0.03971484974026682
+        ],
+        "n_positive": 18,
+        "n_negative": 46,
+        "n_zero": 0
+      },
+      "flips": 99,
+      "eligible": 110
+    },
+    "Y_after_audio": {
+      "S": {
+        "mean": -0.07325611263513565,
+        "ci": [
+          -0.11350211463868617,
+          -0.03855459149926904
+        ],
+        "n_positive": 20,
+        "n_negative": 44,
+        "n_zero": 0
+      },
+      "flips": 97,
+      "eligible": 110
+    },
+    "Y_before_or_between_audio": {
+      "S": {
+        "mean": 0.09471411257982254,
+        "ci": [
+          0.0601832116022706,
+          0.13884279895573845
+        ],
+        "n_positive": 51,
+        "n_negative": 13,
+        "n_zero": 0
+      },
+      "flips": 3,
+      "eligible": 110
+    },
+    "Y_audio_only": {
+      "S": {
+        "mean": 0.10116079449653625,
+        "ci": [
+          0.06522721238434315,
+          0.14635339882224793
+        ],
+        "n_positive": 51,
+        "n_negative": 13,
+        "n_zero": 0
+      },
+      "flips": 0,
+      "eligible": 110
+    },
+    "C_all": {
+      "S": {
+        "mean": 0.12011159956455231,
+        "ci": [
+          0.08618071172386407,
+          0.15597775410860776
+        ],
+        "n_positive": 54,
+        "n_negative": 10,
+        "n_zero": 0
+      },
+      "flips": 19,
+      "eligible": 110
+    },
+    "C_answer": {
+      "S": {
+        "mean": 0.10231548547744751,
+        "ci": [
+          0.0664963586255908,
+          0.14662610683590172
+        ],
+        "n_positive": 51,
+        "n_negative": 13,
+        "n_zero": 0
+      },
+      "flips": 2,
+      "eligible": 110
+    },
+    "C_other_text": {
+      "S": {
+        "mean": 0.11983147263526917,
+        "ci": [
+          0.08597170189023018,
+          0.15678844545036555
+        ],
+        "n_positive": 53,
+        "n_negative": 11,
+        "n_zero": 0
+      },
+      "flips": 18,
+      "eligible": 110
+    },
+    "C_after_audio": {
+      "S": {
+        "mean": 0.12257672101259232,
+        "ci": [
+          0.08872885312885045,
+          0.15843007266521447
+        ],
+        "n_positive": 55,
+        "n_negative": 9,
+        "n_zero": 0
+      },
+      "flips": 15,
+      "eligible": 110
+    },
+    "C_before_or_between_audio": {
+      "S": {
+        "mean": 0.09937257319688797,
+        "ci": [
+          0.06407272294163704,
+          0.14363585393875833
+        ],
+        "n_positive": 51,
+        "n_negative": 13,
+        "n_zero": 0
+      },
+      "flips": 2,
+      "eligible": 110
+    },
+    "C_audio_only": {
+      "S": {
+        "mean": 0.10116079449653625,
+        "ci": [
+          0.06522721238434315,
+          0.14635339882224793
+        ],
+        "n_positive": 51,
+        "n_negative": 13,
+        "n_zero": 0
+      },
+      "flips": 0,
+      "eligible": 110
+    }
+  },
+  "clean_X": {
+    "mean": 0.10116079449653625,
+    "ci": [
+      0.06522721238434315,
+      0.14635339882224793
+    ],
+    "n_positive": 51,
+    "n_negative": 13,
+    "n_zero": 0
+  },
+  "Y_answer_minus_other_text": {
+    "mean": 0.17787928134202957,
+    "ci": [
+      0.1068755604326725,
+      0.2629646522924303
+    ],
+    "n_positive": 48,
+    "n_negative": 16,
+    "n_zero": 0
+  }
+}

@@ -246,6 +246,8 @@
 
 | v197 | [question_span](v197_20261214_question_span/README.md) | v195 | 完成 | 8,064 筆。32 層整段問句 0/136、0/142，作答位置 136/136、141/142；末層重現供體。 |
 
-| v198 | [rule_attention_edges](v198_20261214_rule_attention_edges/README.md) | v193/v197 | 執行中 | 遮掉問句和規則通往作答區的直接注意力。 |
+| v198 | [rule_attention_edges](v198_20261214_rule_attention_edges/README.md) | v193/v197 | 完成 | 2,688 筆。真聲遮問句 85.4→56.8%，遮第二步 →50%，單遮第一步無損。 |
 
-下一個實驗版本從 v199 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v199 | [first_rule_paths](v199_20261214_first_rule_paths/README.md) | v198 | 執行中 | 切斷第一步規則的直接和間接路徑。 |
+
+下一個實驗版本從 v200 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

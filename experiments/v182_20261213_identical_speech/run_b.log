@@ -1,0 +1,9 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.45it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 16.98it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+Loaded and checked {'native_bf16': [21.75, 21.75], 'cached_fp32': [21.75956153869629, 21.721364974975586], 'identical_features_max_diff': 0.0, 'identical_embeddings_max_diff': 0.3740234375, 'identical_embeddings_rms_diff': 0.03515729680657387, 'audio_position_ids_equal': False, 'native_parity_max_diff': 0.0, 'duplicated_embeddings_max_diff': 0.0, 'exact_duplicate_fp32': [21.794687271118164, 21.737234115600586]}
+Cached evaluation 1024
+Completed mute_pitch 45.5 seconds before eval
+Completed mute_rate 44.9 seconds before eval
+Completed labeled_pitch 45.3 seconds before eval
+Completed labeled_rate 46.5 seconds before eval

@@ -236,6 +236,10 @@
 
 | v192 | [transfer_prediction](v192_20261214_transfer_prediction/README.md) | v081/v189/v191 | 完成 | 48 段新音的組合相對直查分差排序為 66.7%，加入口 72.2%，差值區間跨零。 |
 
-| v193 | [composition_control](v193_20261214_composition_control/README.md) | v190/v191 | 執行中 | 交叉問法、題本詞並共用答案空間。 |
+| v193 | [composition_control](v193_20261214_composition_control/README.md) | v190/v191 | 完成 | 11,904 題。共用答案後真聲直查 96.9%、兩步 82.1%，文字 100%／94.3%，雙向翻轉 0/72。 |
 
-下一個實驗版本從 v194 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v194 | [pitch_kv_windows](v194_20261214_pitch_kv_windows/README.md) | v188 | 已保留 | 另一條音高 K/V 工作。 |
+
+| v195 | [question_patch](v195_20261214_question_patch/README.md) | v185/v193 | 執行中 | 同一錄音和問題中的規則反事實介入。 |
+
+下一個實驗版本從 v196 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

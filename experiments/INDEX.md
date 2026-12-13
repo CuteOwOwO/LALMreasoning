@@ -248,6 +248,8 @@
 
 | v198 | [rule_attention_edges](v198_20261214_rule_attention_edges/README.md) | v193/v197 | 完成 | 2,688 筆。真聲遮問句 85.4→56.8%，遮第二步 →50%，單遮第一步無損。 |
 
-| v199 | [first_rule_paths](v199_20261214_first_rule_paths/README.md) | v198 | 執行中 | 切斷第一步規則的直接和間接路徑。 |
+| v199 | [first_rule_paths](v199_20261214_first_rule_paths/README.md) | v198 | 完成 | 4,608 筆。真聲切第一步→第二表或目標由 85.4% 降至 50.5%／53.6%，只切到答案無損。 |
 
-下一個實驗版本從 v200 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v200 | [rule_path_restoration](v200_20261214_rule_path_restoration/README.md) | v193/v199 | 執行中 | 留出錄音與規則中逐組重開注意力。 |
+
+下一個實驗版本從 v201 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

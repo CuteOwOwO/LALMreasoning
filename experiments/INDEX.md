@@ -222,4 +222,8 @@
 
 | v185 | [question_states](v185_20261213_question_states/README.md) | v180/v183/v184 | 完成 | 1,920 筆。24 層同類內預測問句排名 47.2%，未過。探索性 32 層共用文字方向下兩格式投影對調 4 與 80/192。 |
 
-下一個實驗版本從 v186 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v186 | [tts_speaker_screen](v186_20261214_tts_speaker_screen/README.md) | v159/v161 | 完成 A 的辨人前測 | 兩模型共 768 題。跨句換聲線兩題皆對，Omni 18/96、Qwen2-Audio 2/96。Omni 分差 69/96 往正確方向移。 |
+
+| v187 | [speaker_readout](v187_20261214_speaker_readout/README.md) | v186 | 完成探索性診斷 | Omni 投影音訊向量跨句近鄰 22/24，直接 Yes/No 兩題皆對 34/96，未達辨人前測門檻。 |
+
+下一個實驗版本從 v188 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

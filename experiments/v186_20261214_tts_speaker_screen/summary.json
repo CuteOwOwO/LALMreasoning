@@ -1,0 +1,480 @@
+{
+  "material": {
+    "wavs": 48,
+    "min_rms": 0.039999894697424966,
+    "max_rms": 0.040000304018259866
+  },
+  "models": {
+    "omni": {
+      "cross_sentence": {
+        "correct": 114,
+        "trials": 192,
+        "same": [
+          85,
+          96
+        ],
+        "different": [
+          29,
+          96
+        ],
+        "both": [
+          18,
+          96
+        ],
+        "all_eight": [
+          0,
+          24
+        ],
+        "paired_rank_counts": {
+          "higher": 69,
+          "tied": 15,
+          "lower": 12
+        },
+        "selected": {
+          "A": 134,
+          "B": 58
+        }
+      },
+      "exact_copy": {
+        "correct": 98,
+        "trials": 192,
+        "same": [
+          96,
+          96
+        ],
+        "different": [
+          2,
+          96
+        ],
+        "both": [
+          2,
+          96
+        ],
+        "all_eight": [
+          0,
+          24
+        ],
+        "paired_rank_counts": {
+          "higher": 90,
+          "tied": 2,
+          "lower": 4
+        },
+        "selected": {
+          "A": 98,
+          "B": 94
+        }
+      },
+      "passed": false,
+      "cross_by_voice_pair": {
+        "awb/kal": {
+          "correct": 16,
+          "trials": 32,
+          "same": [
+            16,
+            16
+          ],
+          "different": [
+            0,
+            16
+          ],
+          "both": [
+            0,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 6,
+            "tied": 7,
+            "lower": 3
+          },
+          "selected": {
+            "A": 16,
+            "B": 16
+          }
+        },
+        "rms/awb": {
+          "correct": 16,
+          "trials": 32,
+          "same": [
+            14,
+            16
+          ],
+          "different": [
+            2,
+            16
+          ],
+          "both": [
+            0,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 8,
+            "tied": 4,
+            "lower": 4
+          },
+          "selected": {
+            "A": 20,
+            "B": 12
+          }
+        },
+        "rms/kal": {
+          "correct": 16,
+          "trials": 32,
+          "same": [
+            12,
+            16
+          ],
+          "different": [
+            4,
+            16
+          ],
+          "both": [
+            0,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 9,
+            "tied": 2,
+            "lower": 5
+          },
+          "selected": {
+            "A": 24,
+            "B": 8
+          }
+        },
+        "slt/awb": {
+          "correct": 20,
+          "trials": 32,
+          "same": [
+            13,
+            16
+          ],
+          "different": [
+            7,
+            16
+          ],
+          "both": [
+            4,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 14,
+            "tied": 2,
+            "lower": 0
+          },
+          "selected": {
+            "A": 26,
+            "B": 6
+          }
+        },
+        "slt/kal": {
+          "correct": 23,
+          "trials": 32,
+          "same": [
+            14,
+            16
+          ],
+          "different": [
+            9,
+            16
+          ],
+          "both": [
+            7,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 16,
+            "tied": 0,
+            "lower": 0
+          },
+          "selected": {
+            "A": 25,
+            "B": 7
+          }
+        },
+        "slt/rms": {
+          "correct": 23,
+          "trials": 32,
+          "same": [
+            16,
+            16
+          ],
+          "different": [
+            7,
+            16
+          ],
+          "both": [
+            7,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 16,
+            "tied": 0,
+            "lower": 0
+          },
+          "selected": {
+            "A": 23,
+            "B": 9
+          }
+        }
+      }
+    },
+    "audio": {
+      "cross_sentence": {
+        "correct": 98,
+        "trials": 192,
+        "same": [
+          46,
+          96
+        ],
+        "different": [
+          52,
+          96
+        ],
+        "both": [
+          2,
+          96
+        ],
+        "all_eight": [
+          0,
+          24
+        ],
+        "paired_rank_counts": {
+          "higher": 45,
+          "tied": 8,
+          "lower": 43
+        },
+        "selected": {
+          "A": 186,
+          "B": 6
+        }
+      },
+      "exact_copy": {
+        "correct": 98,
+        "trials": 192,
+        "same": [
+          52,
+          96
+        ],
+        "different": [
+          46,
+          96
+        ],
+        "both": [
+          2,
+          96
+        ],
+        "all_eight": [
+          0,
+          24
+        ],
+        "paired_rank_counts": {
+          "higher": 69,
+          "tied": 10,
+          "lower": 17
+        },
+        "selected": {
+          "A": 186,
+          "B": 6
+        }
+      },
+      "passed": false,
+      "cross_by_voice_pair": {
+        "awb/kal": {
+          "correct": 16,
+          "trials": 32,
+          "same": [
+            8,
+            16
+          ],
+          "different": [
+            8,
+            16
+          ],
+          "both": [
+            0,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 8,
+            "tied": 0,
+            "lower": 8
+          },
+          "selected": {
+            "A": 32
+          }
+        },
+        "rms/awb": {
+          "correct": 16,
+          "trials": 32,
+          "same": [
+            8,
+            16
+          ],
+          "different": [
+            8,
+            16
+          ],
+          "both": [
+            0,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 7,
+            "tied": 1,
+            "lower": 8
+          },
+          "selected": {
+            "A": 32
+          }
+        },
+        "rms/kal": {
+          "correct": 16,
+          "trials": 32,
+          "same": [
+            8,
+            16
+          ],
+          "different": [
+            8,
+            16
+          ],
+          "both": [
+            0,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 8,
+            "tied": 2,
+            "lower": 6
+          },
+          "selected": {
+            "A": 32
+          }
+        },
+        "slt/awb": {
+          "correct": 17,
+          "trials": 32,
+          "same": [
+            7,
+            16
+          ],
+          "different": [
+            10,
+            16
+          ],
+          "both": [
+            1,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 7,
+            "tied": 3,
+            "lower": 6
+          },
+          "selected": {
+            "B": 3,
+            "A": 29
+          }
+        },
+        "slt/kal": {
+          "correct": 16,
+          "trials": 32,
+          "same": [
+            7,
+            16
+          ],
+          "different": [
+            9,
+            16
+          ],
+          "both": [
+            0,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 8,
+            "tied": 1,
+            "lower": 7
+          },
+          "selected": {
+            "A": 30,
+            "B": 2
+          }
+        },
+        "slt/rms": {
+          "correct": 17,
+          "trials": 32,
+          "same": [
+            8,
+            16
+          ],
+          "different": [
+            9,
+            16
+          ],
+          "both": [
+            1,
+            16
+          ],
+          "all_eight": [
+            0,
+            4
+          ],
+          "paired_rank_counts": {
+            "higher": 7,
+            "tied": 1,
+            "lower": 8
+          },
+          "selected": {
+            "A": 31,
+            "B": 1
+          }
+        }
+      }
+    }
+  }
+}

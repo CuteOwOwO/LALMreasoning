@@ -1,0 +1,2408 @@
+{
+  "checked": {
+    "old": 48,
+    "new": 48,
+    "sound": 384
+  },
+  "hashes": {
+    "000.json": "16207391281049929f146fb5a9f4888106dbf4d8fff06d76f3700d5363c80a54",
+    "001.json": "425b42ca24490abfcccdb11fd1f538de59c5e25cc6e73a9f6c779b512b96a388",
+    "002.json": "7c7c37e2de0e2edc0f634cf580684eda5af2fa3ed491b86dc830856b95efdaec",
+    "003.json": "5a01668ed6943ee1201ac7c005a523cf8ea5213a2460278f21067e1b80589a1a",
+    "004.json": "1f26469bc15894a898e326b693cee7ff9dcbd9358a542400cb3c460414d3d471",
+    "005.json": "208c7e4d9ea7cfae4f2ea9435669de492eed06b4691e1ed8ea6080a6e16e40c5",
+    "006.json": "7bdf6d4a998cf8e2385f1f1c4f8142dd52a57055c0a58ed8bb7b90361b638712",
+    "007.json": "df25c1586cdd89194d2c58988381d19b426ddb06c59d507e29daeb6daa868a8a",
+    "008.json": "2ce93b59cd11914b6030092c7ec1dcc7d1ac71cada9355ddf0a5b4b63cbc76be",
+    "009.json": "efcf5e266b2ca5cdedef8c7fba2f817fbfdaab093216dd18259bbd6118fdd0db",
+    "010.json": "2b3b8d79c8eac4608e02a25df66d3a9653fe670557451d8950cfaf9029c155d4",
+    "011.json": "1a79ce48e1ef234d6aad2706720230fca353ad1020605f4407b6c270a22f1aab",
+    "012.json": "d54143b53cc8507636568099e46d3b53d18f3a6a906f574202651e3323af3bb9",
+    "013.json": "fb09a531174ed24b26fc999dfe43c4ad40c419d9d008c4163a3daf7f3670bb42",
+    "014.json": "7ed09dbdf6cd6ea4056ee9dffce4d7ed8af24c341d8c4874e5654de9871328f2",
+    "015.json": "f9affb1d23cf72ace00ff6164102d8c02a96590876c1c77880923fe3f2bec86c",
+    "016.json": "5c811af2b4e809b7db6af2d54c29430b6c35b67bbf1244347472b1367d5f51c0",
+    "017.json": "b069ec73a0d242c66fea960d83ade54718856e4724de509a11a0a6045707ea60",
+    "018.json": "1b80a380f1db45b71da002260a6f95df0a33dd5fe985fc04f0db4799b5f9a76c",
+    "019.json": "667622de71f5b20fc2d74c595c2ee8eb3ee9a8f3212fe8a331e0e58a6faa64c5",
+    "020.json": "6f4f2e00cb61155d16c3b8f76055b3b8d7ca0dcd0df5e13bd390992577680e58",
+    "021.json": "bb2125211348d9484b3a7f1cc1776c7b22a6c1c7d2c9c9f4f78222d0047fd156",
+    "022.json": "29b2ac714242325f643538ab09231c775c39f2b9fc8449fb48d45d836930bce3",
+    "023.json": "f66558dcf693d73d9158504ccd502a97cc53531f6edaa03d4ce689a67fd8a1e2",
+    "024.json": "c1ae1194d6ebd1485c55db03f39b25d04ad43b7d9b38e44b9c8bbb274c6fd49a",
+    "025.json": "325f36cb86837836b2c8d71320813a51bdcbfd93e34c8a8211ed288e47216399",
+    "026.json": "aaa103e54a092679a5f85504f7342beb552392871864ffccbc31c9e603b6f50d",
+    "027.json": "c188e19c596328f7f468244b16cf31dea28c68e96a17358c54384f7de2a134af",
+    "028.json": "57863a9d3c599656cce61739cea095cdf5e6f8f981f4b5bc283b010dd7f6c563",
+    "029.json": "625379c91ce8482c2016b361e38fc38572c6f3299852a6e6f5398e2f05d83152",
+    "030.json": "c45676a858dcf479aa460dbacdbd968aa0007762710be3f1a1e5c827880f39d9",
+    "031.json": "c75342282396ddc30f6a2f76cea01c59d3ad7f8c8fa45202fbdff56f78e1ed3e",
+    "032.json": "7af12fbc4cd7bece88fa626f70fce2cca3636e8e41fbf22d9659c046717b85aa",
+    "033.json": "c5a65e57f0e37e5ceaacdb431057b20f1f9ad4707639c242f1091a009fd3bee7",
+    "034.json": "eaeb0ba8212c01d708d3c1b727b2b4e395816ff4b9352df88e862abc7b99ea6d",
+    "035.json": "48577e95e774733970b22c673601442d18629d39b8e2e3f51698adba9f7feaba",
+    "036.json": "36f1b203d37c7636cdd572f71a4cbe5a2fa658aded5375a6cfd15290baa0d4c4",
+    "037.json": "0571d4f080be005faf43424db6fc260dbc2397c1df4206ee7400dc810cbf3804",
+    "038.json": "f08c04fb24960a5f437b663f0f5d8d96f9a915913a232d4d7b8f6411361e702c",
+    "039.json": "47dd9825db61ee4cc8841f4b5e96a415ff5519840e0fe55b92ce6b09aedf9e95",
+    "040.json": "6441b7c91139425d3906cf0788a56a11e80e2701e4a06b14800a388be3f0c7c6",
+    "041.json": "f9f145dd7ac2595aad4f5336835bafc8809412cf548bb5026dfc28b589ebcd6c",
+    "042.json": "990e2882d2c92f9dccde218d3bbcd13689e276bd8565c2b22ba3d216b003c00a",
+    "043.json": "ba50488d0358078175207d9d9f3691fd874f23fcf77fd664f0ffb38e2c170d3b",
+    "044.json": "a6a34965fb184241c4198594fd94bb89dbc0c2962baee09b91cbf8ade3066848",
+    "045.json": "8bdaf16a9d45836d2e27229503bb43b58261ec72dea15aad5a294d16383ebe9c",
+    "046.json": "102d9cec9110787add598df28ca1cc603af68121ebe8c3beba8f0d9bd4ebed48",
+    "047.json": "2d0a7c880013777a8978f1a230756c5a37f9b1799b633cd989c6762793d6d3d8",
+    "048.json": "b82712607a4fed57c9bb7f2b30f14b951138451a8d0352f30f55f2d6b228ee64",
+    "049.json": "b0f9c118a52f0fd590b26855f69f3c390a943d774cd1efa75116bc9f1c81f927",
+    "050.json": "318229607493d543c1e75d4fd2bff5312589c6f747f9de7ff279e8458755e1fd",
+    "051.json": "e5ee3c6bc64c488c3c1e595c292e07e305d2ea5099034cd53305c72de4e6dc50",
+    "052.json": "59ad2a395609b8104594bce780c0b65626f13e589436d6126a9054f26fe9a4ef",
+    "053.json": "ca685f5c2b8c15f9ff46bb52ff051ee3b9f8f58af5518ba9da9bcd6b3e888f40",
+    "054.json": "1857cac606d18aa7c6f91ef0f435ef8d5fc7dee622eec773a197bac9457cc8cd",
+    "055.json": "cfd78c91466356c813473e7d48f027763edebbc716633df387753846b36479d7",
+    "056.json": "9fd2f4cb8bce60183d5f082d3e3109180a2e873af568c0b3b1fbdacb3a423aee",
+    "057.json": "749b6c191b7c4ebc27fca458d1241d54a29be70a7f741278d2e273ad92a0bd48",
+    "058.json": "5363de60c67e5a53334c1c65876696c1a4d45d24caceeeda07b905abd3717321",
+    "059.json": "cf77aefe2be84303e4dd7bafa5e711b901250d70f49b21eed44713eac1df98b2",
+    "060.json": "90dcc457fb6fe802c6921cfa17284b7158e09589f7f90ca5447568f55c42314d",
+    "061.json": "6920876f95e1eef651a99d6f47c7472b3f2eba39b5390864ea23fd737e8d34aa",
+    "062.json": "991f16ad6da6539aa09377139443b5c39137d4acdcf05270e134f7a0c4ddeae9",
+    "063.json": "1ecc87ca155c87ad4c074b392c9742694486a044c1e0e3fde83451105c502279",
+    "064.json": "380ab908f93c2cbd3423515234ea21a50b2f3b8ff0358d9ee589e87dc44eff0a",
+    "065.json": "2d6300ca5e9aac2d7d81badef6d2baa2763c3c3c603e40430fce4523d42f7690",
+    "066.json": "ada138d5a96572ae361b52a5caf77d55dd96afd81bdd6c7b4fda43699a13c112",
+    "067.json": "4436b2844d18bb1cfb1c62ffc23c53e890eb7b4473556db8d37900c357ffc39c",
+    "068.json": "09b4e3e8f5c91826f02ec044e889c190d64dd8078e1410a982bdbb4594dbf2ad",
+    "069.json": "88720eff02e58d72a12b46ba56fa1db04a9d17d7e0db47e030751bd487c14a70",
+    "070.json": "34637ea73c6ace99068c0f28b92a479fc9dfe857af6b3db3eb4764bcf87f5e52",
+    "071.json": "c7b2b73cdad6c3588a99c45ccfd5e1657fb18ba5e930706d00d5546c89e48fe5",
+    "072.json": "1c246d7edffb302a3454bca3aa00b1d647b090b1b5ac800c7b42dcdf0f376713",
+    "073.json": "e5dbe151bf4a6760c09c97fdd23172d5734e1e2b1ad5f4b5aefaf5c36af932c6",
+    "074.json": "f49a45468427cbddff2c81d03aa1c009279193585894c7a1dab7e4394983c265",
+    "075.json": "15fbb7d679d42b3965431de8835ae0a1fad1a0e818f80f27531a61dd043b6272",
+    "076.json": "2f70b39129ef8153a7b1bb785cb68ffadf88a0501a3a509623fb25b2f72afa22",
+    "077.json": "7e0d4cb8b9956a7ca07ad8c0075ce8714c019d4d4fd541df9c2aa21967bca332",
+    "078.json": "37aa4ebb36703fd770d6ecdc3968b86ce7681faf0f87aa39f91bc3fefa98cb91",
+    "079.json": "c08a1099baaee69354e5b5e5b27b38609e2a1a09370e72d37ab3461fc855a20e",
+    "080.json": "4f594153351f2279c0daa5be8cd3d029e122c50a7db8d922abcea950791f64ea",
+    "081.json": "aeed05f04c0460eee65dddc79bdecae35dd666f75038a73f086839901704f078",
+    "082.json": "965a40e253ad175a6f83a02933cdecda0e81450d023ae4c6c554acc7bc7d8e1d",
+    "083.json": "1a8ffa808e8826d4025780d42d6d255f0d816552e6777bd677ad0801af65d41a"
+  },
+  "numpy": "2.2.6",
+  "fp": {
+    "old": {
+      "table": {
+        "0": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 4.839975039164226,
+          "swap_margin": -2.2130537033081055,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.004188060760498,
+              "swap_margin": -3.5803184509277344
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.004356861114502,
+              "swap_margin": -0.7114973068237305
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.2403340339660645,
+              "swap_margin": -2.2019004821777344
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.18755578994751,
+              "swap_margin": -2.84749698638916
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.449882507324219,
+              "swap_margin": -3.269299030303955
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.153532981872559,
+              "swap_margin": -0.6678099632263184
+            }
+          }
+        },
+        "1": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 4.874835014343262,
+          "swap_margin": -1.465320348739624,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.88902473449707,
+              "swap_margin": -3.0079712867736816
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.162480354309082,
+              "swap_margin": -0.09434700012207031
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.191900730133057,
+              "swap_margin": -1.527733325958252
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.233290195465088,
+              "swap_margin": -1.9116759300231934
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.467841625213623,
+              "swap_margin": -2.312971591949463
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.30447244644165,
+              "swap_margin": 0.06277704238891602
+            }
+          }
+        },
+        "2": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.077607154846191,
+          "swap_margin": -1.5309707323710124,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.060527324676514,
+              "swap_margin": -3.119804859161377
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.487087726593018,
+              "swap_margin": 0.3967170715332031
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.51669454574585,
+              "swap_margin": -1.6394214630126953
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.318959712982178,
+              "swap_margin": -2.058279514312744
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.464531898498535,
+              "swap_margin": -2.385429859161377
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.617841720581055,
+              "swap_margin": -0.379605770111084
+            }
+          }
+        },
+        "3": {
+          "n": 24,
+          "usual": 24,
+          "swap": 8,
+          "both": 8,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.096423387527466,
+          "swap_margin": -0.5617611408233643,
+          "gain": 5,
+          "loss": 0,
+          "delta": 0.20833333333333334,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.027913570404053,
+              "swap_margin": -1.797325611114502
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.56447172164917,
+              "swap_margin": 0.9163289070129395
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.458876132965088,
+              "swap_margin": -0.5119419097900391
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.445679187774658,
+              "swap_margin": -1.2636122703552246
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.410181045532227,
+              "swap_margin": -1.3083877563476562
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.6714186668396,
+              "swap_margin": 0.5943717956542969
+            }
+          }
+        },
+        "4": {
+          "n": 24,
+          "usual": 24,
+          "swap": 18,
+          "both": 18,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.090101798375447,
+          "swap_margin": 0.9997750918070475,
+          "gain": 15,
+          "loss": 0,
+          "delta": 0.625,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.93522834777832,
+              "swap_margin": 0.6166658401489258
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.616040229797363,
+              "swap_margin": 2.0517396926879883
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.483502388000488,
+              "swap_margin": 0.926823616027832
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.435542106628418,
+              "swap_margin": 1.0620031356811523
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.4887285232543945,
+              "swap_margin": 0.31656551361083984
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.581569194793701,
+              "swap_margin": 1.0248527526855469
+            }
+          }
+        },
+        "5": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.416644255320231,
+          "swap_margin": -1.1825128396352131,
+          "gain": 2,
+          "loss": 2,
+          "delta": 0,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.605164051055908,
+              "swap_margin": -2.2836813926696777
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.931781768798828,
+              "swap_margin": 0.3249540328979492
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.822668075561523,
+              "swap_margin": -1.8988142013549805
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.650046348571777,
+              "swap_margin": -1.6505327224731445
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.661960124969482,
+              "swap_margin": -1.0959477424621582
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.828245162963867,
+              "swap_margin": -0.4910550117492676
+            }
+          }
+        }
+      },
+      "the": 0.10416666666666666,
+      "is_effect": 0.10416666666666666,
+      "interaction": 0.20833333333333331
+    },
+    "new": {
+      "table": {
+        "0": {
+          "n": 24,
+          "usual": 24,
+          "swap": 10,
+          "both": 10,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 4.749925374984741,
+          "swap_margin": -0.5120177268981934,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.188743591308594,
+              "swap_margin": 0.34641122817993164
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.753093242645264,
+              "swap_margin": -3.4654202461242676
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.072633266448975,
+              "swap_margin": 0.5900678634643555
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.2875823974609375,
+              "swap_margin": -3.3991026878356934
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.769270420074463,
+              "swap_margin": -0.5323624610900879
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.428229331970215,
+              "swap_margin": 3.3882999420166016
+            }
+          }
+        },
+        "1": {
+          "n": 24,
+          "usual": 24,
+          "swap": 13,
+          "both": 13,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 4.886638164520264,
+          "swap_margin": 0.08726040522257487,
+          "gain": 3,
+          "loss": 0,
+          "delta": 0.125,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.348714351654053,
+              "swap_margin": 0.8316864967346191
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.971071243286133,
+              "swap_margin": -3.0815014839172363
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.2661919593811035,
+              "swap_margin": 1.1813673973083496
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.341638088226318,
+              "swap_margin": -2.5679335594177246
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.692090034484863,
+              "swap_margin": 0.387117862701416
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.700123310089111,
+              "swap_margin": 3.7728257179260254
+            }
+          }
+        },
+        "2": {
+          "n": 24,
+          "usual": 24,
+          "swap": 15,
+          "both": 15,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.101220687230428,
+          "swap_margin": 0.411117156346639,
+          "gain": 5,
+          "loss": 0,
+          "delta": 0.20833333333333334,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.528378486633301,
+              "swap_margin": 1.0968012809753418
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 6.059932708740234,
+              "swap_margin": -3.6034412384033203
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.352405071258545,
+              "swap_margin": 2.0610451698303223
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.627277374267578,
+              "swap_margin": -1.9994888305664062
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.097782135009766,
+              "swap_margin": 0.8100056648254395
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.9415483474731445,
+              "swap_margin": 4.101780891418457
+            }
+          }
+        },
+        "3": {
+          "n": 24,
+          "usual": 24,
+          "swap": 17,
+          "both": 17,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.201956669489543,
+          "swap_margin": 0.9990804195404053,
+          "gain": 7,
+          "loss": 0,
+          "delta": 0.2916666666666667,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.658725738525391,
+              "swap_margin": 1.4860811233520508
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 6.0954060554504395,
+              "swap_margin": -3.132178783416748
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.487959384918213,
+              "swap_margin": 2.5206480026245117
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.697977066040039,
+              "swap_margin": -0.9607768058776855
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.054401874542236,
+              "swap_margin": 1.6959786415100098
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.2172698974609375,
+              "swap_margin": 4.384730339050293
+            }
+          }
+        },
+        "4": {
+          "n": 24,
+          "usual": 24,
+          "swap": 19,
+          "both": 19,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.183850208918254,
+          "swap_margin": 1.8179266452789307,
+          "gain": 9,
+          "loss": 0,
+          "delta": 0.375,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.569421291351318,
+              "swap_margin": 2.0335874557495117
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 6.1717987060546875,
+              "swap_margin": -2.849306583404541
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.64431619644165,
+              "swap_margin": 3.2492294311523438
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.637374401092529,
+              "swap_margin": 0.6020474433898926
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.8938751220703125,
+              "swap_margin": 3.598832130432129
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.186315536499023,
+              "swap_margin": 4.273169994354248
+            }
+          }
+        },
+        "5": {
+          "n": 24,
+          "usual": 24,
+          "swap": 14,
+          "both": 14,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.300200621287028,
+          "swap_margin": 0.6424172719319662,
+          "gain": 4,
+          "loss": 0,
+          "delta": 0.16666666666666666,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.2937517166137695,
+              "swap_margin": 1.2144041061401367
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 6.194759845733643,
+              "swap_margin": -2.5112123489379883
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.156783103942871,
+              "swap_margin": 1.2384862899780273
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.454996585845947,
+              "swap_margin": -2.4059834480285645
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.1012067794799805,
+              "swap_margin": 2.098371982574463
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.599705696105957,
+              "swap_margin": 4.220437049865723
+            }
+          }
+        }
+      },
+      "the": 0.10416666666666663,
+      "is_effect": 0.18750000000000006,
+      "interaction": -0.041666666666666574
+    },
+    "sound": {
+      "table": {
+        "0": {
+          "n": 192,
+          "usual": 190,
+          "swap": 57,
+          "both": 55,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 2.038035959005356,
+          "swap_margin": -0.7685509324073792,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "animal": {
+            "cat": {
+              "n": 32,
+              "usual": 32,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.509730577468872,
+              "swap_margin": -1.527919352054596
+            },
+            "cow": {
+              "n": 32,
+              "usual": 32,
+              "swap": 15,
+              "both": 15,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 1.8678719401359558,
+              "swap_margin": -0.4492524266242981
+            },
+            "dog": {
+              "n": 32,
+              "usual": 31,
+              "swap": 8,
+              "both": 7,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 1.6496082544326782,
+              "swap_margin": -0.5872043371200562
+            },
+            "frog": {
+              "n": 32,
+              "usual": 31,
+              "swap": 20,
+              "both": 19,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 1.6026330590248108,
+              "swap_margin": 0.07418859004974365
+            },
+            "pig": {
+              "n": 32,
+              "usual": 32,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.157466769218445,
+              "swap_margin": -1.517800211906433
+            },
+            "sheep": {
+              "n": 32,
+              "usual": 32,
+              "swap": 13,
+              "both": 13,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.4409051537513733,
+              "swap_margin": -0.6033178567886353
+            }
+          }
+        },
+        "3": {
+          "n": 192,
+          "usual": 191,
+          "swap": 73,
+          "both": 73,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 2.4279433488845825,
+          "swap_margin": -0.20125959316889444,
+          "gain": 21,
+          "loss": 3,
+          "delta": 0.09375,
+          "ci": [
+            0.052083333333333336,
+            0.13541666666666666
+          ],
+          "animal": {
+            "cat": {
+              "n": 32,
+              "usual": 32,
+              "swap": 8,
+              "both": 8,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.8704864978790283,
+              "swap_margin": -0.5201164484024048
+            },
+            "cow": {
+              "n": 32,
+              "usual": 32,
+              "swap": 19,
+              "both": 19,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.196405053138733,
+              "swap_margin": 0.2993202805519104
+            },
+            "dog": {
+              "n": 32,
+              "usual": 32,
+              "swap": 11,
+              "both": 11,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.113039195537567,
+              "swap_margin": -0.350289523601532
+            },
+            "frog": {
+              "n": 32,
+              "usual": 32,
+              "swap": 22,
+              "both": 22,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.2095876932144165,
+              "swap_margin": 0.37015390396118164
+            },
+            "pig": {
+              "n": 32,
+              "usual": 31,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.2639180421829224,
+              "swap_margin": -0.7353978157043457
+            },
+            "sheep": {
+              "n": 32,
+              "usual": 32,
+              "swap": 12,
+              "both": 12,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.914223611354828,
+              "swap_margin": -0.27122795581817627
+            }
+          }
+        },
+        "4": {
+          "n": 192,
+          "usual": 191,
+          "swap": 104,
+          "both": 103,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 2.323551724354426,
+          "swap_margin": 0.06919696927070618,
+          "gain": 63,
+          "loss": 15,
+          "delta": 0.25,
+          "ci": [
+            0.203125,
+            0.3020833333333333
+          ],
+          "animal": {
+            "cat": {
+              "n": 32,
+              "usual": 32,
+              "swap": 16,
+              "both": 16,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.720194160938263,
+              "swap_margin": -0.2543766498565674
+            },
+            "cow": {
+              "n": 32,
+              "usual": 32,
+              "swap": 28,
+              "both": 28,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.143195152282715,
+              "swap_margin": 0.7603120803833008
+            },
+            "dog": {
+              "n": 32,
+              "usual": 32,
+              "swap": 13,
+              "both": 13,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.022641897201538,
+              "swap_margin": -0.040137290954589844
+            },
+            "frog": {
+              "n": 32,
+              "usual": 32,
+              "swap": 25,
+              "both": 25,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.068053662776947,
+              "swap_margin": 0.4685651659965515
+            },
+            "pig": {
+              "n": 32,
+              "usual": 31,
+              "swap": 12,
+              "both": 11,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.155145227909088,
+              "swap_margin": -0.18185919523239136
+            },
+            "sheep": {
+              "n": 32,
+              "usual": 32,
+              "swap": 10,
+              "both": 10,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.8320802450180054,
+              "swap_margin": -0.33732229471206665
+            }
+          }
+        }
+      }
+    }
+  },
+  "bf": {
+    "old": {
+      "table": {
+        "0": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 4.84375,
+          "swap_margin": -2.1875,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.0,
+              "swap_margin": -3.5625
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.03125,
+              "swap_margin": -0.6875
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.25,
+              "swap_margin": -2.15625
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.1875,
+              "swap_margin": -2.8125
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.4375,
+              "swap_margin": -3.21875
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.15625,
+              "swap_margin": -0.6875
+            }
+          }
+        },
+        "1": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 4.864583333333333,
+          "swap_margin": -1.4635416666666667,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.90625,
+              "swap_margin": -3.0
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.125,
+              "swap_margin": -0.125
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.15625,
+              "swap_margin": -1.5
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.21875,
+              "swap_margin": -1.90625
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.5,
+              "swap_margin": -2.3125
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.28125,
+              "swap_margin": 0.0625
+            }
+          }
+        },
+        "2": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.072916666666667,
+          "swap_margin": -1.53125,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.09375,
+              "swap_margin": -3.0625
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.4375,
+              "swap_margin": 0.40625
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.5625,
+              "swap_margin": -1.6875
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.3125,
+              "swap_margin": -2.0625
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.40625,
+              "swap_margin": -2.375
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.625,
+              "swap_margin": -0.40625
+            }
+          }
+        },
+        "3": {
+          "n": 24,
+          "usual": 24,
+          "swap": 8,
+          "both": 8,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.130208333333333,
+          "swap_margin": -0.5520833333333334,
+          "gain": 5,
+          "loss": 0,
+          "delta": 0.20833333333333334,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.0625,
+              "swap_margin": -1.78125
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.59375,
+              "swap_margin": 0.9375
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.5,
+              "swap_margin": -0.5
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.46875,
+              "swap_margin": -1.25
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.4375,
+              "swap_margin": -1.3125
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.71875,
+              "swap_margin": 0.59375
+            }
+          }
+        },
+        "4": {
+          "n": 24,
+          "usual": 24,
+          "swap": 18,
+          "both": 18,
+          "invalid": 0,
+          "ties": 1,
+          "usual_margin": 5.09375,
+          "swap_margin": 1.015625,
+          "gain": 15,
+          "loss": 0,
+          "delta": 0.625,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.90625,
+              "swap_margin": 0.65625
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.65625,
+              "swap_margin": 2.09375
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.5,
+              "swap_margin": 0.9375
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.4375,
+              "swap_margin": 1.0625
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 5.5,
+              "swap_margin": 0.28125
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.5625,
+              "swap_margin": 1.0625
+            }
+          }
+        },
+        "5": {
+          "n": 24,
+          "usual": 24,
+          "swap": 3,
+          "both": 3,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.427083333333333,
+          "swap_margin": -1.1822916666666667,
+          "gain": 2,
+          "loss": 2,
+          "delta": 0,
+          "animal": {
+            "cat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.625,
+              "swap_margin": -2.21875
+            },
+            "cow": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.90625,
+              "swap_margin": 0.34375
+            },
+            "dog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.84375,
+              "swap_margin": -1.9375
+            },
+            "frog": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.65625,
+              "swap_margin": -1.625
+            },
+            "pig": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.6875,
+              "swap_margin": -1.125
+            },
+            "sheep": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.84375,
+              "swap_margin": -0.53125
+            }
+          }
+        }
+      },
+      "the": 0.10416666666666666,
+      "is_effect": 0.10416666666666666,
+      "interaction": 0.20833333333333331
+    },
+    "new": {
+      "table": {
+        "0": {
+          "n": 24,
+          "usual": 24,
+          "swap": 10,
+          "both": 10,
+          "invalid": 0,
+          "ties": 1,
+          "usual_margin": 4.755208333333333,
+          "swap_margin": -0.5260416666666666,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 4.15625,
+              "swap_margin": 0.34375
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.78125,
+              "swap_margin": -3.5
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.09375,
+              "swap_margin": 0.5625
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.28125,
+              "swap_margin": -3.40625
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.78125,
+              "swap_margin": -0.53125
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.4375,
+              "swap_margin": 3.375
+            }
+          }
+        },
+        "1": {
+          "n": 24,
+          "usual": 24,
+          "swap": 13,
+          "both": 13,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 4.885416666666667,
+          "swap_margin": 0.08333333333333333,
+          "gain": 3,
+          "loss": 0,
+          "delta": 0.125,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.34375,
+              "swap_margin": 0.78125
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 6.03125,
+              "swap_margin": -3.0625
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.25,
+              "swap_margin": 1.1875
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.34375,
+              "swap_margin": -2.5625
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.6875,
+              "swap_margin": 0.375
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.65625,
+              "swap_margin": 3.78125
+            }
+          }
+        },
+        "2": {
+          "n": 24,
+          "usual": 24,
+          "swap": 15,
+          "both": 15,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.09375,
+          "swap_margin": 0.4114583333333333,
+          "gain": 5,
+          "loss": 0,
+          "delta": 0.20833333333333334,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.5,
+              "swap_margin": 1.09375
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 6.09375,
+              "swap_margin": -3.59375
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.3125,
+              "swap_margin": 2.0625
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.625,
+              "swap_margin": -2.0
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.09375,
+              "swap_margin": 0.8125
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.9375,
+              "swap_margin": 4.09375
+            }
+          }
+        },
+        "3": {
+          "n": 24,
+          "usual": 24,
+          "swap": 16,
+          "both": 16,
+          "invalid": 0,
+          "ties": 1,
+          "usual_margin": 5.203125,
+          "swap_margin": 0.9895833333333334,
+          "gain": 6,
+          "loss": 0,
+          "delta": 0.25,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.6875,
+              "swap_margin": 1.46875
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 6.125,
+              "swap_margin": -3.15625
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.5625,
+              "swap_margin": 2.53125
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 5.625,
+              "swap_margin": -0.96875
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.03125,
+              "swap_margin": 1.6875
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.1875,
+              "swap_margin": 4.375
+            }
+          }
+        },
+        "4": {
+          "n": 24,
+          "usual": 24,
+          "swap": 19,
+          "both": 19,
+          "invalid": 0,
+          "ties": 0,
+          "usual_margin": 5.182291666666667,
+          "swap_margin": 1.8385416666666667,
+          "gain": 9,
+          "loss": 0,
+          "delta": 0.375,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.5625,
+              "swap_margin": 2.0625
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 6.15625,
+              "swap_margin": -2.875
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.6875,
+              "swap_margin": 3.28125
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.625,
+              "swap_margin": 0.65625
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.90625,
+              "swap_margin": 3.625
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.15625,
+              "swap_margin": 4.28125
+            }
+          }
+        },
+        "5": {
+          "n": 24,
+          "usual": 24,
+          "swap": 13,
+          "both": 13,
+          "invalid": 0,
+          "ties": 1,
+          "usual_margin": 5.302083333333333,
+          "swap_margin": 0.6354166666666666,
+          "gain": 3,
+          "loss": 0,
+          "delta": 0.125,
+          "animal": {
+            "chicken": {
+              "n": 4,
+              "usual": 4,
+              "swap": 2,
+              "both": 2,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 4.3125,
+              "swap_margin": 1.1875
+            },
+            "duck": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 6.1875,
+              "swap_margin": -2.46875
+            },
+            "goat": {
+              "n": 4,
+              "usual": 4,
+              "swap": 3,
+              "both": 3,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 5.15625,
+              "swap_margin": 1.21875
+            },
+            "horse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.4375,
+              "swap_margin": -2.40625
+            },
+            "lion": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.09375,
+              "swap_margin": 2.0625
+            },
+            "mouse": {
+              "n": 4,
+              "usual": 4,
+              "swap": 4,
+              "both": 4,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 5.625,
+              "swap_margin": 4.21875
+            }
+          }
+        }
+      },
+      "the": 0.08333333333333326,
+      "is_effect": 0.16666666666666669,
+      "interaction": -0.08333333333333331
+    },
+    "sound": {
+      "table": {
+        "0": {
+          "n": 192,
+          "usual": 191,
+          "swap": 57,
+          "both": 56,
+          "invalid": 0,
+          "ties": 7,
+          "usual_margin": 2.0364583333333335,
+          "swap_margin": -0.7623697916666666,
+          "gain": 0,
+          "loss": 0,
+          "delta": 0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "animal": {
+            "cat": {
+              "n": 32,
+              "usual": 32,
+              "swap": 0,
+              "both": 0,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 2.50390625,
+              "swap_margin": -1.5390625
+            },
+            "cow": {
+              "n": 32,
+              "usual": 32,
+              "swap": 15,
+              "both": 15,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 1.86328125,
+              "swap_margin": -0.43359375
+            },
+            "dog": {
+              "n": 32,
+              "usual": 32,
+              "swap": 7,
+              "both": 7,
+              "invalid": 0,
+              "ties": 3,
+              "usual_margin": 1.640625,
+              "swap_margin": -0.57421875
+            },
+            "frog": {
+              "n": 32,
+              "usual": 31,
+              "swap": 21,
+              "both": 20,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 1.61328125,
+              "swap_margin": 0.08203125
+            },
+            "pig": {
+              "n": 32,
+              "usual": 32,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 2.1640625,
+              "swap_margin": -1.5234375
+            },
+            "sheep": {
+              "n": 32,
+              "usual": 32,
+              "swap": 13,
+              "both": 13,
+              "invalid": 0,
+              "ties": 0,
+              "usual_margin": 2.43359375,
+              "swap_margin": -0.5859375
+            }
+          }
+        },
+        "3": {
+          "n": 192,
+          "usual": 191,
+          "swap": 71,
+          "both": 71,
+          "invalid": 0,
+          "ties": 14,
+          "usual_margin": 2.4290364583333335,
+          "swap_margin": -0.19596354166666666,
+          "gain": 18,
+          "loss": 3,
+          "delta": 0.078125,
+          "ci": [
+            0.036458333333333336,
+            0.11979166666666667
+          ],
+          "animal": {
+            "cat": {
+              "n": 32,
+              "usual": 32,
+              "swap": 5,
+              "both": 5,
+              "invalid": 0,
+              "ties": 5,
+              "usual_margin": 2.8671875,
+              "swap_margin": -0.5234375
+            },
+            "cow": {
+              "n": 32,
+              "usual": 32,
+              "swap": 20,
+              "both": 20,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 2.19140625,
+              "swap_margin": 0.3203125
+            },
+            "dog": {
+              "n": 32,
+              "usual": 32,
+              "swap": 11,
+              "both": 11,
+              "invalid": 0,
+              "ties": 3,
+              "usual_margin": 2.12109375,
+              "swap_margin": -0.3515625
+            },
+            "frog": {
+              "n": 32,
+              "usual": 32,
+              "swap": 22,
+              "both": 22,
+              "invalid": 0,
+              "ties": 2,
+              "usual_margin": 2.21875,
+              "swap_margin": 0.37109375
+            },
+            "pig": {
+              "n": 32,
+              "usual": 31,
+              "swap": 1,
+              "both": 1,
+              "invalid": 0,
+              "ties": 2,
+              "usual_margin": 2.2578125,
+              "swap_margin": -0.73046875
+            },
+            "sheep": {
+              "n": 32,
+              "usual": 32,
+              "swap": 12,
+              "both": 12,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 2.91796875,
+              "swap_margin": -0.26171875
+            }
+          }
+        },
+        "4": {
+          "n": 192,
+          "usual": 191,
+          "swap": 105,
+          "both": 104,
+          "invalid": 0,
+          "ties": 13,
+          "usual_margin": 2.322265625,
+          "swap_margin": 0.0625,
+          "gain": 63,
+          "loss": 15,
+          "delta": 0.25,
+          "ci": [
+            0.19791666666666666,
+            0.3020833333333333
+          ],
+          "animal": {
+            "cat": {
+              "n": 32,
+              "usual": 32,
+              "swap": 16,
+              "both": 16,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 2.71875,
+              "swap_margin": -0.26171875
+            },
+            "cow": {
+              "n": 32,
+              "usual": 32,
+              "swap": 29,
+              "both": 29,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 2.1484375,
+              "swap_margin": 0.7578125
+            },
+            "dog": {
+              "n": 32,
+              "usual": 32,
+              "swap": 14,
+              "both": 14,
+              "invalid": 0,
+              "ties": 5,
+              "usual_margin": 2.01171875,
+              "swap_margin": -0.0390625
+            },
+            "frog": {
+              "n": 32,
+              "usual": 32,
+              "swap": 26,
+              "both": 26,
+              "invalid": 0,
+              "ties": 2,
+              "usual_margin": 2.0703125,
+              "swap_margin": 0.4609375
+            },
+            "pig": {
+              "n": 32,
+              "usual": 31,
+              "swap": 11,
+              "both": 10,
+              "invalid": 0,
+              "ties": 3,
+              "usual_margin": 2.15625,
+              "swap_margin": -0.19140625
+            },
+            "sheep": {
+              "n": 32,
+              "usual": 32,
+              "swap": 9,
+              "both": 9,
+              "invalid": 0,
+              "ties": 1,
+              "usual_margin": 2.828125,
+              "swap_margin": -0.3515625
+            }
+          }
+        }
+      }
+    }
+  }
+}

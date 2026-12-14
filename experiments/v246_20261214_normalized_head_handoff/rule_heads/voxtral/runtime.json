@@ -1,0 +1,43 @@
+{
+  "gpu": {
+    "index": "1",
+    "uuid": "GPU-c83ca6b9-bf65-e90f-0eb1-0894ca113b7c",
+    "name": "NVIDIA GeForce RTX 3090",
+    "memory_mib": 2,
+    "utilization": 0
+  },
+  "weights": {
+    "model-00001-of-00002.safetensors": "1facdc4c5a0e84f2881a59c4756441b7030a1f1036b2124c117540408d0e5fe9",
+    "model-00002-of-00002.safetensors": "0a103ba715bc0d656e94bf79d637d4f8f0f4fe6d76fb1d4db7ee46c6b940f631"
+  },
+  "seed": 2331214,
+  "revision": "3060fe34b35ba5d44202ce9ff3c097642914f8f3",
+  "manifest": "f4f11c0bfba3734da838f1cca87b5b4739e9f1867f20b08d966929ed74b1c2f1",
+  "plan": "b829bb0f7bb455a86b5916b903399bdeeacfe6e6ed69269b69d319657dceea26",
+  "code": "a70d59e13657c9d18d65d502c1028c3cec6cfef482897e6b2404b55d1f679f92",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "windows": {
+    "top4": [
+      17,
+      16
+    ],
+    "random0": [
+      16,
+      17
+    ],
+    "random1": [
+      16,
+      17
+    ],
+    "random2": [
+      16,
+      17
+    ],
+    "random3": [
+      16,
+      17
+    ]
+  },
+  "scoring": "last prompt position"
+}

@@ -342,7 +342,7 @@
 
 | v245 | [candidate_evidence_strength](v245_20261214_candidate_evidence_strength/README.md) | v244 | 完成 | 三種提示整體加法 RMSE 均較低，強度增加時絕對殘差和相對單路優勢同時增加。 |
 
-| v246 | [normalized_head_handoff](v246_20261214_normalized_head_handoff/README.md) | v234/v237 | 執行中 | 同比例頭數及 Omni、Qwen2-Audio 的第二階段 Q/M。 |
+| v246 | [normalized_head_handoff](v246_20261214_normalized_head_handoff/README.md) | v234/v237 | 完成 | 補齊 Q/M；同比例頭數比較；Voxtral 原四顆聲學頭追回 83% 全層規則效應。 |
 
 | v247 | [omni7b_checks](v247_20261214_omni7b_checks/README.md) | v224/v238 | 完成 | Omni-7B 詞句順序效應重現，詞句交棒恢復 63.2%；原生音高未過門檻。 |
 

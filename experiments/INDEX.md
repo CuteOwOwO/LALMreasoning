@@ -364,6 +364,6 @@
 | v257 | [representation_comparison](v257_20261215_representation_comparison/README.md) | v253/v256 | 完成 | 四套符號原生差距 32.1 個百分點，校正後 4.8；文字也能校正。 |
 | v258 | [hidden_interaction](v258_20261215_hidden_interaction/README.md) | v256/v257 | 完成 | L27 後中心化線性探針 427/480，跨符號及跨規則泛化依層而異。 |
 | v259 | [interaction_patching](v259_20261215_interaction_patching/README.md) | v258 | 完成 | L27 同題向量增補 4→31/480，移除為 0/480，等長控制較弱。 |
-| v260 | cross_symbol_interaction | v257/v259 | 待跑 | WXYZ 到 ABCD 的向量移植。 |
+| v260 | [cross_symbol_interaction](v260_20261215_cross_symbol_interaction/README.md) | v257/v259 | 完成 | 跨符號同錄音 29/480，錯規則 27/480，對齊規則的相對分差可測。 |
 
 下一個實驗版本從 v261 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

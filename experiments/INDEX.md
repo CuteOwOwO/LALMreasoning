@@ -326,4 +326,12 @@
 
 | v237 | [qm_handoff_routes](v237_20261214_qm_handoff_routes/README.md) | v233/v235 | 完成 | 只開回含逐字稿的 M，恢復 Voxtral 91.1%、AF3 72.7% 的整窗分差；Q 接近零。 |
 
-下一個實驗版本從 v238 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v238 | [candidate_mapping_factorial](v238_20261214_candidate_mapping_factorial/README.md) | v236 | 完成 | Voxtral 交換候選後，問句先 16/16 隨規則反轉，規則先 0/16 且 16/16 都偏第一候選。 |
+
+| v239 | [acoustic_rule_controls](v239_20261214_acoustic_rule_controls/README.md) | v238 | 完成 | 直接辨識 63/64；輸入逐字稿時問句先 128/128、規則先 69/128。規則查詢有格式混淆。 |
+
+| v240 | [new_speaker_rule_order](v240_20261214_new_speaker_rule_order/README.md) | v238/v239 | 執行中 | 新的 32 位來源說話者，同聲線成對。 |
+
+| v241 | [rule_reminder](v241_20261214_rule_reminder/README.md) | v238 | 完成 | 規則置前，末尾重複規則 83/128、等長無關句 62/128；雙候選規則方向未完全恢復。 |
+
+下一個實驗版本從 v242 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

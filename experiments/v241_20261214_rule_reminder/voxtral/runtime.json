@@ -1,0 +1,22 @@
+{
+  "gpu": {
+    "index": "1",
+    "uuid": "GPU-c83ca6b9-bf65-e90f-0eb1-0894ca113b7c",
+    "name": "NVIDIA GeForce RTX 3090",
+    "memory_mib": 2,
+    "utilization": 0
+  },
+  "weights": {
+    "model-00001-of-00002.safetensors": "1facdc4c5a0e84f2881a59c4756441b7030a1f1036b2124c117540408d0e5fe9",
+    "model-00002-of-00002.safetensors": "0a103ba715bc0d656e94bf79d637d4f8f0f4fe6d76fb1d4db7ee46c6b940f631"
+  },
+  "revision": "3060fe34b35ba5d44202ce9ff3c097642914f8f3",
+  "model": "voxtral",
+  "seed": 2331214,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "manifest": "f4f11c0bfba3734da838f1cca87b5b4739e9f1867f20b08d966929ed74b1c2f1",
+  "code": "ec11923c81044c6cd8634b503b0798e4bd8666ba11ce678fa5db4ea4b7606afa",
+  "design": "30301b01b73cbd52ee01e21d965903abdd13247f71f8070ff5c2fda81ec8f686",
+  "scoring": "Native last prompt position"
+}

@@ -318,4 +318,6 @@
 
 | v233 | [cross_model_handoff](v233_20261214_cross_model_handoff/README.md) | v228/v230/v232 | 完成 | Omni、Voxtral、Qwen2-Audio、AF3 的四層恢復比分別 92.7%、89.3%、52.8%、70.3%。 |
 
-下一個實驗版本從 v234 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v234 | [cross_model_head_handoff](v234_20261214_cross_model_head_handoff/README.md) | v233 | 完成 | 四模型入選四頭均勝同層隨機頭；恢復 26–72% 完整分差。Omni 的音高與詞句四頭重疊兩頭。 |
+
+下一個實驗版本從 v235 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

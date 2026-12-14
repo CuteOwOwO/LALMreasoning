@@ -336,7 +336,7 @@
 
 | v242 | [rule_retrieval](v242_20261214_rule_retrieval/README.md) | v239/v241 | 完成 | 改用字母與自然順位查詢，規則仍未能穩定獨立提取。 |
 
-| v243 | [rule_causal_readout](v243_20261214_rule_causal_readout/README.md) | v241 | 執行中 | 在最後位置交換無關錄音供體的末尾規則 K/V。 |
+| v243 | [rule_causal_readout](v243_20261214_rule_causal_readout/README.md) | v241 | 完成 | 無關錄音供體的末尾規則有部分因果效應，L14–17 追回約 90% 的全層規則效應。 |
 
 | v244 | [candidate_audio_conflict](v244_20261214_candidate_audio_conflict/README.md) | v235/v238 | 設計 | 兩候選分別取得相反聲音。 |
 

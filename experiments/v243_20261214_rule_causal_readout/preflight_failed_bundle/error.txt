@@ -1,0 +1,1 @@
+The native converter returns (items, logits), where items is a list. The first batch stopped before any prediction. Changed the caller to unpack the single item.

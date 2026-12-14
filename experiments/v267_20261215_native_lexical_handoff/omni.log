@@ -1,0 +1,19 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.83it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 17.80it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+omni 0 3.88
+omni 1 3.16
+omni 2 3.17
+omni 3 3.2
+omni 4 3.19
+omni 5 3.23
+omni 6 3.19
+omni 7 3.17
+omni 8 3.18
+omni 9 3.2
+omni 10 3.76
+omni 11 3.83
+omni 12 3.85
+omni 13 3.56
+omni 14 3.2
+omni 15 3.25

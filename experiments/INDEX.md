@@ -366,4 +366,6 @@
 | v259 | [interaction_patching](v259_20261215_interaction_patching/README.md) | v258 | 完成 | L27 同題向量增補 4→31/480，移除為 0/480，等長控制較弱。 |
 | v260 | [cross_symbol_interaction](v260_20261215_cross_symbol_interaction/README.md) | v257/v259 | 完成 | 跨符號同錄音 29/480，錯規則 27/480，對齊規則的相對分差可測。 |
 
-下一個實驗版本從 v261 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v261 | [native_text_handoff](v261_20261215_native_text_handoff/README.md) | v214 | 完成 | 正常反向供體只換 L26–27 前文改答 46/48，相鄰窗 0/48 與 1/48。 |
+
+下一個實驗版本從 v262 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

@@ -373,6 +373,7 @@
 | v265 | [native_path_redundancy](v265_20261215_native_path_redundancy/README.md) | v203/v214/v261 | 完成 | 原生只關 L26–27 前文分差 +.171→+.008。全關前文讓 A/B 格式消失。 |
 | v266 | [full_text_recomparison](v266_20261215_full_text_recomparison/README.md) | v264/v214 | 完成診斷 | 固定供體第一段，只更換舊比較對象就使完整前文移植分差改 .0874。 |
 | v267 | [native_lexical_handoff](v267_20261215_native_lexical_handoff/README.md) | v233/v261 | 完成 | 四模型正常供體文字在既定四層改答 31–64 題，恢復全層位移的 50–91%。 |
+| v269 | [query_update_between_layers](v269_20261215_query_update_between_layers/README.md) | v263 | 完成 | L26 V 的效果依賴 L27 Q 更新；只換 L27 K 也能獨立改答。 |
 | v270 | [direct_audio_with_neutral_text](v270_20261215_direct_audio_with_neutral_text/README.md) | v265/v261 | 完成 | 固定近等音高前文仍維持作答格式，直接換音只移動 .0038 分差。 |
 
 下一個實驗版本從 v268 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

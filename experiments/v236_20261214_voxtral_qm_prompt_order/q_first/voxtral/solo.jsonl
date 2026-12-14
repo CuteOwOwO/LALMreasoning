@@ -1,0 +1,320 @@
+{"source": "00", "order": 0, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.125, 23.375], "top": "A", "q": "Z", "m": "Z"}
+{"source": "00", "order": 0, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.125, 25.5], "top": "A", "q": "Z", "m": "Z"}
+{"source": "00", "order": 1, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.125, 23.375], "top": "A", "q": "Z", "m": "Z"}
+{"source": "00", "order": 1, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.125, 25.5], "top": "A", "q": "Z", "m": "Z"}
+{"source": "00", "order": 0, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.125, 22.0], "top": "A", "q": "X", "m": "Z"}
+{"source": "00", "order": 0, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.5, 26.125], "top": "B", "q": "X", "m": "Z"}
+{"source": "00", "order": 1, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.0, 24.5], "top": "A", "q": "X", "m": "Z"}
+{"source": "00", "order": 1, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.75, 24.375], "top": "A", "q": "X", "m": "Z"}
+{"source": "00", "order": 0, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.0, 24.5], "top": "A", "q": "Y", "m": "Z"}
+{"source": "00", "order": 0, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.75, 24.375], "top": "A", "q": "Y", "m": "Z"}
+{"source": "00", "order": 1, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.125, 22.0], "top": "A", "q": "Y", "m": "Z"}
+{"source": "00", "order": 1, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.5, 26.125], "top": "B", "q": "Y", "m": "Z"}
+{"source": "00", "order": 0, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.875, 23.25], "top": "A", "q": "Z", "m": "X"}
+{"source": "00", "order": 0, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.875, 25.5], "top": "A", "q": "Z", "m": "X"}
+{"source": "00", "order": 1, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.75, 23.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "00", "order": 1, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.75, 25.25], "top": "A", "q": "Z", "m": "X"}
+{"source": "00", "order": 0, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.75, 23.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "00", "order": 0, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.75, 25.25], "top": "A", "q": "Z", "m": "Y"}
+{"source": "00", "order": 1, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.875, 23.25], "top": "A", "q": "Z", "m": "Y"}
+{"source": "00", "order": 1, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.875, 25.5], "top": "A", "q": "Z", "m": "Y"}
+{"source": "01", "order": 0, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.875, 25.125], "top": "A", "q": "Z", "m": "Z"}
+{"source": "01", "order": 0, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.625, 24.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "01", "order": 1, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.875, 25.125], "top": "A", "q": "Z", "m": "Z"}
+{"source": "01", "order": 1, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.625, 24.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "01", "order": 0, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.875, 23.75], "top": "A", "q": "X", "m": "Z"}
+{"source": "01", "order": 0, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.875, 24.875], "top": "A", "q": "X", "m": "Z"}
+{"source": "01", "order": 1, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [21.75, 25.5], "top": "B", "q": "X", "m": "Z"}
+{"source": "01", "order": 1, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.25, 22.125], "top": "A", "q": "X", "m": "Z"}
+{"source": "01", "order": 0, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [21.75, 25.5], "top": "B", "q": "Y", "m": "Z"}
+{"source": "01", "order": 0, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.25, 22.125], "top": "A", "q": "Y", "m": "Z"}
+{"source": "01", "order": 1, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.875, 23.75], "top": "A", "q": "Y", "m": "Z"}
+{"source": "01", "order": 1, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.875, 24.875], "top": "A", "q": "Y", "m": "Z"}
+{"source": "01", "order": 0, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.875, 25.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "01", "order": 0, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.75, 24.375], "top": "A", "q": "Z", "m": "X"}
+{"source": "01", "order": 1, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.375, 24.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "01", "order": 1, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.375, 24.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "01", "order": 0, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.375, 24.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "01", "order": 0, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.375, 24.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "01", "order": 1, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.875, 25.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "01", "order": 1, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [25.75, 24.375], "top": "A", "q": "Z", "m": "Y"}
+{"source": "02", "order": 0, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [25.75, 25.75], "top": "A", "q": "Z", "m": "Z"}
+{"source": "02", "order": 0, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.125, 24.875], "top": "A", "q": "Z", "m": "Z"}
+{"source": "02", "order": 1, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [25.75, 25.75], "top": "A", "q": "Z", "m": "Z"}
+{"source": "02", "order": 1, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.125, 24.875], "top": "A", "q": "Z", "m": "Z"}
+{"source": "02", "order": 0, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.25, 24.5], "top": "A", "q": "X", "m": "Z"}
+{"source": "02", "order": 0, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.5, 25.625], "top": "A", "q": "X", "m": "Z"}
+{"source": "02", "order": 1, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [23.5, 25.875], "top": "B", "q": "X", "m": "Z"}
+{"source": "02", "order": 1, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.125, 23.75], "top": "A", "q": "X", "m": "Z"}
+{"source": "02", "order": 0, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [23.5, 25.875], "top": "B", "q": "Y", "m": "Z"}
+{"source": "02", "order": 0, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.125, 23.75], "top": "A", "q": "Y", "m": "Z"}
+{"source": "02", "order": 1, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.25, 24.5], "top": "A", "q": "Y", "m": "Z"}
+{"source": "02", "order": 1, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.5, 25.625], "top": "A", "q": "Y", "m": "Z"}
+{"source": "02", "order": 0, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.0, 26.0], "top": "A", "q": "Z", "m": "X"}
+{"source": "02", "order": 0, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.375, 25.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "02", "order": 1, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [25.875, 25.875], "top": "A", "q": "Z", "m": "X"}
+{"source": "02", "order": 1, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.25, 24.75], "top": "A", "q": "Z", "m": "X"}
+{"source": "02", "order": 0, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [25.875, 25.875], "top": "A", "q": "Z", "m": "Y"}
+{"source": "02", "order": 0, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.25, 24.75], "top": "A", "q": "Z", "m": "Y"}
+{"source": "02", "order": 1, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.0, 26.0], "top": "A", "q": "Z", "m": "Y"}
+{"source": "02", "order": 1, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [26.375, 25.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "03", "order": 0, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.75, 23.75], "top": "A", "q": "Z", "m": "Z"}
+{"source": "03", "order": 0, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.5, 23.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "03", "order": 1, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.75, 23.75], "top": "A", "q": "Z", "m": "Z"}
+{"source": "03", "order": 1, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.5, 23.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "03", "order": 0, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.625, 22.25], "top": "A", "q": "X", "m": "Z"}
+{"source": "03", "order": 0, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.25, 24.0], "top": "A", "q": "X", "m": "Z"}
+{"source": "03", "order": 1, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.5, 24.5], "top": "A", "q": "X", "m": "Z"}
+{"source": "03", "order": 1, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.5, 22.375], "top": "A", "q": "X", "m": "Z"}
+{"source": "03", "order": 0, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.5, 24.5], "top": "A", "q": "Y", "m": "Z"}
+{"source": "03", "order": 0, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.5, 22.375], "top": "A", "q": "Y", "m": "Z"}
+{"source": "03", "order": 1, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.625, 22.25], "top": "A", "q": "Y", "m": "Z"}
+{"source": "03", "order": 1, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.25, 24.0], "top": "A", "q": "Y", "m": "Z"}
+{"source": "03", "order": 0, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.75, 23.75], "top": "A", "q": "Z", "m": "X"}
+{"source": "03", "order": 0, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.625, 23.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "03", "order": 1, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [25.0, 24.0], "top": "A", "q": "Z", "m": "X"}
+{"source": "03", "order": 1, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [25.0, 23.875], "top": "A", "q": "Z", "m": "X"}
+{"source": "03", "order": 0, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [25.0, 24.0], "top": "A", "q": "Z", "m": "Y"}
+{"source": "03", "order": 0, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [25.0, 23.875], "top": "A", "q": "Z", "m": "Y"}
+{"source": "03", "order": 1, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.75, 23.75], "top": "A", "q": "Z", "m": "Y"}
+{"source": "03", "order": 1, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [24.625, 23.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "04", "order": 0, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.875], "top": "A", "q": "Z", "m": "Z"}
+{"source": "04", "order": 0, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "04", "order": 1, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.875], "top": "A", "q": "Z", "m": "Z"}
+{"source": "04", "order": 1, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "04", "order": 0, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.875, 22.625], "top": "A", "q": "X", "m": "Z"}
+{"source": "04", "order": 0, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 24.0], "top": "A", "q": "X", "m": "Z"}
+{"source": "04", "order": 1, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [22.75, 25.0], "top": "B", "q": "X", "m": "Z"}
+{"source": "04", "order": 1, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.5, 21.5], "top": "A", "q": "X", "m": "Z"}
+{"source": "04", "order": 0, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [22.75, 25.0], "top": "B", "q": "Y", "m": "Z"}
+{"source": "04", "order": 0, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.5, 21.5], "top": "A", "q": "Y", "m": "Z"}
+{"source": "04", "order": 1, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.875, 22.625], "top": "A", "q": "Y", "m": "Z"}
+{"source": "04", "order": 1, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 24.0], "top": "A", "q": "Y", "m": "Z"}
+{"source": "04", "order": 0, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.875], "top": "A", "q": "Z", "m": "X"}
+{"source": "04", "order": 0, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.5], "top": "A", "q": "Z", "m": "X"}
+{"source": "04", "order": 1, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 24.0], "top": "A", "q": "Z", "m": "X"}
+{"source": "04", "order": 1, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.5], "top": "A", "q": "Z", "m": "X"}
+{"source": "04", "order": 0, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 24.0], "top": "A", "q": "Z", "m": "Y"}
+{"source": "04", "order": 0, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.5], "top": "A", "q": "Z", "m": "Y"}
+{"source": "04", "order": 1, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.875], "top": "A", "q": "Z", "m": "Y"}
+{"source": "04", "order": 1, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 23.5], "top": "A", "q": "Z", "m": "Y"}
+{"source": "05", "order": 0, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.125, 23.375], "top": "A", "q": "Z", "m": "Z"}
+{"source": "05", "order": 0, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.0, 22.375], "top": "A", "q": "Z", "m": "Z"}
+{"source": "05", "order": 1, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.125, 23.375], "top": "A", "q": "Z", "m": "Z"}
+{"source": "05", "order": 1, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.0, 22.375], "top": "A", "q": "Z", "m": "Z"}
+{"source": "05", "order": 0, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.5, 22.75], "top": "A", "q": "X", "m": "Z"}
+{"source": "05", "order": 0, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.5, 23.25], "top": "A", "q": "X", "m": "Z"}
+{"source": "05", "order": 1, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [23.125, 24.75], "top": "B", "q": "X", "m": "Z"}
+{"source": "05", "order": 1, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.625, 21.75], "top": "A", "q": "X", "m": "Z"}
+{"source": "05", "order": 0, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [23.125, 24.75], "top": "B", "q": "Y", "m": "Z"}
+{"source": "05", "order": 0, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.625, 21.75], "top": "A", "q": "Y", "m": "Z"}
+{"source": "05", "order": 1, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.5, 22.75], "top": "A", "q": "Y", "m": "Z"}
+{"source": "05", "order": 1, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.5, 23.25], "top": "A", "q": "Y", "m": "Z"}
+{"source": "05", "order": 0, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.375, 23.75], "top": "A", "q": "Z", "m": "X"}
+{"source": "05", "order": 0, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.25, 22.75], "top": "A", "q": "Z", "m": "X"}
+{"source": "05", "order": 1, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.125, 23.75], "top": "A", "q": "Z", "m": "X"}
+{"source": "05", "order": 1, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.125, 22.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "05", "order": 0, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.125, 23.75], "top": "A", "q": "Z", "m": "Y"}
+{"source": "05", "order": 0, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.125, 22.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "05", "order": 1, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.375, 23.75], "top": "A", "q": "Z", "m": "Y"}
+{"source": "05", "order": 1, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.25, 22.75], "top": "A", "q": "Z", "m": "Y"}
+{"source": "06", "order": 0, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.75, 24.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "06", "order": 0, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 22.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "06", "order": 1, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.75, 24.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "06", "order": 1, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 22.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "06", "order": 0, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [25.0, 23.625], "top": "A", "q": "X", "m": "Z"}
+{"source": "06", "order": 0, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 23.0], "top": "A", "q": "X", "m": "Z"}
+{"source": "06", "order": 1, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.5, 24.875], "top": "B", "q": "X", "m": "Z"}
+{"source": "06", "order": 1, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.375, 21.75], "top": "A", "q": "X", "m": "Z"}
+{"source": "06", "order": 0, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.5, 24.875], "top": "B", "q": "Y", "m": "Z"}
+{"source": "06", "order": 0, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.375, 21.75], "top": "A", "q": "Y", "m": "Z"}
+{"source": "06", "order": 1, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [25.0, 23.625], "top": "A", "q": "Y", "m": "Z"}
+{"source": "06", "order": 1, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 23.0], "top": "A", "q": "Y", "m": "Z"}
+{"source": "06", "order": 0, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 24.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "06", "order": 0, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.5, 22.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "06", "order": 1, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 24.75], "top": "B", "q": "Z", "m": "X"}
+{"source": "06", "order": 1, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 22.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "06", "order": 0, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 24.75], "top": "B", "q": "Z", "m": "Y"}
+{"source": "06", "order": 0, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 22.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "06", "order": 1, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.625, 24.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "06", "order": 1, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [24.5, 22.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "07", "order": 0, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.875, 23.75], "top": "A", "q": "Z", "m": "Z"}
+{"source": "07", "order": 0, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [25.0, 22.875], "top": "A", "q": "Z", "m": "Z"}
+{"source": "07", "order": 1, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.875, 23.75], "top": "A", "q": "Z", "m": "Z"}
+{"source": "07", "order": 1, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [25.0, 22.875], "top": "A", "q": "Z", "m": "Z"}
+{"source": "07", "order": 0, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [25.125, 21.5], "top": "A", "q": "X", "m": "Z"}
+{"source": "07", "order": 0, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [25.125, 24.25], "top": "A", "q": "X", "m": "Z"}
+{"source": "07", "order": 1, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [22.5, 25.0], "top": "B", "q": "X", "m": "Z"}
+{"source": "07", "order": 1, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [25.0, 21.0], "top": "A", "q": "X", "m": "Z"}
+{"source": "07", "order": 0, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [22.5, 25.0], "top": "B", "q": "Y", "m": "Z"}
+{"source": "07", "order": 0, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [25.0, 21.0], "top": "A", "q": "Y", "m": "Z"}
+{"source": "07", "order": 1, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [25.125, 21.5], "top": "A", "q": "Y", "m": "Z"}
+{"source": "07", "order": 1, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [25.125, 24.25], "top": "A", "q": "Y", "m": "Z"}
+{"source": "07", "order": 0, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.875, 23.75], "top": "A", "q": "Z", "m": "X"}
+{"source": "07", "order": 0, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.875, 23.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "07", "order": 1, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.625, 23.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "07", "order": 1, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.75, 22.875], "top": "A", "q": "Z", "m": "X"}
+{"source": "07", "order": 0, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.625, 23.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "07", "order": 0, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.75, 22.875], "top": "A", "q": "Z", "m": "Y"}
+{"source": "07", "order": 1, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.875, 23.75], "top": "A", "q": "Z", "m": "Y"}
+{"source": "07", "order": 1, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [24.875, 23.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "08", "order": 0, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.125, 22.875], "top": "A", "q": "Z", "m": "Z"}
+{"source": "08", "order": 0, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.125, 22.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "08", "order": 1, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.125, 22.875], "top": "A", "q": "Z", "m": "Z"}
+{"source": "08", "order": 1, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.125, 22.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "08", "order": 0, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.25, 21.625], "top": "A", "q": "X", "m": "Z"}
+{"source": "08", "order": 0, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.25, 22.875], "top": "A", "q": "X", "m": "Z"}
+{"source": "08", "order": 1, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [23.875, 23.875], "top": "A", "q": "X", "m": "Z"}
+{"source": "08", "order": 1, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [23.875, 20.75], "top": "A", "q": "X", "m": "Z"}
+{"source": "08", "order": 0, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [23.875, 23.875], "top": "A", "q": "Y", "m": "Z"}
+{"source": "08", "order": 0, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [23.875, 20.75], "top": "A", "q": "Y", "m": "Z"}
+{"source": "08", "order": 1, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.25, 21.625], "top": "A", "q": "Y", "m": "Z"}
+{"source": "08", "order": 1, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.25, 22.875], "top": "A", "q": "Y", "m": "Z"}
+{"source": "08", "order": 0, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.375, 23.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "08", "order": 0, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.375, 22.375], "top": "A", "q": "Z", "m": "X"}
+{"source": "08", "order": 1, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.75, 23.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "08", "order": 1, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.75, 22.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "08", "order": 0, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.75, 23.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "08", "order": 0, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.75, 22.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "08", "order": 1, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.375, 23.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "08", "order": 1, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.375, 22.375], "top": "A", "q": "Z", "m": "Y"}
+{"source": "09", "order": 0, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.625, 23.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "09", "order": 0, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.375, 24.125], "top": "A", "q": "Z", "m": "Z"}
+{"source": "09", "order": 1, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.625, 23.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "09", "order": 1, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.375, 24.125], "top": "A", "q": "Z", "m": "Z"}
+{"source": "09", "order": 0, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [26.0, 23.25], "top": "A", "q": "X", "m": "Z"}
+{"source": "09", "order": 0, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.625, 24.875], "top": "A", "q": "X", "m": "Z"}
+{"source": "09", "order": 1, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.5, 24.5], "top": "A", "q": "X", "m": "Z"}
+{"source": "09", "order": 1, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.5, 23.75], "top": "A", "q": "X", "m": "Z"}
+{"source": "09", "order": 0, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.5, 24.5], "top": "A", "q": "Y", "m": "Z"}
+{"source": "09", "order": 0, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.5, 23.75], "top": "A", "q": "Y", "m": "Z"}
+{"source": "09", "order": 1, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [26.0, 23.25], "top": "A", "q": "Y", "m": "Z"}
+{"source": "09", "order": 1, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.625, 24.875], "top": "A", "q": "Y", "m": "Z"}
+{"source": "09", "order": 0, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.5, 23.375], "top": "A", "q": "Z", "m": "X"}
+{"source": "09", "order": 0, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.375, 24.25], "top": "A", "q": "Z", "m": "X"}
+{"source": "09", "order": 1, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.625, 23.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "09", "order": 1, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.375, 24.25], "top": "A", "q": "Z", "m": "X"}
+{"source": "09", "order": 0, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.625, 23.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "09", "order": 0, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.375, 24.25], "top": "A", "q": "Z", "m": "Y"}
+{"source": "09", "order": 1, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.5, 23.375], "top": "A", "q": "Z", "m": "Y"}
+{"source": "09", "order": 1, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [25.375, 24.25], "top": "A", "q": "Z", "m": "Y"}
+{"source": "10", "order": 0, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.25, 24.375], "top": "B", "q": "Z", "m": "Z"}
+{"source": "10", "order": 0, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.625, 22.125], "top": "A", "q": "Z", "m": "Z"}
+{"source": "10", "order": 1, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.25, 24.375], "top": "B", "q": "Z", "m": "Z"}
+{"source": "10", "order": 1, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.625, 22.125], "top": "A", "q": "Z", "m": "Z"}
+{"source": "10", "order": 0, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.875, 23.375], "top": "A", "q": "X", "m": "Z"}
+{"source": "10", "order": 0, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.75, 23.125], "top": "A", "q": "X", "m": "Z"}
+{"source": "10", "order": 1, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [22.25, 24.875], "top": "B", "q": "X", "m": "Z"}
+{"source": "10", "order": 1, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.75, 21.375], "top": "A", "q": "X", "m": "Z"}
+{"source": "10", "order": 0, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [22.25, 24.875], "top": "B", "q": "Y", "m": "Z"}
+{"source": "10", "order": 0, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.75, 21.375], "top": "A", "q": "Y", "m": "Z"}
+{"source": "10", "order": 1, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.875, 23.375], "top": "A", "q": "Y", "m": "Z"}
+{"source": "10", "order": 1, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.75, 23.125], "top": "A", "q": "Y", "m": "Z"}
+{"source": "10", "order": 0, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.375, 24.25], "top": "A", "q": "Z", "m": "X"}
+{"source": "10", "order": 0, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.75, 22.375], "top": "A", "q": "Z", "m": "X"}
+{"source": "10", "order": 1, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.25, 24.25], "top": "A", "q": "Z", "m": "X"}
+{"source": "10", "order": 1, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.625, 22.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "10", "order": 0, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.25, 24.25], "top": "A", "q": "Z", "m": "Y"}
+{"source": "10", "order": 0, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.625, 22.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "10", "order": 1, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.375, 24.25], "top": "A", "q": "Z", "m": "Y"}
+{"source": "10", "order": 1, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.75, 22.375], "top": "A", "q": "Z", "m": "Y"}
+{"source": "11", "order": 0, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [27.125, 26.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "11", "order": 0, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.625, 25.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "11", "order": 1, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [27.125, 26.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "11", "order": 1, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.625, 25.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "11", "order": 0, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [27.625, 25.5], "top": "A", "q": "X", "m": "Z"}
+{"source": "11", "order": 0, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.75, 27.0], "top": "B", "q": "X", "m": "Z"}
+{"source": "11", "order": 1, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.125, 26.375], "top": "B", "q": "X", "m": "Z"}
+{"source": "11", "order": 1, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.125, 23.625], "top": "A", "q": "X", "m": "Z"}
+{"source": "11", "order": 0, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.125, 26.375], "top": "B", "q": "Y", "m": "Z"}
+{"source": "11", "order": 0, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.125, 23.625], "top": "A", "q": "Y", "m": "Z"}
+{"source": "11", "order": 1, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [27.625, 25.5], "top": "A", "q": "Y", "m": "Z"}
+{"source": "11", "order": 1, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.75, 27.0], "top": "B", "q": "Y", "m": "Z"}
+{"source": "11", "order": 0, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.875, 25.375], "top": "A", "q": "Z", "m": "X"}
+{"source": "11", "order": 0, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.375, 25.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "11", "order": 1, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.875, 25.75], "top": "A", "q": "Z", "m": "X"}
+{"source": "11", "order": 1, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.5, 25.375], "top": "A", "q": "Z", "m": "X"}
+{"source": "11", "order": 0, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.875, 25.75], "top": "A", "q": "Z", "m": "Y"}
+{"source": "11", "order": 0, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.5, 25.375], "top": "A", "q": "Z", "m": "Y"}
+{"source": "11", "order": 1, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.875, 25.375], "top": "A", "q": "Z", "m": "Y"}
+{"source": "11", "order": 1, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.375, 25.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "12", "order": 0, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [23.625, 23.875], "top": "B", "q": "Z", "m": "Z"}
+{"source": "12", "order": 0, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.25, 22.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "12", "order": 1, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [23.625, 23.875], "top": "B", "q": "Z", "m": "Z"}
+{"source": "12", "order": 1, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.25, 22.25], "top": "A", "q": "Z", "m": "Z"}
+{"source": "12", "order": 0, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.125, 23.625], "top": "A", "q": "X", "m": "Z"}
+{"source": "12", "order": 0, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.375, 22.125], "top": "A", "q": "X", "m": "Z"}
+{"source": "12", "order": 1, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.5, 24.375], "top": "B", "q": "X", "m": "Z"}
+{"source": "12", "order": 1, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.625, 21.625], "top": "A", "q": "X", "m": "Z"}
+{"source": "12", "order": 0, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.5, 24.375], "top": "B", "q": "Y", "m": "Z"}
+{"source": "12", "order": 0, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.625, 21.625], "top": "A", "q": "Y", "m": "Z"}
+{"source": "12", "order": 1, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.125, 23.625], "top": "A", "q": "Y", "m": "Z"}
+{"source": "12", "order": 1, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.375, 22.125], "top": "A", "q": "Y", "m": "Z"}
+{"source": "12", "order": 0, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.0, 24.375], "top": "B", "q": "Z", "m": "X"}
+{"source": "12", "order": 0, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.625, 22.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "12", "order": 1, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [23.75, 23.75], "top": "A", "q": "Z", "m": "X"}
+{"source": "12", "order": 1, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.25, 22.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "12", "order": 0, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [23.75, 23.75], "top": "A", "q": "Z", "m": "Y"}
+{"source": "12", "order": 0, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.25, 22.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "12", "order": 1, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.0, 24.375], "top": "B", "q": "Z", "m": "Y"}
+{"source": "12", "order": 1, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [24.625, 22.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "13", "order": 0, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.25, 24.5], "top": "A", "q": "Z", "m": "Z"}
+{"source": "13", "order": 0, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.125, 23.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "13", "order": 1, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.25, 24.5], "top": "A", "q": "Z", "m": "Z"}
+{"source": "13", "order": 1, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.125, 23.625], "top": "A", "q": "Z", "m": "Z"}
+{"source": "13", "order": 0, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.25, 23.625], "top": "A", "q": "X", "m": "Z"}
+{"source": "13", "order": 0, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.0, 24.25], "top": "A", "q": "X", "m": "Z"}
+{"source": "13", "order": 1, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.625, 26.0], "top": "B", "q": "X", "m": "Z"}
+{"source": "13", "order": 1, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.25, 22.0], "top": "A", "q": "X", "m": "Z"}
+{"source": "13", "order": 0, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.625, 26.0], "top": "B", "q": "Y", "m": "Z"}
+{"source": "13", "order": 0, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.25, 22.0], "top": "A", "q": "Y", "m": "Z"}
+{"source": "13", "order": 1, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.25, 23.625], "top": "A", "q": "Y", "m": "Z"}
+{"source": "13", "order": 1, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.0, 24.25], "top": "A", "q": "Y", "m": "Z"}
+{"source": "13", "order": 0, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.25, 24.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "13", "order": 0, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.0, 23.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "13", "order": 1, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.375, 24.875], "top": "A", "q": "Z", "m": "X"}
+{"source": "13", "order": 1, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.125, 23.75], "top": "A", "q": "Z", "m": "X"}
+{"source": "13", "order": 0, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.375, 24.875], "top": "A", "q": "Z", "m": "Y"}
+{"source": "13", "order": 0, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.125, 23.75], "top": "A", "q": "Z", "m": "Y"}
+{"source": "13", "order": 1, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.25, 24.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "13", "order": 1, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [25.0, 23.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "14", "order": 0, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.0], "top": "A", "q": "Z", "m": "Z"}
+{"source": "14", "order": 0, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.375], "top": "A", "q": "Z", "m": "Z"}
+{"source": "14", "order": 1, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.0], "top": "A", "q": "Z", "m": "Z"}
+{"source": "14", "order": 1, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.375], "top": "A", "q": "Z", "m": "Z"}
+{"source": "14", "order": 0, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.625, 21.0], "top": "A", "q": "X", "m": "Z"}
+{"source": "14", "order": 0, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.375, 23.0], "top": "A", "q": "X", "m": "Z"}
+{"source": "14", "order": 1, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.5, 23.5], "top": "A", "q": "X", "m": "Z"}
+{"source": "14", "order": 1, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.75, 22.375], "top": "A", "q": "X", "m": "Z"}
+{"source": "14", "order": 0, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.5, 23.5], "top": "A", "q": "Y", "m": "Z"}
+{"source": "14", "order": 0, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.75, 22.375], "top": "A", "q": "Y", "m": "Z"}
+{"source": "14", "order": 1, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.625, 21.0], "top": "A", "q": "Y", "m": "Z"}
+{"source": "14", "order": 1, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.375, 23.0], "top": "A", "q": "Y", "m": "Z"}
+{"source": "14", "order": 0, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.0], "top": "A", "q": "Z", "m": "X"}
+{"source": "14", "order": 0, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 22.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "14", "order": 1, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.125], "top": "A", "q": "Z", "m": "X"}
+{"source": "14", "order": 1, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "14", "order": 0, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.125], "top": "A", "q": "Z", "m": "Y"}
+{"source": "14", "order": 0, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "14", "order": 1, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.125, 22.0], "top": "A", "q": "Z", "m": "Y"}
+{"source": "14", "order": 1, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 22.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "15", "order": 0, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.5, 25.0], "top": "A", "q": "Z", "m": "Z"}
+{"source": "15", "order": 0, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.75, 24.5], "top": "A", "q": "Z", "m": "Z"}
+{"source": "15", "order": 1, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.5, 25.0], "top": "A", "q": "Z", "m": "Z"}
+{"source": "15", "order": 1, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.75, 24.5], "top": "A", "q": "Z", "m": "Z"}
+{"source": "15", "order": 0, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.875, 24.25], "top": "A", "q": "X", "m": "Z"}
+{"source": "15", "order": 0, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.625, 24.5], "top": "A", "q": "X", "m": "Z"}
+{"source": "15", "order": 1, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [24.625, 26.0], "top": "B", "q": "X", "m": "Z"}
+{"source": "15", "order": 1, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.75, 22.875], "top": "A", "q": "X", "m": "Z"}
+{"source": "15", "order": 0, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [24.625, 26.0], "top": "B", "q": "Y", "m": "Z"}
+{"source": "15", "order": 0, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.75, 22.875], "top": "A", "q": "Y", "m": "Z"}
+{"source": "15", "order": 1, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.875, 24.25], "top": "A", "q": "Y", "m": "Z"}
+{"source": "15", "order": 1, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.625, 24.5], "top": "A", "q": "Y", "m": "Z"}
+{"source": "15", "order": 0, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.5, 25.25], "top": "A", "q": "Z", "m": "X"}
+{"source": "15", "order": 0, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.625, 24.375], "top": "A", "q": "Z", "m": "X"}
+{"source": "15", "order": 1, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.625, 25.25], "top": "A", "q": "Z", "m": "X"}
+{"source": "15", "order": 1, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.875, 24.625], "top": "A", "q": "Z", "m": "X"}
+{"source": "15", "order": 0, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.625, 25.25], "top": "A", "q": "Z", "m": "Y"}
+{"source": "15", "order": 0, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.875, 24.625], "top": "A", "q": "Z", "m": "Y"}
+{"source": "15", "order": 1, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.5, 25.25], "top": "A", "q": "Z", "m": "Y"}
+{"source": "15", "order": 1, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [25.625, 24.375], "top": "A", "q": "Z", "m": "Y"}

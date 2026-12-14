@@ -1,0 +1,16 @@
+{"source": "12", "order": 0, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.392303466796875, 20.30319595336914], "top": "A", "q": "X", "m": "X"}
+{"source": "12", "order": 0, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [19.778371810913086, 22.34337043762207], "top": "B", "q": "X", "m": "X"}
+{"source": "12", "order": 1, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [19.556663513183594, 21.70322608947754], "top": "B", "q": "X", "m": "X"}
+{"source": "12", "order": 1, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.553363800048828, 20.272884368896484], "top": "A", "q": "X", "m": "X"}
+{"source": "12", "order": 0, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [19.694765090942383, 21.685277938842773], "top": "B", "q": "X", "m": "Y"}
+{"source": "12", "order": 0, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.512001037597656, 20.40534210205078], "top": "A", "q": "X", "m": "Y"}
+{"source": "12", "order": 1, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.393207550048828, 20.38024139404297], "top": "A", "q": "X", "m": "Y"}
+{"source": "12", "order": 1, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [19.82987403869629, 22.310781478881836], "top": "B", "q": "X", "m": "Y"}
+{"source": "12", "order": 0, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.362295150756836, 20.31723403930664], "top": "A", "q": "Y", "m": "X"}
+{"source": "12", "order": 0, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [19.767446517944336, 22.260272979736328], "top": "B", "q": "Y", "m": "X"}
+{"source": "12", "order": 1, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [19.670318603515625, 21.680274963378906], "top": "B", "q": "Y", "m": "X"}
+{"source": "12", "order": 1, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.503372192382812, 20.34893226623535], "top": "A", "q": "Y", "m": "X"}
+{"source": "12", "order": 0, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [19.562898635864258, 21.71039581298828], "top": "B", "q": "Y", "m": "Y"}
+{"source": "12", "order": 0, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.583953857421875, 20.363204956054688], "top": "A", "q": "Y", "m": "Y"}
+{"source": "12", "order": 1, "mapping": 0, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [21.357807159423828, 20.248577117919922], "top": "A", "q": "Y", "m": "Y"}
+{"source": "12", "order": 1, "mapping": 1, "options": ["AT ANOTHER TIME HARALD ASKED", "WHO TOUCHES ME AM I IN BED"], "logits": [19.815366744995117, 22.31108856201172], "top": "B", "q": "Y", "m": "Y"}

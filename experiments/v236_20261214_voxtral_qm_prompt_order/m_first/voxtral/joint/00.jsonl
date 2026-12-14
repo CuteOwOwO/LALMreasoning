@@ -1,0 +1,16 @@
+{"source": "00", "order": 0, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.25, 22.625], "top": "A", "q": "X", "m": "X"}
+{"source": "00", "order": 0, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.5, 24.125], "top": "A", "q": "X", "m": "X"}
+{"source": "00", "order": 1, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.625, 24.125], "top": "A", "q": "X", "m": "X"}
+{"source": "00", "order": 1, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.375, 24.75], "top": "A", "q": "X", "m": "X"}
+{"source": "00", "order": 0, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.5, 22.375], "top": "A", "q": "X", "m": "Y"}
+{"source": "00", "order": 0, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.625, 23.75], "top": "A", "q": "X", "m": "Y"}
+{"source": "00", "order": 1, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.125, 23.875], "top": "A", "q": "X", "m": "Y"}
+{"source": "00", "order": 1, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.0, 24.625], "top": "A", "q": "X", "m": "Y"}
+{"source": "00", "order": 0, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.125, 23.875], "top": "A", "q": "Y", "m": "X"}
+{"source": "00", "order": 0, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.0, 24.625], "top": "A", "q": "Y", "m": "X"}
+{"source": "00", "order": 1, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.5, 22.375], "top": "A", "q": "Y", "m": "X"}
+{"source": "00", "order": 1, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.625, 23.75], "top": "A", "q": "Y", "m": "X"}
+{"source": "00", "order": 0, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.625, 24.125], "top": "A", "q": "Y", "m": "Y"}
+{"source": "00", "order": 0, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [25.375, 24.75], "top": "A", "q": "Y", "m": "Y"}
+{"source": "00", "order": 1, "mapping": 0, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.25, 22.625], "top": "A", "q": "Y", "m": "Y"}
+{"source": "00", "order": 1, "mapping": 1, "options": ["A GOLDEN FORTUNE AND A HAPPY LIFE", "HEDGE A FENCE"], "logits": [26.5, 24.125], "top": "A", "q": "Y", "m": "Y"}

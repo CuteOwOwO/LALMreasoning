@@ -1,0 +1,16 @@
+{"source": "06", "order": 0, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [17.75, 16.375], "top": "A", "q": "X", "m": "X"}
+{"source": "06", "order": 0, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [11.75, 20.375], "top": "B", "q": "X", "m": "X"}
+{"source": "06", "order": 1, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [13.375, 19.75], "top": "B", "q": "X", "m": "X"}
+{"source": "06", "order": 1, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [18.75, 14.1875], "top": "A", "q": "X", "m": "X"}
+{"source": "06", "order": 0, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [13.125, 19.75], "top": "B", "q": "X", "m": "Y"}
+{"source": "06", "order": 0, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [18.875, 14.0], "top": "A", "q": "X", "m": "Y"}
+{"source": "06", "order": 1, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [17.625, 16.75], "top": "A", "q": "X", "m": "Y"}
+{"source": "06", "order": 1, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [12.125, 20.375], "top": "B", "q": "X", "m": "Y"}
+{"source": "06", "order": 0, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [17.625, 16.75], "top": "A", "q": "Y", "m": "X"}
+{"source": "06", "order": 0, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [12.125, 20.375], "top": "B", "q": "Y", "m": "X"}
+{"source": "06", "order": 1, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [13.125, 19.75], "top": "B", "q": "Y", "m": "X"}
+{"source": "06", "order": 1, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [18.875, 14.0], "top": "A", "q": "Y", "m": "X"}
+{"source": "06", "order": 0, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [13.375, 19.75], "top": "B", "q": "Y", "m": "Y"}
+{"source": "06", "order": 0, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [18.75, 14.1875], "top": "A", "q": "Y", "m": "Y"}
+{"source": "06", "order": 1, "mapping": 0, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [17.75, 16.375], "top": "A", "q": "Y", "m": "Y"}
+{"source": "06", "order": 1, "mapping": 1, "options": ["BETTER GO HE HAD COUNSELLED SENTENTIOUSLY", "AND WHAT THROUGH THE LEFT HAND WINDOW"], "logits": [11.75, 20.375], "top": "B", "q": "Y", "m": "Y"}

@@ -1,0 +1,16 @@
+{"source": "08", "order": 0, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.625, 22.0], "top": "A", "q": "X", "m": "X"}
+{"source": "08", "order": 0, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.5, 22.875], "top": "A", "q": "X", "m": "X"}
+{"source": "08", "order": 1, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.5, 24.75], "top": "B", "q": "X", "m": "X"}
+{"source": "08", "order": 1, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.5, 21.375], "top": "A", "q": "X", "m": "X"}
+{"source": "08", "order": 0, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [25.0, 22.375], "top": "A", "q": "X", "m": "Y"}
+{"source": "08", "order": 0, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.75, 23.25], "top": "A", "q": "X", "m": "Y"}
+{"source": "08", "order": 1, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.25, 24.25], "top": "A", "q": "X", "m": "Y"}
+{"source": "08", "order": 1, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.125, 21.0], "top": "A", "q": "X", "m": "Y"}
+{"source": "08", "order": 0, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.25, 24.25], "top": "A", "q": "Y", "m": "X"}
+{"source": "08", "order": 0, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.125, 21.0], "top": "A", "q": "Y", "m": "X"}
+{"source": "08", "order": 1, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [25.0, 22.375], "top": "A", "q": "Y", "m": "X"}
+{"source": "08", "order": 1, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.75, 23.25], "top": "A", "q": "Y", "m": "X"}
+{"source": "08", "order": 0, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.5, 24.75], "top": "B", "q": "Y", "m": "Y"}
+{"source": "08", "order": 0, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.5, 21.375], "top": "A", "q": "Y", "m": "Y"}
+{"source": "08", "order": 1, "mapping": 0, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.625, 22.0], "top": "A", "q": "Y", "m": "Y"}
+{"source": "08", "order": 1, "mapping": 1, "options": ["WHY ARE WE TO BE DENIED EACH OTHER'S SOCIETY", "I NEVER HAD ANY FAMILY"], "logits": [24.5, 22.875], "top": "A", "q": "Y", "m": "Y"}

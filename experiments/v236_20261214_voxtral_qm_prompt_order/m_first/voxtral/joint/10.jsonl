@@ -1,0 +1,16 @@
+{"source": "10", "order": 0, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.875, 21.25], "top": "A", "q": "X", "m": "X"}
+{"source": "10", "order": 0, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.625, 21.75], "top": "A", "q": "X", "m": "X"}
+{"source": "10", "order": 1, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.625, 23.125], "top": "A", "q": "X", "m": "X"}
+{"source": "10", "order": 1, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.0, 22.625], "top": "A", "q": "X", "m": "X"}
+{"source": "10", "order": 0, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.25, 22.0], "top": "A", "q": "X", "m": "Y"}
+{"source": "10", "order": 0, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.75, 22.25], "top": "A", "q": "X", "m": "Y"}
+{"source": "10", "order": 1, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.375, 22.375], "top": "A", "q": "X", "m": "Y"}
+{"source": "10", "order": 1, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.0, 22.25], "top": "A", "q": "X", "m": "Y"}
+{"source": "10", "order": 0, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.375, 22.375], "top": "A", "q": "Y", "m": "X"}
+{"source": "10", "order": 0, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.0, 22.25], "top": "A", "q": "Y", "m": "X"}
+{"source": "10", "order": 1, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [24.25, 22.0], "top": "A", "q": "Y", "m": "X"}
+{"source": "10", "order": 1, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.75, 22.25], "top": "A", "q": "Y", "m": "X"}
+{"source": "10", "order": 0, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.625, 23.125], "top": "A", "q": "Y", "m": "Y"}
+{"source": "10", "order": 0, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.0, 22.625], "top": "A", "q": "Y", "m": "Y"}
+{"source": "10", "order": 1, "mapping": 0, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.875, 21.25], "top": "A", "q": "Y", "m": "Y"}
+{"source": "10", "order": 1, "mapping": 1, "options": ["CHAPTER ONE ORIGIN", "YOU'LL NEVER DIG IT OUT OF THE ASTOR LIBRARY"], "logits": [23.625, 21.75], "top": "A", "q": "Y", "m": "Y"}

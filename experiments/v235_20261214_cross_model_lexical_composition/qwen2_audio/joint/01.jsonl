@@ -1,0 +1,16 @@
+{"source": "01", "order": 0, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [17.75, 13.4375], "top": "A", "q": "X", "m": "X"}
+{"source": "01", "order": 0, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [8.8125, 20.0], "top": "B", "q": "X", "m": "X"}
+{"source": "01", "order": 1, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [10.3125, 18.75], "top": "B", "q": "X", "m": "X"}
+{"source": "01", "order": 1, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [17.125, 12.9375], "top": "A", "q": "X", "m": "X"}
+{"source": "01", "order": 0, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [10.5625, 18.5], "top": "B", "q": "X", "m": "Y"}
+{"source": "01", "order": 0, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [17.0, 13.0625], "top": "A", "q": "X", "m": "Y"}
+{"source": "01", "order": 1, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [17.875, 13.4375], "top": "A", "q": "X", "m": "Y"}
+{"source": "01", "order": 1, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [8.6875, 20.125], "top": "B", "q": "X", "m": "Y"}
+{"source": "01", "order": 0, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [17.875, 13.4375], "top": "A", "q": "Y", "m": "X"}
+{"source": "01", "order": 0, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [8.6875, 20.125], "top": "B", "q": "Y", "m": "X"}
+{"source": "01", "order": 1, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [10.5625, 18.5], "top": "B", "q": "Y", "m": "X"}
+{"source": "01", "order": 1, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [17.0, 13.0625], "top": "A", "q": "Y", "m": "X"}
+{"source": "01", "order": 0, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [10.3125, 18.75], "top": "B", "q": "Y", "m": "Y"}
+{"source": "01", "order": 0, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [17.125, 12.9375], "top": "A", "q": "Y", "m": "Y"}
+{"source": "01", "order": 1, "mapping": 0, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [17.75, 13.4375], "top": "A", "q": "Y", "m": "Y"}
+{"source": "01", "order": 1, "mapping": 1, "options": ["HOW DID HER MOTHER EVER LET HER GO", "THE HORIZON SEEMS EXTREMELY DISTANT"], "logits": [8.8125, 20.0], "top": "B", "q": "Y", "m": "Y"}

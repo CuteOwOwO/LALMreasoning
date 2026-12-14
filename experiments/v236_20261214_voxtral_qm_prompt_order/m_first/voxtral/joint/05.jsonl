@@ -1,0 +1,16 @@
+{"source": "05", "order": 0, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.875, 23.0], "top": "A", "q": "X", "m": "X"}
+{"source": "05", "order": 0, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [25.25, 23.75], "top": "A", "q": "X", "m": "X"}
+{"source": "05", "order": 1, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.125, 24.125], "top": "A", "q": "X", "m": "X"}
+{"source": "05", "order": 1, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.375, 24.25], "top": "A", "q": "X", "m": "X"}
+{"source": "05", "order": 0, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.5, 22.75], "top": "A", "q": "X", "m": "Y"}
+{"source": "05", "order": 0, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.75, 23.25], "top": "A", "q": "X", "m": "Y"}
+{"source": "05", "order": 1, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.625, 24.375], "top": "A", "q": "X", "m": "Y"}
+{"source": "05", "order": 1, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.625, 24.5], "top": "A", "q": "X", "m": "Y"}
+{"source": "05", "order": 0, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.625, 24.375], "top": "A", "q": "Y", "m": "X"}
+{"source": "05", "order": 0, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.625, 24.5], "top": "A", "q": "Y", "m": "X"}
+{"source": "05", "order": 1, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.5, 22.75], "top": "A", "q": "Y", "m": "X"}
+{"source": "05", "order": 1, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.75, 23.25], "top": "A", "q": "Y", "m": "X"}
+{"source": "05", "order": 0, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.125, 24.125], "top": "A", "q": "Y", "m": "Y"}
+{"source": "05", "order": 0, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.375, 24.25], "top": "A", "q": "Y", "m": "Y"}
+{"source": "05", "order": 1, "mapping": 0, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [24.875, 23.0], "top": "A", "q": "Y", "m": "Y"}
+{"source": "05", "order": 1, "mapping": 1, "options": ["WILL THE HURONS HEAR HIS GROANS", "A BROKEN TIP OF LEAD WAS LYING THERE ALSO"], "logits": [25.25, 23.75], "top": "A", "q": "Y", "m": "Y"}

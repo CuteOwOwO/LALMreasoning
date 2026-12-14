@@ -1,0 +1,16 @@
+{"source": "07", "order": 0, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [21.69092559814453, 20.566247940063477], "top": "A", "q": "X", "m": "X"}
+{"source": "07", "order": 0, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [20.86723518371582, 21.832866668701172], "top": "B", "q": "X", "m": "X"}
+{"source": "07", "order": 1, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [20.13742446899414, 22.284440994262695], "top": "B", "q": "X", "m": "X"}
+{"source": "07", "order": 1, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [22.126352310180664, 20.545894622802734], "top": "A", "q": "X", "m": "X"}
+{"source": "07", "order": 0, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [20.22335433959961, 22.362226486206055], "top": "B", "q": "X", "m": "Y"}
+{"source": "07", "order": 0, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [22.110105514526367, 20.572673797607422], "top": "A", "q": "X", "m": "Y"}
+{"source": "07", "order": 1, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [21.657150268554688, 20.54391860961914], "top": "A", "q": "X", "m": "Y"}
+{"source": "07", "order": 1, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [20.918060302734375, 21.896846771240234], "top": "B", "q": "X", "m": "Y"}
+{"source": "07", "order": 0, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [21.64153480529785, 20.488256454467773], "top": "A", "q": "Y", "m": "X"}
+{"source": "07", "order": 0, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [20.861848831176758, 21.852664947509766], "top": "B", "q": "Y", "m": "X"}
+{"source": "07", "order": 1, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [20.261653900146484, 22.384098052978516], "top": "B", "q": "Y", "m": "X"}
+{"source": "07", "order": 1, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [22.118881225585938, 20.618789672851562], "top": "A", "q": "Y", "m": "X"}
+{"source": "07", "order": 0, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [20.187427520751953, 22.317527770996094], "top": "B", "q": "Y", "m": "Y"}
+{"source": "07", "order": 0, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [22.10028839111328, 20.511152267456055], "top": "A", "q": "Y", "m": "Y"}
+{"source": "07", "order": 1, "mapping": 0, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [21.710784912109375, 20.613683700561523], "top": "A", "q": "Y", "m": "Y"}
+{"source": "07", "order": 1, "mapping": 1, "options": ["THE PROBLEM WAS SOLVED", "IT WAS WRITTEN IN LATIN"], "logits": [20.8156795501709, 21.8338680267334], "top": "B", "q": "Y", "m": "Y"}

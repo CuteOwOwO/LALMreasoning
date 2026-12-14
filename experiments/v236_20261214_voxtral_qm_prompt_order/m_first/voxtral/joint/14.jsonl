@@ -1,0 +1,16 @@
+{"source": "14", "order": 0, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 22.0], "top": "A", "q": "X", "m": "X"}
+{"source": "14", "order": 0, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [22.875, 21.625], "top": "A", "q": "X", "m": "X"}
+{"source": "14", "order": 1, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 22.75], "top": "A", "q": "X", "m": "X"}
+{"source": "14", "order": 1, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.0, 22.375], "top": "A", "q": "X", "m": "X"}
+{"source": "14", "order": 0, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.625, 21.875], "top": "A", "q": "X", "m": "Y"}
+{"source": "14", "order": 0, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 21.375], "top": "A", "q": "X", "m": "Y"}
+{"source": "14", "order": 1, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 23.25], "top": "A", "q": "X", "m": "Y"}
+{"source": "14", "order": 1, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [22.625, 22.5], "top": "A", "q": "X", "m": "Y"}
+{"source": "14", "order": 0, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 23.25], "top": "A", "q": "Y", "m": "X"}
+{"source": "14", "order": 0, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [22.625, 22.5], "top": "A", "q": "Y", "m": "X"}
+{"source": "14", "order": 1, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.625, 21.875], "top": "A", "q": "Y", "m": "X"}
+{"source": "14", "order": 1, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 21.375], "top": "A", "q": "Y", "m": "X"}
+{"source": "14", "order": 0, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 22.75], "top": "A", "q": "Y", "m": "Y"}
+{"source": "14", "order": 0, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.0, 22.375], "top": "A", "q": "Y", "m": "Y"}
+{"source": "14", "order": 1, "mapping": 0, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [23.25, 22.0], "top": "A", "q": "Y", "m": "Y"}
+{"source": "14", "order": 1, "mapping": 1, "options": ["IN THOSE VERY TERMS I EVEN ADDED MORE", "THE THREE MODES OF MANAGEMENT"], "logits": [22.875, 21.625], "top": "A", "q": "Y", "m": "Y"}

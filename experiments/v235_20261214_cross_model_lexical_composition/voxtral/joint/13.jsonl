@@ -1,0 +1,16 @@
+{"source": "13", "order": 0, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.75, 19.25], "top": "A", "q": "X", "m": "X"}
+{"source": "13", "order": 0, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.5, 23.5], "top": "A", "q": "X", "m": "X"}
+{"source": "13", "order": 1, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [20.625, 24.375], "top": "B", "q": "X", "m": "X"}
+{"source": "13", "order": 1, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [24.125, 19.5], "top": "A", "q": "X", "m": "X"}
+{"source": "13", "order": 0, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [21.25, 24.5], "top": "B", "q": "X", "m": "Y"}
+{"source": "13", "order": 0, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [24.375, 19.625], "top": "A", "q": "X", "m": "Y"}
+{"source": "13", "order": 1, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.375, 19.375], "top": "A", "q": "X", "m": "Y"}
+{"source": "13", "order": 1, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.0, 23.25], "top": "B", "q": "X", "m": "Y"}
+{"source": "13", "order": 0, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.375, 19.375], "top": "A", "q": "Y", "m": "X"}
+{"source": "13", "order": 0, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.0, 23.25], "top": "B", "q": "Y", "m": "X"}
+{"source": "13", "order": 1, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [21.25, 24.5], "top": "B", "q": "Y", "m": "X"}
+{"source": "13", "order": 1, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [24.375, 19.625], "top": "A", "q": "Y", "m": "X"}
+{"source": "13", "order": 0, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [20.625, 24.375], "top": "B", "q": "Y", "m": "Y"}
+{"source": "13", "order": 0, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [24.125, 19.5], "top": "A", "q": "Y", "m": "Y"}
+{"source": "13", "order": 1, "mapping": 0, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.75, 19.25], "top": "A", "q": "Y", "m": "Y"}
+{"source": "13", "order": 1, "mapping": 1, "options": ["YOU KNOW CAPTAIN LAKE", "I CAN'T SEE IT IN THAT LIGHT SAID THE OLD LAWYER"], "logits": [23.5, 23.5], "top": "A", "q": "Y", "m": "Y"}

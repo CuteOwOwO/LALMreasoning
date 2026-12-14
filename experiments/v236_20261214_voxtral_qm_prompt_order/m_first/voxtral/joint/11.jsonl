@@ -1,0 +1,16 @@
+{"source": "11", "order": 0, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [25.875, 23.25], "top": "A", "q": "X", "m": "X"}
+{"source": "11", "order": 0, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.25, 24.75], "top": "A", "q": "X", "m": "X"}
+{"source": "11", "order": 1, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.0, 24.375], "top": "B", "q": "X", "m": "X"}
+{"source": "11", "order": 1, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.125, 25.0], "top": "B", "q": "X", "m": "X"}
+{"source": "11", "order": 0, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [25.875, 23.125], "top": "A", "q": "X", "m": "Y"}
+{"source": "11", "order": 0, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.125, 24.25], "top": "A", "q": "X", "m": "Y"}
+{"source": "11", "order": 1, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.0, 24.375], "top": "B", "q": "X", "m": "Y"}
+{"source": "11", "order": 1, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.375, 25.125], "top": "B", "q": "X", "m": "Y"}
+{"source": "11", "order": 0, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.0, 24.375], "top": "B", "q": "Y", "m": "X"}
+{"source": "11", "order": 0, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.375, 25.125], "top": "B", "q": "Y", "m": "X"}
+{"source": "11", "order": 1, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [25.875, 23.125], "top": "A", "q": "Y", "m": "X"}
+{"source": "11", "order": 1, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.125, 24.25], "top": "A", "q": "Y", "m": "X"}
+{"source": "11", "order": 0, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.0, 24.375], "top": "B", "q": "Y", "m": "Y"}
+{"source": "11", "order": 0, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [24.125, 25.0], "top": "B", "q": "Y", "m": "Y"}
+{"source": "11", "order": 1, "mapping": 0, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [25.875, 23.25], "top": "A", "q": "Y", "m": "Y"}
+{"source": "11", "order": 1, "mapping": 1, "options": ["MISS MILNER'S HEALTH IS NOT GOOD", "CAPTAIN SERVADAC HASTENED TOWARDS HIM"], "logits": [26.25, 24.75], "top": "A", "q": "Y", "m": "Y"}

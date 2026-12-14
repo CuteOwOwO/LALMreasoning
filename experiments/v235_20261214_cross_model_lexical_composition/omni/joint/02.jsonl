@@ -1,0 +1,16 @@
+{"source": "02", "order": 0, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [22.20707130432129, 20.382604598999023], "top": "A", "q": "X", "m": "X"}
+{"source": "02", "order": 0, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [19.49243927001953, 22.561498641967773], "top": "B", "q": "X", "m": "X"}
+{"source": "02", "order": 1, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [19.76176643371582, 22.497356414794922], "top": "B", "q": "X", "m": "X"}
+{"source": "02", "order": 1, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [21.758512496948242, 20.750988006591797], "top": "A", "q": "X", "m": "X"}
+{"source": "02", "order": 0, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [19.70378875732422, 22.437244415283203], "top": "B", "q": "X", "m": "Y"}
+{"source": "02", "order": 0, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [21.735898971557617, 20.732662200927734], "top": "A", "q": "X", "m": "Y"}
+{"source": "02", "order": 1, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [22.297378540039062, 20.420007705688477], "top": "A", "q": "X", "m": "Y"}
+{"source": "02", "order": 1, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [19.579875946044922, 22.572359085083008], "top": "B", "q": "X", "m": "Y"}
+{"source": "02", "order": 0, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [22.266206741333008, 20.461021423339844], "top": "A", "q": "Y", "m": "X"}
+{"source": "02", "order": 0, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [19.54521369934082, 22.580759048461914], "top": "B", "q": "Y", "m": "X"}
+{"source": "02", "order": 1, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [19.67716407775879, 22.424150466918945], "top": "B", "q": "Y", "m": "X"}
+{"source": "02", "order": 1, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [21.68393325805664, 20.716930389404297], "top": "A", "q": "Y", "m": "X"}
+{"source": "02", "order": 0, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [19.655113220214844, 22.40278434753418], "top": "B", "q": "Y", "m": "Y"}
+{"source": "02", "order": 0, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [21.704530715942383, 20.71303367614746], "top": "A", "q": "Y", "m": "Y"}
+{"source": "02", "order": 1, "mapping": 0, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [22.228036880493164, 20.24808692932129], "top": "A", "q": "Y", "m": "Y"}
+{"source": "02", "order": 1, "mapping": 1, "options": ["HAVE YOU NOT MET THEM ANYWHERE", "WHY FADES THE LOTUS OF THE WATER"], "logits": [19.487329483032227, 22.549972534179688], "top": "B", "q": "Y", "m": "Y"}

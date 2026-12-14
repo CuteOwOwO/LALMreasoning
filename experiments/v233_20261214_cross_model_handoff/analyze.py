@@ -41,6 +41,10 @@ def analyze(folder):
         randoms=np.stack([v for k,v in score.items() if k.startswith("random")])
         res["above_random"]=stat(randoms.mean(0)-score["top4"])
         res["recover_fraction"]=float(np.mean(score["none"]-score["top4"])/np.mean(score["none"]-score["window"]))
+        res["recover_fraction_global"]=float(np.mean(score["none"]-score["top4"])/np.mean(score["none"]-score["relay"]))
+        if "pitch_top4" in score:
+            res["lexical_above_pitch"]=stat(score["pitch_top4"]-score["top4"])
+            res["pitch_fraction_global"]=float(np.mean(score["none"]-score["pitch_top4"])/np.mean(score["none"]-score["relay"]))
     return res
 
 

@@ -1,0 +1,16 @@
+{"source": "03", "order": 0, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [17.25, 17.0], "top": "A", "q": "X", "m": "X"}
+{"source": "03", "order": 0, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [10.5625, 20.375], "top": "B", "q": "X", "m": "X"}
+{"source": "03", "order": 1, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [12.625, 20.0], "top": "B", "q": "X", "m": "X"}
+{"source": "03", "order": 1, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [17.75, 16.5], "top": "A", "q": "X", "m": "X"}
+{"source": "03", "order": 0, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [12.75, 20.0], "top": "B", "q": "X", "m": "Y"}
+{"source": "03", "order": 0, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [17.75, 16.5], "top": "A", "q": "X", "m": "Y"}
+{"source": "03", "order": 1, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [17.125, 17.0], "top": "A", "q": "X", "m": "Y"}
+{"source": "03", "order": 1, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [10.75, 20.25], "top": "B", "q": "X", "m": "Y"}
+{"source": "03", "order": 0, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [17.125, 17.0], "top": "A", "q": "Y", "m": "X"}
+{"source": "03", "order": 0, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [10.75, 20.25], "top": "B", "q": "Y", "m": "X"}
+{"source": "03", "order": 1, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [12.75, 20.0], "top": "B", "q": "Y", "m": "X"}
+{"source": "03", "order": 1, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [17.75, 16.5], "top": "A", "q": "Y", "m": "X"}
+{"source": "03", "order": 0, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [12.625, 20.0], "top": "B", "q": "Y", "m": "Y"}
+{"source": "03", "order": 0, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [17.75, 16.5], "top": "A", "q": "Y", "m": "Y"}
+{"source": "03", "order": 1, "mapping": 0, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [17.25, 17.0], "top": "A", "q": "Y", "m": "Y"}
+{"source": "03", "order": 1, "mapping": 1, "options": ["HELLO BERTIE ANY GOOD IN YOUR MIND", "THEN HE COMES TO THE BEAK OF IT"], "logits": [10.5625, 20.375], "top": "B", "q": "Y", "m": "Y"}

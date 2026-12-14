@@ -1,0 +1,16 @@
+{"source": "15", "order": 0, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [18.0, 13.8125], "top": "A", "q": "X", "m": "X"}
+{"source": "15", "order": 0, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [10.4375, 19.25], "top": "B", "q": "X", "m": "X"}
+{"source": "15", "order": 1, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [11.6875, 20.125], "top": "B", "q": "X", "m": "X"}
+{"source": "15", "order": 1, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [18.75, 17.0], "top": "A", "q": "X", "m": "X"}
+{"source": "15", "order": 0, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [11.8125, 20.0], "top": "B", "q": "X", "m": "Y"}
+{"source": "15", "order": 0, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [18.75, 17.125], "top": "A", "q": "X", "m": "Y"}
+{"source": "15", "order": 1, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [17.875, 13.8125], "top": "A", "q": "X", "m": "Y"}
+{"source": "15", "order": 1, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [10.75, 19.125], "top": "B", "q": "X", "m": "Y"}
+{"source": "15", "order": 0, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [17.875, 13.8125], "top": "A", "q": "Y", "m": "X"}
+{"source": "15", "order": 0, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [10.75, 19.125], "top": "B", "q": "Y", "m": "X"}
+{"source": "15", "order": 1, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [11.8125, 20.0], "top": "B", "q": "Y", "m": "X"}
+{"source": "15", "order": 1, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [18.75, 17.125], "top": "A", "q": "Y", "m": "X"}
+{"source": "15", "order": 0, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [11.6875, 20.125], "top": "B", "q": "Y", "m": "Y"}
+{"source": "15", "order": 0, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [18.75, 17.0], "top": "A", "q": "Y", "m": "Y"}
+{"source": "15", "order": 1, "mapping": 0, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [18.0, 13.8125], "top": "A", "q": "Y", "m": "Y"}
+{"source": "15", "order": 1, "mapping": 1, "options": ["WHAT DO YOU MEAN INQUIRED LOUIS", "ALMOST INSTANTLY HE WAS FORCED TO THE TOP"], "logits": [10.4375, 19.25], "top": "B", "q": "Y", "m": "Y"}

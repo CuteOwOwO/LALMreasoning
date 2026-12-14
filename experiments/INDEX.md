@@ -320,4 +320,10 @@
 
 | v234 | [cross_model_head_handoff](v234_20261214_cross_model_head_handoff/README.md) | v233 | 完成 | 四模型入選四頭均勝同層隨機頭；恢復 26–72% 完整分差。Omni 的音高與詞句四頭重疊兩頭。 |
 
-下一個實驗版本從 v235 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v235 | [cross_model_lexical_composition](v235_20261214_cross_model_lexical_composition/README.md) | v233/v219 | 完成 | 四模型詞句原提示均由 M 主導。加法未穩定優於單路；Voxtral、AF3 的較強單路誤差更低。 |
+
+| v236 | [voxtral_qm_prompt_order](v236_20261214_voxtral_qm_prompt_order/README.md) | v235 | 完成 | 逐字稿移入問句後主要效應由 M 換成 Q；倒序後乾淨 31/64，分差優勢與答題能力分離。 |
+
+| v237 | [qm_handoff_routes](v237_20261214_qm_handoff_routes/README.md) | v233/v235 | 完成 | 只開回含逐字稿的 M，恢復 Voxtral 91.1%、AF3 72.7% 的整窗分差；Q 接近零。 |
+
+下一個實驗版本從 v238 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

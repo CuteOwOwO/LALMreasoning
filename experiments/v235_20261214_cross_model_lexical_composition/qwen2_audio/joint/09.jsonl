@@ -1,0 +1,16 @@
+{"source": "09", "order": 0, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [17.375, 14.0625], "top": "A", "q": "X", "m": "X"}
+{"source": "09", "order": 0, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [10.0625, 19.375], "top": "B", "q": "X", "m": "X"}
+{"source": "09", "order": 1, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [10.625, 18.125], "top": "B", "q": "X", "m": "X"}
+{"source": "09", "order": 1, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [16.5, 16.125], "top": "A", "q": "X", "m": "X"}
+{"source": "09", "order": 0, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [10.8125, 17.875], "top": "B", "q": "X", "m": "Y"}
+{"source": "09", "order": 0, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [16.25, 16.125], "top": "A", "q": "X", "m": "Y"}
+{"source": "09", "order": 1, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [17.25, 14.4375], "top": "A", "q": "X", "m": "Y"}
+{"source": "09", "order": 1, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [9.9375, 19.5], "top": "B", "q": "X", "m": "Y"}
+{"source": "09", "order": 0, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [17.25, 14.4375], "top": "A", "q": "Y", "m": "X"}
+{"source": "09", "order": 0, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [9.9375, 19.5], "top": "B", "q": "Y", "m": "X"}
+{"source": "09", "order": 1, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [10.8125, 17.875], "top": "B", "q": "Y", "m": "X"}
+{"source": "09", "order": 1, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [16.25, 16.125], "top": "A", "q": "Y", "m": "X"}
+{"source": "09", "order": 0, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [10.625, 18.125], "top": "B", "q": "Y", "m": "Y"}
+{"source": "09", "order": 0, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [16.5, 16.125], "top": "A", "q": "Y", "m": "Y"}
+{"source": "09", "order": 1, "mapping": 0, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [17.375, 14.0625], "top": "A", "q": "Y", "m": "Y"}
+{"source": "09", "order": 1, "mapping": 1, "options": ["WHO BEGAN THE QUARREL WAS IT THE MORMONS", "IT'S TREMENDOUSLY WELL PUT ON TOO"], "logits": [10.0625, 19.375], "top": "B", "q": "Y", "m": "Y"}

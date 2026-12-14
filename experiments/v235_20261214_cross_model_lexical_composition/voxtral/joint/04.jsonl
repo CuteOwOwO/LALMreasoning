@@ -1,0 +1,16 @@
+{"source": "04", "order": 0, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.5, 18.125], "top": "A", "q": "X", "m": "X"}
+{"source": "04", "order": 0, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [21.125, 23.75], "top": "B", "q": "X", "m": "X"}
+{"source": "04", "order": 1, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [20.5, 24.5], "top": "B", "q": "X", "m": "X"}
+{"source": "04", "order": 1, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.25, 18.875], "top": "A", "q": "X", "m": "X"}
+{"source": "04", "order": 0, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [20.5, 24.375], "top": "B", "q": "X", "m": "Y"}
+{"source": "04", "order": 0, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 19.0], "top": "A", "q": "X", "m": "Y"}
+{"source": "04", "order": 1, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.5, 18.0], "top": "A", "q": "X", "m": "Y"}
+{"source": "04", "order": 1, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [20.875, 23.875], "top": "B", "q": "X", "m": "Y"}
+{"source": "04", "order": 0, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.5, 18.0], "top": "A", "q": "Y", "m": "X"}
+{"source": "04", "order": 0, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [20.875, 23.875], "top": "B", "q": "Y", "m": "X"}
+{"source": "04", "order": 1, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [20.5, 24.375], "top": "B", "q": "Y", "m": "X"}
+{"source": "04", "order": 1, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.375, 19.0], "top": "A", "q": "Y", "m": "X"}
+{"source": "04", "order": 0, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [20.5, 24.5], "top": "B", "q": "Y", "m": "Y"}
+{"source": "04", "order": 0, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.25, 18.875], "top": "A", "q": "Y", "m": "Y"}
+{"source": "04", "order": 1, "mapping": 0, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [24.5, 18.125], "top": "A", "q": "Y", "m": "Y"}
+{"source": "04", "order": 1, "mapping": 1, "options": ["IF SPOKEN TO SHE WOULD NOT SPEAK AGAIN", "THE WOMAN SEEMED THOUGHTFUL"], "logits": [21.125, 23.75], "top": "B", "q": "Y", "m": "Y"}

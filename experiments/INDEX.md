@@ -352,7 +352,7 @@
 
 | v250 | [rule_logit_amplification](v250_20261214_rule_logit_amplification/README.md) | v248/v249 | 完成 | 部分中性模板下增強規則能改善重映射，效果受模板與原映射退步影響。 |
 
-| v251 | acoustic_strength | v248/v249 | 進行中 | 聲學強度控制。 |
+| v251 | [acoustic_strength](v251_20261214_acoustic_strength/README.md) | v248/v249 | 完成 | 輕噪音無明確增益，重噪音使兩模型重映射下降，直接辨識近天花板。 |
 | v252 | rule_head_amplification | v234/v249 | 已設計 | 用預選聲學頭做規則干預。 |
 | v253 | answer_label_order | v249 | 已設計 | 更換作答字母與列舉順序。 |
 

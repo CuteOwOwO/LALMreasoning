@@ -1,0 +1,14 @@
+{
+  "code": "a5c2b7dea9fa805297b465170123db218d8fb2fd4a0ef94e55b0eb631c08d3b5",
+  "input_check": {
+    "verified_rows": 10,
+    "clip": "3170-137482-0012.wav"
+  },
+  "score_check": {
+    "n": 10,
+    "max_answer_logit_error": 0.0,
+    "same_top": true,
+    "enabled": true
+  },
+  "score_code": "9c586955954c3cc264cb8c70f1c1d5eb559a5a788d8f253ec6f7a033a08c1602"
+}

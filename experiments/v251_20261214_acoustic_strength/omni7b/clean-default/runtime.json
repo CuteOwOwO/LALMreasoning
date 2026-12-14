@@ -1,0 +1,42 @@
+{
+  "host": "RLG00",
+  "gpu": {
+    "index": "1",
+    "uuid": "GPU-c83ca6b9-bf65-e90f-0eb1-0894ca113b7c",
+    "name": "NVIDIA GeForce RTX 3090",
+    "memory_mib": 2,
+    "utilization": 0
+  },
+  "weights": {
+    "model-00001-of-00005.safetensors": "d6b4b07b81813480912347e72f42e66c85c21730af8cb4a15e231011be4bd1b8",
+    "model-00002-of-00005.safetensors": "cb2c14b80bbc3e2ebd75873b29b92136ed44310643a9a0de10c46b5886c4c89e",
+    "model-00003-of-00005.safetensors": "5bfc0ec435bca3f1b87b727b6dc30c318adf84f8adef246aa271cf5765464a05",
+    "model-00004-of-00005.safetensors": "b8f52529980dcccaf409baf4e1efb8eab733fe6dd98669067ca4d8aadb04db2b"
+  },
+  "revision": "ae9e1690543ffd5c0221dc27f79834d0294cba00",
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "seed": 2481214,
+  "manifest": "00a343ef4d14a2a94836c3d289733eea4107fe49a1834a572d1787d6e39469bd",
+  "design": "22324ed77a0367039f79651224a6c029afd777f83b434d7f46bb430f5a878da6",
+  "code": "c3476ca74cd9f7fd14bff5f18ffd41e913030e46d0f223a821e4a217020dd290",
+  "dtype": "torch.bfloat16",
+  "arguments": {
+    "model": "omni7b",
+    "output": "/home/i_Angus/angus_LALM/experiments/v251_20261214_acoustic_strength/omni7b/clean-default",
+    "lo": "8",
+    "hi": "27",
+    "batch": "10",
+    "conditions": "('audio',)",
+    "layout": "default",
+    "clauses": "ABCD",
+    "compact": "True",
+    "plan": "/home/i_Angus/angus_LALM/experiments/v251_20261214_acoustic_strength/PLAN.md"
+  },
+  "labels": {
+    "A": 32,
+    "B": 33,
+    "C": 34,
+    "D": 35
+  }
+}

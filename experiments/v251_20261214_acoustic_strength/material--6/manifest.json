@@ -1,0 +1,2822 @@
+{
+  "archives": {
+    "dev-clean.fast.tar.gz": "76f87d090650617fca0cac8f88b9416e0ebf80350acb97b343a85fa903728ab3",
+    "test-clean.tar.gz": "39fde525e59672dc6d1551919b1478f724438a95aa55f874b576be21967e6c23"
+  },
+  "material_code": "615f47c01fad5d27a9d929e441fc4ba122d3e5d4a1ef611795a49b3748c361bf",
+  "excluded_manifests": {
+    "v208_20261214_pitch_worlds_pilot": "a396b4f98e6219cb82e62f324424cca33061977ca1e7308774164af34ae05a9f",
+    "v209_20261214_pitch_worlds_holdout": "f4f11c0bfba3734da838f1cca87b5b4739e9f1867f20b08d966929ed74b1c2f1"
+  },
+  "items": [
+    {
+      "speaker": "2078",
+      "transcript": "TO MAKE GOOD HOME MADE BREAD",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2078/142845/2078-142845-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2078-142845-0002.wav",
+              "sha": "bc49a795f4eeac99750becbe5e937c28c9a2a832e7579de10f2ec7ad0f447942"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "561b5ce292574889716aebbfc32fde41b27d4d122bbbe50898b32100b29393dc",
+        "seed": [
+          2511214,
+          0
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "2078",
+      "transcript": "ILLUSTRATION ITALIAN MILLET",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2078/142845/2078-142845-0009.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2078-142845-0009.wav",
+              "sha": "a45b370843364323ecc3fde31a80e2a6fc90160157f15752aca0d016db428802"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "4c79196284c40d8813ab3c9ecee6d872b35550e92162a06b8c042fabd091348a",
+        "seed": [
+          2511214,
+          1
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "2078",
+      "transcript": "SEVENTEEN TWENTY FOUR",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2078/142845/2078-142845-0024.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2078-142845-0024.wav",
+              "sha": "a28a96cb740a44708b90d10d46d776506750ad85c0a7ae7dc8a8a9105611fabe"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "b371026afbb7a88a9cf6fc8a11f95532da0248e4b1e033146d2ae1b89206f997",
+        "seed": [
+          2511214,
+          2
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2078",
+      "transcript": "TO MAKE DRY TOAST",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2078/142845/2078-142845-0026.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2078-142845-0026.wav",
+              "sha": "7433e6b51ccf19074545d3348b99976871e1aef541bf2a80bf693f46da42e0c2"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "8d42d8c7926a925fd90878b8d5e1fe33df59d6a0a781e35b16b05637018b7679",
+        "seed": [
+          2511214,
+          3
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2086",
+      "transcript": "I TURN UP THE EARTH BY WAY OF PASTIME",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2086/149220/2086-149220-0020.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2086-149220-0020.wav",
+              "sha": "3371d7ac8264b5973282bbaf01a78d8c95516984b3c0315fcd84ecfcaff2104e"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "b3d34c828f86956db34f0eb4ae4d31729af726208c33c1745b31935cf0ab6ff8",
+        "seed": [
+          2511214,
+          4
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "2086",
+      "transcript": "IT IS LIKE A BANDAGE OVER ONE'S EYES TO COME INTO IT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2086/149220/2086-149220-0021.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2086-149220-0021.wav",
+              "sha": "d014a3047aaef49e3ade6954f073bfd2bc88d6e4949455ed0e05483c9d1d9b39"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "a93887105518849a8f8878c4aa42c77086e014a0e9fc5e8043f0a4e741d98b93",
+        "seed": [
+          2511214,
+          5
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.0000000000000036
+      }
+    },
+    {
+      "speaker": "2086",
+      "transcript": "PHOEBE MERELY GLANCED AT IT AND GAVE IT BACK",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2086/149220/2086-149220-0028.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2086-149220-0028.wav",
+              "sha": "d8685af5143e78a9041a8cef12e8d3a934a74b8610dec9575940774bed9550a3"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "cdad6a8c909de4a97b2e2fc837173cbfcead8107d754d7f66614bdc5a429911a",
+        "seed": [
+          2511214,
+          6
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2086",
+      "transcript": "SHE DID NOT ALTOGETHER LIKE HIM",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2086/149220/2086-149220-0039.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2086-149220-0039.wav",
+              "sha": "bfdae1636dddec44a27f389d59fe8e581c51c65bb8c1b95c8b57fdd5b7c15954"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "21a625808fa397ade320f933595b3faf4040b7b3422fb5879747334e69128baa",
+        "seed": [
+          2511214,
+          7
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "2277",
+      "transcript": "HIS AMBITION WAS SOME DAY TO BUILD A HOUSE ON THEM",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2277/149874/2277-149874-0004.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2277-149874-0004.wav",
+              "sha": "a50c9f2e5e27dd69870e7ea31050a07ab8f1150191d804b835a2affe36978bf4"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "19f9fbb3ec1732afcf394d3a5d27f2cd43845c7dce5bfdef96878b95713b33ed",
+        "seed": [
+          2511214,
+          8
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2277",
+      "transcript": "THE WALLS OF THE ROOMS WERE DISCORDANTLY PAPERED",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2277/149874/2277-149874-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2277-149874-0006.wav",
+              "sha": "68dc167a0c16dfb391f7b992647b96ebb5d8a74b45708e1f6af021a0e3bce5e3"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "fec584d0b088341c6e8b991fb3922e6e19196f69ee5d55f88d103eddae43eb9f",
+        "seed": [
+          2511214,
+          9
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2277",
+      "transcript": "HE SEEMED TO BE THINKING OF SOMETHING ELSE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2277/149874/2277-149874-0011.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2277-149874-0011.wav",
+              "sha": "276182f02916f5fe8c6738059b07e856e251a5c1af412e7a8a6dee8e0fb2c65c"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "2f0c5d4317df4d556d9030c9c4c1391dd65950a04b8a375b6a95ccf16dc7cd90",
+        "seed": [
+          2511214,
+          10
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2277",
+      "transcript": "YOU COULD GET HOME EASY TOO IT ISN'T VERY FAR",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2277/149874/2277-149874-0013.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2277-149874-0013.wav",
+              "sha": "c9c33ba6c9997b4ef2ea5142c936dfc6e676add037b9a0eaf06070c35e9ea1f8"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "dd317abd1ae8ef63167bf705fa1b730d5b8f4b01a8c9aa4a200ad37d59389b9c",
+        "seed": [
+          2511214,
+          11
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2412",
+      "transcript": "PREFACE TO SECOND EDITION",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2412/153947/2412-153947-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2412-153947-0000.wav",
+              "sha": "576dfbb76881f214793596aeea1e2c442933fa48abd2d166896e8c295786495f"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "971bd926416329c3f3de137739bb18d501e01cf8fcc8780ede8f8262bfc8ca96",
+        "seed": [
+          2511214,
+          12
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "2412",
+      "transcript": "THIS IS A MISTAKE THOUGH A PERFECTLY NATURAL ONE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2412/153947/2412-153947-0001.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2412-153947-0001.wav",
+              "sha": "b9be65505d288ed2ff37293ff9e67dd4b0dc46b8211353ef7f36155ed7ddd9c6"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "92251ea2cc74b3595dbaf99c52c931621da05182b5e780ea57a3970a81aedd49",
+        "seed": [
+          2511214,
+          13
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2412",
+      "transcript": "THERE WAS ALSO ANOTHER CAUSE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2412/153947/2412-153947-0012.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2412-153947-0012.wav",
+              "sha": "1d0645d2bb4bf64cf63253a681c1a4c256707fdb680ae437e3d01c7d47f27721"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "e914e8d4da3fafda2a6d6935dccd10d05c64a09c6913b6b94597951e5b14ee24",
+        "seed": [
+          2511214,
+          14
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2412",
+      "transcript": "I WAS DELIGHTED WITH THE COUNTRY AND THE MANNER OF LIFE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2412/153948/2412-153948-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2412-153948-0005.wav",
+              "sha": "5784e12eb909bed95c7b25b21e601f4cbb53d5e78b75312ba471df22d484f154"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "7b71e74798526f1a32e2c8dd6f40dd5fa198051eed6a04aafa0d145c4d39ea9e",
+        "seed": [
+          2511214,
+          15
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2428",
+      "transcript": "THE WHOLE THING WAS A TRIFLE ODD",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2428/83699/2428-83699-0004.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2428-83699-0004.wav",
+              "sha": "02973a823985e07be3f309e23272793b170bd0dd689d670f88850f1344261e67"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "b174cae7521f718aea34325c5c8c86db55f323cce64faa9eaee3c4ff0a67abc2",
+        "seed": [
+          2511214,
+          16
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "2428",
+      "transcript": "I HAD NO ILLUSIONS",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2428/83699/2428-83699-0009.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2428-83699-0009.wav",
+              "sha": "af30cf74ce61ec607702ec0f4f7b2016d35bbc0cbf5cd9c2ae76c0a15a4094bb"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "a2ebb2f112d195df7ca1d69bdd09151911b9c5e9956f73d47a3654d548490353",
+        "seed": [
+          2511214,
+          17
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.0000000000000036
+      }
+    },
+    {
+      "speaker": "2428",
+      "transcript": "I DID NOT EXPECT A PRINCELY ENTERTAINMENT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2428/83699/2428-83699-0010.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2428-83699-0010.wav",
+              "sha": "62f33e9a917e8709b4cafa11906b66ff562625337dd200083ce40bd3a476a42f"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "bb46160296116e6e57e608ce23170ec1a6e090a2631cd648da1fa4eb534943db",
+        "seed": [
+          2511214,
+          18
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "2428",
+      "transcript": "ALL NIGHT IT HAD BEEN BLOWING AND RAINING",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2428/83699/2428-83699-0011.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2428-83699-0011.wav",
+              "sha": "e609139c082cce4953394d6c409d724afff4e28768775504e3b689193a5d3372"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "d77962a3f3bc1a4feb9e09039f5926576d76a58aa52c14a5f47f3055c395a199",
+        "seed": [
+          2511214,
+          19
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2803",
+      "transcript": "WHAT THEN MY LORD",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2803/154320/2803-154320-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2803-154320-0006.wav",
+              "sha": "9649ffcef0d32329b27e75c4b99beb46647eb6938aa6f416a2d962b28cacd4ed"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "7e5d14bfe159faee937741501be8ea26121263678891cf95bb1fbba96191d29c",
+        "seed": [
+          2511214,
+          20
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "2803",
+      "transcript": "YES MY LORD WE SHOULD TRY IN VAIN",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2803/154320/2803-154320-0009.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2803-154320-0009.wav",
+              "sha": "d74cf6f46500b6c57cdc247ccad467b1ee9ae04e37453bc48bc17dafb52e4962"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "ce0d38e6fb3a13b7862e5c9cd08f881c27e88c6825c745dd513596db5276f554",
+        "seed": [
+          2511214,
+          21
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "2803",
+      "transcript": "THE MEAL ENDED",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2803/154328/2803-154328-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2803-154328-0002.wav",
+              "sha": "7ee28ddfa3762bbbb92280dbdf412ec5c84e19316e64ee5882693cad9664ebd8"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "fb3326e0061ec610455b88ec1a2d870e9f90d3ce1ec9dd3eeba25193a80d48a7",
+        "seed": [
+          2511214,
+          22
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.9999999999999964
+      }
+    },
+    {
+      "speaker": "2803",
+      "transcript": "WHAT COULD BE THE OBJECT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/2803/154328/2803-154328-0016.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2803-154328-0016.wav",
+              "sha": "bd79097148ba78764627282ded67832acb5557748f9686701c75483be9dbad3a"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "285da6d88993d73cf09cf1481dfcd8a287419a94e62809b5b607a08e4a6b77ea",
+        "seed": [
+          2511214,
+          23
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3000",
+      "transcript": "SHASTA RAMBLES AND MODOC MEMORIES",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3000/15664/3000-15664-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3000-15664-0000.wav",
+              "sha": "01583625b306ca60504870b798571c6a145426c7ccbbd393a66b3e7a25695679"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "4b08b70f9cbb1b6dcce779ee28b7b3ae6401a87dd341401320ab367baf974315",
+        "seed": [
+          2511214,
+          24
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3000",
+      "transcript": "BUT IT IS FAR BETTER TO GO AFOOT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3000/15664/3000-15664-0004.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3000-15664-0004.wav",
+              "sha": "7f09e1062e05666085c628a5ed00c518bbf425b853d70b0fc107e5095a5d258b"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "b91ede515593b82e2d0e219757cfe5ac0c0758aa2c46884e0060177c886ad82f",
+        "seed": [
+          2511214,
+          25
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3000",
+      "transcript": "ONLY A LITTLE FOOD WILL BE REQUIRED",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3000/15664/3000-15664-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3000-15664-0006.wav",
+              "sha": "3b3f56f6e082973e83c3bb6da7c297c21cc97e51c1ad6911b1c2aca16239d75e"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "f7c6a2a5aa2c482cfea4363ff1101d10d989363ff9583d4057d2578d2b1c9692",
+        "seed": [
+          2511214,
+          26
+        ],
+        "gain": 0.9516900360611424,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "3000",
+      "transcript": "THE MULE DEER ARE NEARLY AS HEAVY",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3000/15664/3000-15664-0026.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3000-15664-0026.wav",
+              "sha": "a967d196d5f6a9c2fdb52c288e1d68faaca9a811723043ea88408157b62fab9b"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "dfbfd5e8e0943004c8b3d9bbf6cb3ffa98768f395e08baec64f2086578d68985",
+        "seed": [
+          2511214,
+          27
+        ],
+        "gain": 0.8734533654179706,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3081",
+      "transcript": "YES AND A VERY RESPECTABLE ONE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3081/166546/3081-166546-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3081-166546-0002.wav",
+              "sha": "b5a35b8e22fb81eb706a668041e37416063e3eb3541b34a9768c5c9b3f079e1e"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "6691c891b0cb065bdc66ba8c0193ff97a97dab80b6e8b4ea2220bd952fa31cfa",
+        "seed": [
+          2511214,
+          28
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3081",
+      "transcript": "I AM LOOKING AT HIM NOW",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3081/166546/3081-166546-0015.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3081-166546-0015.wav",
+              "sha": "316188fa30d6baf8514b8fe21d5cd9f12042982983acf633a81d7d89868218e2"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "86011a1b8b25c0c4bebab7d7c99e3b0e49d389fdc8ea8c399d2f48f564c3a598",
+        "seed": [
+          2511214,
+          29
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3081",
+      "transcript": "WHAT DOES HE WANT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3081/166546/3081-166546-0018.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3081-166546-0018.wav",
+              "sha": "0110e5aac2ca7565f96fdc37a730c0f1b65a14ccec0c58c77e9169a41eccbbf9"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "0a7638b70dfba299ac49c9f064621ed70e0b3fb56142663e3d4cdcabc9a14dac",
+        "seed": [
+          2511214,
+          30
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3081",
+      "transcript": "I EMPHASISED COMPLACENTLY",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3081/166546/3081-166546-0021.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3081-166546-0021.wav",
+              "sha": "393985d05fe700fa76eb6641026152be81c852362848acfd010f5f2b4e0e05ad"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "7dc2b1c593d6d3a47bb50748d06e9768049bd78844eb4eb59a9261ddc346d59d",
+        "seed": [
+          2511214,
+          31
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3170",
+      "transcript": "WE TOOK OUR THREE PRISONERS TO A LARGE BOAT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3170/137482/3170-137482-0012.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3170-137482-0012.wav",
+              "sha": "0e0127389bdaf2247c81405e85eb0ac10e47a5678fda787a61b5deec56197419"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "2154ae7f99f55ccbbe5335f93f7022e6771efeeb5525f31556ad600491320d4a",
+        "seed": [
+          2511214,
+          32
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3170",
+      "transcript": "WHERE IS MY HUSBAND",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3170/137482/3170-137482-0013.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3170-137482-0013.wav",
+              "sha": "8d4d2facdc71ab996b6e198e9326d77cc9bdc8260253f1ccd5165ef489899696"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "f8667a29794e12fdf86198156b706e9d441f4fbeca3b0285fe5c1b7eac12431f",
+        "seed": [
+          2511214,
+          33
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "3170",
+      "transcript": "HE ENTREATED ME TO TELL HIM THE TRUTH",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3170/137482/3170-137482-0029.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3170-137482-0029.wav",
+              "sha": "2b25c1dc753eff56e44da78345098f8915940f9f3eee52c0219deaa9257ab93b"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "56376e762beacb465735968ac5c88c2225e8886e84600f3855bc55e613f2f50a",
+        "seed": [
+          2511214,
+          34
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "3170",
+      "transcript": "THE THREE FRIENDS WERE ASTOUNDED",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3170/137482/3170-137482-0033.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3170-137482-0033.wav",
+              "sha": "a61cfc6d406a47c402d54e212d36ae93b13db21644d4dcce99f3d585ce955148"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "63e8cf04f2bd1084b792283813aba0796003c67085e91f64ba3cc6e456b89ebf",
+        "seed": [
+          2511214,
+          35
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3536",
+      "transcript": "I HOPE MISS MILNER YOU PASS THIS EVENING AT HOME",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3536/23268/3536-23268-0004.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3536-23268-0004.wav",
+              "sha": "066a703c3399dc7a56c63f3c87097cf4113e74dc7edd212f7c7b012068c470b0"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "d3ab04006b9da68e9ce0517a6a5ebb5e3b3229cdb40704b03481c1850e5031c6",
+        "seed": [
+          2511214,
+          36
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3536",
+      "transcript": "OF COURSE IT AIN'T SAID MISSUS BOZZLE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3536/8226/3536-8226-0007.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3536-8226-0007.wav",
+              "sha": "512065e3c0678a6fdfa92905c80a325289be593262c4304f2e949bd816a4ded8"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "0eb2ddcb6de7a8745e30ddd4ca01291ecda3a291a4fa62b84e86cf93033645f5",
+        "seed": [
+          2511214,
+          37
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3536",
+      "transcript": "HE CAN'T SUCKLE EM CAN HE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3536/8226/3536-8226-0009.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3536-8226-0009.wav",
+              "sha": "c3e6e33bd6762f0d46f6b3ef1ef11686ca4dd0be5f97875415b095faf3378926"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "2c3d9d330c18482d658d832cb35c13101b25a332ab12ebaaa4647036b16373db",
+        "seed": [
+          2511214,
+          38
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "3536",
+      "transcript": "IT'S THAT AS MAKES EM I WON'T SAY WHAT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3536/8226/3536-8226-0013.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3536-8226-0013.wav",
+              "sha": "6282855fae96d3e1d9a0317e68a276f4fd77383a11b213716831f3b9b5768c39"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "be9b07434cf1e01b8fff1450912d22049ecde4d01ae617a8f005a667c6fd9a6b",
+        "seed": [
+          2511214,
+          39
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3752",
+      "transcript": "A PRISONER REFRACTORY YOUR REVERENCE SAID THE WATCHMAN",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3752/4943/3752-4943-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3752-4943-0005.wav",
+              "sha": "5d46037bb0fe4bb60a0d0044a84f5388b7bafc4186e4fe4ecc28f98e1057ae4f"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "2fe7162437f0385a27c21e769a5f98701b792533cca2c4ee9053bf83f87f0894",
+        "seed": [
+          2511214,
+          40
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "3752",
+      "transcript": "WANTS TO COME OUT MISTER NORTH",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3752/4943/3752-4943-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3752-4943-0006.wav",
+              "sha": "1c2ac8b3648ee22431c34146542472e33be52f886b46b4920868a08f47a876db"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "af081ade26570c6b5be05afe08f7c9581e83440dd89c628fc28285f9a6349b66",
+        "seed": [
+          2511214,
+          41
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "3752",
+      "transcript": "LET HIM OUT CRIED NORTH AGAIN STAMPING HIS FOOT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3752/4943/3752-4943-0012.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3752-4943-0012.wav",
+              "sha": "0776ddf16abe8f2475a597b6204114f8933705962572d655cf85d975ad81da0c"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "0867b8e022f48049ee17466f972b63ff03a3aae14d794f298afbe94bd6b2a486",
+        "seed": [
+          2511214,
+          42
+        ],
+        "gain": 0.98818512760536,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3752",
+      "transcript": "YOU CAN GUESS WHAT THAT UNHAPPY BOY HAS SUFFERED",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3752/4943/3752-4943-0014.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3752-4943-0014.wav",
+              "sha": "5f3cd7effede3c93305171e8192e273198a406d0bb7399241173f8352e31bf62"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "ab9eea8692fda918c89ec909c6c1b51f78f7f483eb255a5ac5ac7409bcd2b0bd",
+        "seed": [
+          2511214,
+          43
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3853",
+      "transcript": "I SHALL WAIT FOR TIME TO SHOW",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3853/163249/3853-163249-0011.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3853-163249-0011.wav",
+              "sha": "fef636b87f89adf8defa2e2d556593a9696f7443ec187592b60248873348b2cf"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "9080ff6cb8b148ab4426d52c3765ce161fa1e81fb676e5d416ee4231a6569e83",
+        "seed": [
+          2511214,
+          44
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3853",
+      "transcript": "IT IS TERRIBLE AND YET GLORIOUS",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3853/163249/3853-163249-0015.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3853-163249-0015.wav",
+              "sha": "1a7b66fa5d3507621906f87a0dfd179be138689aa6856a3c72d4221fa5d1c0ca"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "9d335e1a5e4abb6ffa2ac0de1f59f32e44296a244ea539feda88f9982afb2d87",
+        "seed": [
+          2511214,
+          45
+        ],
+        "gain": 0.7794603860536456,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3853",
+      "transcript": "NOW CYNTHY BE YOU SATISFIED",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3853/163249/3853-163249-0034.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3853-163249-0034.wav",
+              "sha": "a3512d934428d1a9691141535859a227b2983c5f753a25860c4af688d94e3650"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "0cdd0a887ab9b3ff931a5632f39cf212cef4b249bc0b9ab1575faf3808c6cabe",
+        "seed": [
+          2511214,
+          46
+        ],
+        "gain": 0.5246862400233911,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "3853",
+      "transcript": "NOW LET'S BE BRAVE AND ENJOY EVERY MINUTE OF IT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/3853/163249/3853-163249-0040.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3853-163249-0040.wav",
+              "sha": "7186d42701b06de0f230cb4c24ff2f63d088b283fb5d95dbf012e84edb076cdd"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "16512d161e58173126ea729c8fa8641c5828a4f4b81b54257c42afdd42f699b5",
+        "seed": [
+          2511214,
+          47
+        ],
+        "gain": 0.5562614520373105,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "5338",
+      "transcript": "CHAPTER THIRTY THREE A CONFIDANT",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5338/24640/5338-24640-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5338-24640-0000.wav",
+              "sha": "1ca6ace009df438c5b38d8d63ee51e28abcee32ef6ab89e6b3e13da9b7cf0b7e"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "411a27f066017753b2e7b8917ea1cb91fe13d5bc73b2dd79f04123c7bbbebc0f",
+        "seed": [
+          2511214,
+          48
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "5338",
+      "transcript": "WHAT THAT LITTLE CABIN",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5338/284437/5338-284437-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5338-284437-0002.wav",
+              "sha": "30b6f0cd0ea7aed5fdf9240337901ca91e7a01feaa4cd912d196082893ccf1c0"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "8f32f116b9d341b3dab48080565f7824bb736c5d948fa5f6135e6fcd8b1bd38f",
+        "seed": [
+          2511214,
+          49
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "5338",
+      "transcript": "EXCLAIMED TROT OF COURSE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5338/284437/5338-284437-0003.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5338-284437-0003.wav",
+              "sha": "2c0040491917da0ea9e602738a92d90a931eba9e3afe50ba7f6cfba3906277db"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "07cf54a9fd7e6143eb748ad28e1e0466c4cadbfcdd114c5a1301dcdadb42c166",
+        "seed": [
+          2511214,
+          50
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.9999999999999964
+      }
+    },
+    {
+      "speaker": "5338",
+      "transcript": "WHAT IS IT CORALIE SHE ASKED THE WOMAN",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5338/284437/5338-284437-0011.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5338-284437-0011.wav",
+              "sha": "3460573de0fc8e54410c4cef563ae78b52a0cf9136c7c5cd0f21ff4038775e92"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "25681a6f115b49d0e6cf8c6ae31221399e77b8c22ba435d1d7bbe6748055bc4c",
+        "seed": [
+          2511214,
+          51
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "5536",
+      "transcript": "THE SAVAGE PHILOSOPHER THE DUAL MIND",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5536/43358/5536-43358-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5536-43358-0000.wav",
+              "sha": "54d83e6283ec3987d01d87414a1eb5206c2c7fe12dd52dbef707502789fba31c"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "eb2448fe34a0ba8159ce53e729be53fb78ea26697cd6fdde2db7585cadd10e3f",
+        "seed": [
+          2511214,
+          52
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "5536",
+      "transcript": "THIS IS THE MATERIAL OR PHYSICAL PRAYER",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5536/43358/5536-43358-0014.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5536-43358-0014.wav",
+              "sha": "acf3b981658ca900be11a235817ac5e064acd9f508b7e9d833c230289bea85d4"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "cfcd20c1012b795660997a530edc93582d4ab596bbbed0ac6eefb49d674bfd32",
+        "seed": [
+          2511214,
+          53
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "5536",
+      "transcript": "WHO MAY CONDEMN HIS SUPERSTITION",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5536/43358/5536-43358-0016.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5536-43358-0016.wav",
+              "sha": "52d8ba13bc6bd56b3e6dbe08b65d26821c768c8ea982e297dde74a8119807b43"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "4073e88a752b655d90502389e2d65976bb5d047fbaa056ea62121a04d6b29e43",
+        "seed": [
+          2511214,
+          54
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "5536",
+      "transcript": "HE HAD NEITHER A NATIONAL ARMY NOR AN ORGANIZED CHURCH",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5536/43359/5536-43359-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5536-43359-0000.wav",
+              "sha": "4f3de789c45ff432d63e84dfe79f890f627f18f28b8387399c0bca2a26f4a03c"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "0f2560ab83a5d329d09d56d1cf6cc291d980314ccd44fe396a14268c13374013",
+        "seed": [
+          2511214,
+          55
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "5694",
+      "transcript": "WE WERE SUPPORTING AN ALABAMA BRIGADE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5694/64025/5694-64025-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5694-64025-0006.wav",
+              "sha": "f4192d49be969fb430c998fcb24fe63104f96e93301f663aa3f5cca6ec7f1fbf"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "4e1bfa2cdd6b7350ac12228e194dea5bdaccb3f1ed6b125afa4193b5a95d12f7",
+        "seed": [
+          2511214,
+          56
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "5694",
+      "transcript": "THE FACT WAS KEPT FROM THE TROOPS",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5694/64025/5694-64025-0008.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5694-64025-0008.wav",
+              "sha": "d77a8701b047f76fdfd08a56f2f8186723bc2db1d4537dbaef86596de60d11ae"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "ffc4ec8a2d8c1e59ee2f2006a66637ed881a79e952bf1f1295d6a4d2d8037a60",
+        "seed": [
+          2511214,
+          57
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "5694",
+      "transcript": "OFFICERS COULD NOT CURB THE MEN TO KEEP IN LINE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5694/64025/5694-64025-0012.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5694-64025-0012.wav",
+              "sha": "f809dfb542b133bd6b3ed3b0783da5d9cffb8f16c767fa673c8fc813ff1dcd01"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "24ce808383c5e5e587a70d2c68a020209cf04675934847f55c3f793f2c381f5c",
+        "seed": [
+          2511214,
+          58
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "5694",
+      "transcript": "ON MONDAY THE TIDE WAS REVERSED",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5694/64025/5694-64025-0013.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5694-64025-0013.wav",
+              "sha": "dd0031faf443fa875872d6b5746d6e39f5f222aa45dcacff75e93630a85f7fe9"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "57256bb99d841f255e4ebe678045e9d3f0f0a1bc8302e0d62586127aeb343a59",
+        "seed": [
+          2511214,
+          59
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "5895",
+      "transcript": "BUT IS LAUGHTER A SYNONYM OF JOY",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5895/34615/5895-34615-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5895-34615-0000.wav",
+              "sha": "848f000f770db56179fe656d9e7b70aa532db8c3751ca0c36cad85ea80c90ded"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "5f633223965b8c490df40151c43ea396a6f8669ffdeb5aed24ec7fa8f0d3053e",
+        "seed": [
+          2511214,
+          60
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "5895",
+      "transcript": "SUCH PERFECT COMPLETENESS IS NOT IN NATURE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5895/34615/5895-34615-0001.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5895-34615-0001.wav",
+              "sha": "92172f53424e8b56131b24bbaa084550c34231bffe7e0a81c2c010457f30d10d"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "2e3f5f56bde99208a214f3b5a1b57878b8da0b428cdde052c816a92861509cb2",
+        "seed": [
+          2511214,
+          61
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "5895",
+      "transcript": "GWYNPLAINE WAS A MOUNTEBANK",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5895/34615/5895-34615-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5895-34615-0005.wav",
+              "sha": "2e4640399e84e4dcf13681be8cd2c52d71f6b5bfec9bf080bf8928848e0b192a"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "934a14867a6d572f4c6685318049f0a0ff7e4f1e612858fefc61e9d2a3ad1828",
+        "seed": [
+          2511214,
+          62
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "5895",
+      "transcript": "HE SHOWED HIMSELF ON THE PLATFORM",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/5895/34615/5895-34615-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5895-34615-0006.wav",
+              "sha": "f4f0deb25057da59ec4042b72874190c9ca14188eafaac22cd65ff80f88cbb3a"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "b2996aa5b68fd36104a24d2d9ed9536e2ec8dd9b76edef24afdf2ba852e3d485",
+        "seed": [
+          2511214,
+          63
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "6241",
+      "transcript": "BUT IN THE CAUSE OF SCIENCE MEN ARE EXPECTED TO SUFFER",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6241/61943/6241-61943-0001.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6241-61943-0001.wav",
+              "sha": "7350560a9a585842508c8a7a69fbc7f77f0c06bf2fcbc0ad5d1e3b934d1b07a0"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "50a0d5a93293949047a1966a1c4f9dc7c9cd6269bd4efd973e27d198f262d57a",
+        "seed": [
+          2511214,
+          64
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "6241",
+      "transcript": "WELL AND HAVE WE A FAIR WIND",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6241/61943/6241-61943-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6241-61943-0002.wav",
+              "sha": "d4e8bf17048ae30a5097e316c439ed4355898f1bffe972d2dfac919e71301e51"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "793bc7bc59ea15e15fa9cf41c14fc072450f3c063e412e5dfc30c6ffde7dd8a5",
+        "seed": [
+          2511214,
+          65
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "6241",
+      "transcript": "BUT NO GHOST OR ANYTHING ELSE APPEARED UPON THE ANCIENT WALLS",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6241/61943/6241-61943-0004.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6241-61943-0004.wav",
+              "sha": "d4c0e9ab7a5a61742974d037c9e6cbdb01b041bb5df9ec2b4081359e550b1cba"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "ccee27a6f6690185d28f3d8b6a9d7e6f3d90b5968fb2503ae20161c90b9876e5",
+        "seed": [
+          2511214,
+          66
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.9999999999999964
+      }
+    },
+    {
+      "speaker": "6241",
+      "transcript": "AT ALL EVENTS WE SHALL GET THERE SOME DAY",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6241/61943/6241-61943-0007.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6241-61943-0007.wav",
+              "sha": "d0719eccc6d55d6316d3f84827a37446ad92f4c42bc65d636e86755fd6f1606a"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "07997548075f0ed26f1e758a6ce3dcc55c86c8a5c070cbecb8525177c70960b8",
+        "seed": [
+          2511214,
+          67
+        ],
+        "gain": 0.9909366139323229,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "6295",
+      "transcript": "CHAPTER SEVEN THE HOMECOMING",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6295/244435/6295-244435-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6295-244435-0000.wav",
+              "sha": "14b64994ec7da3c0ba9d1f6cbc775dde6b84a35daf5e7efb5a685514863543bf"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "07ea1b6c2d204f6ce7613766f50ddc9de9201e77be885e88c78b8435ce30e8f0",
+        "seed": [
+          2511214,
+          68
+        ],
+        "gain": 0.8531928712834654,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "6295",
+      "transcript": "BOATS PUT OUT BOTH FROM THE FORT AND THE SHORE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6295/244435/6295-244435-0003.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6295-244435-0003.wav",
+              "sha": "f0450cc558691da7957ed290f4b3da470390e2991b50f042453243705d1aed6f"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "bae1ebb573a13e5a0db9eff05f242577d11920e40d17f919a57da88aa2be8fa9",
+        "seed": [
+          2511214,
+          69
+        ],
+        "gain": 0.8486630152839729,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "6295",
+      "transcript": "BUT THE NEGOTIATIONS WERE SOON COMPLETED",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6295/244435/6295-244435-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6295-244435-0006.wav",
+              "sha": "e125d338a82745c94d02a5873e65f8a99ab5750f9eda71d4ed3bd9dfe70810ad"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "4dc1aa91d6c8c5bac5ffc847474cf00ba79538bcb72e44265dc63078d246d838",
+        "seed": [
+          2511214,
+          70
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "6295",
+      "transcript": "THERE WAS NOT A SINGLE NOTE OF GLOOM",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6295/244435/6295-244435-0011.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6295-244435-0011.wav",
+              "sha": "a76d7af24340b91aa92bc141f1708d74bcb59b79a4db0b7cceaad742c262646f"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "43a9fbd1e477fb480bef1d6ce5dbc34e24005d62b4859a08365fa78a930fd992",
+        "seed": [
+          2511214,
+          71
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "6313",
+      "transcript": "YOU'LL ALL BE OVER IF YOU DON'T HAVE A CARE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6313/66125/6313-66125-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6313-66125-0000.wav",
+              "sha": "285a3535036e18bfecdc86b38eae81e2666881bc0711db1b0cea2d6b8750d92f"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "7b97b9e33d72bd17cf51f921209ab193a7536081f6aa00906e19ed9513ec92ed",
+        "seed": [
+          2511214,
+          72
+        ],
+        "gain": 0.9308088793127685,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "6313",
+      "transcript": "YES AGREED TAD THAT DOES LOOK LIKE BUSHES",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6313/66125/6313-66125-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6313-66125-0002.wav",
+              "sha": "4bcd945c6971575000ab948719f0861fc2e9c47afb8930e19cfa4e901eddfe39"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "82514ad1457c4ae5a31f9688352b86cb7e7eec53a29077e9cad2d1ac859bbe89",
+        "seed": [
+          2511214,
+          73
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "6313",
+      "transcript": "NO I AM THE LIGHTER OF THE TWO URGED TAD",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6313/66125/6313-66125-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6313-66125-0006.wav",
+              "sha": "f5ea5c03d2806000b63d248d390546c311d02daeec3a874c9f7c4b67f0362e20"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "8f2df846dee586431fca566b386f208175401a319d0d2a3879c3c2ae38aeb5f0",
+        "seed": [
+          2511214,
+          74
+        ],
+        "gain": 0.9194939693124061,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "6313",
+      "transcript": "I PROTEST SHOUTED THE PROFESSOR",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6313/66125/6313-66125-0009.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6313-66125-0009.wav",
+              "sha": "894981164afd0dba0ba0ef41013375676c7cf12d3ea7848cb6f4735866247866"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "b441c33d43c06669bd513f3de9c9a36c9dfcb0f2eabdfdef96be0333cab05c36",
+        "seed": [
+          2511214,
+          75
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "6345",
+      "transcript": "AT THE END OF IT SHE WAS IN A PLACE OF TOMBS",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6345/64257/6345-64257-0008.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6345-64257-0008.wav",
+              "sha": "823907ce0f427440049b310f43105c525764b6056d10487facfcad1a427a4b6f"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "63f29337cb98884e01ff524f3d65fd2b660bfd5f47e39e571a68e2be9fc2431b",
+        "seed": [
+          2511214,
+          76
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "6345",
+      "transcript": "BUT LIVING SOUL THERE COULD BE NONE TO MEET",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6345/64257/6345-64257-0012.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6345-64257-0012.wav",
+              "sha": "a11420e0e0759f06c073c6c8cb93a9fda224d7a5d49f3e83276cc0c46d15cfc9"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "416392b0923c0875fb8d8c7c56c80250262904f9008e02c98c16243b754f0d19",
+        "seed": [
+          2511214,
+          77
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "6345",
+      "transcript": "HE CAME TO HER SIDE AND SHE GAVE HIM NO GREETING",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6345/64257/6345-64257-0014.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6345-64257-0014.wav",
+              "sha": "b120542c9fa1b9ee59a4b1d354e6f7331250708ff097cb9cf3dddea281dad760"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "7d82625f50649a4978aff8634c9bbb3f50fab8946b4daeec6c30ab917364d31c",
+        "seed": [
+          2511214,
+          78
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "6345",
+      "transcript": "I KNOW IT AND THERE IS NO WAKING",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/6345/64257/6345-64257-0015.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6345-64257-0015.wav",
+              "sha": "97a44f8f38a3439cb96c139bf03d7caa291645e789682208c2a9b431ac28c12c"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "54449e852891c6b10eae38a83d763f0b89fff7dc7f7765513e381d9d4afc7fb9",
+        "seed": [
+          2511214,
+          79
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "7850",
+      "transcript": "GENERAL HALLECK IN SPEAKING OF THIS BATTLE SAID",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/7850/111771/7850-111771-0003.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7850-111771-0003.wav",
+              "sha": "deef3078fca73a16a5c65181f01ebe4c90ad1f6539d87f13c8c6d161b6e422f8"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "99c94f710c0f0aa3389dedc90612b8e3a43f3cfe35f9080eabd882c084389a67",
+        "seed": [
+          2511214,
+          80
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "7850",
+      "transcript": "HE WAS NOW COMMANDER OF ALL THE FEDERAL FORCES",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/7850/111771/7850-111771-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7850-111771-0005.wav",
+              "sha": "a59e492af32b05261c42ad9c87f66e64aa0a12bdd38236d7cd1a3e8c74cfee9b"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "d5998ea6bbf922f787be1517e9d04e0f92f1f033a106496b1ab90c1401ef8e03",
+        "seed": [
+          2511214,
+          81
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "7850",
+      "transcript": "OH WHAT SHALL WE DO FOR A HOME",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/7850/281318/7850-281318-0003.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7850-281318-0003.wav",
+              "sha": "b682c828c019f2c11f8d75ee23661efab895a775278c5fdfc30115d8498a8e78"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "74f182b1170a05678e100f5459480e38ff0b8faa55b43b30a1b7d8e9c1445af8",
+        "seed": [
+          2511214,
+          82
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "7850",
+      "transcript": "SHE WAS INDEED A CLEVER BIRD",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/7850/281318/7850-281318-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7850-281318-0005.wav",
+              "sha": "f53f6da105d3f7f2a184f1d3f7fae001395524cca43664b40928caf3b96e86cf"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "d0dd0fa4204138e0f0af0f535de79e8bdeb9953734f98f4d35e7753fcd53e1d7",
+        "seed": [
+          2511214,
+          83
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "7976",
+      "transcript": "MY OWN REGIMENT WAS IN THE ADVANCE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/7976/105575/7976-105575-0001.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7976-105575-0001.wav",
+              "sha": "abbed645d5b9c4f1b71242a17f8bcc0406b083c8176c1517bcca3dbafe51ae8d"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "d9053d18905b12d6bde4db5d605d4e1698a7e9b33f48860732f98e6a593946a5",
+        "seed": [
+          2511214,
+          84
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "7976",
+      "transcript": "OUR BRIGADE WAS FEARFULLY OUTNUMBERED",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/7976/105575/7976-105575-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7976-105575-0002.wav",
+              "sha": "95d7bdb354abbfd44636291cb5b8e3e52084e1b709a04c68098fdc96756b8e4a"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "710c56e6f5077be4021c47a11578644cd8a06ed541cf12c6182685b37c4dfa54",
+        "seed": [
+          2511214,
+          85
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "7976",
+      "transcript": "I COULD NOT HELP MY FRIEND",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/7976/105575/7976-105575-0017.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7976-105575-0017.wav",
+              "sha": "819bb7a7c672213fcd51167f15eb6cc65c8f755e37433347c46d3ef57bde2db8"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "4feb3be270b174b4a5ce99103c96c49e80d966e57f5d8814c6c09f92a2971e3d",
+        "seed": [
+          2511214,
+          86
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "7976",
+      "transcript": "I HASTENED BACK TO THE LINES",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/7976/105575/7976-105575-0020.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7976-105575-0020.wav",
+              "sha": "882fcb8756f86aac0ee9cffaa50e76091e4effdc01bc0874c3a66d08142399d2"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "feb2c22401821efda0086c96c64f5b6dfbe9957813227e15d945a0d04e1e58d5",
+        "seed": [
+          2511214,
+          87
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "8297",
+      "transcript": "HAD HER BEAUTY FASCINATED HIM",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/8297/275154/8297-275154-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8297-275154-0005.wav",
+              "sha": "ee3a21e8475f7be082902a357ac9ae98e6df08219757f7609f33af7e04e33f04"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "586ab554328c06b9433d38a1c6fb0ef7d2e22dd827abbe9ef9bec5c8e8ab42ee",
+        "seed": [
+          2511214,
+          88
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "8297",
+      "transcript": "HE DRANK THE WINE GREEDILY",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/8297/275154/8297-275154-0009.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8297-275154-0009.wav",
+              "sha": "88fa1c440d9aaae858184bdcf045a810a93fd81c99f6b40fa6342d4f39091b57"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "332b9060e5c3fd01fddb11d08439ff967e747359894088824061e4e311ab5ab5",
+        "seed": [
+          2511214,
+          89
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "8297",
+      "transcript": "I WILL DO NEITHER THE ONE NOR THE OTHER",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/8297/275154/8297-275154-0013.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8297-275154-0013.wav",
+              "sha": "25b9245d8655921615dd20b0fc1ede34309669c6c84706553336207d9d0f5c96"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "ce8cf507394f4d35d448e157214c294f5db4b53ef9b496bab871dfe469288710",
+        "seed": [
+          2511214,
+          90
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "8297",
+      "transcript": "I'M ALONE DO YOU HEAR THAT ALONE",
+      "archive": "dev-clean.fast.tar.gz",
+      "member": "LibriSpeech/dev-clean/8297/275154/8297-275154-0015.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8297-275154-0015.wav",
+              "sha": "d11b30aef1ce3fe6a06266c9a4bfd84306ed939050f26dc8895d3b8f70752412"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "b3b3468d5d3c1cd4c9d25e8b03e1971de3cb14f6bcf46669bc0d4dc02ff54edf",
+        "seed": [
+          2511214,
+          91
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "7729",
+      "transcript": "THE BOGUS LEGISLATURE NUMBERED THIRTY SIX MEMBERS",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/7729/102255/7729-102255-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7729-102255-0000.wav",
+              "sha": "6bc41f2d66420faa073a0591e14dfb511e051c1c6b403b77bcf3f7b59647ba8c"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "c65258289d72485624a5ea06b0defd2c4012e672ed83198a327c3f5fc6a1f42b",
+        "seed": [
+          2511214,
+          92
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "7729",
+      "transcript": "THIS WAS AT THE MARCH ELECTION EIGHTEEN FIFTY FIVE",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/7729/102255/7729-102255-0001.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7729-102255-0001.wav",
+              "sha": "62b93c32adac39156cabd3621cdc6b156b6c0740bebab0c7ff61326d13c3a1b4"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "a4e032b319a4ac5933a29a090ad23431f334528564eb381017da2692e56ec45f",
+        "seed": [
+          2511214,
+          93
+        ],
+        "gain": 0.8384211727081397,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "7729",
+      "transcript": "IT WAS IN FACT THE BEST WEAPON OF ITS DAY",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/7729/102255/7729-102255-0013.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7729-102255-0013.wav",
+              "sha": "a9014331ca96e7ae0b307fcb87bf4605c276891b1e9e8981ca26d40175baa059"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "2e7d7edefcc8e81a8275b5e28a8cbcaac997b8f175f7c740759ef572aeacaf5f",
+        "seed": [
+          2511214,
+          94
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "7729",
+      "transcript": "TO THEIR SORROW THEY WERE SOON UNDECEIVED",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/7729/102255/7729-102255-0034.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7729-102255-0034.wav",
+              "sha": "9b2cb896476eeb143677067299780285dd5fd2dc7dc82500f6e94e03fe2d6729"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "85e788bbb2336602cac341ac41302077595f573d0e1265b5b8743fb93e453de4",
+        "seed": [
+          2511214,
+          95
+        ],
+        "gain": 0.930574173409288,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "8455",
+      "transcript": "QUITE SATISFIED SAID EVA",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8455/210777/8455-210777-0007.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8455-210777-0007.wav",
+              "sha": "db002a97e74fed72abb602dd854e67f93de5c93186bccecc9a7c1322f2ce151d"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "6d67fb3d3902856f361e21c8f889437a5c6ec7856883201c94941895aa73082a",
+        "seed": [
+          2511214,
+          96
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "8455",
+      "transcript": "THEIR MASTERS SAID MISSUS NEVERBEND",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8455/210777/8455-210777-0010.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8455-210777-0010.wav",
+              "sha": "726fbbb27f0e59c547c90384558c6d8e55f6138c78df22ea6ca050d13a63f0de"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "0db31be210830203192f517f06ff262c716d66385a13a638478739421c8b7a22",
+        "seed": [
+          2511214,
+          97
+        ],
+        "gain": 0.898980961347389,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "8455",
+      "transcript": "OH YES SAID JACK AND I'M NOWHERE",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8455/210777/8455-210777-0020.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8455-210777-0020.wav",
+              "sha": "8d6f8dad9b6f4a76661a70a56ae73b56836fa5d50cd88c3a5864b4c1f07aa317"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "6f24940f66a9da95b2a724e2f2fc496483189304be3bcc08f07d6c84d49539b0",
+        "seed": [
+          2511214,
+          98
+        ],
+        "gain": 0.8926346657063103,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "8455",
+      "transcript": "BUT I MEAN TO HAVE MY INNINGS BEFORE LONG",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8455/210777/8455-210777-0021.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8455-210777-0021.wav",
+              "sha": "00d7b21585bd2151a7f0bb0fd32465cd5a67fb3a665e3253597d456395f7ccb6"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "5fb721ce339f9436e7a3159f8b8c9bb8a73943969b4c5c42cad01390906d6a4d",
+        "seed": [
+          2511214,
+          99
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "8463",
+      "transcript": "AS USUAL NOTHING WAS DONE IN THE WAY OF PUNISHMENT",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8463/287645/8463-287645-0008.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8463-287645-0008.wav",
+              "sha": "77b7131ad5d02b80eccfbc1d9e80f4310a00f808cb0184b8e6b5b738e3daff45"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "dd0b842997798823db2614e4ac9e1ea07b785ae2bd0ff95f1b10a8cf849a3466",
+        "seed": [
+          2511214,
+          100
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "8463",
+      "transcript": "OF STARTING I DIDN'T KNOW THE WAY TO COME",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8463/287645/8463-287645-0014.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8463-287645-0014.wav",
+              "sha": "398cd3ff88288133c3382d940f437aabdb933cc6543f73e8e656a3a00696ba6a"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "f1e14d7bdf21f6228c8d8de808cfe7c77502cc8ef116cd4a9e1f5516e186867c",
+        "seed": [
+          2511214,
+          101
+        ],
+        "gain": 0.9765938686528237,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "8463",
+      "transcript": "IT'S ALMOST BEYOND CONJECTURE",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8463/294825/8463-294825-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8463-294825-0000.wav",
+              "sha": "72eddb9ef5adb4b79d3b8b5e5d53ec5702e408e260de40a4deb0c16d42b264ab"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "6dc162282859e21267273e91dd2c7df20bd6e89accc51a0a22698eb33b4a220a",
+        "seed": [
+          2511214,
+          102
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "8463",
+      "transcript": "HE'S SWIFTLY PUNISHED",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8463/294825/8463-294825-0011.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8463-294825-0011.wav",
+              "sha": "3dd0525f6e6f830abe952092328308d7167f6d8db31a142df879e7b8de9d1365"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "0afd8e41ec36597d63abc1eeee04473442c50da718fcc7cea9dce20303d294e8",
+        "seed": [
+          2511214,
+          103
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "8555",
+      "transcript": "MORNIN GIRLS HOPE YE FEEL AS WELL AS YE LOOK",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8555/284447/8555-284447-0009.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8555-284447-0009.wav",
+              "sha": "763552885225efec2282885bcee752d8367c7aa47b330017daa0de9be6f57b71"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "0f28507d09f2a0a2af4b3bf7b39fbc9be8401790f5a5a5995435c4d12de55b83",
+        "seed": [
+          2511214,
+          104
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -6.000000000000001
+      }
+    },
+    {
+      "speaker": "8555",
+      "transcript": "SUPPOSE IT'S A FRIEND",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8555/284447/8555-284447-0011.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8555-284447-0011.wav",
+              "sha": "36466493ddc3e87e984e3e7687c119fc7a3a5298c62123343ac7e80801775401"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "8532e1bb06d6973ade600f851ab3da3db437419f3e3b236d30e27fb16ebe109d",
+        "seed": [
+          2511214,
+          105
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "8555",
+      "transcript": "THE CAPTAIN SHOOK HIS HEAD",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8555/284447/8555-284447-0012.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8555-284447-0012.wav",
+              "sha": "8c621c1238a65782590a6a90f93b9674b2d5c06480ee5f5448af2d68f86a9f75"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "4ef562dd3e54dc2c5c1c488fab24586134f649406651d3f66e7cf8742898c3e2",
+        "seed": [
+          2511214,
+          106
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    },
+    {
+      "speaker": "8555",
+      "transcript": "WHEN HE FINISHED SHE SAID CHEERFULLY",
+      "archive": "test-clean.tar.gz",
+      "member": "LibriSpeech/test-clean/8555/284449/8555-284449-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8555-284449-0005.wav",
+              "sha": "baa7de394741e5dfd5f5a00de06a2f87f662057798ba7867c6fa15ffeb01a8da"
+            }
+          ]
+        }
+      },
+      "augmentation": {
+        "source": "2fee7f2698b4e64e9ddee7de6877d9fe47af70fd5f409507e2955b08982664bb",
+        "seed": [
+          2511214,
+          107
+        ],
+        "gain": 1.0,
+        "snr_db": -6,
+        "measured_snr_db": -5.999999999999998
+      }
+    }
+  ],
+  "clean_manifest": "446593df308f6cb5f2598db9fc51a068f0dbda831661b4fc64db019891b08dd0"
+}

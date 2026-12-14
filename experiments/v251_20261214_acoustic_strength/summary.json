@@ -1,0 +1,414 @@
+{
+  "omni": {
+    "clean": {
+      "direct_correct": 152,
+      "direct_n": 152,
+      "direct_mean_margin": 4.022203947368421,
+      "remapped": {
+        "n": 1368,
+        "speakers": 19,
+        "target_logit_advantage": 0.08696546052631579,
+        "advantage_ci": [
+          0.07104349415204676,
+          0.1030479029605263
+        ],
+        "target_top_nondefault": 0.4184941520467836,
+        "top_nondefault_ci": [
+          0.40350877192982454,
+          0.4340886939571149
+        ],
+        "native_correct": 54,
+        "native_default": 1308,
+        "abcd_native_correct": 152,
+        "abcd_n": 152,
+        "always_default_n": 1134,
+        "always_default_mean": -0.06859016754850088,
+        "always_default_top": 0.36860670194003525,
+        "overall_correct": 206,
+        "overall_n": 1520
+      },
+      "difference": {
+        "direct": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "remapped": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "margin": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "12": {
+      "direct_correct": 152,
+      "direct_n": 152,
+      "direct_mean_margin": 3.9375,
+      "remapped": {
+        "n": 1368,
+        "speakers": 19,
+        "target_logit_advantage": 0.0884046052631579,
+        "advantage_ci": [
+          0.07686803271198828,
+          0.10003198099415202
+        ],
+        "target_top_nondefault": 0.42470760233918137,
+        "top_nondefault_ci": [
+          0.40960038986354785,
+          0.43798732943469776
+        ],
+        "native_correct": 48,
+        "native_default": 1313,
+        "abcd_native_correct": 152,
+        "abcd_n": 152,
+        "always_default_n": 1134,
+        "always_default_mean": -0.0535163139329806,
+        "always_default_top": 0.37918871252204583,
+        "overall_correct": 200,
+        "overall_n": 1520
+      },
+      "difference": {
+        "direct": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "remapped": [
+          -0.004385964912280701,
+          [
+            -0.016812865497076022,
+            0.005847953216374269
+          ]
+        ],
+        "margin": [
+          -0.08470394736842106,
+          [
+            -0.12582236842105263,
+            -0.044407894736842105
+          ]
+        ]
+      }
+    },
+    "3": {
+      "direct_correct": 152,
+      "direct_n": 152,
+      "direct_mean_margin": 3.888157894736842,
+      "remapped": {
+        "n": 1368,
+        "speakers": 19,
+        "target_logit_advantage": 0.09009502923976608,
+        "advantage_ci": [
+          0.07593087536549706,
+          0.10370979532163742
+        ],
+        "target_top_nondefault": 0.40545808966861596,
+        "top_nondefault_ci": [
+          0.38742385477582836,
+          0.42263645224171537
+        ],
+        "native_correct": 45,
+        "native_default": 1315,
+        "abcd_native_correct": 152,
+        "abcd_n": 152,
+        "always_default_n": 1161,
+        "always_default_mean": -0.021909991386735574,
+        "always_default_top": 0.3719494688486936,
+        "overall_correct": 197,
+        "overall_n": 1520
+      },
+      "difference": {
+        "direct": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "remapped": [
+          -0.006578947368421051,
+          [
+            -0.019736842105263157,
+            0.004404239766081606
+          ]
+        ],
+        "margin": [
+          -0.13404605263157895,
+          [
+            -0.2574013157894737,
+            -0.019736842105263157
+          ]
+        ]
+      }
+    },
+    "-6": {
+      "direct_correct": 151,
+      "direct_n": 152,
+      "direct_mean_margin": 3.0748355263157894,
+      "remapped": {
+        "n": 1368,
+        "speakers": 19,
+        "target_logit_advantage": 0.08666849415204676,
+        "advantage_ci": [
+          0.07054093567251463,
+          0.1034813596491228
+        ],
+        "target_top_nondefault": 0.39498050682261204,
+        "top_nondefault_ci": [
+          0.3751187865497076,
+          0.4144767300194932
+        ],
+        "native_correct": 35,
+        "native_default": 1322,
+        "abcd_native_correct": 150,
+        "abcd_n": 152,
+        "always_default_n": 1206,
+        "always_default_mean": 0.020211442786069653,
+        "always_default_top": 0.37603648424543945,
+        "overall_correct": 185,
+        "overall_n": 1520
+      },
+      "difference": {
+        "direct": [
+          -0.006578947368421052,
+          [
+            -0.019736842105263157,
+            0.0
+          ]
+        ],
+        "remapped": [
+          -0.01388888888888889,
+          [
+            -0.027046783625730996,
+            -0.0007309941520467839
+          ]
+        ],
+        "margin": [
+          -0.9473684210526315,
+          [
+            -1.1554481907894736,
+            -0.7532894736842105
+          ]
+        ]
+      }
+    }
+  },
+  "omni7b": {
+    "clean": {
+      "direct_correct": 152,
+      "direct_n": 152,
+      "direct_mean_margin": 8.166529605263158,
+      "remapped": {
+        "n": 1368,
+        "speakers": 19,
+        "target_logit_advantage": 0.5829678362573099,
+        "advantage_ci": [
+          0.5424410635964912,
+          0.6232644599780702
+        ],
+        "target_top_nondefault": 0.4630847953216375,
+        "top_nondefault_ci": [
+          0.45211988304093553,
+          0.47368421052631576
+        ],
+        "native_correct": 172,
+        "native_default": 1195,
+        "abcd_native_correct": 152,
+        "abcd_n": 152,
+        "always_default_n": 1089,
+        "always_default_mean": 0.08646120293847566,
+        "always_default_top": 0.3310376492194674,
+        "overall_correct": 324,
+        "overall_n": 1520
+      },
+      "difference": {
+        "direct": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "remapped": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "margin": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ]
+      }
+    },
+    "12": {
+      "direct_correct": 152,
+      "direct_n": 152,
+      "direct_mean_margin": 8.011513157894736,
+      "remapped": {
+        "n": 1368,
+        "speakers": 19,
+        "target_logit_advantage": 0.580409356725146,
+        "advantage_ci": [
+          0.5401332922149124,
+          0.620043516995614
+        ],
+        "target_top_nondefault": 0.46673976608187134,
+        "top_nondefault_ci": [
+          0.45504385964912275,
+          0.4769736842105262
+        ],
+        "native_correct": 178,
+        "native_default": 1190,
+        "abcd_native_correct": 152,
+        "abcd_n": 152,
+        "always_default_n": 1071,
+        "always_default_mean": 0.05648926237161531,
+        "always_default_top": 0.32633053221288516,
+        "overall_correct": 330,
+        "overall_n": 1520
+      },
+      "difference": {
+        "direct": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "remapped": [
+          0.004385964912280702,
+          [
+            -0.008040935672514621,
+            0.016812865497076022
+          ]
+        ],
+        "margin": [
+          -0.15501644736842105,
+          [
+            -0.20641447368421054,
+            -0.10115131578947369
+          ]
+        ]
+      }
+    },
+    "3": {
+      "direct_correct": 152,
+      "direct_n": 152,
+      "direct_mean_margin": 7.884868421052632,
+      "remapped": {
+        "n": 1368,
+        "speakers": 19,
+        "target_logit_advantage": 0.5801580774853802,
+        "advantage_ci": [
+          0.5406832510964912,
+          0.6184444672880115
+        ],
+        "target_top_nondefault": 0.46564327485380114,
+        "top_nondefault_ci": [
+          0.45614035087719296,
+          0.4747807017543858
+        ],
+        "native_correct": 162,
+        "native_default": 1206,
+        "abcd_native_correct": 152,
+        "abcd_n": 152,
+        "always_default_n": 1062,
+        "always_default_mean": 0.046521892655367235,
+        "always_default_top": 0.3187382297551789,
+        "overall_correct": 314,
+        "overall_n": 1520
+      },
+      "difference": {
+        "direct": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "remapped": [
+          -0.007309941520467837,
+          [
+            -0.021929824561403508,
+            0.006578947368421052
+          ]
+        ],
+        "margin": [
+          -0.2816611842105263,
+          [
+            -0.375,
+            -0.18378906250000016
+          ]
+        ]
+      }
+    },
+    "-6": {
+      "direct_correct": 152,
+      "direct_n": 152,
+      "direct_mean_margin": 7.016447368421052,
+      "remapped": {
+        "n": 1368,
+        "speakers": 19,
+        "target_logit_advantage": 0.5480400219298246,
+        "advantage_ci": [
+          0.5007726836622807,
+          0.599213039108187
+        ],
+        "target_top_nondefault": 0.4836744639376219,
+        "top_nondefault_ci": [
+          0.4691764132553606,
+          0.49829434697855757
+        ],
+        "native_correct": 110,
+        "native_default": 1258,
+        "abcd_native_correct": 152,
+        "abcd_n": 152,
+        "always_default_n": 1107,
+        "always_default_mean": 0.13188798554652212,
+        "always_default_top": 0.37458596808190303,
+        "overall_correct": 262,
+        "overall_n": 1520
+      },
+      "difference": {
+        "direct": [
+          0.0,
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "remapped": [
+          -0.04532163742690058,
+          [
+            -0.06286549707602339,
+            -0.02923976608187134
+          ]
+        ],
+        "margin": [
+          -1.1500822368421053,
+          [
+            -1.4436677631578947,
+            -0.9120065789473685
+          ]
+        ]
+      }
+    }
+  }
+}

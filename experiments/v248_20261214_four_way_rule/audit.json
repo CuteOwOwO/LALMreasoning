@@ -1,0 +1,12 @@
+{
+  "omni": {
+    "full_rows": 3072,
+    "replayed_rows": 864,
+    "max_abcd_error": 0.0
+  },
+  "omni7b": {
+    "full_rows": 3072,
+    "replayed_rows": 504,
+    "max_abcd_error": 0.0
+  }
+}

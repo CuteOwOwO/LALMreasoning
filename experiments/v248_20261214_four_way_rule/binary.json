@@ -1,0 +1,52 @@
+{
+  "audio_flamingo3-original": {
+    "n": 128,
+    "correct": [
+      128,
+      0
+    ],
+    "toward": 119,
+    "ties": 8,
+    "file": "v240_20261214_new_speaker_rule_order/audio_flamingo3-original/audio.jsonl"
+  },
+  "omni-original": {
+    "n": 128,
+    "correct": [
+      128,
+      0
+    ],
+    "toward": 125,
+    "ties": 3,
+    "file": "v240_20261214_new_speaker_rule_order/omni-original/audio.jsonl"
+  },
+  "qwen2_audio-original": {
+    "n": 128,
+    "correct": [
+      58,
+      55
+    ],
+    "toward": 75,
+    "ties": 10,
+    "file": "v240_20261214_new_speaker_rule_order/qwen2_audio-original/audio.jsonl"
+  },
+  "voxtral-original": {
+    "n": 128,
+    "correct": [
+      88,
+      44
+    ],
+    "toward": 85,
+    "ties": 12,
+    "file": "v240_20261214_new_speaker_rule_order/voxtral-original/audio.jsonl"
+  },
+  "lexical": {
+    "n": 64,
+    "correct": [
+      64,
+      0
+    ],
+    "toward": 64,
+    "ties": 0,
+    "file": "v247_20261214_omni7b_checks/lexical/audio.jsonl"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "omni-final": {
+    "audio": {
+      "n": 576,
+      "speakers": 8,
+      "target_logit_advantage": 0.08723958333333333,
+      "advantage_ci": [
+        0.0730251736111111,
+        0.10194227430555554
+      ],
+      "target_top_nondefault": 0.402199074074074,
+      "top_nondefault_ci": [
+        0.38078703703703703,
+        0.42447916666666663
+      ],
+      "native_correct": 23,
+      "native_default": 549,
+      "abcd_native_correct": 64,
+      "abcd_n": 64,
+      "always_default_n": 477,
+      "always_default_mean": -0.06590670859538784,
+      "always_default_top": 0.36093640810621946,
+      "overall_correct": 423,
+      "overall_n": 1536
+    },
+    "text": {
+      "n": 576,
+      "speakers": 8,
+      "target_logit_advantage": 0.031792534722222224,
+      "advantage_ci": [
+        -0.00412326388888889,
+        0.07660590277777778
+      ],
+      "target_top_nondefault": 0.3865740740740741,
+      "top_nondefault_ci": [
+        0.3564814814814815,
+        0.41579861111111105
+      ],
+      "native_correct": 40,
+      "native_default": 508,
+      "abcd_native_correct": 63,
+      "abcd_n": 64,
+      "always_default_n": 342,
+      "always_default_mean": -0.1076388888888889,
+      "always_default_top": 0.3128654970760234,
+      "overall_correct": 429,
+      "overall_n": 1536
+    }
+  },
+  "omni7b-final": {
+    "audio": {
+      "n": 576,
+      "speakers": 8,
+      "target_logit_advantage": 0.6410590277777777,
+      "advantage_ci": [
+        0.5545247395833334,
+        0.7223307291666667
+      ],
+      "target_top_nondefault": 0.4756944444444444,
+      "top_nondefault_ci": [
+        0.4592013888888889,
+        0.49218749999999994
+      ],
+      "native_correct": 71,
+      "native_default": 505,
+      "abcd_native_correct": 64,
+      "abcd_n": 64,
+      "always_default_n": 441,
+      "always_default_mean": 0.06583049886621316,
+      "always_default_top": 0.3253968253968254,
+      "overall_correct": 530,
+      "overall_n": 1536
+    },
+    "text": {
+      "n": 576,
+      "speakers": 8,
+      "target_logit_advantage": 0.4906141493055555,
+      "advantage_ci": [
+        0.4218126085069444,
+        0.5670030381944444
+      ],
+      "target_top_nondefault": 0.5034722222222222,
+      "top_nondefault_ci": [
+        0.48435329861111104,
+        0.5225694444444444
+      ],
+      "native_correct": 125,
+      "native_default": 445,
+      "abcd_native_correct": 64,
+      "abcd_n": 64,
+      "always_default_n": 432,
+      "always_default_mean": 0.17455150462962962,
+      "always_default_top": 0.3645833333333333,
+      "overall_correct": 639,
+      "overall_n": 1536
+    }
+  }
+}

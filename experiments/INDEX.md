@@ -330,7 +330,7 @@
 
 | v239 | [acoustic_rule_controls](v239_20261214_acoustic_rule_controls/README.md) | v238 | 完成 | 直接辨識 63/64；輸入逐字稿時問句先 128/128、規則先 69/128。規則查詢有格式混淆。 |
 
-| v240 | [new_speaker_rule_order](v240_20261214_new_speaker_rule_order/README.md) | v238/v239 | 執行中 | 新的 32 位來源說話者，同聲線成對；Voxtral 與 Omni 原句已重現。 |
+| v240 | [new_speaker_rule_order](v240_20261214_new_speaker_rule_order/README.md) | v238/v239 | 完成 | 新的 32 位同聲線題中，四模型規則先均 0/32，原句問句先 Voxtral 和 Omni 32/32。 |
 
 | v241 | [rule_reminder](v241_20261214_rule_reminder/README.md) | v238 | 完成 | 規則置前，末尾重複規則 83/128、等長無關句 62/128；雙候選規則方向未完全恢復。 |
 

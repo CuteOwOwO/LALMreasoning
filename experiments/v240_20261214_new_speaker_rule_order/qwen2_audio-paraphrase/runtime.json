@@ -1,0 +1,31 @@
+{
+  "host": "RLG00",
+  "gpu": {
+    "index": "1",
+    "uuid": "GPU-c83ca6b9-bf65-e90f-0eb1-0894ca113b7c",
+    "name": "NVIDIA GeForce RTX 3090",
+    "memory_mib": 2,
+    "utilization": 0
+  },
+  "weights": {
+    "model-00001-of-00005.safetensors": "383de5b5b06f7e7f276850a065d9164641c93009f79a377352a7c949d17c1d7a",
+    "model-00002-of-00005.safetensors": "610e59a23cdf1f78d7e3b42e69f2e1a08578f29726391a1772aecac95db3c59c",
+    "model-00003-of-00005.safetensors": "b9ea76e97226524a12b6acc5e896bebf01a01018fbcad20a72eb13c7950f6916",
+    "model-00004-of-00005.safetensors": "d68dee591619e26e3d0af23a07e181c70134fbc3aa33e24d872224607aae2c62",
+    "model-00005-of-00005.safetensors": "a447dab3e72f9debd37a0c4ae0b9179a1bad2b06357092a77c066a0405bbc7d2"
+  },
+  "revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+  "seed": 2331214,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "manifest": "7234aefb2b74a8dfee85c775a2b2f6496a003f1cfa7cbc98f1b89b62ab4fdb11",
+  "code": "d51a8d380be0685325b97a4d1f14ab0381ffd773046b3123120a143c27d28992",
+  "design": "3dadec492e040b759d8ff084950290794d503797e763d4fd2d935c463a799091",
+  "model": "qwen2_audio",
+  "conditions": [
+    "audio"
+  ],
+  "wording": "paraphrase",
+  "dtype": "torch.bfloat16",
+  "scoring": "Native last prompt position, greedy vocabulary top"
+}

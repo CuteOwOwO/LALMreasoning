@@ -52,7 +52,9 @@ def main():
     sources = json.loads((p.MATERIAL/"manifest.json").read_text())["items"]
     native = [json.loads(line) for line in (ROOT/"pitch"/"predictions.jsonl").read_text().splitlines()]
     check = world.native_check([dict(r,d=r["logits"][0]-r["logits"][1]) for r in native], LEVELS, len(sources))
-    assert min(check.values()) >= 22, check
+    if min(check.values()) < 22:
+        print("Clean pitch gate below 22/32 in at least one direction:", check, flush=True)
+        return
     gpu = p.gpu_preflight()
     torch.manual_seed(2471214)
     torch.backends.cuda.matmul.allow_tf32 = False

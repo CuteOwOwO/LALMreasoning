@@ -367,8 +367,9 @@
 | v260 | [cross_symbol_interaction](v260_20261215_cross_symbol_interaction/README.md) | v257/v259 | 完成 | 跨符號同錄音 29/480，錯規則 27/480，對齊規則的相對分差可測。 |
 
 | v261 | [native_text_handoff](v261_20261215_native_text_handoff/README.md) | v214 | 完成 | 正常反向供體只換 L26–27 前文改答 46/48，相鄰窗 0/48 與 1/48。 |
+| v262 | [handoff_timing](v262_20261215_handoff_timing/README.md) | v214/v261 | 完成 | 6 個有效注入窗最佳讀取皆 L26–27。L16–20 與 L21–25 互不重疊。 |
 | v263 | [handoff_qkv](v263_20261215_handoff_qkv/README.md) | v214/v261 | 完成 | 固定 X Q 時，L26–27 只換 K .199、只換 V .021。自然更新 Q 時只換 V .121。 |
 | v264 | [pitch_recomparison](v264_20261215_pitch_recomparison/README.md) | v209/v214 | 完成診斷 | 直接錄音換入效應 +.1393；短文字段替換最佳 +.0066，嚴格正控制只有 6/32。 |
 | v265 | [native_path_redundancy](v265_20261215_native_path_redundancy/README.md) | v203/v214/v261 | 完成 | 原生只關 L26–27 前文分差 +.171→+.008。全關前文讓 A/B 格式消失。 |
 
-下一個實驗版本從 v262 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v266 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

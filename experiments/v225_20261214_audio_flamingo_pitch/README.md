@@ -24,3 +24,5 @@ OPENBLAS_NUM_THREADS=1 python3 experiments/v225_20261214_audio_flamingo_pitch/an
 ```
 
 [逐條件結果](summary.json) · [AF3 官方模型卡](https://huggingface.co/nvidia/audio-flamingo-3-hf)
+
+2026-12-14 更正。後續發現此版本 AF3 Transformers 短錄音的多筆 native forward 有音訊向量錯位風險，v225 的 AF3 行不適用於能力比較。Qwen2-Audio 與 Voxtral 使用各自的原生配對流程，其結果保留。AF3 同資料的逐筆 native 重算見 v231。

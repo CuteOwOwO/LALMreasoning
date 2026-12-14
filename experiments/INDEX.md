@@ -300,8 +300,14 @@
 
 | v224 | [cross_model_pitch_baseline](v224_20261214_cross_model_pitch_baseline/README.md) | v209/v223 | 完成 | 各 256 排列。Qwen2-Audio 128/256、Voxtral 127/256，均未達聲學門檻。 |
 
-| v225 | [audio_flamingo_pitch](v225_20261214_audio_flamingo_pitch/README.md) | v224 | 完成 | AF3 單段串接音高 131/256；對照 32/64。雙錄音對照 Qwen2-Audio 43/64、Voxtral 64/64。 |
+| v225 | [audio_flamingo_pitch](v225_20261214_audio_flamingo_pitch/README.md) | v224 | 完成（AF3 更正見 v231） | 雙錄音對照 Qwen2-Audio 43/64、Voxtral 64/64。AF3 原始批次有對齊問題。 |
 
 | v226 | [voxtral_word_routing](v226_20261214_voxtral_word_routing/README.md) | v203/v225 | 完成留出驗證 | Voxtral 逐字稿比對；第 9–13 層只動最後 0/64 改答，只動前文 59/64。 |
 
-下一個實驗版本從 v227 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v227 | [qwen_word_routing](v227_20261214_qwen_word_routing/README.md) | v225/v226 | 完成留出驗證 | Qwen2-Audio 9–13 層，只換前文改答 19/22，只換最後位置 0/22。 |
+
+| v228 | [single_audio_word_routing](v228_20261214_single_audio_word_routing/README.md) | v225/v227 | 完成 | 單錄音前文換音訊，Qwen2-Audio 54/62、Voxtral 38/64 改答，最後位置均零。AF3 批次對齊後續於 v230 更正。 |
+
+| v229 | [af3_transcript_routing](v229_20261214_af3_transcript_routing/README.md) | v228 | 完成診斷 | AF3 原生轉寫的批次結果出現對齊問題，不用於機制推論。 |
+
+下一個實驗版本從 v230 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

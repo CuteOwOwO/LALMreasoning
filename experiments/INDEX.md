@@ -360,9 +360,9 @@
 
 | v255 | [centering_controls](v255_20261215_centering_controls/README.md) | v248/v254 | 完成 | 全排列增益通過錄音及規則打散。先辨識再外部映射在 Omni 語音達 100%。 |
 
-| v256 | centering_new_speakers | v248/v255 | 執行中 | LibriSpeech test-other 16 位新說話者與新提示。 |
+| v256 | [centering_new_speakers](v256_20261215_centering_new_speakers/README.md) | v248/v255 | 完成 | 四個新資料條件重現，Omni-3B 改寫 4→391/480。 |
 | v257 | representation_comparison | v253/v256 | 執行中 | 配對符號、文字及語音比較。 |
-| v258 | hidden_interaction | v256/v257 | 執行中 | 逐層診斷與跨符號 probe。 |
+| v258 | [hidden_interaction](v258_20261215_hidden_interaction/README.md) | v256/v257 | 完成 | L27 後中心化線性探針 427/480，跨符號及跨規則泛化依層而異。 |
 | v259 | interaction_patching | v258 | 待跑 | L27 交互作用向量介入。 |
 | v260 | cross_symbol_interaction | v257/v259 | 待跑 | WXYZ 到 ABCD 的向量移植。 |
 

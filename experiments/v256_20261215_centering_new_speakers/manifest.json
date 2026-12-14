@@ -1,0 +1,1038 @@
+{
+  "archives": {
+    "test-other-mapping.tar.gz": "d09c181bba5cf717b3dee7d4d592af11a3ee3a09e08ae025c5506f6ebe961c29"
+  },
+  "material_code": "de3ef62593abab7973ff3bac3ec75b4e242a8cdf079522faef39a0ea45d29637",
+  "excluded_manifests": {
+    "v208_20261214_pitch_worlds_pilot": "a396b4f98e6219cb82e62f324424cca33061977ca1e7308774164af34ae05a9f",
+    "v209_20261214_pitch_worlds_holdout": "f4f11c0bfba3734da838f1cca87b5b4739e9f1867f20b08d966929ed74b1c2f1",
+    "v240_20261214_new_speaker_rule_order": "7234aefb2b74a8dfee85c775a2b2f6496a003f1cfa7cbc98f1b89b62ab4fdb11",
+    "v248_20261214_four_way_rule": "446593df308f6cb5f2598db9fc51a068f0dbda831661b4fc64db019891b08dd0"
+  },
+  "items": [
+    {
+      "speaker": "367",
+      "transcript": "LOBSTERS AND LOBSTERS",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/367/130732/367-130732-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "367-130732-0000.wav",
+              "sha": "9abf15ee9910b7b9e060b8045d9571f2fb77e90d2db3b36926723993634e2078"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "367",
+      "transcript": "LOBSTER A LA NEWBERG",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/367/130732/367-130732-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "367-130732-0006.wav",
+              "sha": "8acca801d5380560525c8573f1454c61697cffc50b081e47919ba60eb80c9d7d"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "367",
+      "transcript": "KING OF SHELL FISH",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/367/130732/367-130732-0010.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "367-130732-0010.wav",
+              "sha": "0f2ca24b338a336eebd2b780e09e9099dd161a36dae1e436651a2173ab3b8d2d"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "367",
+      "transcript": "GOBEY'S CRAB STEW",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/367/130732/367-130732-0015.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "367-130732-0015.wav",
+              "sha": "7011e600c4306e63a53ab36aa8396aa39fd207df4855731b9d40f31835bde86a"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "533",
+      "transcript": "WHEN CHURCHYARDS YAWN",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/533/1066/533-1066-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "533-1066-0000.wav",
+              "sha": "1186ce8ced09710ba7a01b338fd05493af572c63d706001972a918959764c5a2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "533",
+      "transcript": "I ASKED NO QUESTIONS",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/533/1066/533-1066-0014.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "533-1066-0014.wav",
+              "sha": "1e32906e22c3e7f4b644eafddd19b66e3b9cc5197d13521621c740b9cf34fb4d"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "533",
+      "transcript": "I HARDLY KNOW WHAT I EXPECTED",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/533/1066/533-1066-0016.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "533-1066-0016.wav",
+              "sha": "abaa4ffed6dfe69bf20b3624885e01e6f226dac0c243a19a481d01983ff1a1c2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "533",
+      "transcript": "I HAVE DONE WELL TO RECORD THEM SO MINUTELY",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/533/131556/533-131556-0004.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "533-131556-0004.wav",
+              "sha": "d3415c51a9ba60837db6906e7ad7716e8da39c58ab14444a204935c56b1fd764"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1688",
+      "transcript": "YOU DON'T MEAN THAT YOU THOUGHT ME SO SILLY",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/1688/142285/1688-142285-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1688-142285-0002.wav",
+              "sha": "20420db69fe2c2d052ab1fe9d1bc8a55691b64f1b1679ce979be329140f76641"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1688",
+      "transcript": "NO ONE CAME FORWARDS TO HELP THE MOTHER AND THIS BOY",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/1688/142285/1688-142285-0012.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1688-142285-0012.wav",
+              "sha": "a603862ed4758dd6b25a91592ab83c8250fe1043a8671016609e114001b956d5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1688",
+      "transcript": "SO THEY LEFT MILTON",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/1688/142285/1688-142285-0014.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1688-142285-0014.wav",
+              "sha": "03c1da80537b96512c6eb395c0ee10e7551b3d9dcbb6a21b0dfb2e84126f9e1d"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1688",
+      "transcript": "HOW TAINTED ASKED HER FATHER",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/1688/142285/1688-142285-0015.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1688-142285-0015.wav",
+              "sha": "a4710b6a6ef29327e566dda1af899d20dd01b6f9832f90f888d16a2808fc98ae"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1998",
+      "transcript": "THE BEST EMETIC IS THAT WHICH IS AT HAND",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/1998/15444/1998-15444-0007.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1998-15444-0007.wav",
+              "sha": "76d9a759c85d87fe703b973b3366846f075be7ba848df22f5d72e19e23fd8faf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1998",
+      "transcript": "THE DOSE FOR AN ADULT IS TEN MINIMS",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/1998/15444/1998-15444-0008.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1998-15444-0008.wav",
+              "sha": "4baf66485268d813941c59bd8cc3eeef4a52d5deaebee73590d82e27ea3594a6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1998",
+      "transcript": "SEPARATE THE ETHEREAL SOLUTION AND EVAPORATE",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/1998/15444/1998-15444-0023.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1998-15444-0023.wav",
+              "sha": "d3ea43401f1fc7a3505cf79536989fe6ac40901ff1aeba713690f0ea4fe09190"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1998",
+      "transcript": "A THOUSAND BLESSINGS FROM A GRATEFUL HEART",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/1998/29454/1998-29454-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1998-29454-0000.wav",
+              "sha": "7d8a935dcc4eb36da8b45860661c3f5170887e2b6cc61b16098df3364311a528"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2033",
+      "transcript": "RETURN QUICKLY AND LINGER NOT",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2033/164914/2033-164914-0012.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2033-164914-0012.wav",
+              "sha": "1a064bcd90c14dcc83264d83299cc24380befbcbe1b71b091be8fa99244d36f7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2033",
+      "transcript": "WHEN IT WAS THE SEVENTY THIRD NIGHT",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2033/164914/2033-164914-0013.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2033-164914-0013.wav",
+              "sha": "dbabbf7b7d85d2bc6721f4d26ddca9adaf5bbbc846f373f9d8550fbd682a86df"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2033",
+      "transcript": "AND ALSO THESE",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2033/164915/2033-164915-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2033-164915-0000.wav",
+              "sha": "add6e8a32e15214a85ff9bc2c4bcb2ad6882ae811ce0bb6e0d4ed66e284ee84f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2033",
+      "transcript": "WHEN IT WAS THE SEVENTY EIGHTH NIGHT",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2033/164916/2033-164916-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2033-164916-0006.wav",
+              "sha": "de7541fb3c2b75bddd9642a9ff49ce20dfe4f5fbb4b8e3b4723e9249e76ad63b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2414",
+      "transcript": "WHAT HATH HAPPENED UNTO ME",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2414/128291/2414-128291-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2414-128291-0000.wav",
+              "sha": "ab2ba4df436a8743c7f2f34f1ab12b6145ee58decf3c6397e0eda1f4f421bfe4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2414",
+      "transcript": "WHAT DO I HERE SEEK",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2414/128291/2414-128291-0003.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2414-128291-0003.wav",
+              "sha": "076ae25c088f76fce30493bb4c690f4339347ffdc441bec383dcb6bda3aaf22b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2414",
+      "transcript": "HE WOULD NOT BE RID OF HIS AFFLICTION",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2414/128291/2414-128291-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2414-128291-0006.wav",
+              "sha": "36c1a2f6e88f345390c741f81eae982e9d94d4c1764e146724bc48c209fdf6ed"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2414",
+      "transcript": "THOU ALSO THOU ALSO",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2414/128291/2414-128291-0008.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2414-128291-0008.wav",
+              "sha": "17b27f84863c8020268e04d4d73def7af1ebd71adbd1dadfdb6ffe4d4eff4e17"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2609",
+      "transcript": "THE EGYPTIAN BACKGROUND OF THE BONDAGE",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2609/156975/2609-156975-0003.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2609-156975-0003.wav",
+              "sha": "32f5308b0e7b630d4075b0cf0066e6d3912cafa70d6f33b7590bcb5af208ea95"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2609",
+      "transcript": "THE MAKING OF A LOYAL PATRIOT",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2609/156975/2609-156975-0014.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2609-156975-0014.wav",
+              "sha": "b976338a250aa5377d9867f939393ae821953cb5d36979717f29bcd6f47b1b5c"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2609",
+      "transcript": "NATURALLY HE WENT TO THE LAND OF MIDIAN",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2609/156975/2609-156975-0018.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2609-156975-0018.wav",
+              "sha": "e2194b838e612f62473d48906fa3088b3510e906016651aa5faa58e3281f4421"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2609",
+      "transcript": "FROM ABOUT TWO THOUSAND B C",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/2609/156975/2609-156975-0020.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2609-156975-0020.wav",
+              "sha": "be96a3e86e81d5ffc2f2c0e60296740c11f3d7b16e3f8f6e63a3f4b22b1a7a3d"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3005",
+      "transcript": "THE AVERAGE MAN'S A COWARD",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3005/163389/3005-163389-0004.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3005-163389-0004.wav",
+              "sha": "b9bd46f141033df2280981025df073963754d36a67fc11dc19098de2707227f7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3005",
+      "transcript": "YOU DIDN'T WANT TO COME",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3005/163389/3005-163389-0007.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3005-163389-0007.wav",
+              "sha": "c6701ff4c1f04b419d1f7bab62b9b6ee2975f48e2d9f3ee5139f6b30439e1a32"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3005",
+      "transcript": "YOU CAN'T BE TOO CAREFUL",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3005/163389/3005-163389-0011.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3005-163389-0011.wav",
+              "sha": "d5e5782fac473a2fac57b54d9b9e7d09578f064739a0637f7fb2bfcc6f6258a1"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3005",
+      "transcript": "AND ONE OR TWO WOMEN BEGUN TO SCREAM",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3005/163389/3005-163389-0013.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3005-163389-0013.wav",
+              "sha": "fb6dc849cfa245d64b53caf8693f17eab2be9a262bc2d5b2c1a69675e8374b1a"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3080",
+      "transcript": "I THINK MY YOUNGEST BROTHER COMES DOWN WITH HIM",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3080/5032/3080-5032-0010.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3080-5032-0010.wav",
+              "sha": "0a720b1b26e26965387e851e8a1f5d7b16bdc5f8f74a8a471692dbda8981c0c3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3080",
+      "transcript": "BUT BESIDES I CAN GIVE YOU OTHERS",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3080/5032/3080-5032-0014.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3080-5032-0014.wav",
+              "sha": "1cb043d382c5df08ce5b1a48fb3a068de1027659da2ce98ef47496ca17c593f9"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3080",
+      "transcript": "YOU SEE I GIVE YOU FAIR WARNING",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3080/5040/3080-5040-0009.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3080-5040-0009.wav",
+              "sha": "8041e622ca3f132a93ff68395c621778f3ccb5efb06867718ab37ef2edb81fbe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3080",
+      "transcript": "BUT I AM CALLED UPON",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3080/5040/3080-5040-0017.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3080-5040-0017.wav",
+              "sha": "0da4767de4e5477de00d187b2d46ab67d4c141fd9609fcfd0e37b9701b97a0d7"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3331",
+      "transcript": "THE MORE PROPOSALS THE MORE CREDIT",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3331/159605/3331-159605-0001.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3331-159605-0001.wav",
+              "sha": "a04cd3fd4f911bfd36e2075fdecb20172e33a833c962ef012b8dc1d204415726"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3331",
+      "transcript": "WHAT A SPITEFUL THING I AM",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3331/159605/3331-159605-0004.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3331-159605-0004.wav",
+              "sha": "c059ff7d24f1e47ba03b7038e980c2ce866fbf6afecdcc75b4b59fe49a316170"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3331",
+      "transcript": "LET ME SEE HOW CAN I BEGIN",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3331/159605/3331-159605-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3331-159605-0006.wav",
+              "sha": "b22d5d56b8b30811e464c44e09d4d019ae14d508c8136f662f7f32e319784e25"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3331",
+      "transcript": "THAT IS THE WAY I GET TO THE ROTHS ANSWERED POLLY",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3331/159605/3331-159605-0022.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3331-159605-0022.wav",
+              "sha": "bcb61310a763278a474b934b340866025cb8c7a233dd9b2a542bb53178bda4ce"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3528",
+      "transcript": "SHE HAD EVEN BEEN IN SOCIETY BEFORE THE REVOLUTION",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3528/168656/3528-168656-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3528-168656-0000.wav",
+              "sha": "e9f9b0159fc5336c50fcee48538a26b2d168c6932948e8fe7970c39e2034dc02"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3528",
+      "transcript": "THE RULE OF FONTEVRAULT DID NOT FORBID THIS",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3528/168656/3528-168656-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3528-168656-0005.wav",
+              "sha": "ece25e7b2012b6184c5d637ef26aad73b93d4b291cc8e74ea7703ef06a18bbfe"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3528",
+      "transcript": "SHE WOULD NOT SHOW THIS OBJECT TO ANYONE",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3528/168656/3528-168656-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3528-168656-0006.wav",
+              "sha": "2e3de1fbad2e0e30e6639f4b581cb0ade7a8b469d2e4c4baffe56c90ea9a636e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3528",
+      "transcript": "SOME UNIQUE CHAPLET SOME AUTHENTIC RELIC",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3528/168656/3528-168656-0008.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3528-168656-0008.wav",
+              "sha": "4d02874738f005be6ca956be348fd9d39dc7caa6a242c1279ff9f6f08a4e6b20"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3538",
+      "transcript": "FOURTEEN NINETY NINE",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3538/142836/3538-142836-0008.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3538-142836-0008.wav",
+              "sha": "3dd06c36c1be6157f5fbc1a3e52afb3f56ceedcb4d1afa91edb205b2b83c5a8d"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3538",
+      "transcript": "KISS ME GIRL SAID THE HEAD",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3538/163619/3538-163619-0003.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3538-163619-0003.wav",
+              "sha": "fd779f73828ab96a1d6b13e944f5280a8b1ed95fd1e3d00e5cc90880e04fcbd6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3538",
+      "transcript": "AT LAST THEY CAME IN SIGHT OF LAND",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3538/163619/3538-163619-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3538-163619-0006.wav",
+              "sha": "bdedc52c167496e0e759dbd7af188d99eae881fdc02fc04d49524a75091c9064"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3538",
+      "transcript": "WILT THOU SERVE ME AND WATCH MY SEVEN FOALS ASKED THE KING",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3538/163622/3538-163622-0000.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3538-163622-0000.wav",
+              "sha": "1c1e0726eb937bbeffd4963bd379561babd791d6b881bd5bb272a76a1cfb6faf"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3764",
+      "transcript": "COSETTE HAD WAKED UP",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3764/168670/3764-168670-0001.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3764-168670-0001.wav",
+              "sha": "5760c1220da609dab2b572603779d890bb4a343e473d82d2c789edf05b36bb93"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3764",
+      "transcript": "JEAN VALJEAN HAD PLACED HER NEAR THE FIRE",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3764/168670/3764-168670-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3764-168670-0002.wav",
+              "sha": "df9ada06a9d8cf09810372607b8f209934a8e56cf62a3ae81b09c70047286ca5"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3764",
+      "transcript": "THAT'S WHERE THE DIFFICULTY LIES",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3764/168670/3764-168670-0006.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3764-168670-0006.wav",
+              "sha": "243f0b8430387c64d1098c150cb2bf5affad040f536377983e64865fdc401c57"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3764",
+      "transcript": "FAUCHELEVENT WENT ON",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3764/168670/3764-168670-0012.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3764-168670-0012.wav",
+              "sha": "89810f9e47941963606a830a869565b911a58008c20abbdba0413d34793c742e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3997",
+      "transcript": "THERE ARE BOLTS ON THE DOOR WRETCH",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3997/180294/3997-180294-0003.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3997-180294-0003.wav",
+              "sha": "8e55f9cb543f10d6297fd7390ddb1be4e56b8444ca1dee00c52f488dcb303531"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3997",
+      "transcript": "NOW GO I CAN'T KEEP MY EYES OPEN",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3997/180294/3997-180294-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3997-180294-0005.wav",
+              "sha": "7f1050337e5df8b70fc4dfc5f47f0a9dd543ae026c98c4c18440af8fec4e8d54"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3997",
+      "transcript": "THEY LOVE BY PROFESSION AND NOT BY INSTINCT",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3997/180294/3997-180294-0011.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3997-180294-0011.wav",
+              "sha": "e291e7d1541e293e5a86bed410b0d4b4c338027b689a78c1e7fdca0947b1e244"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3997",
+      "transcript": "THEY KNOW NOT WHAT PROOF TO GIVE",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/3997/180294/3997-180294-0013.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3997-180294-0013.wav",
+              "sha": "bf617ed99d0df16f305d87922241ab684e7afd5c3cf08bb99d571821aa1f58d3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4198",
+      "transcript": "A CESSATION AND TRUCE WITH THIRST",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/4198/12259/4198-12259-0002.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4198-12259-0002.wav",
+              "sha": "79891b329ee2654903baebd39cc6fa1fe2bba2283d112abc968e8ef721e974c2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4198",
+      "transcript": "WHICH WAS FIRST THIRST OR DRINKING",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/4198/12259/4198-12259-0005.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4198-12259-0005.wav",
+              "sha": "377a98296b841578f396dae666f857bbbe7e21f72e15260c65df12f3e40d6dbb"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4198",
+      "transcript": "DRINK ALWAYS AND YOU SHALL NEVER DIE",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/4198/12259/4198-12259-0007.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4198-12259-0007.wav",
+              "sha": "4077ee0074a73668bc0ef91321a749ea6a050070b980f0505b910660a27a3ee6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4198",
+      "transcript": "HE DRINKS IN VAIN THAT FEELS NOT THE PLEASURE OF IT",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/4198/12259/4198-12259-0009.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4198-12259-0009.wav",
+              "sha": "c8adff91ffaf5e04b7aec6c59383363909921eb6f7d193b6c24965e63306594c"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4294",
+      "transcript": "GIORGIO CAME FOR THEM HIMSELF",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/4294/14317/4294-14317-0010.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4294-14317-0010.wav",
+              "sha": "4757d335d94fb0046a13408cd52a5d7d453695f56199cb7f2896b36995e5b07f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4294",
+      "transcript": "SIT DOWN BESIDE ME AND I'LL TELL YOU THE STORY",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/4294/32859/4294-32859-0003.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4294-32859-0003.wav",
+              "sha": "029fd1fa393a420538ae44f345c0f62b9f88dbac1e43c2d9d7eca833acf86dae"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4294",
+      "transcript": "WHAT IS TO BECOME OF ME CRIED THE POOR PEASANT",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/4294/35475/4294-35475-0020.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4294-35475-0020.wav",
+              "sha": "47d1126e63808cf10ba71b23a847655fbf22e56b1b547960828135cf5f7b42c3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4294",
+      "transcript": "BUT ETHELRIED HEEDED NOT THEIR TAUNTS",
+      "archive": "test-other-mapping.tar.gz",
+      "member": "LibriSpeech/test-other/4294/35475/4294-35475-0025.flac",
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4294-35475-0025.wav",
+              "sha": "c3cdac5677ac400b04b5d59f84e4b3b22bdde529906ca10148580449ebfda9fe"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "arms": {
+    "X": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 81
+    },
+    "Y": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 39
+    },
+    "sham": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 80
+    },
+    "mask_0_0": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 80
+    },
+    "mask_0_1": {
+      "choice_coverage": 0,
+      "correct_given_forced_choice": 64
+    },
+    "mask_1_0": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 81
+    },
+    "mask_1_1": {
+      "choice_coverage": 0,
+      "correct_given_forced_choice": 64
+    },
+    "direct_X_0": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 80
+    },
+    "direct_Y_0": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 80
+    },
+    "direct_X_1": {
+      "choice_coverage": 0,
+      "correct_given_forced_choice": 64
+    },
+    "direct_Y_1": {
+      "choice_coverage": 0,
+      "correct_given_forced_choice": 64
+    },
+    "mask_window_24": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 74
+    },
+    "mask_window_26": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 64
+    },
+    "mask_window_28": {
+      "choice_coverage": 128,
+      "correct_given_forced_choice": 82
+    }
+  },
+  "sham_contrasts": {
+    "mask_1_0": {
+      "sham_minus_arm": -0.009752899408340454,
+      "ci": [
+        -0.018218643963336945,
+        -0.002824682369828225
+      ]
+    },
+    "mask_window_24": {
+      "sham_minus_arm": 0.036457568407058716,
+      "ci": [
+        0.015648072212934495,
+        0.06052370034158229
+      ]
+    },
+    "mask_window_26": {
+      "sham_minus_arm": 0.16240493953227997,
+      "ci": [
+        0.09088205248117447,
+        0.24196108914911743
+      ]
+    },
+    "mask_window_28": {
+      "sham_minus_arm": -0.01862509548664093,
+      "ci": [
+        -0.027550902962684632,
+        -0.010575512424111366
+      ]
+    }
+  }
+}

@@ -300,4 +300,8 @@
 
 | v224 | [cross_model_pitch_baseline](v224_20261214_cross_model_pitch_baseline/README.md) | v209/v223 | 完成 | 各 256 排列。Qwen2-Audio 128/256、Voxtral 127/256，均未達聲學門檻。 |
 
-下一個實驗版本從 v225 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v225 | [audio_flamingo_pitch](v225_20261214_audio_flamingo_pitch/README.md) | v224 | 完成 | AF3 單段串接音高 131/256；對照 32/64。雙錄音對照 Qwen2-Audio 43/64、Voxtral 64/64。 |
+
+| v226 | [voxtral_word_routing](v226_20261214_voxtral_word_routing/README.md) | v203/v225 | 完成留出驗證 | Voxtral 逐字稿比對；第 9–13 層只動最後 0/64 改答，只動前文 59/64。 |
+
+下一個實驗版本從 v227 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

@@ -1,0 +1,42 @@
+{
+  "gpu": {
+    "index": "1",
+    "uuid": "GPU-c83ca6b9-bf65-e90f-0eb1-0894ca113b7c",
+    "name": "NVIDIA GeForce RTX 3090",
+    "memory_mib": 2,
+    "utilization": 0
+  },
+  "host": "RLG00",
+  "model": "voxtral",
+  "revision": "3060fe34b35ba5d44202ce9ff3c097642914f8f3",
+  "weights": {
+    "model-00001-of-00002.safetensors": "1facdc4c5a0e84f2881a59c4756441b7030a1f1036b2124c117540408d0e5fe9",
+    "model-00002-of-00002.safetensors": "0a103ba715bc0d656e94bf79d637d4f8f0f4fe6d76fb1d4db7ee46c6b940f631"
+  },
+  "labels": {
+    "A": [
+      1065
+    ],
+    "B": [
+      1066
+    ]
+  },
+  "variants": {
+    "A": [
+      1065,
+      1349
+    ],
+    "B": [
+      1066,
+      1398
+    ]
+  },
+  "audio_id": 24,
+  "layers": 30,
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "seed": 2251214,
+  "manifest_sha": "f4f11c0bfba3734da838f1cca87b5b4739e9f1867f20b08d966929ed74b1c2f1",
+  "code_sha": "7256600f9ba0f5c72bfd4754b622dcba3c53f24f0e0fec8602f5342b03f33d42",
+  "plan_sha": "8059b877c23f54c018699888a4e2a8d39087b31fb34ba51fcfb8fff7c9cda611"
+}

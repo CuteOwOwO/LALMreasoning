@@ -1,0 +1,39 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights:  90%|█████████ | 747/830 [00:00<00:00, 7469.01it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 7396.78it/s]
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v225_20261214_audio_flamingo_pitch/measure.py", line 116, in <module>
+    main(sys.argv[1])
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v225_20261214_audio_flamingo_pitch/measure.py", line 103, in main
+    scores=net(**bundle,use_cache=False).logits[:,-1].float()
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/local/i_Angus/lalm_reasoning/af3_7d4bae6/deps/transformers/utils/generic.py", line 843, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/mnt/local/i_Angus/lalm_reasoning/af3_7d4bae6/deps/transformers/models/audioflamingo3/modeling_audioflamingo3.py", line 570, in forward
+    audio_embeds = self.get_audio_features(input_features, input_features_mask, return_dict=True).pooler_output
+  File "/mnt/local/i_Angus/lalm_reasoning/af3_7d4bae6/deps/transformers/utils/generic.py", line 843, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/mnt/local/i_Angus/lalm_reasoning/af3_7d4bae6/deps/transformers/models/audioflamingo3/modeling_audioflamingo3.py", line 473, in get_audio_features
+    audio_output = self.audio_tower(
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/local/i_Angus/lalm_reasoning/af3_7d4bae6/deps/transformers/utils/generic.py", line 917, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/mnt/local/i_Angus/lalm_reasoning/af3_7d4bae6/deps/transformers/utils/output_capturing.py", line 253, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/mnt/local/i_Angus/lalm_reasoning/af3_7d4bae6/deps/transformers/models/audioflamingo3/modeling_audioflamingo3.py", line 351, in forward
+    inputs_embeds = nn.functional.gelu(self.conv1(input_features))
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 371, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 366, in _conv_forward
+    return F.conv1d(
+RuntimeError: Input type (float) and bias type (c10::BFloat16) should be the same

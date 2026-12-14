@@ -1,0 +1,53 @@
+{
+  "qwen2_audio": {
+    "phrase_control": {
+      "pair_directions_correct": 16,
+      "pairs": 16,
+      "pooled_pair_directions_correct": 16,
+      "top_correct": 43,
+      "top_ab": 64,
+      "runs": 64,
+      "mean_signed": 1.6767578125
+    }
+  },
+  "voxtral": {
+    "phrase_control": {
+      "pair_directions_correct": 16,
+      "pairs": 16,
+      "pooled_pair_directions_correct": 16,
+      "top_correct": 64,
+      "top_ab": 64,
+      "runs": 64,
+      "mean_signed": 3.54296875
+    }
+  },
+  "audio_flamingo3": {
+    "phrase_control": {
+      "pair_directions_correct": 0,
+      "pairs": 16,
+      "pooled_pair_directions_correct": 0,
+      "top_correct": 32,
+      "top_ab": 64,
+      "runs": 64,
+      "mean_signed": 0.0
+    },
+    "-500": {
+      "pair_directions_correct": 17,
+      "pairs": 32,
+      "pooled_pair_directions_correct": 19,
+      "top_correct": 67,
+      "top_ab": 128,
+      "runs": 128,
+      "mean_signed": 0.013671875
+    },
+    "500": {
+      "pair_directions_correct": 10,
+      "pairs": 32,
+      "pooled_pair_directions_correct": 17,
+      "top_correct": 64,
+      "top_ab": 128,
+      "runs": 128,
+      "mean_signed": 0.0
+    }
+  }
+}

@@ -310,4 +310,8 @@
 
 | v229 | [af3_transcript_routing](v229_20261214_af3_transcript_routing/README.md) | v228 | 完成診斷 | AF3 原生轉寫的批次結果出現對齊問題，不用於機制推論。 |
 
-下一個實驗版本從 v230 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v230 | [af3_isolated_word_routing](v230_20261214_af3_isolated_word_routing/README.md) | v228 | 完成留出驗證 | 逐筆音訊編碼後 AF3 單錄音乾淨 64/64；14–18 層只動前文 51/64、只動最後位置 0/64。 |
+
+| v231 | [af3_isolated_baseline](v231_20261214_af3_isolated_baseline/README.md) | v225 | 完成更正 | AF3 逐字稿正控制 62/64，音高 136/256；標準分差正方向 20/32、18/32，未過門檻。 |
+
+下一個實驗版本從 v232 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

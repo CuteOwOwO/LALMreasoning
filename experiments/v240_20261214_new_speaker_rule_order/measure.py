@@ -39,4 +39,14 @@ if __name__ == "__main__":
     args.output = ROOT / (args.model + "-" + args.wording)
     args.conditions = ["audio"]
     base.shared.task_pairs = pairs
+    if args.model == "audio_flamingo3":
+        native = base.read_batch
+
+        def isolated(net, proc, model, rows, files, condition):
+            return [result for row, file in zip(rows, files, strict=True)
+                    for result in native(net, proc, model, [row], [file], condition)]
+
+        base.read_batch = isolated
     base.run(args)
+    (args.output / "launcher.json").write_text(json.dumps(dict(
+        measure=base.p.sha(Path(__file__)), isolated_audio=args.model == "audio_flamingo3"), indent=2)+"\n")

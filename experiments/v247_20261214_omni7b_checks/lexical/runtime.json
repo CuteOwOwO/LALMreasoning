@@ -1,0 +1,31 @@
+{
+  "gpu": {
+    "index": "1",
+    "uuid": "GPU-c83ca6b9-bf65-e90f-0eb1-0894ca113b7c",
+    "name": "NVIDIA GeForce RTX 3090",
+    "memory_mib": 2,
+    "utilization": 0
+  },
+  "seed": 2471214,
+  "revision": "ae9e1690543ffd5c0221dc27f79834d0294cba00",
+  "source": {
+    "revision": "ae9e1690543ffd5c0221dc27f79834d0294cba00",
+    "original_shards": {
+      "model-00001-of-00005.safetensors": "5edb02fd7c98803239468375cc9dc1bff492865c2aa086b78f348597021d6cbc",
+      "model-00002-of-00005.safetensors": "7c99b55c6e5bc63fd4b19d4dc23cdc3ddac4b0101bb3c0958cc2b5d05c2bbafe",
+      "model-00003-of-00005.safetensors": "ad00c3ac296300db905934ed213c4077ff49b85d30c0099270c814e2c77ec812",
+      "model-00004-of-00005.safetensors": "152bc7d81441eaba22547d8d96c03d32dd592ce0e0e1d0e449347a4b23a532d3"
+    }
+  },
+  "thinker": {
+    "model-00001-of-00005.safetensors": "d6b4b07b81813480912347e72f42e66c85c21730af8cb4a15e231011be4bd1b8",
+    "model-00003-of-00005.safetensors": "5bfc0ec435bca3f1b87b727b6dc30c318adf84f8adef246aa271cf5765464a05",
+    "model-00004-of-00005.safetensors": "b8f52529980dcccaf409baf4e1efb8eab733fe6dd98669067ca4d8aadb04db2b",
+    "model-00002-of-00005.safetensors": "cb2c14b80bbc3e2ebd75873b29b92136ed44310643a9a0de10c46b5886c4c89e"
+  },
+  "torch": "2.8.0+cu128",
+  "transformers": "4.57.1",
+  "data": "f4f11c0bfba3734da838f1cca87b5b4739e9f1867f20b08d966929ed74b1c2f1",
+  "code": "f04bdfb5e7c00a824fefb80dd893e31cd890b3a6b70b07196af630b65c89ed8b",
+  "plan": "4e9a3540e588a1d6a03768b240749dc59b38b96de69dc74d7641f88da63047fe"
+}

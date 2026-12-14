@@ -356,4 +356,14 @@
 | v252 | [rule_head_amplification](v252_20261214_rule_head_amplification/README.md) | v234/v249 | 完成 | L27 預選聲學頭在兩種提示改善重映射，跨錄音遷移弱，原映射不變。 |
 | v253 | [answer_label_order](v253_20261214_answer_label_order/README.md) | v249 | 完成 | 同一 Omni-3B 換成 WXYZ 後，重映射 15→422/1,368，普通映射 152→149/152。 |
 
-下一個實驗版本從 v254 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v254 | [double_centering](v254_20261215_double_centering/README.md) | v249/v253 | 完成 | 重現校正增益。Omni-3B 改寫 ABCD 15→981/1368，嚴格切分 2→438/528。 |
+
+| v255 | [centering_controls](v255_20261215_centering_controls/README.md) | v248/v254 | 完成 | 全排列增益通過錄音及規則打散。先辨識再外部映射在 Omni 語音達 100%。 |
+
+| v256 | centering_new_speakers | v248/v255 | 執行中 | LibriSpeech test-other 16 位新說話者與新提示。 |
+| v257 | representation_comparison | v253/v256 | 執行中 | 配對符號、文字及語音比較。 |
+| v258 | hidden_interaction | v256/v257 | 執行中 | 逐層診斷與跨符號 probe。 |
+| v259 | interaction_patching | v258 | 待跑 | L27 交互作用向量介入。 |
+| v260 | cross_symbol_interaction | v257/v259 | 待跑 | WXYZ 到 ABCD 的向量移植。 |
+
+下一個實驗版本從 v261 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

@@ -1,0 +1,790 @@
+{
+  "audio_flamingo3/question-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 3.2637061403508767,
+      "advantage_ci": [
+        3.0703102156432744,
+        3.446869289108187
+      ],
+      "target_top_nondefault": 0.9978070175438598,
+      "top_nondefault_ci": [
+        0.9941520467836256,
+        1.0
+      ],
+      "native_correct": 1114,
+      "native_default": 253,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 0,
+      "always_default_mean": null,
+      "always_default_top": null,
+      "overall_correct": 1266,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.8103070175438597
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 2.960891812865497,
+      "advantage_ci": [
+        2.706640625,
+        3.1940355445906436
+      ],
+      "target_top_nondefault": 0.9700292397660818,
+      "top_nondefault_ci": [
+        0.9396929824561404,
+        0.9923245614035089
+      ],
+      "native_correct": 1197,
+      "native_default": 142,
+      "abcd_native_correct": 148,
+      "abcd_n": 152,
+      "always_default_n": 0,
+      "always_default_mean": null,
+      "always_default_top": null,
+      "overall_correct": 1345,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.873172514619883
+    },
+    "audio_minus_text": [
+      [
+        0.3028143274853801,
+        0.027777777777777773
+      ],
+      [
+        [
+          0.15291483918128657,
+          0.45938642178362576
+        ],
+        [
+          0.005482456140350878,
+          0.05701754385964912
+        ]
+      ]
+    ]
+  },
+  "audio_flamingo3/rule-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.2213770102339181,
+      "advantage_ci": [
+        0.20449504294590642,
+        0.238145901864035
+      ],
+      "target_top_nondefault": 0.40155945419103317,
+      "top_nondefault_ci": [
+        0.38633040935672514,
+        0.41581384015594547
+      ],
+      "native_correct": 0,
+      "native_default": 1368,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 1368,
+      "always_default_mean": 0.22137701023391812,
+      "always_default_top": 0.40155945419103306,
+      "overall_correct": 152,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.0
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.12205317982456139,
+      "advantage_ci": [
+        0.100968567251462,
+        0.14318633497807012
+      ],
+      "target_top_nondefault": 0.40436159844054576,
+      "top_nondefault_ci": [
+        0.3847465886939571,
+        0.422270955165692
+      ],
+      "native_correct": 2,
+      "native_default": 1366,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 1350,
+      "always_default_mean": 0.11155092592592593,
+      "always_default_top": 0.4001234567901235,
+      "overall_correct": 154,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.0021929824561403508
+    },
+    "audio_minus_text": [
+      [
+        0.09932383040935672,
+        -0.0028021442495126704
+      ],
+      [
+        [
+          0.07309941520467837,
+          0.12159802174707597
+        ],
+        [
+          -0.024366471734892786,
+          0.01766873781676409
+        ]
+      ]
+    ]
+  },
+  "omni/question-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 3.245294225146199,
+      "advantage_ci": [
+        3.044999543128655,
+        3.437802677266081
+      ],
+      "target_top_nondefault": 0.9883040935672515,
+      "top_nondefault_ci": [
+        0.9773391812865498,
+        0.9970760233918128
+      ],
+      "native_correct": 1289,
+      "native_default": 73,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 0,
+      "always_default_mean": null,
+      "always_default_top": null,
+      "overall_correct": 1441,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.9411549707602339
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 1.82108918128655,
+      "advantage_ci": [
+        1.6815138432017545,
+        1.9677106176900583
+      ],
+      "target_top_nondefault": 0.9457846003898635,
+      "top_nondefault_ci": [
+        0.9309210526315788,
+        0.9607730263157896
+      ],
+      "native_correct": 1150,
+      "native_default": 193,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 9,
+      "always_default_mean": 0.1736111111111111,
+      "always_default_top": 0.4444444444444444,
+      "overall_correct": 1302,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.8385721247563354
+    },
+    "audio_minus_text": [
+      [
+        1.424205043859649,
+        0.04251949317738791
+      ],
+      [
+        [
+          1.2219892178362572,
+          1.6107992964181286
+        ],
+        [
+          0.02753106725146199,
+          0.058357699805068226
+        ]
+      ]
+    ]
+  },
+  "omni/rephrased": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.4637472587719298,
+      "advantage_ci": [
+        0.43441611842105265,
+        0.4954090140716374
+      ],
+      "target_top_nondefault": 0.5121832358674464,
+      "top_nondefault_ci": [
+        0.49573586744639375,
+        0.5283869395711501
+      ],
+      "native_correct": 15,
+      "native_default": 1345,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 1215,
+      "always_default_mean": 0.4011059670781893,
+      "always_default_top": 0.4849108367626886,
+      "overall_correct": 167,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.017056530214424954
+    }
+  },
+  "omni/reversed-clauses": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.09879842836257309,
+      "advantage_ci": [
+        0.08648574561403509,
+        0.11097462079678365
+      ],
+      "target_top_nondefault": 0.3863304093567252,
+      "top_nondefault_ci": [
+        0.3747563352826511,
+        0.3979044834307992
+      ],
+      "native_correct": 0,
+      "native_default": 1368,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 1368,
+      "always_default_mean": 0.0987984283625731,
+      "always_default_top": 0.38633040935672514,
+      "overall_correct": 152,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.0
+    }
+  },
+  "omni/rule-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.08689692982456139,
+      "advantage_ci": [
+        0.07124851516812862,
+        0.10307017543859648
+      ],
+      "target_top_nondefault": 0.4182504873294347,
+      "top_nondefault_ci": [
+        0.40363060428849906,
+        0.4329952485380117
+      ],
+      "native_correct": 55,
+      "native_default": 1307,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 1134,
+      "always_default_mean": -0.06845238095238096,
+      "always_default_top": 0.3683127572016461,
+      "overall_correct": 207,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.04568713450292398
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.03252923976608188,
+      "advantage_ci": [
+        0.012929459064327489,
+        0.05162760416666666
+      ],
+      "target_top_nondefault": 0.38425925925925924,
+      "top_nondefault_ci": [
+        0.3658625730994153,
+        0.4011939571150097
+      ],
+      "native_correct": 71,
+      "native_default": 1242,
+      "abcd_native_correct": 143,
+      "abcd_n": 152,
+      "always_default_n": 927,
+      "always_default_mean": -0.05751078748651564,
+      "always_default_top": 0.3414239482200647,
+      "overall_correct": 214,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.06566764132553606
+    },
+    "audio_minus_text": [
+      [
+        0.05436769005847952,
+        0.03399122807017544
+      ],
+      [
+        [
+          0.039656432748538015,
+          0.06967402229532164
+        ],
+        [
+          0.016322490253411304,
+          0.052269127680311854
+        ]
+      ]
+    ]
+  },
+  "omni7b/question-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 4.499177631578948,
+      "advantage_ci": [
+        4.298398665935673,
+        4.669204015899123
+      ],
+      "target_top_nondefault": 0.9901315789473685,
+      "top_nondefault_ci": [
+        0.9769736842105263,
+        1.0
+      ],
+      "native_correct": 1293,
+      "native_default": 65,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 0,
+      "always_default_mean": null,
+      "always_default_top": null,
+      "overall_correct": 1445,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.9396929824561403
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 4.032300804093568,
+      "advantage_ci": [
+        3.8470086348684216,
+        4.203104440789474
+      ],
+      "target_top_nondefault": 0.9883040935672515,
+      "top_nondefault_ci": [
+        0.9798976608187135,
+        0.9956140350877192
+      ],
+      "native_correct": 1327,
+      "native_default": 28,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 0,
+      "always_default_mean": null,
+      "always_default_top": null,
+      "overall_correct": 1479,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.9682017543859649
+    },
+    "audio_minus_text": [
+      [
+        0.46687682748538006,
+        0.0018274853801169587
+      ],
+      [
+        [
+          0.35647215369152047,
+          0.5790884274488303
+        ],
+        [
+          -0.011695906432748539,
+          0.01388888888888889
+        ]
+      ]
+    ]
+  },
+  "omni7b/rule-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.5835846125730993,
+      "advantage_ci": [
+        0.5427163285818714,
+        0.6242478755482456
+      ],
+      "target_top_nondefault": 0.4638157894736843,
+      "top_nondefault_ci": [
+        0.45248538011695905,
+        0.47441520467836257
+      ],
+      "native_correct": 171,
+      "native_default": 1197,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 1089,
+      "always_default_mean": 0.08683425160697889,
+      "always_default_top": 0.3319559228650138,
+      "overall_correct": 323,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.13596491228070176
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.38388614766081874,
+      "advantage_ci": [
+        0.34696980080409356,
+        0.4253929093567252
+      ],
+      "target_top_nondefault": 0.4861111111111111,
+      "top_nondefault_ci": [
+        0.46747076023391815,
+        0.5040204678362574
+      ],
+      "native_correct": 254,
+      "native_default": 1079,
+      "abcd_native_correct": 152,
+      "abcd_n": 152,
+      "always_default_n": 1026,
+      "always_default_mean": 0.1553057992202729,
+      "always_default_top": 0.36062378167641324,
+      "overall_correct": 406,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.19042397660818713
+    },
+    "audio_minus_text": [
+      [
+        0.19969846491228074,
+        -0.022295321637426903
+      ],
+      [
+        [
+          0.1721936677631579,
+          0.2259702805190058
+        ],
+        [
+          -0.04459064327485379,
+          -3.6063988053208683e-19
+        ]
+      ]
+    ]
+  },
+  "qwen2_audio/question-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 1.553362573099415,
+      "advantage_ci": [
+        1.4223432931286548,
+        1.6813099643640352
+      ],
+      "target_top_nondefault": 0.487938596491228,
+      "top_nondefault_ci": [
+        0.46747076023391804,
+        0.5084155701754386
+      ],
+      "native_correct": 432,
+      "native_default": 773,
+      "abcd_native_correct": 118,
+      "abcd_n": 152,
+      "always_default_n": 414,
+      "always_default_mean": 0.17406400966183574,
+      "always_default_top": 0.3176328502415459,
+      "overall_correct": 550,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.31834795321637427
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 2.3600603070175437,
+      "advantage_ci": [
+        2.200506556103801,
+        2.528767189784356
+      ],
+      "target_top_nondefault": 0.6794590643274855,
+      "top_nondefault_ci": [
+        0.6546052631578948,
+        0.7054093567251463
+      ],
+      "native_correct": 467,
+      "native_default": 561,
+      "abcd_native_correct": 109,
+      "abcd_n": 152,
+      "always_default_n": 207,
+      "always_default_mean": 0.6228864734299517,
+      "always_default_top": 0.4830917874396135,
+      "overall_correct": 576,
+      "overall_n": 1520,
+      "out_of_format": 290,
+      "restricted_accuracy": 0.391812865497076
+    },
+    "audio_minus_text": [
+      [
+        -0.8066977339181287,
+        -0.1915204678362573
+      ],
+      [
+        [
+          -0.9167691771747074,
+          -0.6912097953216375
+        ],
+        [
+          -0.20869883040935672,
+          -0.1754385964912281
+        ]
+      ]
+    ]
+  },
+  "qwen2_audio/rule-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.2754934210526316,
+      "advantage_ci": [
+        0.23004528737207602,
+        0.32234557748538006
+      ],
+      "target_top_nondefault": 0.3530701754385965,
+      "top_nondefault_ci": [
+        0.34027777777777773,
+        0.36586257309941517
+      ],
+      "native_correct": 225,
+      "native_default": 590,
+      "abcd_native_correct": 72,
+      "abcd_n": 152,
+      "always_default_n": 450,
+      "always_default_mean": -0.21197916666666666,
+      "always_default_top": 0.27,
+      "overall_correct": 297,
+      "overall_n": 1520,
+      "out_of_format": 272,
+      "restricted_accuracy": 0.2225877192982456
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.24675621345029244,
+      "advantage_ci": [
+        0.17509422971491226,
+        0.3171863578216374
+      ],
+      "target_top_nondefault": 0.3958333333333334,
+      "top_nondefault_ci": [
+        0.3739035087719299,
+        0.4181286549707603
+      ],
+      "native_correct": 46,
+      "native_default": 236,
+      "abcd_native_correct": 45,
+      "abcd_n": 152,
+      "always_default_n": 117,
+      "always_default_mean": -0.7881944444444444,
+      "always_default_top": 0.19658119658119658,
+      "overall_correct": 91,
+      "overall_n": 1520,
+      "out_of_format": 1059,
+      "restricted_accuracy": 0.25146198830409355
+    },
+    "audio_minus_text": [
+      [
+        0.028737207602339176,
+        -0.04276315789473684
+      ],
+      [
+        [
+          -0.031695735105994154,
+          0.09667568987573097
+        ],
+        [
+          -0.0625,
+          -0.022660818713450295
+        ]
+      ]
+    ]
+  },
+  "voxtral/question-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 2.429961622807017,
+      "advantage_ci": [
+        2.2331311677631582,
+        2.6192514163011693
+      ],
+      "target_top_nondefault": 0.9495614035087718,
+      "top_nondefault_ci": [
+        0.924707602339181,
+        0.9703947368421051
+      ],
+      "native_correct": 1226,
+      "native_default": 78,
+      "abcd_native_correct": 129,
+      "abcd_n": 152,
+      "always_default_n": 9,
+      "always_default_mean": 1.0069444444444444,
+      "always_default_top": 0.9444444444444444,
+      "overall_correct": 1355,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.9046052631578947
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 1.5365040204678362,
+      "advantage_ci": [
+        1.4334715369152045,
+        1.6487161915204678
+      ],
+      "target_top_nondefault": 0.9422514619883039,
+      "top_nondefault_ci": [
+        0.9228801169590645,
+        0.9601608187134502
+      ],
+      "native_correct": 1117,
+      "native_default": 183,
+      "abcd_native_correct": 134,
+      "abcd_n": 152,
+      "always_default_n": 18,
+      "always_default_mean": 0.4027777777777778,
+      "always_default_top": 0.6944444444444444,
+      "overall_correct": 1251,
+      "overall_n": 1520,
+      "out_of_format": 0,
+      "restricted_accuracy": 0.8332115009746588
+    },
+    "audio_minus_text": [
+      [
+        0.8934576023391814,
+        0.007309941520467837
+      ],
+      [
+        [
+          0.7450600785818712,
+          1.0575292397660816
+        ],
+        [
+          -0.013157894736842108,
+          0.027046783625730993
+        ]
+      ]
+    ]
+  },
+  "voxtral/rephrased": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.19024122807017543,
+      "advantage_ci": [
+        0.1545138888888889,
+        0.22862070540935675
+      ],
+      "target_top_nondefault": 0.44529727095516575,
+      "top_nondefault_ci": [
+        0.4277534113060429,
+        0.4632066276803119
+      ],
+      "native_correct": 178,
+      "native_default": 987,
+      "abcd_native_correct": 121,
+      "abcd_n": 152,
+      "always_default_n": 324,
+      "always_default_mean": 0.026234567901234566,
+      "always_default_top": 0.3297325102880658,
+      "overall_correct": 299,
+      "overall_n": 1520,
+      "out_of_format": 3,
+      "restricted_accuracy": 0.13419834307992204
+    }
+  },
+  "voxtral/reversed-clauses": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.052540204678362575,
+      "advantage_ci": [
+        0.043858506944444445,
+        0.06181469298245614
+      ],
+      "target_top_nondefault": 0.3640350877192983,
+      "top_nondefault_ci": [
+        0.3502680311890838,
+        0.3782925194931774
+      ],
+      "native_correct": 255,
+      "native_default": 565,
+      "abcd_native_correct": 52,
+      "abcd_n": 152,
+      "always_default_n": 306,
+      "always_default_mean": 0.18504901960784315,
+      "always_default_top": 0.41230936819172115,
+      "overall_correct": 307,
+      "overall_n": 1520,
+      "out_of_format": 85,
+      "restricted_accuracy": 0.19018031189083823
+    }
+  },
+  "voxtral/rule-first": {
+    "audio": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.06757127192982458,
+      "advantage_ci": [
+        0.051579632675438594,
+        0.08488669590643276
+      ],
+      "target_top_nondefault": 0.3893762183235867,
+      "top_nondefault_ci": [
+        0.370489156920078,
+        0.40740740740740744
+      ],
+      "native_correct": 156,
+      "native_default": 938,
+      "abcd_native_correct": 116,
+      "abcd_n": 152,
+      "always_default_n": 513,
+      "always_default_mean": 0.01644736842105263,
+      "always_default_top": 0.3762183235867446,
+      "overall_correct": 272,
+      "overall_n": 1520,
+      "out_of_format": 38,
+      "restricted_accuracy": 0.12895955165692008
+    },
+    "text": {
+      "n": 1368,
+      "speakers": 19,
+      "target_logit_advantage": 0.020148026315789474,
+      "advantage_ci": [
+        0.015305190058479532,
+        0.024808114035087717
+      ],
+      "target_top_nondefault": 0.33004385964912275,
+      "top_nondefault_ci": [
+        0.32115009746588696,
+        0.33881578947368424
+      ],
+      "native_correct": 1,
+      "native_default": 10,
+      "abcd_native_correct": 9,
+      "abcd_n": 152,
+      "always_default_n": 0,
+      "always_default_mean": null,
+      "always_default_top": null,
+      "overall_correct": 10,
+      "overall_n": 1520,
+      "out_of_format": 1356,
+      "restricted_accuracy": 0.16270711500974666
+    },
+    "audio_minus_text": [
+      [
+        0.04742324561403508,
+        0.05933235867446395
+      ],
+      [
+        [
+          0.02873720760233918,
+          0.06812180190058476
+        ],
+        [
+          0.039839181286549716,
+          0.07955653021442495
+        ]
+      ]
+    ]
+  }
+}

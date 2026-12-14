@@ -1,0 +1,42 @@
+{
+  "host": "RLG00",
+  "gpu": {
+    "index": "1",
+    "uuid": "GPU-c83ca6b9-bf65-e90f-0eb1-0894ca113b7c",
+    "name": "NVIDIA GeForce RTX 3090",
+    "memory_mib": 4,
+    "utilization": 0
+  },
+  "weights": {
+    "model-00001-of-00004.safetensors": "df42e51f121d243a7bbfb253ba2d388046b6b9abb33b7770c789d431c04d21bf",
+    "model-00002-of-00004.safetensors": "36f6299c1e3137d431cf61044537c4dda0627d7092a5a44b5ce72eca4dcc56da",
+    "model-00003-of-00004.safetensors": "1e0c90ec3232d5a54c8722b19487fa2a117463fcd662ff6e93bab9970d0fe2f7",
+    "model-00004-of-00004.safetensors": "4050632946b7c60cf2855d9d7628589639bd06bc2d5d45a58988fe97c7d98af2"
+  },
+  "revision": "7d4bae64ee29878af6504ae6f6bb3e40492838ad",
+  "torch": "2.8.0+cu128",
+  "transformers": "5.3.0",
+  "seed": 2481214,
+  "manifest": "446593df308f6cb5f2598db9fc51a068f0dbda831661b4fc64db019891b08dd0",
+  "design": "c12c06ff87b5a7af5502365e70759c3cff61d7af9aa3e9938181ad75798ec766",
+  "code": "c3476ca74cd9f7fd14bff5f18ffd41e913030e46d0f223a821e4a217020dd290",
+  "dtype": "torch.bfloat16",
+  "arguments": {
+    "model": "audio_flamingo3",
+    "output": "/home/i_Angus/angus_LALM/experiments/v249_20261214_four_way_holdout/audio_flamingo3/question-first",
+    "lo": "8",
+    "hi": "27",
+    "batch": "1",
+    "conditions": "('audio', 'text')",
+    "layout": "q_first",
+    "clauses": "ABCD",
+    "compact": "True",
+    "plan": "/home/i_Angus/angus_LALM/experiments/v249_20261214_four_way_holdout/PLAN.md"
+  },
+  "labels": {
+    "A": 32,
+    "B": 33,
+    "C": 34,
+    "D": 35
+  }
+}

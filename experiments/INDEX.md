@@ -348,7 +348,7 @@
 
 | v248 | [four_way_rule](v248_20261214_four_way_rule/README.md) | v240/v247 | 完成 | 四選一的指定字母優勢在兩 Omni 音訊先導通過，持續答錯的子集效果偏弱。 |
 
-| v249 | [four_way_holdout](v249_20261214_four_way_holdout/README.md) | v248 | 進行中 | 兩個 Omni 的 19 人驗證完成，外部模型仍在跑。 |
+| v249 | [four_way_holdout](v249_20261214_four_way_holdout/README.md) | v248 | 完成 | 五模型四選一驗證，AF3 及 Omni-3B 有全組維持預設答案但指定字母領先的條件。 |
 
 | v250 | [rule_logit_amplification](v250_20261214_rule_logit_amplification/README.md) | v248/v249 | 完成 | 部分中性模板下增強規則能改善重映射，效果受模板與原映射退步影響。 |
 

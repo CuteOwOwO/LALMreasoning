@@ -340,10 +340,10 @@
 
 | v244 | [candidate_audio_conflict](v244_20261214_candidate_audio_conflict/README.md) | v235/v238 | 完成 | 加法 RMSE .205/.291，兩種順序皆優於單路；規則錯向時仍可加。 |
 
-| v245 | [candidate_evidence_strength](v245_20261214_candidate_evidence_strength/README.md) | v244 | 執行中 | 兩路獨立掃五級強度。 |
+| v245 | [candidate_evidence_strength](v245_20261214_candidate_evidence_strength/README.md) | v244 | 完成 | 三種提示整體加法 RMSE 均較低，強度增加時絕對殘差和相對單路優勢同時增加。 |
 
-| v246 | [normalized_head_handoff](v246_20261214_normalized_head_handoff/README.md) | v234/v237 | 設計 | 同比例頭數及 Omni、Qwen2-Audio 的第二階段 Q/M。 |
+| v246 | [normalized_head_handoff](v246_20261214_normalized_head_handoff/README.md) | v234/v237 | 執行中 | 同比例頭數及 Omni、Qwen2-Audio 的第二階段 Q/M。 |
 
-| v247 | [omni7b_checks](v247_20261214_omni7b_checks/README.md) | v224/v238 | 基線排程 | 官方 Thinker 已核對載入，排程音高及詞句基線。 |
+| v247 | [omni7b_checks](v247_20261214_omni7b_checks/README.md) | v224/v238 | 執行中 | 官方 Thinker 已核對載入，音高與詞句階段評估。 |
 
 下一個實驗版本從 v248 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

@@ -278,4 +278,14 @@
 
 | v213 | [pitch_text_window_rescue](v213_20261214_pitch_text_window_rescue/README.md) | v212 | 完成留出驗證 | 正常 43/54；改讀原版 24–27 層降至 3/54，只恢復這四層回到 42/54。只恢復第 27 層為 35/54。 |
 
-下一個實驗版本從 v214 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v214 | [sentence_handoff](v214_20261214_sentence_handoff/README.md) | v209/v213 | 完成 | 真人短句 44/48 改答，關掉 26–27 降到 1/48，只開回這兩層 44/48 |
+
+| v215 | [rate_handoff](v215_20261214_rate_handoff/README.md) | v182/v213 | 完成 | 語速 36/42 改答，原版前文替換 26–27 層後 0/42，只開回這兩層 33/42 |
+
+| v216 | [head_screen](v216_20261214_head_screen/README.md) | v213 | 完成開發篩查 | 開發選定 (26,0)、(27,1)、(26,5)、(27,7)，由 v217 驗證 |
+
+| v217 | [head_validation](v217_20261214_head_validation/README.md) | v216 | 完成 | 54 個留出雙對排列，只恢復入選四頭 31，匹配四頭 2；移除入選四頭降至 14 |
+
+| v218 | [feature_selection](v218_20261214_feature_selection/README.md) | v215 | 完成 | 音高反轉比語速反轉多 .2059 有向分差，僅開 26–27 仍有 .2104。語速乾淨 19/32，診斷性呈相反方向。 |
+
+下一個實驗版本從 v219 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

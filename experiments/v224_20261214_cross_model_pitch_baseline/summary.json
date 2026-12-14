@@ -1,0 +1,68 @@
+{
+  "omni_reference": {
+    "-500": {
+      "sources_correct": 24,
+      "sources": 32,
+      "mean_signed_margin": 0.1661382019519806,
+      "pooled_sources_correct": 24,
+      "forced_letter_correct": 89,
+      "top_correct": 89,
+      "top_ab": 128,
+      "n": 128
+    },
+    "500": {
+      "sources_correct": 26,
+      "sources": 32,
+      "mean_signed_margin": 0.17014266550540924,
+      "pooled_sources_correct": 26,
+      "forced_letter_correct": 81,
+      "top_correct": 81,
+      "top_ab": 128,
+      "n": 128
+    }
+  },
+  "qwen2_audio": {
+    "-500": {
+      "sources_correct": 14,
+      "sources": 32,
+      "mean_signed_margin": 0.00244140625,
+      "pooled_sources_correct": 15,
+      "forced_letter_correct": 64,
+      "top_correct": 64,
+      "top_ab": 128,
+      "n": 128
+    },
+    "500": {
+      "sources_correct": 13,
+      "sources": 32,
+      "mean_signed_margin": 0.0048828125,
+      "pooled_sources_correct": 15,
+      "forced_letter_correct": 64,
+      "top_correct": 64,
+      "top_ab": 128,
+      "n": 128
+    }
+  },
+  "voxtral": {
+    "-500": {
+      "sources_correct": 5,
+      "sources": 32,
+      "mean_signed_margin": -0.0576171875,
+      "pooled_sources_correct": 8,
+      "forced_letter_correct": 63,
+      "top_correct": 63,
+      "top_ab": 128,
+      "n": 128
+    },
+    "500": {
+      "sources_correct": 7,
+      "sources": 32,
+      "mean_signed_margin": -0.04296875,
+      "pooled_sources_correct": 9,
+      "forced_letter_correct": 64,
+      "top_correct": 64,
+      "top_ab": 128,
+      "n": 128
+    }
+  }
+}

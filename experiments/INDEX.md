@@ -298,4 +298,6 @@
 
 | v223 | [mapping_before_question](v223_20261214_mapping_before_question/README.md) | v219 | 完成 | 音高乾淨 27/32 降到 18/32，M 效應 RMS .1736 降到 .0247，加法與較強單路 RMSE 相近。 |
 
-下一個實驗版本從 v224 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v224 | [cross_model_pitch_baseline](v224_20261214_cross_model_pitch_baseline/README.md) | v209/v223 | 完成 | 各 256 排列。Qwen2-Audio 128/256、Voxtral 127/256，均未達聲學門檻。 |
+
+下一個實驗版本從 v225 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

@@ -292,4 +292,10 @@
 
 | v220 | [head_transfer](v220_20261214_head_transfer/README.md) | v214/v215/v217 | 完成 | 固定同四頭恢復語速 24/42、短句音高 24/48，低分匹配頭為 2/42、0/48。 |
 
-下一個實驗版本從 v221 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v221 | [numeric_answer_tokens](v221_20261214_numeric_answer_tokens/README.md) | v220 | 完成 | 1/2 乾淨兩方向 24/32、23/32。同四頭恢復 23/38，低分配對 0/38。 |
+
+| v222 | [head_feature_selection](v222_20261214_head_feature_selection/README.md) | v217/v218 | 完成 | 四個入選頭恢復音高全頭選擇性分差的 66%；優於四組等量同層隨機對照。 |
+
+| v223 | [mapping_before_question](v223_20261214_mapping_before_question/README.md) | v219 | 完成 | 音高乾淨 27/32 降到 18/32，M 效應 RMS .1736 降到 .0247，加法與較強單路 RMSE 相近。 |
+
+下一個實驗版本從 v224 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

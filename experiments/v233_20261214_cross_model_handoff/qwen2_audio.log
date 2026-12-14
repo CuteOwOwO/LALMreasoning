@@ -1,0 +1,23 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:00<00:00, 36.85it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 45.80it/s]
+qwen2_audio dev 0 3.1
+qwen2_audio dev 1 2.48
+qwen2_audio dev 2 2.43
+qwen2_audio dev 3 2.45
+qwen2_audio dev 4 2.42
+qwen2_audio dev 5 2.41
+qwen2_audio heldout 0 2.11
+qwen2_audio heldout 1 2.1
+qwen2_audio heldout 2 2.11
+qwen2_audio heldout 3 2.12
+qwen2_audio heldout 4 2.13
+qwen2_audio heldout 5 2.12
+qwen2_audio heldout 6 2.12
+qwen2_audio heldout 7 2.1
+qwen2_audio heldout 8 2.11
+qwen2_audio heldout 9 2.11
+qwen2_audio heldout 10 2.11
+qwen2_audio heldout 11 2.14
+qwen2_audio heldout 12 2.16
+qwen2_audio heldout 13 2.13
+qwen2_audio heldout 14 2.12
+qwen2_audio heldout 15 2.12

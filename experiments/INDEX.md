@@ -314,4 +314,8 @@
 
 | v231 | [af3_isolated_baseline](v231_20261214_af3_isolated_baseline/README.md) | v225 | 完成更正 | AF3 逐字稿正控制 62/64，音高 136/256；標準分差正方向 20/32、18/32，未過門檻。 |
 
-下一個實驗版本從 v232 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v232 | [omni_matched_word_routing](v232_20261214_omni_matched_word_routing/README.md) | v228/v230 | 完成 | 同題 Omni 仍選中 19–23 層；末尾直接 0/64、前文 19/64 改答。 |
+
+| v233 | [cross_model_handoff](v233_20261214_cross_model_handoff/README.md) | v228/v230/v232 | 完成 | Omni、Voxtral、Qwen2-Audio、AF3 的四層恢復比分別 92.7%、89.3%、52.8%、70.3%。 |
+
+下一個實驗版本從 v234 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

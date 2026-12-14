@@ -1,0 +1,77 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  7.44it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 16.92it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+dev 0 2.44
+dev 1 2.07
+dev 2 2.07
+dev 3 2.08
+dev 4 2.09
+dev 5 2.09
+dev 6 2.07
+dev 7 2.06
+dev 8 2.07
+dev 9 2.07
+dev 10 2.07
+dev 11 2.07
+dev 12 2.07
+dev 13 2.08
+dev 14 2.08
+dev 15 2.08
+dev 16 2.09
+dev 17 2.09
+dev 18 2.09
+dev 19 2.09
+dev 20 2.09
+dev 21 2.09
+dev 22 2.09
+dev 23 2.09
+dev 24 2.53
+dev 25 2.09
+dev 26 2.09
+dev 27 2.09
+dev 28 2.09
+dev 29 2.1
+dev 30 2.09
+dev 31 2.09
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v212_20261214_pitch_text_handoff/measure.py", line 119, in <module>
+    main()
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v212_20261214_pitch_text_handoff/measure.py", line 86, in main
+    data = base.prepare(study, heldout_items[2*batch:2*batch+2])
+  File "/home/i_Angus/angus_LALM/experiments/v188_20261214_pitch_kv_switch/measure.py", line 69, in prepare
+    emb, pos = study.cache(*(waves[name] for name in names), v182.TEST["pitch"], mapping)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v182_20261213_identical_speech/run.py", line 97, in cache
+    native = self.net(**inp, use_cache=False).logits[0, -1, self.ids].float()
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/transformers/models/qwen2_5_omni/modeling_qwen2_5_omni.py", line 1901, in forward
+    audio_features = self.get_audio_features(
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/transformers/models/qwen2_5_omni/modeling_qwen2_5_omni.py", line 1747, in get_audio_features
+    audio_outputs = self.audio_tower(
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/transformers/models/qwen2_5_omni/modeling_qwen2_5_omni.py", line 809, in forward
+    layer_outputs = encoder_layer(
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/transformers/modeling_layers.py", line 94, in __call__
+    return super().__call__(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/transformers/models/qwen2_5_omni/modeling_qwen2_5_omni.py", line 660, in forward
+    hidden_states = self.self_attn(
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1773, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1784, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/transformers/models/qwen2_5_omni/modeling_qwen2_5_omni.py", line 605, in forward
+    attn_output, _ = attention_interface(
+TypeError: TextHandoff.attention() missing 1 required positional argument: 'mask'

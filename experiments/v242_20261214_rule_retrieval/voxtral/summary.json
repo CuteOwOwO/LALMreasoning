@@ -1,0 +1,46 @@
+{
+  "q_first": {
+    "label_for_first": {
+      "correct": 62,
+      "total": 128,
+      "top": {
+        "A": 72,
+        "B": 55,
+        "The": 1
+      }
+    },
+    "position_for_A": {
+      "correct": 71,
+      "total": 128,
+      "top": {
+        "first": 25,
+        "None": 42,
+        "second": 61
+      }
+    },
+    "both_rule_queries_and_recognition_correct": 36,
+    "still_wrong_original_answer": 11
+  },
+  "m_first": {
+    "label_for_first": {
+      "correct": 71,
+      "total": 128,
+      "top": {
+        "A": 91,
+        "B": 24,
+        "The": 13
+      }
+    },
+    "position_for_A": {
+      "correct": 26,
+      "total": 128,
+      "top": {
+        "first": 9,
+        "None": 96,
+        "second": 23
+      }
+    },
+    "both_rule_queries_and_recognition_correct": 20,
+    "still_wrong_original_answer": 7
+  }
+}

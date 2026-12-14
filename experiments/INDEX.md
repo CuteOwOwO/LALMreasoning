@@ -330,8 +330,20 @@
 
 | v239 | [acoustic_rule_controls](v239_20261214_acoustic_rule_controls/README.md) | v238 | 完成 | 直接辨識 63/64；輸入逐字稿時問句先 128/128、規則先 69/128。規則查詢有格式混淆。 |
 
-| v240 | [new_speaker_rule_order](v240_20261214_new_speaker_rule_order/README.md) | v238/v239 | 執行中 | 新的 32 位來源說話者，同聲線成對。 |
+| v240 | [new_speaker_rule_order](v240_20261214_new_speaker_rule_order/README.md) | v238/v239 | 執行中 | 新的 32 位來源說話者，同聲線成對；Voxtral 與 Omni 原句已重現。 |
 
 | v241 | [rule_reminder](v241_20261214_rule_reminder/README.md) | v238 | 完成 | 規則置前，末尾重複規則 83/128、等長無關句 62/128；雙候選規則方向未完全恢復。 |
 
-下一個實驗版本從 v242 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v242 | [rule_retrieval](v242_20261214_rule_retrieval/README.md) | v239/v241 | 完成 | 改用字母與自然順位查詢，規則仍未能穩定獨立提取。 |
+
+| v243 | [rule_causal_readout](v243_20261214_rule_causal_readout/README.md) | v241 | 執行中 | 在最後位置交換無關錄音供體的末尾規則 K/V。 |
+
+| v244 | [candidate_audio_conflict](v244_20261214_candidate_audio_conflict/README.md) | v235/v238 | 設計 | 兩候選分別取得相反聲音。 |
+
+| v245 | [candidate_evidence_strength](v245_20261214_candidate_evidence_strength/README.md) | v244 | 設計 | 兩路獨立掃五級強度。 |
+
+| v246 | [normalized_head_handoff](v246_20261214_normalized_head_handoff/README.md) | v234/v237 | 設計 | 同比例頭數及 Omni、Qwen2-Audio 的第二階段 Q/M。 |
+
+| v247 | [omni7b_checks](v247_20261214_omni7b_checks/README.md) | v224/v238 | 權重準備 | 官方日誌與 Thinker 子模型，音高與詞句基線。 |
+
+下一個實驗版本從 v248 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

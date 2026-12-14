@@ -348,4 +348,12 @@
 
 | v248 | [four_way_rule](v248_20261214_four_way_rule/README.md) | v240/v247 | 完成 | 四選一的指定字母優勢在兩 Omni 音訊先導通過，持續答錯的子集效果偏弱。 |
 
-下一個實驗版本從 v249 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v249 | [four_way_holdout](v249_20261214_four_way_holdout/README.md) | v248 | 進行中 | 兩個 Omni 的 19 人驗證完成，外部模型仍在跑。 |
+
+| v250 | [rule_logit_amplification](v250_20261214_rule_logit_amplification/README.md) | v248/v249 | 完成 | 部分中性模板下增強規則能改善重映射，效果受模板與原映射退步影響。 |
+
+| v251 | acoustic_strength | v248/v249 | 進行中 | 聲學強度控制。 |
+| v252 | rule_head_amplification | v234/v249 | 已設計 | 用預選聲學頭做規則干預。 |
+| v253 | answer_label_order | v249 | 已設計 | 更換作答字母與列舉順序。 |
+
+下一個實驗版本從 v254 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

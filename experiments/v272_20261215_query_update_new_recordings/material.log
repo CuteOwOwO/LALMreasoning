@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v272_20261215_query_update_new_recordings/material.py", line 65, in <module>
+    main(parser.parse_args().archive)
+  File "/home/i_Angus/angus_LALM/experiments/v272_20261215_query_update_new_recordings/material.py", line 28, in main
+    archive_hash = file_hash(archive)
+  File "/home/i_Angus/angus_LALM/experiments/v272_20261215_query_update_new_recordings/material.py", line 22, in file_hash
+    return hashlib.file_digest(file, "sha256").hexdigest()
+AttributeError: module 'hashlib' has no attribute 'file_digest'

@@ -1,0 +1,585 @@
+{
+  "archive": "test-other-mapping.tar.gz",
+  "archive_sha": "d09c181bba5cf717b3dee7d4d592af11a3ee3a09e08ae025c5506f6ebe961c29",
+  "source_manifest_sha": "25bd646b750917cb1cda54b5736fa767ab80d9f1412b7990458e39c59955a20f",
+  "code_sha": "404f08bf5e25b6966d3465cbb01967d4281f754f80f150fe9e8d6ab0a031d80b",
+  "soundfile": "0.14.0",
+  "items": [
+    {
+      "speaker": "367",
+      "source": "367-130732-0000",
+      "transcript": "LOBSTERS AND LOBSTERS",
+      "origin_sha": "8c9bf0b86619f96f0f74f6709f55ca734ce82e5dcae0a5a5ef728f691582fa6a",
+      "archive_member": "LibriSpeech/test-other/367/130732/367-130732-0000.flac",
+      "n_samples": 37840,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "367-130732-0000.wav",
+              "sha": "21e2d3b8132271ae77cbbf8faba565702433674bf8ffbb0287ac60c5e7507177"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "533",
+      "source": "533-1066-0000",
+      "transcript": "WHEN CHURCHYARDS YAWN",
+      "origin_sha": "3419f3acf0f8f4ef059bcd610b0d3e11b599d78e6954ba68feb17e2f40b8bacd",
+      "archive_member": "LibriSpeech/test-other/533/1066/533-1066-0000.flac",
+      "n_samples": 40800,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "533-1066-0000.wav",
+              "sha": "7fd090b668455c1d88ef452ab2db3d4d661e3e32423cad6678ffcb93df6f233e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1688",
+      "source": "1688-142285-0002",
+      "transcript": "YOU DON'T MEAN THAT YOU THOUGHT ME SO SILLY",
+      "origin_sha": "fe137c8c67227afcbd53978b2dc99d2220c0c1197d2a460cc66bf41f24408282",
+      "archive_member": "LibriSpeech/test-other/1688/142285/1688-142285-0002.flac",
+      "n_samples": 45360,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1688-142285-0002.wav",
+              "sha": "de11909b4f615d8ba1afb416ab27684e69a8ac5f75e081d2018a96c9cee852ff"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "1998",
+      "source": "1998-15444-0007",
+      "transcript": "THE BEST EMETIC IS THAT WHICH IS AT HAND",
+      "origin_sha": "8660d1924f0532c9e4a147acef48476d059d1e165d4d01f22e0d9967dbd3b241",
+      "archive_member": "LibriSpeech/test-other/1998/15444/1998-15444-0007.flac",
+      "n_samples": 50720,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "1998-15444-0007.wav",
+              "sha": "d9b0f9ea8062adbc771f9060ae5ca669e79ec7b584a61fb4a1a4236613ce7e3f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2033",
+      "source": "2033-164914-0012",
+      "transcript": "RETURN QUICKLY AND LINGER NOT",
+      "origin_sha": "9334db667d7063d74e1720c479bf10edb28f9ce92b602c449b373a9f655651e2",
+      "archive_member": "LibriSpeech/test-other/2033/164914/2033-164914-0012.flac",
+      "n_samples": 50080,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2033-164914-0012.wav",
+              "sha": "fd4a1084477bf01d645c212a1c29267552d41d79efb587aaef148d63b09ad219"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2414",
+      "source": "2414-128291-0000",
+      "transcript": "WHAT HATH HAPPENED UNTO ME",
+      "origin_sha": "875470bf5877f8ebee3b48487311619940d24fb1ac0a7731fb25deb5e1c49086",
+      "archive_member": "LibriSpeech/test-other/2414/128291/2414-128291-0000.flac",
+      "n_samples": 46560,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2414-128291-0000.wav",
+              "sha": "db3bbc7f3203bdbb7267c61b92e1ee6e9ce844c9551343f0cad5bd21442c5ef2"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "2609",
+      "source": "2609-156975-0014",
+      "transcript": "THE MAKING OF A LOYAL PATRIOT",
+      "origin_sha": "056cb57c91bb1b8755ece56eb9cbacfd0ef9a2128c52e9af2d92e1d1493a5181",
+      "archive_member": "LibriSpeech/test-other/2609/156975/2609-156975-0014.flac",
+      "n_samples": 48240,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "2609-156975-0014.wav",
+              "sha": "8d21bfb08d7a61727939a58d9baacc6025e63fa7ec7f9c042cdb5d88ecd43364"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3005",
+      "source": "3005-163389-0004",
+      "transcript": "THE AVERAGE MAN'S A COWARD",
+      "origin_sha": "59b4254268cb6c59b4df202bf03abd4f2dde6680a2383323e9ad6794e2ee99e3",
+      "archive_member": "LibriSpeech/test-other/3005/163389/3005-163389-0004.flac",
+      "n_samples": 39520,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3005-163389-0004.wav",
+              "sha": "8a52df006150c25535b17ada745b69b023a0bc3692fa5960724f39c27fdd4024"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3080",
+      "source": "3080-5032-0010",
+      "transcript": "I THINK MY YOUNGEST BROTHER COMES DOWN WITH HIM",
+      "origin_sha": "50c6fcadacd5b63c265e2256e96ebd6489103899643446ee505fe54bf39e3965",
+      "archive_member": "LibriSpeech/test-other/3080/5032/3080-5032-0010.flac",
+      "n_samples": 47680,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3080-5032-0010.wav",
+              "sha": "a50d4e2ec70aef76dd7079e122b6d17f14d12353d6d987d90efb2be3b9e388c4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3331",
+      "source": "3331-159605-0001",
+      "transcript": "THE MORE PROPOSALS THE MORE CREDIT",
+      "origin_sha": "0b39f331c401c326fe9ff54b04f7a6a81fe0dc57e1741b088940c4097d8cf23d",
+      "archive_member": "LibriSpeech/test-other/3331/159605/3331-159605-0001.flac",
+      "n_samples": 49520,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3331-159605-0001.wav",
+              "sha": "a92471267be377ad627886934a6827c01e944264c97319c4121d0435937880c4"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3528",
+      "source": "3528-168656-0006",
+      "transcript": "SHE WOULD NOT SHOW THIS OBJECT TO ANYONE",
+      "origin_sha": "47301cac3d2f4b2e7fd7c1b42aebe49050ba22861aef4ead4e258ab38ee061b0",
+      "archive_member": "LibriSpeech/test-other/3528/168656/3528-168656-0006.flac",
+      "n_samples": 40160,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3528-168656-0006.wav",
+              "sha": "01f79b5414509854d807b2077acd34e16209cf80e3183dad892a23bc4afaac03"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3538",
+      "source": "3538-142836-0008",
+      "transcript": "FOURTEEN NINETY NINE",
+      "origin_sha": "6e33513b0c21242750d98b21d26906192dc163e0830d66718921b7f1fe2cdadb",
+      "archive_member": "LibriSpeech/test-other/3538/142836/3538-142836-0008.flac",
+      "n_samples": 35360,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3538-142836-0008.wav",
+              "sha": "3327030f89bab1f2087e33090f4636ef518fe0144ac1e243f37ecbe265775463"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3764",
+      "source": "3764-168670-0001",
+      "transcript": "COSETTE HAD WAKED UP",
+      "origin_sha": "621c13336a710cfd308135b7c88735a1ae047b0ab289b1aa14ba1b98c21e6cf2",
+      "archive_member": "LibriSpeech/test-other/3764/168670/3764-168670-0001.flac",
+      "n_samples": 34079,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3764-168670-0001.wav",
+              "sha": "31e916c9843d41b5a4acb6b8bae6e18db16d7f334ca176dcf18c94f57397561e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "3997",
+      "source": "3997-180294-0013",
+      "transcript": "THEY KNOW NOT WHAT PROOF TO GIVE",
+      "origin_sha": "6aa6d8d0368b6954d8f3650a90b277e561d3afb3e40a6106873c673aa6b548bf",
+      "archive_member": "LibriSpeech/test-other/3997/180294/3997-180294-0013.flac",
+      "n_samples": 46000,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "3997-180294-0013.wav",
+              "sha": "70eae56c32cb005766ef2836a43e73ffe8656ca8a5631f264979e8c4ae1079cd"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4198",
+      "source": "4198-12259-0002",
+      "transcript": "A CESSATION AND TRUCE WITH THIRST",
+      "origin_sha": "c2de18cc1cbeaa0fa7032744a90946c02e81a85b9b45608e9cc7abb9afb6fa33",
+      "archive_member": "LibriSpeech/test-other/4198/12259/4198-12259-0002.flac",
+      "n_samples": 47680,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4198-12259-0002.wav",
+              "sha": "7fc8931f1a0d8ef55c43a0864452bc4adc92309ec18f8464fa3f0a966593d1c9"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4294",
+      "source": "4294-14317-0010",
+      "transcript": "GIORGIO CAME FOR THEM HIMSELF",
+      "origin_sha": "434d1304cb860c8d6e6437f499e183443a5c1a116b666aea19cf3ccee1782fdb",
+      "archive_member": "LibriSpeech/test-other/4294/14317/4294-14317-0010.flac",
+      "n_samples": 37120,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4294-14317-0010.wav",
+              "sha": "42542e66a623df1a741fd5c13d31c3db95343dfae130428c691124b236ccffdb"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4350",
+      "source": "4350-10919-0001",
+      "transcript": "BEFORE HER HE DECIDED TO SCATTER HIS PEARLS",
+      "origin_sha": "e07ff0d2f8f71443239626e9f5ac85b427e986c471d3db1991134b11242113dd",
+      "archive_member": "LibriSpeech/test-other/4350/10919/4350-10919-0001.flac",
+      "n_samples": 46401,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4350-10919-0001.wav",
+              "sha": "401f9977a4633dd0e258a9282edc66e2526b82042bd2940eb084b7370f4f7ef3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "4852",
+      "source": "4852-28311-0000",
+      "transcript": "SAY YOU KNOW SUMTHIN",
+      "origin_sha": "c82b1186f8e39054de243e2f8c4fae8a02bcf93d067b004d3edf7695f02b6e93",
+      "archive_member": "LibriSpeech/test-other/4852/28311/4852-28311-0000.flac",
+      "n_samples": 32400,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "4852-28311-0000.wav",
+              "sha": "de51e9372430ba00984f2c7f9cb8054f6944246b4d3848721849607185b58197"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "5442",
+      "source": "5442-32873-0002",
+      "transcript": "A SLAVE ONLY THINK A SLAVE",
+      "origin_sha": "bdbb916c231f99bd0d11180872ca26e8e186a5cbf89c9254d37a4bd39e7dbc9c",
+      "archive_member": "LibriSpeech/test-other/5442/32873/5442-32873-0002.flac",
+      "n_samples": 47440,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5442-32873-0002.wav",
+              "sha": "70a8f1331f62eea6889be1c6d3912f9dd63c660c5e15c249914e5c6fb0f7fc3e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "5484",
+      "source": "5484-24317-0026",
+      "transcript": "HERMON LISTENED TO THE PAIR IN SILENCE",
+      "origin_sha": "5669b1048710cf50c5e008d7123cc6500a296c3048d4234f9eb765a7eed679bd",
+      "archive_member": "LibriSpeech/test-other/5484/24317/5484-24317-0026.flac",
+      "n_samples": 47360,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5484-24317-0026.wav",
+              "sha": "cfa5e7a29966b94c407c93853a4ce1f8c74cfadab588516b1baa5cc3634f3194"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "5764",
+      "source": "5764-299665-0031",
+      "transcript": "IT IS A RESULT",
+      "origin_sha": "13a3c007339f5562d28ea461b20dcd6a99db8e6748f5655d85ef5e9d64d2552f",
+      "archive_member": "LibriSpeech/test-other/5764/299665/5764-299665-0031.flac",
+      "n_samples": 35680,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "5764-299665-0031.wav",
+              "sha": "58e4dfab8eb56afc36e871055af30826b87bd92445f4890816b87b580345528f"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "6070",
+      "source": "6070-63485-0015",
+      "transcript": "IN THE PLAIN OF SAINT DENIS",
+      "origin_sha": "607016bb636bf17eca66e1439463996489bd2add61c9c83dd9c63b048cb9b232",
+      "archive_member": "LibriSpeech/test-other/6070/63485/6070-63485-0015.flac",
+      "n_samples": 34080,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6070-63485-0015.wav",
+              "sha": "b0230400bf3f3d3507e242f9959f7a6e22fcc9d9ebfd5e3453033de411ef3df6"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "6128",
+      "source": "6128-63240-0002",
+      "transcript": "SHE IS WILLING TO RISK THAT",
+      "origin_sha": "fb851db9d34e278d259b755c9ba6b4f7e9686e24e775147b1fa438dcbd48dd83",
+      "archive_member": "LibriSpeech/test-other/6128/63240/6128-63240-0002.flac",
+      "n_samples": 38160,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6128-63240-0002.wav",
+              "sha": "b2a64dac340000a3e44419dd870d4144efe2991992a5d7225427b69108512728"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "6432",
+      "source": "6432-63722-0003",
+      "transcript": "GET READY SHAG YES SAH COLONEL",
+      "origin_sha": "c70a4ea556ee7b450e8b483bfa1bc268e80b6d24cb609df5db47a96e48d8d012",
+      "archive_member": "LibriSpeech/test-other/6432/63722/6432-63722-0003.flac",
+      "n_samples": 50160,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6432-63722-0003.wav",
+              "sha": "e7e4885da0d6bd20c15d88f5810e261e055dbf4844c3e7f7ab7e7bb3cb7aa073"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "6938",
+      "source": "6938-70848-0013",
+      "transcript": "DOWN WITH HIM THEY SHRIEKED",
+      "origin_sha": "ca3ed4cefbff9256ff1b38f28851462444007e9251eb2de2399ecb5b184b3d54",
+      "archive_member": "LibriSpeech/test-other/6938/70848/6938-70848-0013.flac",
+      "n_samples": 36400,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "6938-70848-0013.wav",
+              "sha": "64b7c9763d14bc37b8346566401044c926cf989424684a575c2cf15c49686a26"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "7018",
+      "source": "7018-75789-0000",
+      "transcript": "WHEN IT WAS THE FIVE HUNDRED AND SIXTY FIRST NIGHT",
+      "origin_sha": "eb367858bd566560498c6984f4253d1e52d967336f3f0bc5b9b86ad15694be88",
+      "archive_member": "LibriSpeech/test-other/7018/75789/7018-75789-0000.flac",
+      "n_samples": 49840,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7018-75789-0000.wav",
+              "sha": "7d49896b3bdf0d372b72e13db35b1b4eb872699cd140b7c371f8caf0409f7239"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "7105",
+      "source": "7105-2330-0017",
+      "transcript": "HE EXCLAIMED WON'T GO",
+      "origin_sha": "1280f60fba8458ce7acd67c2657ddac11a4eec4d7ee792b69353f29581105173",
+      "archive_member": "LibriSpeech/test-other/7105/2330/7105-2330-0017.flac",
+      "n_samples": 41200,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7105-2330-0017.wav",
+              "sha": "c1c37c581c5b6de2e098008e5c3b21a1779d03fe0c5546132d27d0fdd9149fd0"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "7902",
+      "source": "7902-96591-0001",
+      "transcript": "DON'T CRY HE SAID I WAS OBLIGED TO COME",
+      "origin_sha": "a913dc6e2dffec7eeeba01ac3007bf57ab61132000c51b0a721fd7707c90e41c",
+      "archive_member": "LibriSpeech/test-other/7902/96591/7902-96591-0001.flac",
+      "n_samples": 40160,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7902-96591-0001.wav",
+              "sha": "f52ef3ebe420e6d5a9577f0cad5104f1664281095ca39286bc4ebfe750ff98ee"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "7975",
+      "source": "7975-280057-0003",
+      "transcript": "I CANNOT REMEMBER WHEN I DID NOT KNOW HOW TO SHOOT",
+      "origin_sha": "416cb9d6ba459def43a61d0fd5ef9d976eadffda9cc32b66ba04dea32b49c918",
+      "archive_member": "LibriSpeech/test-other/7975/280057/7975-280057-0003.flac",
+      "n_samples": 44640,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "7975-280057-0003.wav",
+              "sha": "50b21ed970a1cd69d49ebd8dd93b8a22b16baf39fee82ab8f73298edb276e60e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "8131",
+      "source": "8131-117016-0008",
+      "transcript": "THE PRESSURE WAS ENOUGH TO GET THEM FOR HIM",
+      "origin_sha": "049d93d40ed14314a23262035492805944466c2a532efa9c2fb9ac2c3905cf0b",
+      "archive_member": "LibriSpeech/test-other/8131/117016/8131-117016-0008.flac",
+      "n_samples": 43520,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8131-117016-0008.wav",
+              "sha": "0ee36f0612f4cdb964db5cf457ab22195f4137c97dd6f11423e1171f12dabca3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "8188",
+      "source": "8188-269288-0003",
+      "transcript": "SHE HAD NO IDEA OF ALLOWING HERSELF TO BREAK DOWN",
+      "origin_sha": "3395b22802adbc43a4a612e3c90aecfc7d6962ca992f141ea17db31c995e7bf5",
+      "archive_member": "LibriSpeech/test-other/8188/269288/8188-269288-0003.flac",
+      "n_samples": 50240,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8188-269288-0003.wav",
+              "sha": "6b21098acaba58ace748d1460ed61a5609901b6d13179ba91b74636b49de3d57"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "speaker": "8280",
+      "source": "8280-266249-0008",
+      "transcript": "DO YOU SON WAS THE SMILING REJOINDER",
+      "origin_sha": "068f375856062a4d48d2b1909b2cc1d21a8280f403d36326b054fdeff18bf24e",
+      "archive_member": "LibriSpeech/test-other/8280/266249/8280-266249-0008.flac",
+      "n_samples": 50960,
+      "bank": {
+        "0": {
+          "wav": [
+            {
+              "file": "8280-266249-0008.wav",
+              "sha": "232799c102305287a7eaf568dcbe2349eb1221651ae49e3d673a501a45e6416a"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

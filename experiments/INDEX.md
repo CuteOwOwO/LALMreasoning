@@ -378,6 +378,7 @@
 | v270 | [direct_audio_with_neutral_text](v270_20261215_direct_audio_with_neutral_text/README.md) | v265/v261 | 完成 | 固定近等音高前文仍維持作答格式，直接換音只移動 .0038 分差。 |
 
 | v271 | [cross_model_query_update](v271_20261215_cross_model_query_update/README.md) | v267/v269 | 完成 | 三模型逐字稿均 K-only 強，V 效應對後續 Q 的依賴為 4%／23%／42%，Qwen 約半數 KV 位移在主要窗後。 |
+| v272 | [query_update_new_recordings](v272_20261215_query_update_new_recordings/README.md) | v271/v268 | 完成留出複驗 | 預封存少量掃窗三模型命中最佳窗，跨模型 V→Q 配對 2/3，Qwen 的依賴跨到窗外。 |
 | v273 | [candidate_key_roles](v273_20261215_candidate_key_roles/README.md) | v246/v267/v271 | 完成 | 固定 W 中候選行 K 恢復 90–98% 前文 K 效應，固定原 Q 仍能改答。 |
 
-下一個實驗版本從 v272 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+下一個實驗版本從 v274 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

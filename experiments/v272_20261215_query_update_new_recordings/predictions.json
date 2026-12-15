@@ -1,0 +1,153 @@
+{
+  "predictions": {
+    "omni": {
+      "four_start": {
+        "normalized_depth": 18,
+        "functional": 24,
+        "target_singles": 26,
+        "budgeted": 26
+      },
+      "budgeted_tested": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        32
+      ],
+      "possible_four_windows": 33,
+      "v_q_pair": {
+        "cross_model": [
+          26,
+          27
+        ],
+        "target": [
+          26,
+          27
+        ],
+        "cross_model_extended": [
+          26,
+          27
+        ],
+        "target_extended": [
+          26,
+          27
+        ]
+      },
+      "q_window_expected_direction": "positive",
+      "discovery_best_four_start": 26
+    },
+    "voxtral": {
+      "four_start": {
+        "normalized_depth": 18,
+        "functional": 14,
+        "target_singles": 15,
+        "budgeted": 15
+      },
+      "budgeted_tested": [
+        0,
+        4,
+        8,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "possible_four_windows": 27,
+      "v_q_pair": {
+        "cross_model": [
+          16,
+          17
+        ],
+        "target": [
+          16,
+          17
+        ],
+        "cross_model_extended": [
+          16,
+          17
+        ],
+        "target_extended": [
+          16,
+          17
+        ]
+      },
+      "q_window_expected_direction": "positive",
+      "discovery_best_four_start": 15
+    },
+    "qwen2_audio": {
+      "four_start": {
+        "normalized_depth": 19,
+        "functional": 16,
+        "target_singles": 28,
+        "budgeted": 16
+      },
+      "budgeted_tested": [
+        0,
+        4,
+        8,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        24,
+        26,
+        27,
+        28
+      ],
+      "possible_four_windows": 29,
+      "v_q_pair": {
+        "cross_model": [
+          18,
+          19
+        ],
+        "target": [
+          17,
+          19
+        ],
+        "cross_model_extended": [
+          18,
+          19
+        ],
+        "target_extended": [
+          19,
+          21
+        ]
+      },
+      "q_window_expected_direction": "positive",
+      "discovery_best_four_start": 16
+    }
+  },
+  "sealed_at": "2026-12-15T13:14:37.741001+08:00",
+  "discovery_sha": {
+    "omni": "f722fda63df3b75f691386e02712ba2ffe39bfb4e10c56a0520705adc819874b",
+    "voxtral": "04ccf85ddaa5cd96f20324e61f7e08ceb70c7ea4d1e439206bbbbe95051a72a6",
+    "qwen2_audio": "e2aab5428f49a4cb3cbc412f13af09512ff3ef21fe65df2c2ebe35bce9e8f70d"
+  },
+  "material_sha": "c0cea4b3ea30f38ebf2d166a3b48d07e9e878000a6bebdee72f7e362e7a9888e",
+  "plan_sha": "e6700f0498d3b4e68c365136c5706505236d1ac862d6ea3df697a0417b61455f",
+  "analysis_sha": "731b9a1e4234cbd92674978c5a902acebe20645d1398f0ad620468a5a909c4e3",
+  "inference_sha": "d4157d33fb364b97eeb90e36cd4d4f1408ae0da11f71c7de3c0be835c87ab28e",
+  "selector_sha": "1cbcc1af1df92bae7130ff0740208a7111748153d6dcc57262acfde958de9999"
+}

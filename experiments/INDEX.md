@@ -377,4 +377,6 @@
 | v269 | [query_update_between_layers](v269_20261215_query_update_between_layers/README.md) | v263 | 完成 | L26 V 的效果依賴 L27 Q 更新；只換 L27 K 也能獨立改答。 |
 | v270 | [direct_audio_with_neutral_text](v270_20261215_direct_audio_with_neutral_text/README.md) | v265/v261 | 完成 | 固定近等音高前文仍維持作答格式，直接換音只移動 .0038 分差。 |
 
-下一個實驗版本從 v271 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v271 | [cross_model_query_update](v271_20261215_cross_model_query_update/README.md) | v267/v269 | 完成 | 三模型逐字稿均 K-only 強，V 效應對後續 Q 的依賴為 4%／23%／42%，Qwen 約半數 KV 位移在主要窗後。 |
+
+下一個實驗版本從 v272 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

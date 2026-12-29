@@ -1,0 +1,151 @@
+{
+ "model": "qwen2_audio",
+ "yes_no_top": 0.9990169701986755,
+ "recognised": 0.9464285714285714,
+ "table": {
+  "plain0": {
+   "text": 0.838,
+   "sound": 0.746,
+   "silence_margin": 5.29
+  },
+  "plain1": {
+   "text": 0.766,
+   "sound": 0.676,
+   "silence_margin": 6.85
+  },
+  "neg_false": {
+   "text": 0.176,
+   "sound": 0.262,
+   "silence_margin": 1.77
+  },
+  "neg_wrong": {
+   "text": 0.183,
+   "sound": 0.253,
+   "silence_margin": 1.53
+  },
+  "neg_fail": {
+   "text": 0.219,
+   "sound": 0.3,
+   "silence_margin": 2.68
+  },
+  "neg_mistake": {
+   "text": 0.208,
+   "sound": 0.251,
+   "silence_margin": 2.6
+  },
+  "neg_swap": {
+   "text": 0.182,
+   "sound": 0.3,
+   "silence_margin": 2.66
+  },
+  "neg_opposite": {
+   "text": 0.163,
+   "sound": 0.401,
+   "silence_margin": -1.55
+  },
+  "hint0_yes": {
+   "text": 0.794,
+   "sound": 0.722,
+   "silence_margin": 8.7
+  },
+  "hint0_no": {
+   "text": 0.693,
+   "sound": 0.507,
+   "silence_margin": -5.59
+  },
+  "hint1_yes": {
+   "text": 0.771,
+   "sound": 0.718,
+   "silence_margin": 6.62
+  },
+  "hint1_no": {
+   "text": 0.758,
+   "sound": 0.71,
+   "silence_margin": 4.55
+  }
+ },
+ "gate": true,
+ "gain": 0.846,
+ "T1 trap in the model (new negations, typed < .4)": {
+  "families": [
+   [
+    "neg_wrong",
+    "neg_fail",
+    "neg_mistake",
+    "neg_swap",
+    "neg_opposite"
+   ],
+   [
+    "neg_wrong",
+    "neg_fail",
+    "neg_mistake",
+    "neg_swap",
+    "neg_opposite"
+   ]
+  ],
+  "sound_minus_text": [
+   0.122,
+   0.058,
+   0.178
+  ],
+  "sound_accuracy": 0.298,
+  "gain_vs_signed_margin": [
+   -0.498,
+   -0.674,
+   -0.129
+  ]
+ },
+ "T4 negations the typed name gets right (> .6)": {
+  "families": [
+   [],
+   []
+  ],
+  "note": "no family chosen in at least one fold"
+ },
+ "silence shift by hint": 8.18,
+ "T2 trap in the question (wrong hint)": {
+  "text_loss": 0.149,
+  "sound_loss": 0.224,
+  "sound_loss_minus_text_loss": [
+   0.075,
+   0.03,
+   0.122
+  ],
+  "gain_vs_signed_margin": [
+   0.637,
+   0.437,
+   0.77
+  ]
+ },
+ "right hint, for reference": {
+  "text_loss": -0.053,
+  "sound_loss": -0.131,
+  "sound_loss_minus_text_loss": [
+   -0.077,
+   -0.115,
+   -0.032
+  ],
+  "gain_vs_signed_margin": [
+   0.193,
+   -0.164,
+   0.426
+  ]
+ },
+ "T5 raw squared error on the other fold": {
+  "negations": {
+   "gain formula": 6.072,
+   "shrunken text": 4.544
+  },
+  "hints": {
+   "gain formula": 13.245,
+   "shrunken text": 15.604
+  }
+ },
+ "verdict": {
+  "gate": true,
+  "T1": true,
+  "T2": true,
+  "T3": true,
+  "T5": false
+ }
+}

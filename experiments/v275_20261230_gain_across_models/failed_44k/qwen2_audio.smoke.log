@@ -1,0 +1,19 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 50.58it/s]
+text_dog 2.7 yes/no top 1.0 Yes share 0.397 [0.125, 0.0, 0.062]
+mute 16.2 yes/no top 1.0 Yes share 0.851 [0.125, 0.0, 0.0]
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score.py", line 68, in <module>
+    main()
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score.py", line 58, in main
+    k = ix[j:j+size]; y = run(x, [P[i] for i in k])
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score.py", line 47, in run
+    b = base.make_inputs(proc, kind, rows, [path]*len(rows), 'audio' if audio else 'text')
+  File "/home/i_Angus/angus_LALM/experiments/v238_20261214_candidate_mapping_factorial/measure.py", line 61, in make_inputs
+    media = {"audio": [p.qwen_wave(path) for path in files], "sampling_rate": 16000} if has_audio else {}
+  File "/home/i_Angus/angus_LALM/experiments/v238_20261214_candidate_mapping_factorial/measure.py", line 61, in <listcomp>
+    media = {"audio": [p.qwen_wave(path) for path in files], "sampling_rate": 16000} if has_audio else {}
+  File "/home/i_Angus/angus_LALM/experiments/v224_20261214_cross_model_pitch_baseline/measure.py", line 67, in qwen_wave
+    assert handle.getparams()[:3] == (1,2,16000)
+AssertionError

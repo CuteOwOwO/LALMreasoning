@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights:  93%|█████████▎| 772/830 [00:00<00:00, 7661.45it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 7719.56it/s]
+text_dog 3.0 yes/no top 0.994 Yes share 0.236 [0.125, 0.125, 0.125, 0.0, 0.0, 0.125, 0.125, 0.0]
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score16.py", line 85, in <module>
+    main()
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score16.py", line 81, in main
+    assert max(par) < .75, (x['id'], par)
+AssertionError: ('mute', [0.0, 0.75, 1.25, 1.5, 0.0, 0.125, 0.125, 0.0])

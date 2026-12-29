@@ -1,0 +1,21 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  9.41it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 28.88it/s]
+text_dog 3.0 yes/no top 1.0 Yes share 0.23 [0.062, 0.0, 0.125]
+mute 68.1 yes/no top 1.0 Yes share 0.592 [0.0, 0.125, 0.0]
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score.py", line 68, in <module>
+    main()
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score.py", line 58, in main
+    k = ix[j:j+size]; y = run(x, [P[i] for i in k])
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score.py", line 47, in run
+    b = base.make_inputs(proc, kind, rows, [path]*len(rows), 'audio' if audio else 'text')
+  File "/home/i_Angus/angus_LALM/experiments/v238_20261214_candidate_mapping_factorial/measure.py", line 61, in make_inputs
+    media = {"audio": [p.qwen_wave(path) for path in files], "sampling_rate": 16000} if has_audio else {}
+  File "/home/i_Angus/angus_LALM/experiments/v238_20261214_candidate_mapping_factorial/measure.py", line 61, in <listcomp>
+    media = {"audio": [p.qwen_wave(path) for path in files], "sampling_rate": 16000} if has_audio else {}
+  File "/home/i_Angus/angus_LALM/experiments/v224_20261214_cross_model_pitch_baseline/measure.py", line 67, in qwen_wave
+    assert handle.getparams()[:3] == (1,2,16000)
+AssertionError

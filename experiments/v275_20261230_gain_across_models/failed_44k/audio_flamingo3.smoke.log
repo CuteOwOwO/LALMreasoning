@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights:  99%|█████████▉| 820/830 [00:00<00:00, 8199.58it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 8222.42it/s]
+text_dog 5.8 yes/no top 0.994 Yes share 0.236 [0.0, 0.0, 0.0]
+mute 28.6 yes/no top 1.0 Yes share 0.282 [0.0, 0.0, 0.0]
+Traceback (most recent call last):
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score.py", line 68, in <module>
+    main()
+  File "/mnt/local/i_Angus/mai-latent-venv/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 120, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score.py", line 58, in main
+    k = ix[j:j+size]; y = run(x, [P[i] for i in k])
+  File "/home/i_Angus/angus_LALM/experiments/v275_20261230_gain_across_models/score.py", line 47, in run
+    b = base.make_inputs(proc, kind, rows, [path]*len(rows), 'audio' if audio else 'text')
+  File "/home/i_Angus/angus_LALM/experiments/v238_20261214_candidate_mapping_factorial/measure.py", line 69, in make_inputs
+    media = {"audio": [p.qwen_wave(path) for path in files]} if has_audio else {}
+  File "/home/i_Angus/angus_LALM/experiments/v238_20261214_candidate_mapping_factorial/measure.py", line 69, in <listcomp>
+    media = {"audio": [p.qwen_wave(path) for path in files]} if has_audio else {}
+  File "/home/i_Angus/angus_LALM/experiments/v224_20261214_cross_model_pitch_baseline/measure.py", line 67, in qwen_wave
+    assert handle.getparams()[:3] == (1,2,16000)
+AssertionError

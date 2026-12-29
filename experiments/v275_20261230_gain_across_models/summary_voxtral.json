@@ -1,0 +1,138 @@
+{
+ "model": "voxtral",
+ "yes_no_top": 1.0,
+ "accuracy": {
+  "text": [
+   0.8779761904761904,
+   0.9315476190476192,
+   0.10119047619047619
+  ],
+  "tts": [
+   0.8452380952380951,
+   0.8422619047619048,
+   0.17708333333333331
+  ],
+  "sound": [
+   0.709077380952381,
+   0.5141369047619048,
+   0.24144345238095238
+  ]
+ },
+ "interpretable": true,
+ "negated_sound_minus_text_by_animal": {
+  "dog": 0.102,
+  "pig": 0.023,
+  "cow": 0.133,
+  "frog": 0.273,
+  "cat": 0.214,
+  "sheep": 0.125,
+  "chirping_birds": 0.112
+ },
+ "recognised": 0.23214285714285715,
+ "mute": {
+  "gain_mean": 0.20884474203019973,
+  "gain_sd_within": 0.0486934684653257,
+  "wrong_way_cells": 427,
+  "r2": {
+   "facts|gain": 0.172,
+   "facts|recognition mixture": 0.039,
+   "negated|gain": 0.044,
+   "negated|recognition mixture": 0.006,
+   "heard|gain": -0.001,
+   "heard|recognition mixture": 0.007
+  },
+  "use": [
+   0.926,
+   0.867,
+   0.962
+  ],
+  "neg": [
+   0.533,
+   0.32,
+   0.675
+  ],
+  "wrong": [
+   -0.707,
+   -0.828,
+   -0.528
+  ],
+  "right": [
+   0.9,
+   0.834,
+   0.943
+  ]
+ },
+ "noise": {
+  "gain_mean": 0.06285581149632843,
+  "gain_sd_within": 0.054703961641836496,
+  "wrong_way_cells": 387,
+  "r2": {
+   "facts|gain": 0.147,
+   "facts|recognition mixture": 0.039,
+   "negated|gain": 0.01,
+   "negated|recognition mixture": 0.006,
+   "heard|gain": -0.005,
+   "heard|recognition mixture": 0.007
+  },
+  "use": [
+   0.909,
+   0.837,
+   0.951
+  ],
+  "neg": [
+   0.35,
+   0.06,
+   0.564
+  ],
+  "wrong": [
+   -0.602,
+   -0.746,
+   -0.391
+  ],
+  "right": [
+   0.857,
+   0.779,
+   0.916
+  ]
+ },
+ "generic": {
+  "gain_mean": 0.05607669205003237,
+  "gain_sd_within": 0.056701685154332625,
+  "wrong_way_cells": 342,
+  "r2": {
+   "facts|gain": 0.13,
+   "facts|recognition mixture": 0.039,
+   "negated|gain": 0.092,
+   "negated|recognition mixture": 0.006,
+   "heard|gain": 0.001,
+   "heard|recognition mixture": 0.007
+  },
+  "use": [
+   0.893,
+   0.807,
+   0.946
+  ],
+  "neg": [
+   0.679,
+   0.501,
+   0.8
+  ],
+  "wrong": [
+   -0.7,
+   -0.789,
+   -0.542
+  ],
+  "right": [
+   0.862,
+   0.769,
+   0.92
+  ]
+ },
+ "verdict": {
+  "H1": true,
+  "H2": true,
+  "H3": true,
+  "H5": true,
+  "ranking_flips": true
+ }
+}

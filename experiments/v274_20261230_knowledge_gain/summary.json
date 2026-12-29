@@ -1,0 +1,149 @@
+{
+ "mute": {
+  "use": [
+   0.9529755605928772,
+   [
+    0.936,
+    0.968
+   ]
+  ],
+  "neg": [
+   0.7840965368441128,
+   [
+    0.703,
+    0.843
+   ]
+  ],
+  "wrong": [
+   -0.7130104662182097,
+   [
+    -0.791,
+    -0.61
+   ]
+  ],
+  "right": [
+   0.9438213632349713,
+   [
+    0.926,
+    0.959
+   ]
+  ],
+  "r2": {
+   "facts|one number (gain)": 0.45495066951311125,
+   "facts|mixture from recognition": 0.21983506713794332,
+   "facts|mixture fitted, 7 weights": 0.47244393810551377,
+   "facts|free rank-1 (other clips)": 0.509287049004749,
+   "negated|one number (gain)": 0.1885722198811579,
+   "negated|mixture from recognition": 0.17571811138246918,
+   "negated|mixture fitted, 7 weights": 0.16420744338307602,
+   "negated|free rank-1 (other clips)": 0.30923333590165314,
+   "heard|one number (gain)": -0.008438370246007798,
+   "heard|mixture from recognition": 0.018813357835309685,
+   "heard|mixture fitted, 7 weights": -0.009350090246572185,
+   "heard|free rank-1 (other clips)": 0.0
+  },
+  "hear_use": [
+   0.5217368183890224,
+   0.5646390613892122,
+   0.9006589396563395
+  ]
+ },
+ "noise": {
+  "use": [
+   0.9516512436781105,
+   [
+    0.931,
+    0.966
+   ]
+  ],
+  "neg": [
+   0.7742093979746442,
+   [
+    0.693,
+    0.835
+   ]
+  ],
+  "wrong": [
+   -0.703841905753407,
+   [
+    -0.785,
+    -0.598
+   ]
+  ],
+  "right": [
+   0.942169141958765,
+   [
+    0.924,
+    0.958
+   ]
+  ],
+  "r2": {
+   "facts|one number (gain)": 0.45107097652392714,
+   "facts|mixture from recognition": 0.21983506713794332,
+   "facts|mixture fitted, 7 weights": 0.46807668505401945,
+   "facts|free rank-1 (other clips)": 0.509287049004749,
+   "negated|one number (gain)": 0.17602224211695272,
+   "negated|mixture from recognition": 0.17571811138246918,
+   "negated|mixture fitted, 7 weights": 0.1546050219570113,
+   "negated|free rank-1 (other clips)": 0.30923333590165314,
+   "heard|one number (gain)": -0.0660708913455732,
+   "heard|mixture from recognition": 0.018813357835309685,
+   "heard|mixture fitted, 7 weights": -0.06716708275371541,
+   "heard|free rank-1 (other clips)": 0.0
+  },
+  "hear_use": [
+   0.5105615460695908,
+   0.5604730927481708,
+   0.9042172919255176
+  ]
+ },
+ "generic": {
+  "use": [
+   0.9423940313527178,
+   [
+    0.918,
+    0.959
+   ]
+  ],
+  "neg": [
+   0.7459247506745654,
+   [
+    0.667,
+    0.812
+   ]
+  ],
+  "wrong": [
+   -0.7682638916735701,
+   [
+    -0.827,
+    -0.696
+   ]
+  ],
+  "right": [
+   0.9380132289715379,
+   [
+    0.917,
+    0.953
+   ]
+  ],
+  "r2": {
+   "facts|one number (gain)": 0.39365221136499173,
+   "facts|mixture from recognition": 0.21983506713794332,
+   "facts|mixture fitted, 7 weights": 0.3900357379815388,
+   "facts|free rank-1 (other clips)": 0.509287049004749,
+   "negated|one number (gain)": 0.05154837731858264,
+   "negated|mixture from recognition": 0.17571811138246918,
+   "negated|mixture fitted, 7 weights": 0.04363093269261509,
+   "negated|free rank-1 (other clips)": 0.30923333590165314,
+   "heard|one number (gain)": -0.07594830179362644,
+   "heard|mixture from recognition": 0.018813357835309685,
+   "heard|mixture fitted, 7 weights": -0.07251973883165652,
+   "heard|free rank-1 (other clips)": 0.0
+  },
+  "hear_use": [
+   0.551391441737306,
+   0.4738197203527673,
+   0.9092236916756833
+  ]
+ }
+}

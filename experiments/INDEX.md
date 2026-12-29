@@ -381,4 +381,6 @@
 | v272 | [query_update_new_recordings](v272_20261215_query_update_new_recordings/README.md) | v271/v268 | 完成留出複驗 | 預封存少量掃窗三模型命中最佳窗，跨模型 V→Q 配對 2/3，Qwen 的依賴跨到窗外。 |
 | v273 | [candidate_key_roles](v273_20261215_candidate_key_roles/README.md) | v246/v267/v271 | 完成 | 固定 W 中候選行 K 恢復 90–98% 前文 K 效應，固定原 Q 仍能改答。 |
 
-下一個實驗版本從 v274 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+| v274 | [knowledge_gain](v274_20261230_knowledge_gain/README.md) | v081/v145/v189/v191 | 完成 | 七種動物、48 條無關知識。每段錄音一個音量可預測未見知識題，同概念內 r=.953；問「這句話是錯的嗎」時正確率倒轉為文字 11.9%、真聲 24.9%。音量解釋 46% 的錄音差異。 |
+
+下一個實驗版本從 v275 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

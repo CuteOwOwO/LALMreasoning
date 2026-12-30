@@ -1,0 +1,337 @@
+{
+ "model": "omni7b",
+ "clips": 128,
+ "men": 16,
+ "women": 16,
+ "ab_on_top": 1.0,
+ "audio": {
+  "kept": {
+   "voice": 0.952,
+   "sentence": 1.0,
+   "word": 1.0
+  },
+  "never": {
+   "voice": 0.479,
+   "sentence": 0.562,
+   "word": 0.414
+  },
+  "gate": true,
+  "table": {
+   "cut": {
+    "voice": {
+     "say_speaker": 0.768,
+     "say_recording": 0.617,
+     "say_write": 0.598,
+     "voice": 0.959,
+     "animal": 0.589,
+     "week": 0.51,
+     "france": 0.495,
+     "speaker_word": 0.605
+    },
+    "sentence": {
+     "say_speaker": 0.828,
+     "say_recording": 0.867,
+     "say_write": 0.844,
+     "voice": 0.883,
+     "animal": 0.742,
+     "week": 0.836,
+     "france": 0.734,
+     "speaker_word": 0.75
+    },
+    "word": {
+     "say_speaker": 0.547,
+     "say_recording": 0.633,
+     "say_write": 0.625,
+     "voice": 0.664,
+     "animal": 0.57,
+     "week": 0.508,
+     "france": 0.625,
+     "speaker_word": 0.477
+    }
+   },
+   "late": {
+    "voice": {
+     "say_speaker": 0.604,
+     "say_recording": 0.418,
+     "say_write": 0.432,
+     "voice": 0.958,
+     "animal": 0.42,
+     "week": 0.415,
+     "france": 0.353,
+     "speaker_word": 0.557
+    },
+    "sentence": {
+     "say_speaker": 0.758,
+     "say_recording": 0.711,
+     "say_write": 0.891,
+     "voice": 0.836,
+     "animal": 0.758,
+     "week": 0.781,
+     "france": 0.711,
+     "speaker_word": 0.812
+    },
+    "word": {
+     "say_speaker": 0.484,
+     "say_recording": 0.5,
+     "say_write": 0.617,
+     "voice": 0.578,
+     "animal": 0.57,
+     "week": 0.531,
+     "france": 0.633,
+     "speaker_word": 0.398
+    }
+   }
+  },
+  "cut": {
+   "voice_after_asking_words": [
+    0.661,
+    0.586,
+    0.733
+   ],
+   "voice_minus_unrelated": [
+    0.159,
+    0.074,
+    0.247
+   ],
+   "voice_minus_unrelated_without_the_word_speaker": [
+    0.105,
+    0.017,
+    0.199
+   ],
+   "sentence_after_asking_words": [
+    0.846,
+    0.797,
+    0.896
+   ],
+   "word_after_asking_words": [
+    0.602,
+    0.51,
+    0.701
+   ],
+   "content_margin_left": {
+    "sentence": 0.018,
+    "word": 0.005
+   },
+   "speaker_word_minus_say": [
+    -0.056,
+    -0.167,
+    0.048
+   ],
+   "V": false,
+   "W": false,
+   "speaker word alone is enough": false
+  },
+  "late": {
+   "voice_after_asking_words": [
+    0.484,
+    0.409,
+    0.557
+   ],
+   "voice_minus_unrelated": [
+    0.1,
+    -0.005,
+    0.203
+   ],
+   "voice_minus_unrelated_without_the_word_speaker": [
+    0.041,
+    -0.058,
+    0.138
+   ],
+   "sentence_after_asking_words": [
+    0.786,
+    0.719,
+    0.852
+   ],
+   "word_after_asking_words": [
+    0.534,
+    0.443,
+    0.628
+   ],
+   "content_margin_left": {
+    "sentence": 0.022,
+    "word": 0.003
+   },
+   "speaker_word_minus_say": [
+    0.072,
+    -0.033,
+    0.173
+   ],
+   "V": false,
+   "W": false,
+   "speaker word alone is enough": true
+  }
+ },
+ "typed": {
+  "kept": {
+   "voice": 1.0,
+   "sentence": 1.0,
+   "word": 1.0
+  },
+  "never": {
+   "voice": 0.517,
+   "sentence": 0.562,
+   "word": 0.586
+  },
+  "gate": true,
+  "table": {
+   "cut": {
+    "voice": {
+     "say_speaker": 1.0,
+     "say_recording": 0.999,
+     "say_write": 0.961,
+     "voice": 1.0,
+     "animal": 0.688,
+     "week": 0.731,
+     "france": 0.674,
+     "speaker_word": 0.714
+    },
+    "sentence": {
+     "say_speaker": 0.977,
+     "say_recording": 0.961,
+     "say_write": 0.82,
+     "voice": 0.867,
+     "animal": 0.797,
+     "week": 0.5,
+     "france": 0.789,
+     "speaker_word": 0.281
+    },
+    "word": {
+     "say_speaker": 0.758,
+     "say_recording": 0.742,
+     "say_write": 0.703,
+     "voice": 0.609,
+     "animal": 0.562,
+     "week": 0.398,
+     "france": 0.602,
+     "speaker_word": 0.359
+    }
+   },
+   "late": {
+    "voice": {
+     "say_speaker": 1.0,
+     "say_recording": 0.999,
+     "say_write": 0.963,
+     "voice": 1.0,
+     "animal": 0.514,
+     "week": 0.594,
+     "france": 0.558,
+     "speaker_word": 0.661
+    },
+    "sentence": {
+     "say_speaker": 1.0,
+     "say_recording": 0.984,
+     "say_write": 0.992,
+     "voice": 0.992,
+     "animal": 0.773,
+     "week": 0.359,
+     "france": 0.812,
+     "speaker_word": 0.344
+    },
+    "word": {
+     "say_speaker": 0.828,
+     "say_recording": 0.906,
+     "say_write": 0.852,
+     "voice": 0.781,
+     "animal": 0.609,
+     "week": 0.492,
+     "france": 0.609,
+     "speaker_word": 0.383
+    }
+   }
+  },
+  "cut": {
+   "voice_after_asking_words": [
+    0.987,
+    0.975,
+    0.996
+   ],
+   "voice_minus_unrelated": [
+    0.284,
+    0.237,
+    0.33
+   ],
+   "voice_minus_unrelated_without_the_word_speaker": [
+    0.277,
+    0.23,
+    0.321
+   ],
+   "sentence_after_asking_words": [
+    0.919,
+    0.893,
+    0.943
+   ],
+   "word_after_asking_words": [
+    0.734,
+    0.664,
+    0.802
+   ],
+   "content_margin_left": {
+    "sentence": 0.023,
+    "word": 0.007
+   },
+   "speaker_word_minus_say": [
+    -0.273,
+    -0.351,
+    -0.202
+   ],
+   "V": true,
+   "W": false,
+   "speaker word alone is enough": false
+  },
+  "late": {
+   "voice_after_asking_words": [
+    0.987,
+    0.976,
+    0.995
+   ],
+   "voice_minus_unrelated": [
+    0.411,
+    0.327,
+    0.501
+   ],
+   "voice_minus_unrelated_without_the_word_speaker": [
+    0.405,
+    0.321,
+    0.494
+   ],
+   "sentence_after_asking_words": [
+    0.992,
+    0.977,
+    1.0
+   ],
+   "word_after_asking_words": [
+    0.862,
+    0.81,
+    0.911
+   ],
+   "content_margin_left": {
+    "sentence": 0.165,
+    "word": 0.034
+   },
+   "speaker_word_minus_say": [
+    -0.326,
+    -0.417,
+    -0.24
+   ],
+   "V": true,
+   "W": false,
+   "speaker word alone is enough": false
+  }
+ },
+ "verdict": {
+  "audio": {
+   "gate": true,
+   "V": false,
+   "W": false,
+   "passed": false,
+   "late_passed": false
+  },
+  "typed": {
+   "gate": true,
+   "V": true,
+   "W": false,
+   "passed": false,
+   "late_passed": false
+  }
+ }
+}

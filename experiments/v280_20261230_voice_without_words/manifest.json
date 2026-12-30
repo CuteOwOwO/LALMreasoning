@@ -1,0 +1,2822 @@
+{
+"seed": 2801230,
+"snr": 5,
+"items": [
+{
+"id": "1688-142285-0058_dog",
+"speaker": "1688",
+"pair": "1688_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/1688-142285-0058_dog.wav",
+"sha": "50a139ea2f680c2f14e48028ed76f6b410b88f20fc5cd96b80e30f05299b0104",
+"background": "00_02",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"remember who gave it you and made it what it is",
+"that's what i believe young woman"
+],
+"word": [
+"remember",
+"believe"
+],
+"typed": "a man says \"remember who gave it you and made it what it is\" while a dog is heard in the background."
+},
+{
+"id": "1688-142285-0062_pig",
+"speaker": "1688",
+"pair": "1688_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/1688-142285-0062_pig.wav",
+"sha": "0a0f2fbc5d3dc760f6f1ad46e9953932b49f9cc2210ca27a0401b42c71afe0c9",
+"background": "01_00",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"that's what i believe young woman",
+"remember who gave it you and made it what it is"
+],
+"word": [
+"believe",
+"remember"
+],
+"typed": "a man says \"that's what i believe young woman\" while a pig is heard in the background."
+},
+{
+"id": "1688-142285-0008_cow",
+"speaker": "1688",
+"pair": "1688_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/1688-142285-0008_cow.wav",
+"sha": "aeecfa69e6f302f7ded06ac99e58f0b8da6cf21bf0bdf45597a067f1d6d9eb1c",
+"background": "02_18",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"his father dying in miserable circumstances",
+"but nicholas was not at home when they entered"
+],
+"word": [
+"circumstances",
+"nicholas"
+],
+"typed": "a man says \"his father dying in miserable circumstances\" while a cow is heard in the background."
+},
+{
+"id": "1688-142285-0054_frog",
+"speaker": "1688",
+"pair": "1688_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/1688-142285-0054_frog.wav",
+"sha": "378ab5490b507a4ec6029a118a1a6ba45cd4f900a05b1961c853bda7162d1fbd",
+"background": "03_36",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"but nicholas was not at home when they entered",
+"his father dying in miserable circumstances"
+],
+"word": [
+"nicholas",
+"circumstances"
+],
+"typed": "a man says \"but nicholas was not at home when they entered\" while a frog is heard in the background."
+},
+{
+"id": "1998-29454-0027_dog",
+"speaker": "1998",
+"pair": "1998_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/1998-29454-0027_dog.wav",
+"sha": "926464680e8017a23fd45d5407f4d743e2bff151b6bdafd1619cd97557b979a6",
+"background": "00_37",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"an i asks you let me come alonger you got that",
+"he had never seen one before and it interested him extremely"
+],
+"word": [
+"alonger",
+"interested"
+],
+"typed": "a woman says \"an i asks you let me come alonger you got that\" while a dog is heard in the background."
+},
+{
+"id": "1998-29454-0005_pig",
+"speaker": "1998",
+"pair": "1998_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/1998-29454-0005_pig.wav",
+"sha": "28c169990c59801e1924d25780a068fdcf992aa8d5339da4553ba22899ba3375",
+"background": "01_35",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"he had never seen one before and it interested him extremely",
+"an i asks you let me come alonger you got that"
+],
+"word": [
+"interested",
+"alonger"
+],
+"typed": "a woman says \"he had never seen one before and it interested him extremely\" while a pig is heard in the background."
+},
+{
+"id": "1998-29455-0018_cow",
+"speaker": "1998",
+"pair": "1998_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/1998-29455-0018_cow.wav",
+"sha": "8ae624d04708c73fdfafc1943a01d79d1362b7058f3eb1370c99934d203bae72",
+"background": "02_01",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"no i never said dickie ere's the steever",
+"please do not be too shocked"
+],
+"word": [
+"steever",
+"shocked"
+],
+"typed": "a woman says \"no i never said dickie ere's the steever\" while a cow is heard in the background."
+},
+{
+"id": "1998-29455-0021_frog",
+"speaker": "1998",
+"pair": "1998_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/1998-29455-0021_frog.wav",
+"sha": "43e43991106d3f8321eac3c9f73807373e571088c54d9e0dc9d6cc6af9b4d0ea",
+"background": "03_34",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"please do not be too shocked",
+"no i never said dickie ere's the steever"
+],
+"word": [
+"shocked",
+"steever"
+],
+"typed": "a woman says \"please do not be too shocked\" while a frog is heard in the background."
+},
+{
+"id": "2033-164914-0005_cat",
+"speaker": "2033",
+"pair": "2033_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2033-164914-0005_cat.wav",
+"sha": "d4b14cfb3fc41440f83e256b425b94f570f8417e5ae9d015f1ae5f4cbb52611b",
+"background": "04_39",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"tell me what happened quoth zau al makan",
+"return quickly and linger not"
+],
+"word": [
+"happened",
+"quickly"
+],
+"typed": "a man says \"tell me what happened quoth zau al makan\" while a cat is heard in the background."
+},
+{
+"id": "2033-164914-0012_sheep",
+"speaker": "2033",
+"pair": "2033_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2033-164914-0012_sheep.wav",
+"sha": "5054a1612df4203314d0ce23253de3136b79be923e6d960c1f476cc875ea4a10",
+"background": "05_12",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"return quickly and linger not",
+"tell me what happened quoth zau al makan"
+],
+"word": [
+"quickly",
+"happened"
+],
+"typed": "a man says \"return quickly and linger not\" while a sheep is heard in the background."
+},
+{
+"id": "2033-164914-0007_chirping_birds",
+"speaker": "2033",
+"pair": "2033_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2033-164914-0007_chirping_birds.wav",
+"sha": "9a9286839587ca95152a2a6324d48c50d549e8df6559c3cbc117db7b51676fbf",
+"background": "06_09",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"and he also improvised the two following distichs",
+"by allah replied the fireman i tell thee the truth"
+],
+"word": [
+"improvised",
+"fireman"
+],
+"typed": "a man says \"and he also improvised the two following distichs\" while a bird is heard in the background."
+},
+{
+"id": "2033-164914-0004_dog",
+"speaker": "2033",
+"pair": "2033_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2033-164914-0004_dog.wav",
+"sha": "f7a2452c33b6d3ad7d78eb61195c73c8c78f31b896b79143d087e560ed0a150d",
+"background": "00_09",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"by allah replied the fireman i tell thee the truth",
+"and he also improvised the two following distichs"
+],
+"word": [
+"fireman",
+"improvised"
+],
+"typed": "a man says \"by allah replied the fireman i tell thee the truth\" while a dog is heard in the background."
+},
+{
+"id": "2414-128292-0024_pig",
+"speaker": "2414",
+"pair": "2414_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2414-128292-0024_pig.wav",
+"sha": "4db58c31572441736877b3fca4232a865ff998fc4359ee95434952a52c073240",
+"background": "01_08",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"thou art my shadow",
+"what hath happened unto me"
+],
+"word": [
+"shadow",
+"happened"
+],
+"typed": "a man says \"thou art my shadow\" while a pig is heard in the background."
+},
+{
+"id": "2414-128291-0000_cow",
+"speaker": "2414",
+"pair": "2414_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2414-128291-0000_cow.wav",
+"sha": "95fefaab209e2728af460c59d45219b01e4ad2bf2e6cb211a5346f285a5cf898",
+"background": "02_24",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"what hath happened unto me",
+"thou art my shadow"
+],
+"word": [
+"happened",
+"shadow"
+],
+"typed": "a man says \"what hath happened unto me\" while a cow is heard in the background."
+},
+{
+"id": "2414-128292-0004_frog",
+"speaker": "2414",
+"pair": "2414_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2414-128292-0004_frog.wav",
+"sha": "586f36dea1d3a137e152d7c00b40b28d78856fa46f9086d49311ef79c88616d6",
+"background": "03_33",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"thus spake zarathustra to his heart and ran away",
+"wilt thou have a rest and a home this evening"
+],
+"word": [
+"zarathustra",
+"evening"
+],
+"typed": "a man says \"thus spake zarathustra to his heart and ran away\" while a frog is heard in the background."
+},
+{
+"id": "2414-128292-0032_cat",
+"speaker": "2414",
+"pair": "2414_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2414-128292-0032_cat.wav",
+"sha": "753c52ba04be8d3682d44aadb4d8bd9de0c7863c3518274cbea8c9c693eb3055",
+"background": "04_36",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"wilt thou have a rest and a home this evening",
+"thus spake zarathustra to his heart and ran away"
+],
+"word": [
+"evening",
+"zarathustra"
+],
+"typed": "a man says \"wilt thou have a rest and a home this evening\" while a cat is heard in the background."
+},
+{
+"id": "2609-157645-0008_sheep",
+"speaker": "2609",
+"pair": "2609_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2609-157645-0008_sheep.wav",
+"sha": "8ff4ac68d21e9b2664f167ec52f0ca8bf289398929db301de4812a6200cc083e",
+"background": "05_13",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"let them sing another psalm said the curate",
+"they were like the yells of fiends in anguish"
+],
+"word": [
+"another",
+"anguish"
+],
+"typed": "a man says \"let them sing another psalm said the curate\" while a sheep is heard in the background."
+},
+{
+"id": "2609-169640-0022_chirping_birds",
+"speaker": "2609",
+"pair": "2609_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2609-169640-0022_chirping_birds.wav",
+"sha": "44a58c1f668cdcd25201b9812ff3e68f93ad723c773967556db6b626e87bac8f",
+"background": "06_37",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"they were like the yells of fiends in anguish",
+"let them sing another psalm said the curate"
+],
+"word": [
+"anguish",
+"another"
+],
+"typed": "a man says \"they were like the yells of fiends in anguish\" while a bird is heard in the background."
+},
+{
+"id": "2609-169640-0016_dog",
+"speaker": "2609",
+"pair": "2609_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2609-169640-0016_dog.wav",
+"sha": "f5a8fd70b923c48a3b476f9c1306f5b81490b4e6b54872fbab3876b1355cc42f",
+"background": "00_20",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the stillness that reigned on both sides was like that of death",
+"the school of the wilderness"
+],
+"word": [
+"stillness",
+"wilderness"
+],
+"typed": "a man says \"the stillness that reigned on both sides was like that of death\" while a dog is heard in the background."
+},
+{
+"id": "2609-156975-0024_pig",
+"speaker": "2609",
+"pair": "2609_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/2609-156975-0024_pig.wav",
+"sha": "c49db9c37ae7148ad0f5b9feb108fdf0c3df18e604f8f90ef74af7a060cbb5a6",
+"background": "01_18",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the school of the wilderness",
+"the stillness that reigned on both sides was like that of death"
+],
+"word": [
+"wilderness",
+"stillness"
+],
+"typed": "a man says \"the school of the wilderness\" while a pig is heard in the background."
+},
+{
+"id": "3005-163389-0011_cow",
+"speaker": "3005",
+"pair": "3005_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3005-163389-0011_cow.wav",
+"sha": "e7081ae3b4a80347f6c78bc16bbfc5ea2b55c452175cc6133849e57edd95e7b7",
+"background": "02_12",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"you can't be too careful",
+"the average man's a coward"
+],
+"word": [
+"careful",
+"average"
+],
+"typed": "a man says \"you can't be too careful\" while a cow is heard in the background."
+},
+{
+"id": "3005-163389-0004_frog",
+"speaker": "3005",
+"pair": "3005_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3005-163389-0004_frog.wav",
+"sha": "fb5a8b29a8f0341104f707a2fd7042b754ad45c1d73b8151a2306b28b6a3b2a1",
+"background": "03_19",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the average man's a coward",
+"you can't be too careful"
+],
+"word": [
+"average",
+"careful"
+],
+"typed": "a man says \"the average man's a coward\" while a frog is heard in the background."
+},
+{
+"id": "3005-163390-0006_cat",
+"speaker": "3005",
+"pair": "3005_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3005-163390-0006_cat.wav",
+"sha": "69788704d0f7718d757f7f96f0ed3d4d25248140972cfabc55ad83eeab864f70",
+"background": "04_11",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"just a word gentlemen they stopped to listen",
+"it was kinder thin ice but i says"
+],
+"word": [
+"gentlemen",
+"kinder"
+],
+"typed": "a man says \"just a word gentlemen they stopped to listen\" while a cat is heard in the background."
+},
+{
+"id": "3005-163399-0011_sheep",
+"speaker": "3005",
+"pair": "3005_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3005-163399-0011_sheep.wav",
+"sha": "3ef9f49b041a6c55168bf2480be0623d0bd87e7ae40b65ad3f02b64a292e36b2",
+"background": "05_16",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"it was kinder thin ice but i says",
+"just a word gentlemen they stopped to listen"
+],
+"word": [
+"kinder",
+"gentlemen"
+],
+"typed": "a man says \"it was kinder thin ice but i says\" while a sheep is heard in the background."
+},
+{
+"id": "3080-5040-0017_cat",
+"speaker": "3080",
+"pair": "3080_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3080-5040-0017_cat.wav",
+"sha": "30f8fd2dc3e56e02874c211d152aca5b50644ad316ae1160123bea3b4365bc95",
+"background": "04_05",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"but i am called upon",
+"we have had another debate but much more calmly"
+],
+"word": [
+"called",
+"another"
+],
+"typed": "a woman says \"but i am called upon\" while a cat is heard in the background."
+},
+{
+"id": "3080-5032-0023_sheep",
+"speaker": "3080",
+"pair": "3080_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3080-5032-0023_sheep.wav",
+"sha": "e019f02d6d1b4ee4b48b7360f6e7bed8e1c04aa4fa2344cd2da9fa428a967489",
+"background": "05_21",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"we have had another debate but much more calmly",
+"but i am called upon"
+],
+"word": [
+"another",
+"called"
+],
+"typed": "a woman says \"we have had another debate but much more calmly\" while a sheep is heard in the background."
+},
+{
+"id": "3080-5040-0011_chirping_birds",
+"speaker": "3080",
+"pair": "3080_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3080-5040-0011_chirping_birds.wav",
+"sha": "849e1f8e019cafe3ca400db8bcba71adae4a58f3439a076bd80ee6d0e0b44cae",
+"background": "06_15",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"here are some verses of cowley's tell me how you like them",
+"directed for your master"
+],
+"word": [
+"cowley",
+"directed"
+],
+"typed": "a woman says \"here are some verses of cowley's tell me how you like them\" while a bird is heard in the background."
+},
+{
+"id": "3080-5040-0018_dog",
+"speaker": "3080",
+"pair": "3080_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3080-5040-0018_dog.wav",
+"sha": "42d8d71efd4699ec52fbb4e0e81bb04cb9ed8a378ea6f30ec29caedafafca41d",
+"background": "00_38",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"directed for your master",
+"here are some verses of cowley's tell me how you like them"
+],
+"word": [
+"directed",
+"cowley"
+],
+"typed": "a woman says \"directed for your master\" while a dog is heard in the background."
+},
+{
+"id": "3331-159609-0008_pig",
+"speaker": "3331",
+"pair": "3331_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3331-159609-0008_pig.wav",
+"sha": "98d2eabfd8d2fa37494658acb1948638cd1192b36a3055672fcb303b8a9620e9",
+"background": "01_11",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"thank heaven for that",
+"but polly it would have been a grand thing for you"
+],
+"word": [
+"heaven",
+"grand"
+],
+"typed": "a woman says \"thank heaven for that\" while a pig is heard in the background."
+},
+{
+"id": "3331-159605-0045_cow",
+"speaker": "3331",
+"pair": "3331_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3331-159605-0045_cow.wav",
+"sha": "89ce12f4a0f134bd77a8ea69d1cada9ce96c01fe81e4dda7ecd1e21fb8da365e",
+"background": "02_07",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"but polly it would have been a grand thing for you",
+"thank heaven for that"
+],
+"word": [
+"grand",
+"heaven"
+],
+"typed": "a woman says \"but polly it would have been a grand thing for you\" while a cow is heard in the background."
+},
+{
+"id": "3331-159605-0034_frog",
+"speaker": "3331",
+"pair": "3331_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3331-159605-0034_frog.wav",
+"sha": "5b25adc466bac8b55f98d1dc4b44cd117a409a0116a40d701fb941748430c7f5",
+"background": "03_25",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"perhaps she ll jilt him",
+"it was a very different winter from the last for both the girls"
+],
+"word": [
+"perhaps",
+"different"
+],
+"typed": "a woman says \"perhaps she ll jilt him\" while a frog is heard in the background."
+},
+{
+"id": "3331-159609-0019_cat",
+"speaker": "3331",
+"pair": "3331_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3331-159609-0019_cat.wav",
+"sha": "3b92787c8286393dccf93205fae318e071e38ee132231513649f5b208502f802",
+"background": "04_27",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"it was a very different winter from the last for both the girls",
+"perhaps she ll jilt him"
+],
+"word": [
+"different",
+"perhaps"
+],
+"typed": "a woman says \"it was a very different winter from the last for both the girls\" while a cat is heard in the background."
+},
+{
+"id": "3528-168669-0089_sheep",
+"speaker": "3528",
+"pair": "3528_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3528-168669-0089_sheep.wav",
+"sha": "827d5d8203fe1eda543e026d820f4021f848b90d24661a559987af7827710bb2",
+"background": "05_02",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"and then religion is attacked why",
+"the rule of fontevrault did not forbid this"
+],
+"word": [
+"attacked",
+"fontevrault"
+],
+"typed": "a woman says \"and then religion is attacked why\" while a sheep is heard in the background."
+},
+{
+"id": "3528-168656-0005_chirping_birds",
+"speaker": "3528",
+"pair": "3528_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3528-168656-0005_chirping_birds.wav",
+"sha": "cb5b15db6de9ebacef8c7f879d9dc2a497328e7e72eadd4451cfe1b5126047ef",
+"background": "06_33",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"the rule of fontevrault did not forbid this",
+"and then religion is attacked why"
+],
+"word": [
+"fontevrault",
+"attacked"
+],
+"typed": "a woman says \"the rule of fontevrault did not forbid this\" while a bird is heard in the background."
+},
+{
+"id": "3528-168669-0048_dog",
+"speaker": "3528",
+"pair": "3528_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3528-168669-0048_dog.wav",
+"sha": "36faf23b95643915b1f5d7c791bf0edb94a370a27914b194929e69132f59f1a7",
+"background": "00_13",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"fauchelevent thought that it was an orison which she was finishing",
+"it was her pleasure and her vanity to drag in these names on every pretext"
+],
+"word": [
+"fauchelevent",
+"pleasure"
+],
+"typed": "a woman says \"fauchelevent thought that it was an orison which she was finishing\" while a dog is heard in the background."
+},
+{
+"id": "3528-168656-0001_pig",
+"speaker": "3528",
+"pair": "3528_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3528-168656-0001_pig.wav",
+"sha": "94df9a835ff751ab92b9affd9c0cbc9c36b843e0bc1ec91822b6763a968281a3",
+"background": "01_20",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"it was her pleasure and her vanity to drag in these names on every pretext",
+"fauchelevent thought that it was an orison which she was finishing"
+],
+"word": [
+"pleasure",
+"fauchelevent"
+],
+"typed": "a woman says \"it was her pleasure and her vanity to drag in these names on every pretext\" while a pig is heard in the background."
+},
+{
+"id": "3538-163624-0013_cow",
+"speaker": "3538",
+"pair": "3538_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3538-163624-0013_cow.wav",
+"sha": "c734dcdae25839100eb2518976e2dd3d051cf7c2550a705675c8fe7e654eac0f",
+"background": "02_32",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"sigurd said i would touch none of it if by losing it i should never die",
+"i would much rather have the princess said cinderlad"
+],
+"word": [
+"losing",
+"cinderlad"
+],
+"typed": "a woman says \"sigurd said i would touch none of it if by losing it i should never die\" while a cow is heard in the background."
+},
+{
+"id": "3538-163622-0013_frog",
+"speaker": "3538",
+"pair": "3538_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3538-163622-0013_frog.wav",
+"sha": "6920a61fad8ecd86d4a03ee38df8a735f60ff9c9dc29fd1c851edf2909073580",
+"background": "03_31",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"i would much rather have the princess said cinderlad",
+"sigurd said i would touch none of it if by losing it i should never die"
+],
+"word": [
+"cinderlad",
+"losing"
+],
+"typed": "a woman says \"i would much rather have the princess said cinderlad\" while a frog is heard in the background."
+},
+{
+"id": "3538-163619-0012_cat",
+"speaker": "3538",
+"pair": "3538_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3538-163619-0012_cat.wav",
+"sha": "66d72a80778d806ad95d4ff8dfecfcd3ded8f9c32b1f84eab18092e7aed4915e",
+"background": "04_21",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"i shall come twice more and then never again said she",
+"so sigurd put the heart of fafnir on a stake and roasted it"
+],
+"word": [
+"again",
+"roasted"
+],
+"typed": "a woman says \"i shall come twice more and then never again said she\" while a cat is heard in the background."
+},
+{
+"id": "3538-163624-0017_sheep",
+"speaker": "3538",
+"pair": "3538_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3538-163624-0017_sheep.wav",
+"sha": "075410e4db7ea18f9328babeb8fd4abb26dd804cd29a351bf5df832b90302cd2",
+"background": "05_37",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"so sigurd put the heart of fafnir on a stake and roasted it",
+"i shall come twice more and then never again said she"
+],
+"word": [
+"roasted",
+"again"
+],
+"typed": "a woman says \"so sigurd put the heart of fafnir on a stake and roasted it\" while a sheep is heard in the background."
+},
+{
+"id": "367-293981-0009_chirping_birds",
+"speaker": "367",
+"pair": "367_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/367-293981-0009_chirping_birds.wav",
+"sha": "725a69f7b1284754529b4119deadf1fe5b67afc419bf7c38275d954c1e5dd445",
+"background": "06_06",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"the officer turned to him and said well how goes it good man",
+"lobster a la newberg"
+],
+"word": [
+"officer",
+"lobster"
+],
+"typed": "a woman says \"the officer turned to him and said well how goes it good man\" while a bird is heard in the background."
+},
+{
+"id": "367-130732-0006_dog",
+"speaker": "367",
+"pair": "367_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/367-130732-0006_dog.wav",
+"sha": "5414f0b439cefbdfaba92eb090551eb3d9ad29c9da2037a88fc64a4e35b8258a",
+"background": "00_21",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"lobster a la newberg",
+"the officer turned to him and said well how goes it good man"
+],
+"word": [
+"lobster",
+"officer"
+],
+"typed": "a woman says \"lobster a la newberg\" while a dog is heard in the background."
+},
+{
+"id": "367-293981-0016_pig",
+"speaker": "367",
+"pair": "367_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/367-293981-0016_pig.wav",
+"sha": "df67a0460ddd8fac62c0f1555b2ac3dddb4dc9386cd10ee3dc65ebc36ccf72c5",
+"background": "01_17",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"then this is an inn said don quixote",
+"i swear it answered sancho"
+],
+"word": [
+"quixote",
+"answered"
+],
+"typed": "a woman says \"then this is an inn said don quixote\" while a pig is heard in the background."
+},
+{
+"id": "367-293981-0000_cow",
+"speaker": "367",
+"pair": "367_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/367-293981-0000_cow.wav",
+"sha": "ed12085f407e0fa0074b7137d7c466e14cc2a7a047fa1231c934a374ba6279b4",
+"background": "02_29",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"i swear it answered sancho",
+"then this is an inn said don quixote"
+],
+"word": [
+"answered",
+"quixote"
+],
+"typed": "a woman says \"i swear it answered sancho\" while a cow is heard in the background."
+},
+{
+"id": "3764-168671-0034_frog",
+"speaker": "3764",
+"pair": "3764_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3764-168671-0034_frog.wav",
+"sha": "999bad74a1fe49e32490bd05493e665f81b26c297485377eff7fd96f063a50dc",
+"background": "03_11",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"he limped more out of anxiety than from infirmity",
+"what does not a man undergo for the sake of a cure"
+],
+"word": [
+"infirmity",
+"undergo"
+],
+"typed": "a woman says \"he limped more out of anxiety than from infirmity\" while a frog is heard in the background."
+},
+{
+"id": "3764-168670-0044_cat",
+"speaker": "3764",
+"pair": "3764_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3764-168670-0044_cat.wav",
+"sha": "2ddd636a713690d13a744a275ffde0c7fcb4166094514a614e30cfc177f27e4d",
+"background": "04_14",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"what does not a man undergo for the sake of a cure",
+"he limped more out of anxiety than from infirmity"
+],
+"word": [
+"undergo",
+"infirmity"
+],
+"typed": "a woman says \"what does not a man undergo for the sake of a cure\" while a cat is heard in the background."
+},
+{
+"id": "3764-168671-0036_sheep",
+"speaker": "3764",
+"pair": "3764_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3764-168671-0036_sheep.wav",
+"sha": "4a48dfafc55ab293fb1923f7f0e810e2e0b8fb2eb065df5a0c6af296cbdf945a",
+"background": "05_27",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"fauchelevent passed the unexpected gribier once more in review",
+"i shall follow that is my business"
+],
+"word": [
+"fauchelevent",
+"business"
+],
+"typed": "a woman says \"fauchelevent passed the unexpected gribier once more in review\" while a sheep is heard in the background."
+},
+{
+"id": "3764-168670-0053_chirping_birds",
+"speaker": "3764",
+"pair": "3764_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3764-168670-0053_chirping_birds.wav",
+"sha": "aadd6725b1f964499b64b212115aa13b2b98a0273c6c06d94cabaf2f88108be1",
+"background": "06_28",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"i shall follow that is my business",
+"fauchelevent passed the unexpected gribier once more in review"
+],
+"word": [
+"business",
+"fauchelevent"
+],
+"typed": "a woman says \"i shall follow that is my business\" while a bird is heard in the background."
+},
+{
+"id": "3997-182399-0020_dog",
+"speaker": "3997",
+"pair": "3997_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3997-182399-0020_dog.wav",
+"sha": "1327a5e5c8e7108275f5884a318958a18d0018520b8de25c092cbe0d692a6099",
+"background": "00_25",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"it was just as good as one of grandfather frog's",
+"you in the way marguerite but how"
+],
+"word": [
+"grandfather",
+"marguerite"
+],
+"typed": "a woman says \"it was just as good as one of grandfather frog's\" while a dog is heard in the background."
+},
+{
+"id": "3997-180297-0001_pig",
+"speaker": "3997",
+"pair": "3997_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3997-180297-0001_pig.wav",
+"sha": "f9fd3fe20e98fab959608643824cd72a48f3263dedecd2b6f848522f25443730",
+"background": "01_07",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"you in the way marguerite but how",
+"it was just as good as one of grandfather frog's"
+],
+"word": [
+"marguerite",
+"grandfather"
+],
+"typed": "a woman says \"you in the way marguerite but how\" while a pig is heard in the background."
+},
+{
+"id": "3997-180294-0013_cow",
+"speaker": "3997",
+"pair": "3997_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3997-180294-0013_cow.wav",
+"sha": "220ede66a4f58b2445d80afcb79873448b574a9cd396dd7d82a57d1f0adce2d6",
+"background": "02_22",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"they know not what proof to give",
+"only one remained empty the stage box"
+],
+"word": [
+"proof",
+"remained"
+],
+"typed": "a woman says \"they know not what proof to give\" while a cow is heard in the background."
+},
+{
+"id": "3997-180294-0025_frog",
+"speaker": "3997",
+"pair": "3997_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/3997-180294-0025_frog.wav",
+"sha": "3260561bbf6ed4986243585948a9213905a92b508bcf25ee80e7807f117f9b3a",
+"background": "03_26",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"only one remained empty the stage box",
+"they know not what proof to give"
+],
+"word": [
+"remained",
+"proof"
+],
+"typed": "a woman says \"only one remained empty the stage box\" while a frog is heard in the background."
+},
+{
+"id": "4198-12259-0025_chirping_birds",
+"speaker": "4198",
+"pair": "4198_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4198-12259-0025_chirping_birds.wav",
+"sha": "0ab154c198ecea4f3ff4faa6ae66f9473ff653f46d1eb3eafc41e2b9c314d8a5",
+"background": "06_31",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"i appeal from thirst and disclaim its jurisdiction",
+"which was first thirst or drinking"
+],
+"word": [
+"jurisdiction",
+"drinking"
+],
+"typed": "a man says \"i appeal from thirst and disclaim its jurisdiction\" while a bird is heard in the background."
+},
+{
+"id": "4198-12259-0005_dog",
+"speaker": "4198",
+"pair": "4198_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4198-12259-0005_dog.wav",
+"sha": "e568cab4e5fb36b4caebb7e14bbe5c5e28ae896900917969dcee6adc33f4ddaa",
+"background": "00_01",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"which was first thirst or drinking",
+"i appeal from thirst and disclaim its jurisdiction"
+],
+"word": [
+"drinking",
+"jurisdiction"
+],
+"typed": "a man says \"which was first thirst or drinking\" while a dog is heard in the background."
+},
+{
+"id": "4198-12259-0010_pig",
+"speaker": "4198",
+"pair": "4198_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4198-12259-0010_pig.wav",
+"sha": "b2321af648a3b71516b69706ff72efd626d76bef5fd939f55532b14b209e66ce",
+"background": "01_05",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"it is enough to break both girds and petrel",
+"bravely and well played upon the words"
+],
+"word": [
+"enough",
+"bravely"
+],
+"typed": "a man says \"it is enough to break both girds and petrel\" while a pig is heard in the background."
+},
+{
+"id": "4198-12259-0012_cow",
+"speaker": "4198",
+"pair": "4198_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4198-12259-0012_cow.wav",
+"sha": "b58c1816227a049f05c931cf749289068eb07c8e73a047f6558a0d164ea6e78f",
+"background": "02_35",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"bravely and well played upon the words",
+"it is enough to break both girds and petrel"
+],
+"word": [
+"bravely",
+"enough"
+],
+"typed": "a man says \"bravely and well played upon the words\" while a cow is heard in the background."
+},
+{
+"id": "4294-9934-0029_cat",
+"speaker": "4294",
+"pair": "4294_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4294-9934-0029_cat.wav",
+"sha": "eb567adce0a6f3f595d2aafa852975e62cfe5b35d65ccb340822b037131ff1d2",
+"background": "04_26",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"at that moment he had three francs left",
+"request courfeyrac to come and talk with me said marius"
+],
+"word": [
+"francs",
+"courfeyrac"
+],
+"typed": "a woman says \"at that moment he had three francs left\" while a cat is heard in the background."
+},
+{
+"id": "4294-9934-0011_sheep",
+"speaker": "4294",
+"pair": "4294_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4294-9934-0011_sheep.wav",
+"sha": "fc72768e483c8d45fb81b0c46ef0d9937b21a1fe911f203868000a6e680ba437",
+"background": "05_39",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"request courfeyrac to come and talk with me said marius",
+"at that moment he had three francs left"
+],
+"word": [
+"courfeyrac",
+"francs"
+],
+"typed": "a woman says \"request courfeyrac to come and talk with me said marius\" while a sheep is heard in the background."
+},
+{
+"id": "4294-9934-0025_chirping_birds",
+"speaker": "4294",
+"pair": "4294_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4294-9934-0025_chirping_birds.wav",
+"sha": "d230123af3e17a2802f9bfc92c20df6d68c22d9a8935c433d3a24c9a64f8e2c6",
+"background": "06_36",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"i have ten francs left said marius",
+"the landlord presented his bill which had to be paid on the spot"
+],
+"word": [
+"francs",
+"presented"
+],
+"typed": "a woman says \"i have ten francs left said marius\" while a bird is heard in the background."
+},
+{
+"id": "4294-9934-0024_dog",
+"speaker": "4294",
+"pair": "4294_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4294-9934-0024_dog.wav",
+"sha": "1147b2099af830df1c7fb352fc4713a16c2831bc4efb1166a1a6ca6fcd84eaa4",
+"background": "00_08",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"the landlord presented his bill which had to be paid on the spot",
+"i have ten francs left said marius"
+],
+"word": [
+"presented",
+"francs"
+],
+"typed": "a woman says \"the landlord presented his bill which had to be paid on the spot\" while a dog is heard in the background."
+},
+{
+"id": "4350-10919-0027_frog",
+"speaker": "4350",
+"pair": "4350_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4350-10919-0027_frog.wav",
+"sha": "6f069a364f4d6bd61b9822f150ffbb018364d651440acf024c2a5560c48e2f18",
+"background": "03_08",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the celebrated doctor did not take offense",
+"so it has always been"
+],
+"word": [
+"celebrated",
+"always"
+],
+"typed": "a man says \"the celebrated doctor did not take offense\" while a frog is heard in the background."
+},
+{
+"id": "4350-9170-0022_cat",
+"speaker": "4350",
+"pair": "4350_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4350-9170-0022_cat.wav",
+"sha": "ac4658f9248176b08bb607a77a30f13634371c379a3d840a3389b418ba2d6bf5",
+"background": "04_06",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"so it has always been",
+"the celebrated doctor did not take offense"
+],
+"word": [
+"always",
+"celebrated"
+],
+"typed": "a man says \"so it has always been\" while a cat is heard in the background."
+},
+{
+"id": "4350-9170-0017_sheep",
+"speaker": "4350",
+"pair": "4350_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4350-9170-0017_sheep.wav",
+"sha": "d3e2ad0ca1e7c7c33259dc8f792e2fb08a7933af42999058d650ae23a335e609",
+"background": "05_05",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"but this justification is never more than temporary",
+"oh time's up already and he went to the door"
+],
+"word": [
+"justification",
+"already"
+],
+"typed": "a man says \"but this justification is never more than temporary\" while a sheep is heard in the background."
+},
+{
+"id": "4350-10919-0019_chirping_birds",
+"speaker": "4350",
+"pair": "4350_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4350-10919-0019_chirping_birds.wav",
+"sha": "43277897076298c965d5e8b86af98f7a87b7c5174085d6fd21b64d292ccf9ec0",
+"background": "06_20",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"oh time's up already and he went to the door",
+"but this justification is never more than temporary"
+],
+"word": [
+"already",
+"justification"
+],
+"typed": "a man says \"oh time's up already and he went to the door\" while a bird is heard in the background."
+},
+{
+"id": "4852-28319-0022_dog",
+"speaker": "4852",
+"pair": "4852_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4852-28319-0022_dog.wav",
+"sha": "a68199d01970a1b28740166d3cc930d0eab8b58321da6cee00497c2c834a3f23",
+"background": "00_17",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"certain elements were to be mixed and poured at the proper time",
+"they moved into the inn the coach rattled off to the stable"
+],
+"word": [
+"elements",
+"rattled"
+],
+"typed": "a man says \"certain elements were to be mixed and poured at the proper time\" while a dog is heard in the background."
+},
+{
+"id": "4852-28312-0030_pig",
+"speaker": "4852",
+"pair": "4852_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4852-28312-0030_pig.wav",
+"sha": "dfb41a10f01b3692d6f0c6041cbfe32c8d20a059877340dfcfbf5a570470c35e",
+"background": "01_13",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"they moved into the inn the coach rattled off to the stable",
+"certain elements were to be mixed and poured at the proper time"
+],
+"word": [
+"rattled",
+"elements"
+],
+"typed": "a man says \"they moved into the inn the coach rattled off to the stable\" while a pig is heard in the background."
+},
+{
+"id": "4852-28330-0012_cow",
+"speaker": "4852",
+"pair": "4852_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4852-28330-0012_cow.wav",
+"sha": "fe5d40cd4d18f67ad2c5296136d055a0a9459cb2518b492f7680582f98e9c930",
+"background": "02_39",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"this ship is more to me than wife or mother or family",
+"the air was growing chill and chris decided to finish his job"
+],
+"word": [
+"family",
+"decided"
+],
+"typed": "a man says \"this ship is more to me than wife or mother or family\" while a cow is heard in the background."
+},
+{
+"id": "4852-28311-0018_frog",
+"speaker": "4852",
+"pair": "4852_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/4852-28311-0018_frog.wav",
+"sha": "72dc4afd21c1f4683ab6b381592b169e35d37471d93dbf2bce3f452c9a6b0812",
+"background": "03_28",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the air was growing chill and chris decided to finish his job",
+"this ship is more to me than wife or mother or family"
+],
+"word": [
+"decided",
+"family"
+],
+"typed": "a man says \"the air was growing chill and chris decided to finish his job\" while a frog is heard in the background."
+},
+{
+"id": "533-131564-0002_pig",
+"speaker": "533",
+"pair": "533_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/533-131564-0002_pig.wav",
+"sha": "8529186b0673e091e686e8dad2b2211924b7d3f9aa78c4df8aae83a35646ea3c",
+"background": "01_19",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"no unless you can tell me when to expect him home",
+"something is going to occur he said"
+],
+"word": [
+"expect",
+"something"
+],
+"typed": "a woman says \"no unless you can tell me when to expect him home\" while a pig is heard in the background."
+},
+{
+"id": "533-1066-0009_cow",
+"speaker": "533",
+"pair": "533_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/533-1066-0009_cow.wav",
+"sha": "ecfdc88848f29f4c1d6d0d86e2f5663d4654117a33cf00d87535fde923f4ed2f",
+"background": "02_14",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"something is going to occur he said",
+"no unless you can tell me when to expect him home"
+],
+"word": [
+"something",
+"expect"
+],
+"typed": "a woman says \"something is going to occur he said\" while a cow is heard in the background."
+},
+{
+"id": "533-131564-0026_frog",
+"speaker": "533",
+"pair": "533_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/533-131564-0026_frog.wav",
+"sha": "8c688329b766b410b704284647f028e66c3c544d48d373fd5ed4b76ca86625f0",
+"background": "03_10",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"you never tried me milly said he",
+"give me no thanks it is not for your sake that i refrain"
+],
+"word": [
+"milly",
+"refrain"
+],
+"typed": "a woman says \"you never tried me milly said he\" while a frog is heard in the background."
+},
+{
+"id": "533-131556-0021_cat",
+"speaker": "533",
+"pair": "533_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/533-131556-0021_cat.wav",
+"sha": "bbc0a146ce90375dec8fa4cac73eff31ac18b268c0881412cb495822b873956d",
+"background": "04_23",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"give me no thanks it is not for your sake that i refrain",
+"you never tried me milly said he"
+],
+"word": [
+"refrain",
+"milly"
+],
+"typed": "a woman says \"give me no thanks it is not for your sake that i refrain\" while a cat is heard in the background."
+},
+{
+"id": "5442-41169-0017_sheep",
+"speaker": "5442",
+"pair": "5442_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5442-41169-0017_sheep.wav",
+"sha": "925f492e62ea6c7952f635157310106100ff4ba1e754260332670bc526c5cc80",
+"background": "05_03",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"but one's work is thrown in for nothing",
+"sang out the voice of the secretary who could not pronounce the letter r"
+],
+"word": [
+"nothing",
+"pronounce"
+],
+"typed": "a woman says \"but one's work is thrown in for nothing\" while a sheep is heard in the background."
+},
+{
+"id": "5442-41168-0018_chirping_birds",
+"speaker": "5442",
+"pair": "5442_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5442-41168-0018_chirping_birds.wav",
+"sha": "aedff3099dc2f5bf4a9ed69e807b077b29d7970506413eac2f7408bf36e0dbe4",
+"background": "06_11",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"sang out the voice of the secretary who could not pronounce the letter r",
+"but one's work is thrown in for nothing"
+],
+"word": [
+"pronounce",
+"nothing"
+],
+"typed": "a woman says \"sang out the voice of the secretary who could not pronounce the letter r\" while a bird is heard in the background."
+},
+{
+"id": "5442-41169-0031_dog",
+"speaker": "5442",
+"pair": "5442_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5442-41169-0031_dog.wav",
+"sha": "84e1d1384d59ac41436e53a7b70ce1bfd912883183d1b83c53dabfa9fc4332fb",
+"background": "00_34",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"without a return too at a simple loss",
+"they were to proceed immediately to the election"
+],
+"word": [
+"without",
+"immediately"
+],
+"typed": "a woman says \"without a return too at a simple loss\" while a dog is heard in the background."
+},
+{
+"id": "5442-41168-0025_pig",
+"speaker": "5442",
+"pair": "5442_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5442-41168-0025_pig.wav",
+"sha": "3f999b97d2962365e398fc4f984aeca15e7693d5f4bc6b93459bd36095e6b986",
+"background": "01_38",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"they were to proceed immediately to the election",
+"without a return too at a simple loss"
+],
+"word": [
+"immediately",
+"without"
+],
+"typed": "a woman says \"they were to proceed immediately to the election\" while a pig is heard in the background."
+},
+{
+"id": "5484-24317-0026_cow",
+"speaker": "5484",
+"pair": "5484_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5484-24317-0026_cow.wav",
+"sha": "13f49f529beb45832f8e548ef8adb03d796a98cdb7dc54390a90b392d4707397",
+"background": "02_31",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"hermon listened to the pair in silence",
+"so the artist found himself obliged to relinquish his opposition"
+],
+"word": [
+"listened",
+"opposition"
+],
+"typed": "a woman says \"hermon listened to the pair in silence\" while a cow is heard in the background."
+},
+{
+"id": "5484-24317-0003_frog",
+"speaker": "5484",
+"pair": "5484_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5484-24317-0003_frog.wav",
+"sha": "7b8b441258b1443eb339fb46b638766f58d0f79e072211f4c5f8ccb212decb08",
+"background": "03_02",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"so the artist found himself obliged to relinquish his opposition",
+"hermon listened to the pair in silence"
+],
+"word": [
+"opposition",
+"listened"
+],
+"typed": "a woman says \"so the artist found himself obliged to relinquish his opposition\" while a frog is heard in the background."
+},
+{
+"id": "5484-24318-0024_cat",
+"speaker": "5484",
+"pair": "5484_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5484-24318-0024_cat.wav",
+"sha": "d0fe6cb62db15a039882efef74a2f0603686f66e00efbd9c1bbb6b9f903a68f2",
+"background": "04_10",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"what a terrible ordeal again awaits you",
+"daphne exclaimed tenderly what more is needed"
+],
+"word": [
+"terrible",
+"exclaimed"
+],
+"typed": "a woman says \"what a terrible ordeal again awaits you\" while a cat is heard in the background."
+},
+{
+"id": "5484-24318-0021_sheep",
+"speaker": "5484",
+"pair": "5484_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5484-24318-0021_sheep.wav",
+"sha": "59f1b000ea13b0fefcce9cb65c5b967cf3b4e172abe99d1f17957e27dd9b45b7",
+"background": "05_20",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"daphne exclaimed tenderly what more is needed",
+"what a terrible ordeal again awaits you"
+],
+"word": [
+"exclaimed",
+"terrible"
+],
+"typed": "a woman says \"daphne exclaimed tenderly what more is needed\" while a sheep is heard in the background."
+},
+{
+"id": "5764-299665-0076_cat",
+"speaker": "5764",
+"pair": "5764_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5764-299665-0076_cat.wav",
+"sha": "b9b083e68e328837098595da82c6f6d754811f9e689281bbddefa9447345ce8c",
+"background": "04_17",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"every event has parents",
+"they are praised admired and respected"
+],
+"word": [
+"parents",
+"respected"
+],
+"typed": "a man says \"every event has parents\" while a cat is heard in the background."
+},
+{
+"id": "5764-299665-0034_sheep",
+"speaker": "5764",
+"pair": "5764_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5764-299665-0034_sheep.wav",
+"sha": "57a1dad458f179b3d53f488e7e9cdc7603f833b27ce034277266f13d5d86c14c",
+"background": "05_23",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"they are praised admired and respected",
+"every event has parents"
+],
+"word": [
+"respected",
+"parents"
+],
+"typed": "a man says \"they are praised admired and respected\" while a sheep is heard in the background."
+},
+{
+"id": "5764-299665-0094_chirping_birds",
+"speaker": "5764",
+"pair": "5764_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5764-299665-0094_chirping_birds.wav",
+"sha": "a2fd69caa4f56480bb5630ce882632dc65401fb00b566d086c76b96f16210dfe",
+"background": "06_02",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"this is the solution of the whole question",
+"has the bible made the people of georgia kind and merciful"
+],
+"word": [
+"question",
+"merciful"
+],
+"typed": "a man says \"this is the solution of the whole question\" while a bird is heard in the background."
+},
+{
+"id": "5764-299665-0058_dog",
+"speaker": "5764",
+"pair": "5764_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/5764-299665-0058_dog.wav",
+"sha": "6f6954fe5b956f56e2da9249d42bf3c11d90d8549aa9fd48f66242bd563b22db",
+"background": "00_32",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"has the bible made the people of georgia kind and merciful",
+"this is the solution of the whole question"
+],
+"word": [
+"merciful",
+"question"
+],
+"typed": "a man says \"has the bible made the people of georgia kind and merciful\" while a dog is heard in the background."
+},
+{
+"id": "6070-86744-0003_chirping_birds",
+"speaker": "6070",
+"pair": "6070_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6070-86744-0003_chirping_birds.wav",
+"sha": "c9e5a49c187aaf147f5d6408e50f955fde7c11639d02b80b0a85c21a6c8b6493",
+"background": "06_19",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"i can scarcely credit it",
+"it is for that reason you see me so early"
+],
+"word": [
+"scarcely",
+"reason"
+],
+"typed": "a woman says \"i can scarcely credit it\" while a bird is heard in the background."
+},
+{
+"id": "6070-86745-0011_dog",
+"speaker": "6070",
+"pair": "6070_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6070-86745-0011_dog.wav",
+"sha": "607640115cc97d52637ee9d694d65fc08c2c5696d002becedf2946a34ea807a7",
+"background": "00_28",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"it is for that reason you see me so early",
+"i can scarcely credit it"
+],
+"word": [
+"reason",
+"scarcely"
+],
+"typed": "a woman says \"it is for that reason you see me so early\" while a dog is heard in the background."
+},
+{
+"id": "6070-86744-0029_pig",
+"speaker": "6070",
+"pair": "6070_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6070-86744-0029_pig.wav",
+"sha": "5f56ba0e02f488fdaff314e4ea78cc5d4e75b297483e917d58b08c339d0d1def",
+"background": "01_27",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"and now my dear franz let us talk of something else",
+"come come that is not bad said lucien"
+],
+"word": [
+"something",
+"lucien"
+],
+"typed": "a woman says \"and now my dear franz let us talk of something else\" while a pig is heard in the background."
+},
+{
+"id": "6070-86745-0018_cow",
+"speaker": "6070",
+"pair": "6070_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6070-86745-0018_cow.wav",
+"sha": "4d1153b9ba7fb66af4480e380f5e6375681b2dac538de00f59c01affeb9b5869",
+"background": "02_30",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"come come that is not bad said lucien",
+"and now my dear franz let us talk of something else"
+],
+"word": [
+"lucien",
+"something"
+],
+"typed": "a woman says \"come come that is not bad said lucien\" while a cow is heard in the background."
+},
+{
+"id": "6432-63722-0034_pig",
+"speaker": "6432",
+"pair": "6432_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6432-63722-0034_pig.wav",
+"sha": "b89cce6a114e6203386575c0fa22e90820dddb75994c57af888899f2edf30040",
+"background": "01_28",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"if you don't mind i should like to examine this a bit",
+"the very pair i was going to buy"
+],
+"word": [
+"examine",
+"going"
+],
+"typed": "a man says \"if you don't mind i should like to examine this a bit\" while a pig is heard in the background."
+},
+{
+"id": "6432-63722-0016_cow",
+"speaker": "6432",
+"pair": "6432_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6432-63722-0016_cow.wav",
+"sha": "e662dc60591482182c644a2b4167d9c843a60092d5e864ecceef4a14e2d0433c",
+"background": "02_02",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the very pair i was going to buy",
+"if you don't mind i should like to examine this a bit"
+],
+"word": [
+"going",
+"examine"
+],
+"typed": "a man says \"the very pair i was going to buy\" while a cow is heard in the background."
+},
+{
+"id": "6432-63723-0003_frog",
+"speaker": "6432",
+"pair": "6432_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6432-63723-0003_frog.wav",
+"sha": "28934f4e174426ce481f0a53294327eefae1279c5e4143d960b842f0b876ec97",
+"background": "03_16",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"no i wasn't thinking of that",
+"the reason she asked no alimony inquired kenneth"
+],
+"word": [
+"thinking",
+"inquired"
+],
+"typed": "a man says \"no i wasn't thinking of that\" while a frog is heard in the background."
+},
+{
+"id": "6432-63723-0002_cat",
+"speaker": "6432",
+"pair": "6432_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6432-63723-0002_cat.wav",
+"sha": "e2f2e03ba594edc5ab33c0ea96663ee6e96964c2734518b65037ce799910c273",
+"background": "04_03",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the reason she asked no alimony inquired kenneth",
+"no i wasn't thinking of that"
+],
+"word": [
+"inquired",
+"thinking"
+],
+"typed": "a man says \"the reason she asked no alimony inquired kenneth\" while a cat is heard in the background."
+},
+{
+"id": "6938-70848-0009_frog",
+"speaker": "6938",
+"pair": "6938_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6938-70848-0009_frog.wav",
+"sha": "cbe5690eb9480c5631d921b8c1ef1419e67b5703da82da1110f14ab8f13d8851",
+"background": "03_07",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"we know what the peasants will say aren't they workingmen like ourselves",
+"even the sun came out pale and watery at noon"
+],
+"word": [
+"workingmen",
+"watery"
+],
+"typed": "a woman says \"we know what the peasants will say aren't they workingmen like ourselves\" while a frog is heard in the background."
+},
+{
+"id": "6938-70848-0000_cat",
+"speaker": "6938",
+"pair": "6938_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6938-70848-0000_cat.wav",
+"sha": "b714f56dc372f52fc570111131c6762a63e25218e300e4ea3c6fd0d76d420ee2",
+"background": "04_01",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"even the sun came out pale and watery at noon",
+"we know what the peasants will say aren't they workingmen like ourselves"
+],
+"word": [
+"watery",
+"workingmen"
+],
+"typed": "a woman says \"even the sun came out pale and watery at noon\" while a cat is heard in the background."
+},
+{
+"id": "6938-70848-0023_sheep",
+"speaker": "6938",
+"pair": "6938_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6938-70848-0023_sheep.wav",
+"sha": "c31a0fd48096032173bf4ca8bc7896aaec97ed02aa2d295cd6345162719b0546",
+"background": "05_28",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"the dumas and zemstvos were dropped",
+"i greet you with the christening of a new russian life and freedom"
+],
+"word": [
+"zemstvos",
+"christening"
+],
+"typed": "a woman says \"the dumas and zemstvos were dropped\" while a sheep is heard in the background."
+},
+{
+"id": "6938-70848-0030_chirping_birds",
+"speaker": "6938",
+"pair": "6938_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/6938-70848-0030_chirping_birds.wav",
+"sha": "88bdb735bf152d7abaef9a2881df5c35a26e97399ffe6d44ac0771c9a4777a56",
+"background": "06_23",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"i greet you with the christening of a new russian life and freedom",
+"the dumas and zemstvos were dropped"
+],
+"word": [
+"christening",
+"zemstvos"
+],
+"typed": "a woman says \"i greet you with the christening of a new russian life and freedom\" while a bird is heard in the background."
+},
+{
+"id": "7018-75789-0023_sheep",
+"speaker": "7018",
+"pair": "7018_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7018-75789-0023_sheep.wav",
+"sha": "342123dd132fedd473668dc0eb9c36174d1b5f8c3f826a004be9fd1071d117b7",
+"background": "05_19",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"when it was the five hundred and sixty third night",
+"when it was the five hundred and fifty ninth night"
+],
+"word": [
+"sixty",
+"fifty"
+],
+"typed": "a man says \"when it was the five hundred and sixty third night\" while a sheep is heard in the background."
+},
+{
+"id": "7018-75788-0009_chirping_birds",
+"speaker": "7018",
+"pair": "7018_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7018-75788-0009_chirping_birds.wav",
+"sha": "be89c55cb79e3e5065f652a0cb83ba1577a38ab093719b907fce623ff2f8a8c7",
+"background": "06_01",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"when it was the five hundred and fifty ninth night",
+"when it was the five hundred and sixty third night"
+],
+"word": [
+"fifty",
+"sixty"
+],
+"typed": "a man says \"when it was the five hundred and fifty ninth night\" while a bird is heard in the background."
+},
+{
+"id": "7018-75789-0006_dog",
+"speaker": "7018",
+"pair": "7018_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7018-75789-0006_dog.wav",
+"sha": "f7e4ddf708e67110e7dbae6e53711bd3951c94325351cc56411a6f49d4c72eba",
+"background": "00_07",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"but i was delighted at my escape from the river",
+"the seventh voyage of sindbad the seaman"
+],
+"word": [
+"delighted",
+"seventh"
+],
+"typed": "a man says \"but i was delighted at my escape from the river\" while a dog is heard in the background."
+},
+{
+"id": "7018-75789-0025_pig",
+"speaker": "7018",
+"pair": "7018_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7018-75789-0025_pig.wav",
+"sha": "a4bbab14602b311f32b9376e575e07049da8c19ca48b70d56a7bc19d15d8038a",
+"background": "01_12",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the seventh voyage of sindbad the seaman",
+"but i was delighted at my escape from the river"
+],
+"word": [
+"seventh",
+"delighted"
+],
+"typed": "a man says \"the seventh voyage of sindbad the seaman\" while a pig is heard in the background."
+},
+{
+"id": "7105-2330-0022_cow",
+"speaker": "7105",
+"pair": "7105_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7105-2330-0022_cow.wav",
+"sha": "b56a5629a568711cd263d7453bc28dbc16e0bc01e414fe3a51fca86b6bda7a11",
+"background": "02_15",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"is platterbaff out yet",
+"in heaven's name why"
+],
+"word": [
+"platterbaff",
+"heaven"
+],
+"typed": "a man says \"is platterbaff out yet\" while a cow is heard in the background."
+},
+{
+"id": "7105-2330-0023_frog",
+"speaker": "7105",
+"pair": "7105_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7105-2330-0023_frog.wav",
+"sha": "e795311369f4a56e36de769297d1f14fc45865c9d561fa3c9f4c0bb184d0f305",
+"background": "03_22",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"in heaven's name why",
+"is platterbaff out yet"
+],
+"word": [
+"heaven",
+"platterbaff"
+],
+"typed": "a man says \"in heaven's name why\" while a frog is heard in the background."
+},
+{
+"id": "7105-2330-0026_cat",
+"speaker": "7105",
+"pair": "7105_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7105-2330-0026_cat.wav",
+"sha": "b3c4e1662e9905f1d01662a3043909be03c11a8ffd2e670026058721aab6e3b3",
+"background": "04_31",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"can't you get a strike permit asked the organiser",
+"without a band he would not go and they had no band"
+],
+"word": [
+"organiser",
+"without"
+],
+"typed": "a man says \"can't you get a strike permit asked the organiser\" while a cat is heard in the background."
+},
+{
+"id": "7105-2330-0031_sheep",
+"speaker": "7105",
+"pair": "7105_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7105-2330-0031_sheep.wav",
+"sha": "1d0239367f43c56ae080209a3eac06dbb83c3127b91cd0317259f8b0f2e0fec2",
+"background": "05_08",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"without a band he would not go and they had no band",
+"can't you get a strike permit asked the organiser"
+],
+"word": [
+"without",
+"organiser"
+],
+"typed": "a man says \"without a band he would not go and they had no band\" while a sheep is heard in the background."
+},
+{
+"id": "7902-96591-0005_chirping_birds",
+"speaker": "7902",
+"pair": "7902_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7902-96591-0005_chirping_birds.wav",
+"sha": "8950ce166635702a867a2f26d8abb480a35c96ab0886a5331410f3c541ad1509",
+"background": "06_07",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"he could not help it he hates the smugglers you shall not tell",
+"nothing but the chimney presented itself"
+],
+"word": [
+"smugglers",
+"presented"
+],
+"typed": "a man says \"he could not help it he hates the smugglers you shall not tell\" while a bird is heard in the background."
+},
+{
+"id": "7902-96592-0027_dog",
+"speaker": "7902",
+"pair": "7902_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7902-96592-0027_dog.wav",
+"sha": "90f82677f597bb7dca2833267b929b99c06c3b42abcb52057cf0ec2de24dbea2",
+"background": "00_30",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"nothing but the chimney presented itself",
+"he could not help it he hates the smugglers you shall not tell"
+],
+"word": [
+"presented",
+"smugglers"
+],
+"typed": "a man says \"nothing but the chimney presented itself\" while a dog is heard in the background."
+},
+{
+"id": "7902-96594-0029_pig",
+"speaker": "7902",
+"pair": "7902_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7902-96594-0029_pig.wav",
+"sha": "ca3781ddd71c84aa96b54f7d85b3454fe37ca1c2395b55fa7c33645972faaa4a",
+"background": "01_26",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"pipe away the men to that boat there he said and as the crew sprang in",
+"won't do said ram quickly i know you"
+],
+"word": [
+"sprang",
+"quickly"
+],
+"typed": "a man says \"pipe away the men to that boat there he said and as the crew sprang in\" while a pig is heard in the background."
+},
+{
+"id": "7902-96592-0023_cow",
+"speaker": "7902",
+"pair": "7902_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7902-96592-0023_cow.wav",
+"sha": "16053f07a3f8e9867e25d1f204b946facf5937f6b7ddb083ed674c4a3564ac5f",
+"background": "02_03",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"won't do said ram quickly i know you",
+"pipe away the men to that boat there he said and as the crew sprang in"
+],
+"word": [
+"quickly",
+"sprang"
+],
+"typed": "a man says \"won't do said ram quickly i know you\" while a cow is heard in the background."
+},
+{
+"id": "7975-280057-0013_frog",
+"speaker": "7975",
+"pair": "7975_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7975-280057-0013_frog.wav",
+"sha": "6874e3f9aa801aa6233044d853f1cfa3a70aa1aba77506c36300fb3847e119e5",
+"background": "03_30",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"every knot represented a human life",
+"as the raiders left one of them shouted"
+],
+"word": [
+"represented",
+"raiders"
+],
+"typed": "a man says \"every knot represented a human life\" while a frog is heard in the background."
+},
+{
+"id": "7975-280057-0011_cat",
+"speaker": "7975",
+"pair": "7975_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7975-280057-0011_cat.wav",
+"sha": "27ea5e002872a57abced620dcd07ab66633ceefb1ec44e0b8e235412dc1e55ab",
+"background": "04_12",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"as the raiders left one of them shouted",
+"every knot represented a human life"
+],
+"word": [
+"raiders",
+"represented"
+],
+"typed": "a man says \"as the raiders left one of them shouted\" while a cat is heard in the background."
+},
+{
+"id": "7975-280076-0022_sheep",
+"speaker": "7975",
+"pair": "7975_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7975-280076-0022_sheep.wav",
+"sha": "98a40829c9486062dbab20fadb9bc652fe8ca7602309a1c4d0a505d72d3b1dea",
+"background": "05_15",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"doctor l lewis was his physician",
+"the parts of this letter now relevant are as follows"
+],
+"word": [
+"physician",
+"relevant"
+],
+"typed": "a man says \"doctor l lewis was his physician\" while a sheep is heard in the background."
+},
+{
+"id": "7975-280076-0006_chirping_birds",
+"speaker": "7975",
+"pair": "7975_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/7975-280076-0006_chirping_birds.wav",
+"sha": "0d66855b9bca025eac502e72da667fb780d7de3a0ff66fa5d6bd7d9f3c311d8a",
+"background": "06_21",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the parts of this letter now relevant are as follows",
+"doctor l lewis was his physician"
+],
+"word": [
+"relevant",
+"physician"
+],
+"typed": "a man says \"the parts of this letter now relevant are as follows\" while a bird is heard in the background."
+},
+{
+"id": "8131-117017-0021_dog",
+"speaker": "8131",
+"pair": "8131_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8131-117017-0021_dog.wav",
+"sha": "9f86fd46049f809666f8f2ca6c87a88c846b97ecba77933019523c9a8a8104cd",
+"background": "00_23",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"a thousand interest at ten per cent a week standard right",
+"but there probably wouldn't be time for it if mayor wayne was re elected"
+],
+"word": [
+"interest",
+"probably"
+],
+"typed": "a man says \"a thousand interest at ten per cent a week standard right\" while a dog is heard in the background."
+},
+{
+"id": "8131-117016-0061_pig",
+"speaker": "8131",
+"pair": "8131_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8131-117016-0061_pig.wav",
+"sha": "1bdcd3d39aa0a8eab16c3f48658f1d380f86c797bb75af43c0b68f5b179ca9dd",
+"background": "01_29",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"but there probably wouldn't be time for it if mayor wayne was re elected",
+"a thousand interest at ten per cent a week standard right"
+],
+"word": [
+"probably",
+"interest"
+],
+"typed": "a man says \"but there probably wouldn't be time for it if mayor wayne was re elected\" while a pig is heard in the background."
+},
+{
+"id": "8131-117017-0032_cow",
+"speaker": "8131",
+"pair": "8131_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8131-117017-0032_cow.wav",
+"sha": "c462fa5b9a0ef0fd409b895b0c3fef0b49ae8351cf3053f7bb16f2865e0d9779",
+"background": "02_09",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"go on accept damn it",
+"jenkins the other cop had been holding the wallet"
+],
+"word": [
+"accept",
+"holding"
+],
+"typed": "a man says \"go on accept damn it\" while a cow is heard in the background."
+},
+{
+"id": "8131-117017-0011_frog",
+"speaker": "8131",
+"pair": "8131_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8131-117017-0011_frog.wav",
+"sha": "37a8a4e51ec7730178995ae6c125949a283a096176bbb7813f6918a851bdbd0e",
+"background": "03_35",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"jenkins the other cop had been holding the wallet",
+"go on accept damn it"
+],
+"word": [
+"holding",
+"accept"
+],
+"typed": "a man says \"jenkins the other cop had been holding the wallet\" while a frog is heard in the background."
+},
+{
+"id": "8188-269288-0021_cat",
+"speaker": "8188",
+"pair": "8188_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8188-269288-0021_cat.wav",
+"sha": "ca8ee43527ac251447ddc23ab87170fec5f454c931a46350c4e299bc12aca96a",
+"background": "04_04",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"i am truly glad it has come",
+"annie's manner was very mysterious"
+],
+"word": [
+"truly",
+"mysterious"
+],
+"typed": "a man says \"i am truly glad it has come\" while a cat is heard in the background."
+},
+{
+"id": "8188-269288-0052_sheep",
+"speaker": "8188",
+"pair": "8188_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8188-269288-0052_sheep.wav",
+"sha": "e5283008dd5eb63eec878b00d42bd0e7647ca52113bf08fabd508c67971efae0",
+"background": "05_33",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"annie's manner was very mysterious",
+"i am truly glad it has come"
+],
+"word": [
+"mysterious",
+"truly"
+],
+"typed": "a man says \"annie's manner was very mysterious\" while a sheep is heard in the background."
+},
+{
+"id": "8188-269290-0005_chirping_birds",
+"speaker": "8188",
+"pair": "8188_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8188-269290-0005_chirping_birds.wav",
+"sha": "3ee03df915612b2e4f35c4873481c2ce1ab1a9e12bd95aa8d0827d3a23f80357",
+"background": "06_08",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"it burned as if with fever",
+"the girl who breaks the rules has to be punished"
+],
+"word": [
+"burned",
+"punished"
+],
+"typed": "a man says \"it burned as if with fever\" while a bird is heard in the background."
+},
+{
+"id": "8188-269290-0056_dog",
+"speaker": "8188",
+"pair": "8188_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8188-269290-0056_dog.wav",
+"sha": "cb6fdce98d3be0876066f518e3b0455c3c83c99860a046c172df8e133b0601dd",
+"background": "00_00",
+"man": true,
+"voice": [
+"man",
+"woman"
+],
+"sentence": [
+"the girl who breaks the rules has to be punished",
+"it burned as if with fever"
+],
+"word": [
+"punished",
+"burned"
+],
+"typed": "a man says \"the girl who breaks the rules has to be punished\" while a dog is heard in the background."
+},
+{
+"id": "8280-266249-0057_dog",
+"speaker": "8280",
+"pair": "8280_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8280-266249-0057_dog.wav",
+"sha": "42256d0e3fbe44846c901552fc2de5c304c81865bdd227ddcc36e643630ad605",
+"background": "00_26",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"it was the last game of cards for that trip",
+"what does it mean cried one"
+],
+"word": [
+"cards",
+"cried"
+],
+"typed": "a woman says \"it was the last game of cards for that trip\" while a dog is heard in the background."
+},
+{
+"id": "8280-266249-0036_pig",
+"speaker": "8280",
+"pair": "8280_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8280-266249-0036_pig.wav",
+"sha": "8bf0a44aa1907ce1a88a2a33ded662206e35336f8de8ef7ba925190193b37036",
+"background": "01_30",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"what does it mean cried one",
+"it was the last game of cards for that trip"
+],
+"word": [
+"cried",
+"cards"
+],
+"typed": "a woman says \"what does it mean cried one\" while a pig is heard in the background."
+},
+{
+"id": "8280-266249-0005_cow",
+"speaker": "8280",
+"pair": "8280_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8280-266249-0005_cow.wav",
+"sha": "51821f4466ae6be8c2a6e03c216f613abed0b26563ffd9fd283a893d4c8056e4",
+"background": "02_36",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"beside ourselves added cousin ronald laughing",
+"suppose you and he shake hands frank"
+],
+"word": [
+"ourselves",
+"suppose"
+],
+"typed": "a woman says \"beside ourselves added cousin ronald laughing\" while a cow is heard in the background."
+},
+{
+"id": "8280-266249-0010_frog",
+"speaker": "8280",
+"pair": "8280_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8280-266249-0010_frog.wav",
+"sha": "ad7b76b4e3dcc17e766a386ddcce5c5eea8a949c811c09f48e31187dc78723ff",
+"background": "03_24",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"suppose you and he shake hands frank",
+"beside ourselves added cousin ronald laughing"
+],
+"word": [
+"suppose",
+"ourselves"
+],
+"typed": "a woman says \"suppose you and he shake hands frank\" while a frog is heard in the background."
+},
+{
+"id": "8461-258277-0016_cat",
+"speaker": "8461",
+"pair": "8461_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8461-258277-0016_cat.wav",
+"sha": "2216e5ca3a1488edeeee439a36299d6e57a73839850a930c7c075ea962526b5e",
+"background": "04_00",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"he replied i have forty lads but they are in cairo",
+"i don't think you will have any difficulty in finding the house"
+],
+"word": [
+"replied",
+"difficulty"
+],
+"typed": "a woman says \"he replied i have forty lads but they are in cairo\" while a cat is heard in the background."
+},
+{
+"id": "8461-278226-0014_sheep",
+"speaker": "8461",
+"pair": "8461_0",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8461-278226-0014_sheep.wav",
+"sha": "88b0e59b977f5a7c743f429bdabca7f9c1aed9158eb5953bdc3651f61e2e52c7",
+"background": "05_26",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"i don't think you will have any difficulty in finding the house",
+"he replied i have forty lads but they are in cairo"
+],
+"word": [
+"difficulty",
+"replied"
+],
+"typed": "a woman says \"i don't think you will have any difficulty in finding the house\" while a sheep is heard in the background."
+},
+{
+"id": "8461-258277-0011_chirping_birds",
+"speaker": "8461",
+"pair": "8461_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8461-258277-0011_chirping_birds.wav",
+"sha": "e21beb56792610153cc0b643d9efec7ca4e0e3c4a12943e7679fc6ef7540ea1c",
+"background": "06_26",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"knowest thou whither he went",
+"and she threw down the jew's head before him"
+],
+"word": [
+"knowest",
+"before"
+],
+"typed": "a woman says \"knowest thou whither he went\" while a bird is heard in the background."
+},
+{
+"id": "8461-258277-0005_dog",
+"speaker": "8461",
+"pair": "8461_1",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v280/8461-258277-0005_dog.wav",
+"sha": "47fcafeb4e09452ea589594a42bd0ef05e80e6d7f1548e4cdb1467edb2aba3ba",
+"background": "00_03",
+"man": false,
+"voice": [
+"woman",
+"man"
+],
+"sentence": [
+"and she threw down the jew's head before him",
+"knowest thou whither he went"
+],
+"word": [
+"before",
+"knowest"
+],
+"typed": "a woman says \"and she threw down the jew's head before him\" while a dog is heard in the background."
+}
+]
+}

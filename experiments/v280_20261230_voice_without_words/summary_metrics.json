@@ -1,0 +1,90 @@
+{
+ "omni": {
+  "v279": {
+   "voice_separation": 0.92,
+   "voice_accuracy": 0.51,
+   "sentence_separation": [
+    0.74,
+    0.58,
+    0.89
+   ],
+   "sentence_accuracy": 0.51
+  },
+  "v280": {
+   "voice_separation": 0.91,
+   "voice_accuracy": 0.52,
+   "sentence_separation": [
+    0.66,
+    0.55,
+    0.75
+   ],
+   "sentence_accuracy": 0.51
+  }
+ },
+ "omni7b": {
+  "v279": {
+   "voice_separation": 0.86,
+   "voice_accuracy": 0.58,
+   "sentence_separation": [
+    0.74,
+    0.61,
+    0.87
+   ],
+   "sentence_accuracy": 0.55
+  },
+  "v280": {
+   "voice_separation": 0.77,
+   "voice_accuracy": 0.55,
+   "sentence_separation": [
+    0.83,
+    0.74,
+    0.9
+   ],
+   "sentence_accuracy": 0.54
+  }
+ },
+ "qwen2_audio": {
+  "v279": {
+   "voice_separation": 0.77,
+   "voice_accuracy": 0.44,
+   "sentence_separation": [
+    0.82,
+    0.66,
+    0.95
+   ],
+   "sentence_accuracy": 0.51
+  },
+  "v280": {
+   "voice_separation": 0.59,
+   "voice_accuracy": 0.5,
+   "sentence_separation": [
+    0.79,
+    0.69,
+    0.88
+   ],
+   "sentence_accuracy": 0.51
+  }
+ },
+ "audio_flamingo3": {
+  "v279": {
+   "voice_separation": 0.97,
+   "voice_accuracy": 0.74,
+   "sentence_separation": [
+    0.61,
+    0.42,
+    0.79
+   ],
+   "sentence_accuracy": 0.5
+  },
+  "v280": {
+   "voice_separation": 0.93,
+   "voice_accuracy": 0.74,
+   "sentence_separation": [
+    0.52,
+    0.41,
+    0.63
+   ],
+   "sentence_accuracy": 0.5
+  }
+ }
+}

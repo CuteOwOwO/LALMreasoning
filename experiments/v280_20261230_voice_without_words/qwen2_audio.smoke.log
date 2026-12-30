@@ -1,0 +1,4 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 52.16it/s]
+0 1688-142285-0058_dog 20.8 tokens 84 source 25 max gap to native 0.125 A/B on top 0.82
+1 1688-142285-0062_pig 41.1 tokens 80 source 21 max gap to native 0.125 A/B on top 0.803
+DONE 456 41.1 max gap 0.125

@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 13104.09it/s]
+0 1688-142285-0058_dog 20.1 tokens 95 source 25 max gap to native 0.125 A/B on top 1.0
+1 1688-142285-0062_pig 39.5 tokens 91 source 21 max gap to native 0.25 A/B on top 1.0
+2 1688-142285-0008_cow 58.0 tokens 91 source 20 max gap to native 0.25 A/B on top 1.0
+10 2033-164914-0007_chirping_birds 207.0 tokens 95 source 24 max gap to native 0.25 A/B on top 1.0
+20 3005-163389-0011_cow 393.4 tokens 90 source 20 max gap to native 0.25 A/B on top 1.0
+30 3331-159605-0034_frog 579.9 tokens 90 source 20 max gap to native 0.25 A/B on top 1.0
+40 367-293981-0009_chirping_birds 767.0 tokens 97 source 27 max gap to native 0.25 A/B on top 1.0
+50 3997-180294-0013_cow 953.6 tokens 91 source 21 max gap to native 0.25 A/B on top 1.0
+60 4350-10919-0027_frog 1140.3 tokens 91 source 21 max gap to native 0.25 A/B on top 1.0
+70 533-131564-0026_frog 1327.0 tokens 93 source 22 max gap to native 0.25 A/B on top 1.0
+80 5764-299665-0076_cat 1513.7 tokens 88 source 18 max gap to native 0.25 A/B on top 1.0
+90 6432-63723-0003_frog 1700.3 tokens 92 source 21 max gap to native 0.25 A/B on top 1.0
+100 7105-2330-0022_cow 1887.2 tokens 94 source 21 max gap to native 0.25 A/B on top 1.0
+110 7975-280076-0022_sheep 2073.9 tokens 91 source 21 max gap to native 0.25 A/B on top 1.0
+120 8280-266249-0057_dog 2260.3 tokens 94 source 24 max gap to native 0.25 A/B on top 1.0
+DONE 29184 2391.0 max gap 0.25

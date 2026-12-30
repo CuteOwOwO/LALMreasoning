@@ -1,0 +1,17 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 52.60it/s]
+0 1688-142285-0058_dog 20.8 tokens 84 source 25 max gap to native 0.125 A/B on top 0.82
+1 1688-142285-0062_pig 41.0 tokens 80 source 21 max gap to native 0.125 A/B on top 0.803
+2 1688-142285-0008_cow 60.9 tokens 80 source 20 max gap to native 0.125 A/B on top 0.788
+10 2033-164914-0007_chirping_birds 218.7 tokens 84 source 24 max gap to native 0.125 A/B on top 0.75
+20 3005-163389-0011_cow 415.8 tokens 79 source 20 max gap to native 0.125 A/B on top 0.796
+30 3331-159605-0034_frog 612.0 tokens 79 source 20 max gap to native 0.125 A/B on top 0.798
+40 367-293981-0009_chirping_birds 810.6 tokens 86 source 27 max gap to native 0.125 A/B on top 0.783
+50 3997-180294-0013_cow 1008.6 tokens 80 source 21 max gap to native 0.125 A/B on top 0.796
+60 4350-10919-0027_frog 1205.4 tokens 80 source 21 max gap to native 0.125 A/B on top 0.8
+70 533-131564-0026_frog 1401.7 tokens 82 source 22 max gap to native 0.125 A/B on top 0.796
+80 5764-299665-0076_cat 1598.3 tokens 77 source 18 max gap to native 0.125 A/B on top 0.797
+90 6432-63723-0003_frog 1795.0 tokens 81 source 21 max gap to native 0.125 A/B on top 0.798
+100 7105-2330-0022_cow 1992.4 tokens 83 source 21 max gap to native 0.125 A/B on top 0.796
+110 7975-280076-0022_sheep 2189.9 tokens 80 source 21 max gap to native 0.125 A/B on top 0.796
+120 8280-266249-0057_dog 2385.4 tokens 83 source 24 max gap to native 0.125 A/B on top 0.792
+DONE 29184 2522.7 max gap 0.125

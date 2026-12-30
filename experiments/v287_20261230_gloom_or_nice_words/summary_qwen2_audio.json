@@ -1,0 +1,118 @@
+{
+ "model": "qwen2_audio",
+ "obvious_pairs": {
+  "more": 0.7,
+  "less": 0.65,
+  "surprise": 0.717
+ },
+ "reversed questions it understands": [],
+ "valid": false,
+ "sounds": {
+  "more": [
+   0.543,
+   0.393,
+   0.687
+  ],
+  "less": [
+   -0.037,
+   -0.168,
+   0.095
+  ],
+  "surprise": [
+   -0.042,
+   -0.107,
+   0.025
+  ],
+  "longer": [
+   0.047,
+   -0.015,
+   0.105
+  ],
+  "alone": [
+   1.051,
+   0.824,
+   1.273
+  ],
+  "reversed": [
+   -0.039,
+   -0.125,
+   0.046
+  ],
+  "gloom part": [
+   0.291,
+   0.225,
+   0.358
+  ],
+  "nice-word part": [
+   0.252,
+   0.147,
+   0.349
+  ],
+  "forecasts moved, more likely": 12,
+  "forecasts turned round": 7,
+  "verdict": "not valid",
+  "clip by clip r of the shift with its own rating": {
+   "mood": 0.733,
+   "pleasant": 0.83,
+   "energy": 0.419,
+   "near": 0.263
+  }
+ },
+ "voices": {
+  "more": [
+   0.715,
+   0.614,
+   0.835
+  ],
+  "less": [
+   0.078,
+   0.014,
+   0.145
+  ],
+  "surprise": [
+   0.002,
+   -0.04,
+   0.039
+  ],
+  "longer": [
+   -0.003,
+   -0.034,
+   0.026
+  ],
+  "alone": [
+   1.042,
+   0.876,
+   1.214
+  ],
+  "reversed": [
+   0.04,
+   -0.011,
+   0.088
+  ],
+  "gloom part": [
+   0.337,
+   0.285,
+   0.388
+  ],
+  "nice-word part": [
+   0.377,
+   0.314,
+   0.453
+  ],
+  "forecasts moved, more likely": 12,
+  "forecasts turned round": 5,
+  "verdict": "not valid",
+  "clip by clip r of the shift with its own rating": {
+   "mood": 0.757,
+   "pleasant": 0.8,
+   "energy": 0.542,
+   "near": 0.335
+  }
+ },
+ "without emotion, r over forecasts of more likely with": {
+  "less": 0.194,
+  "surprise": -0.033,
+  "longer": 0.335,
+  "alone": 0.378
+ }
+}

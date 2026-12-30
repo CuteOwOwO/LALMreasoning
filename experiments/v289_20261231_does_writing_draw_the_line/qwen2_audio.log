@@ -1,0 +1,12 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 52.01it/s]
+practice pairs, played 1 times: AUC 0.991 20.6
+practice pairs, played 3 times: AUC 0.991 43.3
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+8 of 56 characters 104.1
+16 of 56 characters 167.9
+24 of 56 characters 233.3
+32 of 56 characters 297.0
+40 of 56 characters 361.4
+48 of 56 characters 426.1
+56 of 56 characters 486.7
+DONE 786 486.7 gap 0.25

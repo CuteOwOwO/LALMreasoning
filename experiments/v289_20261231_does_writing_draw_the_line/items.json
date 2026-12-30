@@ -1,0 +1,3008 @@
+{
+"words": [
+{
+"use": "test",
+"c": "好",
+"x": "hao3",
+"y": "hao4",
+"p": "郝",
+"q": "耗",
+"a": "令人满意，很棒",
+"b": "热衷，喜爱",
+"mp": "一个少见的姓氏",
+"mq": "用掉，花费掉",
+"merged": false
+},
+{
+"use": "test",
+"c": "长",
+"x": "chang2",
+"y": "zhang3",
+"p": "尝",
+"q": "掌",
+"a": "距离大，不短",
+"b": "发育，变成大人",
+"mp": "用舌头试味道",
+"mq": "手心那一面",
+"merged": false
+},
+{
+"use": "test",
+"c": "行",
+"x": "xing2",
+"y": "hang2",
+"p": "形",
+"q": "航",
+"a": "走路",
+"b": "某种职业",
+"mp": "东西的外表模样",
+"mq": "开船或开飞机",
+"merged": false
+},
+{
+"use": "test",
+"c": "重",
+"x": "zhong4",
+"y": "chong2",
+"p": "众",
+"q": "虫",
+"a": "分量大，不轻",
+"b": "再一次",
+"mp": "许多人",
+"mq": "蚂蚁、蝴蝶之类的小动物",
+"merged": false
+},
+{
+"use": "test",
+"c": "还",
+"x": "hai2",
+"y": "huan2",
+"p": "孩",
+"q": "环",
+"a": "仍然",
+"b": "把借来的东西送回去",
+"mp": "年幼的人",
+"mq": "圆圈模样的东西",
+"merged": false
+},
+{
+"use": "test",
+"c": "背",
+"x": "bei4",
+"y": "bei1",
+"p": "被",
+"q": "杯",
+"a": "胸部的反面",
+"b": "用肩膀驮东西",
+"mp": "睡觉时盖在身上的东西",
+"mq": "喝水的容器",
+"merged": false
+},
+{
+"use": "test",
+"c": "间",
+"x": "jian1",
+"y": "jian4",
+"p": "尖",
+"q": "剑",
+"a": "两样东西当中",
+"b": "隔开，不相连",
+"mp": "末端细而锐利",
+"mq": "古代的一种兵器",
+"merged": false
+},
+{
+"use": "test",
+"c": "数",
+"x": "shu4",
+"y": "shu3",
+"p": "树",
+"q": "鼠",
+"a": "一、二、三、四之类",
+"b": "逐个点算",
+"mp": "有枝有叶的高大植物",
+"mq": "猫爱抓的小动物",
+"merged": false
+},
+{
+"use": "test",
+"c": "扇",
+"x": "shan4",
+"y": "shan1",
+"p": "善",
+"q": "山",
+"a": "夏天摇动生风的用具",
+"b": "用手掌打脸",
+"mp": "心地好，仁慈",
+"mq": "高高隆起的地形",
+"merged": false
+},
+{
+"use": "test",
+"c": "磨",
+"x": "mo2",
+"y": "mo4",
+"p": "魔",
+"q": "墨",
+"a": "来回擦使东西光滑",
+"b": "碾碎粮食的石头工具",
+"mp": "妖怪",
+"mq": "写毛笔字用的黑色液体",
+"merged": false
+},
+{
+"use": "test",
+"c": "倒",
+"x": "dao3",
+"y": "dao4",
+"p": "岛",
+"q": "盗",
+"a": "由直立变成横躺",
+"b": "把水从容器里倾出来",
+"mp": "海里的一块陆地",
+"mq": "偷东西",
+"merged": false
+},
+{
+"use": "test",
+"c": "缝",
+"x": "feng2",
+"y": "feng4",
+"p": "逢",
+"q": "凤",
+"a": "用针线连接",
+"b": "窄小的裂口",
+"mp": "遇见",
+"mq": "传说里的神鸟",
+"merged": false
+},
+{
+"use": "test",
+"c": "处",
+"x": "chu3",
+"y": "chu4",
+"p": "楚",
+"q": "触",
+"a": "惩罚",
+"b": "地方，场所",
+"mp": "清晰，明白",
+"mq": "碰到，接近",
+"merged": false
+},
+{
+"use": "test",
+"c": "中",
+"x": "zhong1",
+"y": "zhong4",
+"p": "钟",
+"q": "众",
+"a": "两端之间的位置",
+"b": "正好射到目标",
+"mp": "报时的器具",
+"mq": "许多人",
+"merged": false
+},
+{
+"use": "test",
+"c": "假",
+"x": "jia3",
+"y": "jia4",
+"p": "甲",
+"q": "嫁",
+"a": "不真实",
+"b": "休息不上班的日子",
+"mp": "排名第一",
+"mq": "女子结婚",
+"merged": false
+},
+{
+"use": "test",
+"c": "冠",
+"x": "guan1",
+"y": "guan4",
+"p": "关",
+"q": "罐",
+"a": "帽子",
+"b": "比赛第一名",
+"mp": "合上，闭上",
+"mq": "装饮料的金属容器",
+"merged": false
+},
+{
+"use": "test",
+"c": "教",
+"x": "jiao1",
+"y": "jiao4",
+"p": "浇",
+"q": "叫",
+"a": "传授知识",
+"b": "信仰佛或上帝的团体",
+"mp": "把水淋在植物上",
+"mq": "大声喊",
+"merged": false
+},
+{
+"use": "test",
+"c": "相",
+"x": "xiang1",
+"y": "xiang4",
+"p": "香",
+"q": "象",
+"a": "彼此",
+"b": "人的外貌",
+"mp": "气味好闻",
+"mq": "长鼻子的大型动物",
+"merged": false
+},
+{
+"use": "test",
+"c": "弹",
+"x": "tan2",
+"y": "dan4",
+"p": "谈",
+"q": "蛋",
+"a": "用手指拨动琴弦",
+"b": "枪炮发射出去的东西",
+"mp": "说话，讨论",
+"mq": "母鸡生下的圆形食物",
+"merged": false
+},
+{
+"use": "test",
+"c": "降",
+"x": "jiang4",
+"y": "xiang2",
+"p": "酱",
+"q": "祥",
+"a": "落下，变低",
+"b": "认输",
+"mp": "浓稠的调味品",
+"mq": "吉利",
+"merged": false
+},
+{
+"use": "test",
+"c": "调",
+"x": "tiao2",
+"y": "diao4",
+"p": "条",
+"q": "掉",
+"a": "使配合得均匀合适",
+"b": "更换工作职位",
+"mp": "细长的东西",
+"mq": "落下，丢失",
+"merged": false
+},
+{
+"use": "test",
+"c": "传",
+"x": "chuan2",
+"y": "zhuan4",
+"p": "船",
+"q": "赚",
+"a": "由一方交给另一方",
+"b": "记录某人一生的文字",
+"mp": "水上交通工具",
+"mq": "做生意得到利润",
+"merged": false
+},
+{
+"use": "test",
+"c": "朝",
+"x": "chao2",
+"y": "zhao1",
+"p": "潮",
+"q": "招",
+"a": "面对某个方向",
+"b": "早晨",
+"mp": "海水涨落",
+"mq": "挥手叫人来",
+"merged": false
+},
+{
+"use": "test",
+"c": "曾",
+"x": "ceng2",
+"y": "zeng1",
+"p": "层",
+"q": "增",
+"a": "以前有过",
+"b": "一个常见的姓氏",
+"mp": "楼房的一级",
+"mq": "变多，加多",
+"merged": false
+},
+{
+"use": "test",
+"c": "干",
+"x": "gan1",
+"y": "gan4",
+"p": "甘",
+"q": "赣",
+"a": "没有水分",
+"b": "做事情",
+"mp": "甜",
+"mq": "江西的简称",
+"merged": true
+},
+{
+"use": "test",
+"c": "只",
+"x": "zhi1",
+"y": "zhi3",
+"p": "织",
+"q": "纸",
+"a": "计算动物的量词",
+"b": "仅仅",
+"mp": "用线做成布",
+"mq": "写字画画用的薄片",
+"merged": true
+},
+{
+"use": "test",
+"c": "几",
+"x": "ji1",
+"y": "ji3",
+"p": "鸡",
+"q": "挤",
+"a": "放茶具的小桌子",
+"b": "询问多少",
+"mp": "清早打鸣的家禽",
+"mq": "很多人紧紧靠在一起",
+"merged": true
+},
+{
+"use": "test",
+"c": "斗",
+"x": "dou3",
+"y": "dou4",
+"p": "抖",
+"q": "豆",
+"a": "量粮食的方形容器",
+"b": "互相打，争胜负",
+"mp": "身体颤动",
+"mq": "可以磨成浆的圆粒作物",
+"merged": true
+},
+{
+"use": "test",
+"c": "尽",
+"x": "jin3",
+"y": "jin4",
+"p": "紧",
+"q": "近",
+"a": "力求达到最大限度",
+"b": "用光，完了",
+"mp": "不松",
+"mq": "距离短，不远",
+"merged": true
+},
+{
+"use": "test",
+"c": "曲",
+"x": "qu1",
+"y": "qu3",
+"p": "区",
+"q": "取",
+"a": "弯，不直",
+"b": "歌",
+"mp": "城市里划分的一块地方",
+"mq": "拿",
+"merged": false
+},
+{
+"use": "test",
+"c": "强",
+"x": "qiang2",
+"y": "jiang4",
+"p": "墙",
+"q": "酱",
+"a": "力量大",
+"b": "固执，不听劝",
+"mp": "房屋四面的砖砌部分",
+"mq": "浓稠的调味品",
+"merged": false
+},
+{
+"use": "test",
+"c": "盛",
+"x": "sheng4",
+"y": "cheng2",
+"p": "剩",
+"q": "城",
+"a": "兴旺",
+"b": "把饭装进碗里",
+"mp": "余下",
+"mq": "都市",
+"merged": false
+},
+{
+"use": "test",
+"c": "铺",
+"x": "pu1",
+"y": "pu4",
+"p": "扑",
+"q": "瀑",
+"a": "把东西展开摊平",
+"b": "商店",
+"mp": "向前猛冲压上去",
+"mq": "从高处落下的水流",
+"merged": false
+},
+{
+"use": "test",
+"c": "应",
+"x": "ying1",
+"y": "ying4",
+"p": "鹰",
+"q": "硬",
+"a": "该当",
+"b": "回答",
+"mp": "会抓兔子的猛禽",
+"mq": "坚固，不软",
+"merged": false
+},
+{
+"use": "test",
+"c": "正",
+"x": "zheng4",
+"y": "zheng1",
+"p": "证",
+"q": "争",
+"a": "不歪，不斜",
+"b": "农历的第一个月",
+"mp": "用来表明身份的文件",
+"mq": "抢着要",
+"merged": false
+},
+{
+"use": "test",
+"c": "差",
+"x": "cha4",
+"y": "chai1",
+"p": "岔",
+"q": "拆",
+"a": "不好，不够标准",
+"b": "派人去做事",
+"mp": "分开的路口",
+"mq": "把整体弄散",
+"merged": false
+},
+{
+"use": "test",
+"c": "兴",
+"x": "xing4",
+"y": "xing1",
+"p": "姓",
+"q": "星",
+"a": "对事物喜爱的情绪",
+"b": "受欢迎，旺盛",
+"mp": "家族共用的名字",
+"mq": "夜空里发光的小点",
+"merged": false
+},
+{
+"use": "test",
+"c": "载",
+"x": "zai4",
+"y": "zai3",
+"p": "再",
+"q": "宰",
+"a": "用车运送",
+"b": "年",
+"mp": "又一次",
+"mq": "杀牲口",
+"merged": false
+},
+{
+"use": "test",
+"c": "占",
+"x": "zhan4",
+"y": "zhan1",
+"p": "站",
+"q": "沾",
+"a": "用力量取得",
+"b": "算卦",
+"mp": "直立，不坐",
+"mq": "因接触而附着上",
+"merged": false
+},
+{
+"use": "test",
+"c": "折",
+"x": "zhe2",
+"y": "she2",
+"p": "哲",
+"q": "蛇",
+"a": "弄断",
+"b": "亏损",
+"mp": "有智慧的人",
+"mq": "没有脚的爬行动物",
+"merged": false
+},
+{
+"use": "test",
+"c": "没",
+"x": "mei2",
+"y": "mo4",
+"p": "煤",
+"q": "陌",
+"a": "无",
+"b": "人沉到水面以下",
+"mp": "可以烧的黑色矿物",
+"mq": "生疏，不熟悉",
+"merged": false
+},
+{
+"use": "test",
+"c": "恶",
+"x": "e4",
+"y": "wu4",
+"p": "饿",
+"q": "雾",
+"a": "很坏，凶狠",
+"b": "讨厌，憎恨",
+"mp": "肚子空，想吃东西",
+"mq": "弥漫在空气里的小水滴",
+"merged": false
+},
+{
+"use": "test",
+"c": "会",
+"x": "hui4",
+"y": "kuai4",
+"p": "绘",
+"q": "筷",
+"a": "能够，懂得怎么做",
+"b": "替公司管账的工作",
+"mp": "画图",
+"mq": "夹菜用的两根小棍",
+"merged": false
+},
+{
+"use": "test",
+"c": "角",
+"x": "jiao3",
+"y": "jue2",
+"p": "脚",
+"q": "决",
+"a": "牛羊头上长的硬东西",
+"b": "演员扮演的人物",
+"mp": "用来走路的身体部位",
+"mq": "拿定主意",
+"merged": false
+},
+{
+"use": "test",
+"c": "率",
+"x": "lv4",
+"y": "shuai4",
+"p": "绿",
+"q": "帅",
+"a": "两个数相比的比值",
+"b": "带领队伍",
+"mp": "草的颜色",
+"mq": "男子英俊",
+"merged": false
+},
+{
+"use": "test",
+"c": "塞",
+"x": "sai1",
+"y": "sai4",
+"p": "腮",
+"q": "赛",
+"a": "把洞堵住",
+"b": "边界上险要的地方",
+"mp": "脸颊的两旁",
+"mq": "比较高低胜负",
+"merged": false
+},
+{
+"use": "test",
+"c": "系",
+"x": "xi4",
+"y": "ji4",
+"p": "细",
+"q": "寄",
+"a": "大学里的教学单位",
+"b": "打结，扣上",
+"mp": "不粗",
+"mq": "通过邮局送出去",
+"merged": false
+},
+{
+"use": "test",
+"c": "校",
+"x": "xiao4",
+"y": "jiao4",
+"p": "笑",
+"q": "轿",
+"a": "学生读书的地方",
+"b": "核对并改正",
+"mp": "高兴时的表情",
+"mq": "古代由人抬着走的坐具",
+"merged": false
+},
+{
+"use": "test",
+"c": "参",
+"x": "can1",
+"y": "shen1",
+"p": "餐",
+"q": "深",
+"a": "加入",
+"b": "一种名贵的补药",
+"mp": "饭食",
+"mq": "从上到下的距离大",
+"merged": false
+},
+{
+"use": "test",
+"c": "都",
+"x": "dou1",
+"y": "du1",
+"p": "兜",
+"q": "督",
+"a": "全部",
+"b": "大城市",
+"mp": "衣服上的口袋",
+"mq": "监管",
+"merged": false
+},
+{
+"use": "test",
+"c": "将",
+"x": "jiang1",
+"y": "jiang4",
+"p": "姜",
+"q": "匠",
+"a": "快要",
+"b": "带兵的高级军官",
+"mp": "辛辣的调味植物",
+"mq": "有手艺的工人",
+"merged": false
+},
+{
+"use": "test",
+"c": "禁",
+"x": "jin4",
+"y": "jin1",
+"p": "近",
+"q": "斤",
+"a": "不准许",
+"b": "忍受得住",
+"mp": "距离短，不远",
+"mq": "五百克的重量单位",
+"merged": false
+},
+{
+"use": "test",
+"c": "泊",
+"x": "bo2",
+"y": "po1",
+"p": "脖",
+"q": "坡",
+"a": "船靠岸停下",
+"b": "湖",
+"mp": "头和身体相连的部位",
+"mq": "倾斜的地面",
+"merged": false
+},
+{
+"use": "test",
+"c": "炸",
+"x": "zha4",
+"y": "zha2",
+"p": "诈",
+"q": "闸",
+"a": "爆破",
+"b": "用热油煎熟",
+"mp": "欺骗",
+"mq": "控制水流的门",
+"merged": false
+},
+{
+"use": "test",
+"c": "纤",
+"x": "xian1",
+"y": "qian4",
+"p": "鲜",
+"q": "欠",
+"a": "细小",
+"b": "拉船用的绳子",
+"mp": "食物刚采收，不陈旧",
+"mq": "借了钱没有归还",
+"merged": false
+},
+{
+"use": "test",
+"c": "观",
+"x": "guan1",
+"y": "guan4",
+"p": "官",
+"q": "灌",
+"a": "看",
+"b": "道士修行的庙",
+"mp": "政府里有职位的人",
+"mq": "把水注入",
+"merged": false
+},
+{
+"use": "dev",
+"c": "买",
+"x": "mai3",
+"y": "mai4",
+"q": "卖",
+"a": "拿钱换东西",
+"mq": "拿东西换钱"
+},
+{
+"use": "dev",
+"c": "汤",
+"x": "tang1",
+"y": "tang2",
+"q": "糖",
+"a": "煮出来喝的菜汁",
+"mq": "吃起来甜的零食"
+},
+{
+"use": "dev",
+"c": "猫",
+"x": "mao1",
+"y": "mao4",
+"q": "帽",
+"a": "爱抓老鼠的宠物",
+"mq": "戴在头上的东西"
+},
+{
+"use": "dev",
+"c": "鱼",
+"x": "yu2",
+"y": "yu3",
+"q": "雨",
+"a": "在水里游的动物",
+"mq": "从云里落下的水滴"
+},
+{
+"use": "dev",
+"c": "花",
+"x": "hua1",
+"y": "hua4",
+"q": "画",
+"a": "植物上开的漂亮部分",
+"mq": "用笔描出来的图"
+},
+{
+"use": "dev",
+"c": "包",
+"x": "bao1",
+"y": "bao4",
+"q": "抱",
+"a": "装东西的袋子",
+"mq": "用手臂搂住"
+},
+{
+"use": "dev",
+"c": "灯",
+"x": "deng1",
+"y": "deng3",
+"q": "等",
+"a": "晚上照明的用具",
+"mq": "留在原地直到某人来"
+},
+{
+"use": "dev",
+"c": "狗",
+"x": "gou3",
+"y": "kou3",
+"q": "口",
+"a": "会看门的宠物",
+"mq": "嘴巴"
+},
+{
+"use": "dev",
+"c": "红",
+"x": "hong2",
+"y": "long2",
+"q": "龙",
+"a": "血的颜色",
+"mq": "传说里会飞的神兽"
+},
+{
+"use": "dev",
+"c": "刀",
+"x": "dao1",
+"y": "gao1",
+"q": "高",
+"a": "切菜的工具",
+"mq": "个子大，不矮"
+},
+{
+"use": "dev",
+"c": "牛",
+"x": "niu2",
+"y": "liu2",
+"q": "刘",
+"a": "耕田的大动物",
+"mq": "一个常见的姓氏"
+},
+{
+"use": "dev",
+"c": "茶",
+"x": "cha2",
+"y": "ya2",
+"q": "牙",
+"a": "用叶子泡的饮料",
+"mq": "嘴里咬东西的硬物"
+}
+],
+"recordings": [
+{
+"speaker": "syllables_1",
+"syllable": "bao1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-bao1.mp3",
+"file": "syllables_1_bao1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "bao1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/bao1.mp3",
+"file": "syllables_2_bao1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "bao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-bao4.mp3",
+"file": "syllables_1_bao4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "bao4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/bao4.mp3",
+"file": "syllables_2_bao4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "bao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%8A%B1.mp3",
+"file": "characters_bao4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "bei1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-bei1.mp3",
+"file": "syllables_1_bei1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "bei1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/bei1.mp3",
+"file": "syllables_2_bei1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "bei1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%9D%AF.mp3",
+"file": "characters_bei1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "bei4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-bei4.mp3",
+"file": "syllables_1_bei4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "bei4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/bei4.mp3",
+"file": "syllables_2_bei4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "bei4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%A2%AB.mp3",
+"file": "characters_bei4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "bo2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-bo2.mp3",
+"file": "syllables_1_bo2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "bo2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/bo2.mp3",
+"file": "syllables_2_bo2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "can1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-can1.mp3",
+"file": "syllables_1_can1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "can1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/can1.mp3",
+"file": "syllables_2_can1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "can1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%A4%90.mp3",
+"file": "characters_can1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "ceng2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-ceng2.mp3",
+"file": "syllables_1_ceng2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "ceng2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/ceng2.mp3",
+"file": "syllables_2_ceng2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "ceng2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%B1%82.mp3",
+"file": "characters_ceng2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "cha2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-cha2.mp3",
+"file": "syllables_1_cha2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "cha2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/cha2.mp3",
+"file": "syllables_2_cha2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "cha2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%8C%B6.mp3",
+"file": "characters_cha2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "cha4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-cha4.mp3",
+"file": "syllables_1_cha4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "cha4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/cha4.mp3",
+"file": "syllables_2_cha4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "cha4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%B2%94.mp3",
+"file": "characters_cha4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "chai1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-chai1.mp3",
+"file": "syllables_1_chai1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "chai1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/chai1.mp3",
+"file": "syllables_2_chai1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "chai1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%8B%86.mp3",
+"file": "characters_chai1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "chang2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-chang2.mp3",
+"file": "syllables_1_chang2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "chang2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/chang2.mp3",
+"file": "syllables_2_chang2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "chang2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%B0%9D.mp3",
+"file": "characters_chang2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "chao2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-chao2.mp3",
+"file": "syllables_1_chao2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "chao2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/chao2.mp3",
+"file": "syllables_2_chao2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "chao2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%BD%AE.mp3",
+"file": "characters_chao2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "cheng2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-cheng2.mp3",
+"file": "syllables_1_cheng2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "cheng2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/cheng2.mp3",
+"file": "syllables_2_cheng2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "cheng2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%9F%8E.mp3",
+"file": "characters_cheng2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "chong2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-chong2.mp3",
+"file": "syllables_1_chong2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "chong2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/chong2.mp3",
+"file": "syllables_2_chong2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "chu3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-chu3.mp3",
+"file": "syllables_1_chu3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "chu3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/chu3.mp3",
+"file": "syllables_2_chu3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "chu4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-chu4.mp3",
+"file": "syllables_1_chu4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "chu4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/chu4.mp3",
+"file": "syllables_2_chu4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "chu4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%A7%A6.mp3",
+"file": "characters_chu4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "chuan2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-chuan2.mp3",
+"file": "syllables_1_chuan2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "chuan2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/chuan2.mp3",
+"file": "syllables_2_chuan2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "chuan2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%88%B9.mp3",
+"file": "characters_chuan2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "dan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-dan4.mp3",
+"file": "syllables_1_dan4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "dan4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/dan4.mp3",
+"file": "syllables_2_dan4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "dan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%9B%8B.mp3",
+"file": "characters_dan4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "dao1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-dao1.mp3",
+"file": "syllables_1_dao1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "dao1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/dao1.mp3",
+"file": "syllables_2_dao1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "dao3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-dao3.mp3",
+"file": "syllables_1_dao3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "dao3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/dao3.mp3",
+"file": "syllables_2_dao3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "dao3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%B2%9B.mp3",
+"file": "characters_dao3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "dao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-dao4.mp3",
+"file": "syllables_1_dao4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "dao4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/dao4.mp3",
+"file": "syllables_2_dao4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "dao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%9B%97.mp3",
+"file": "characters_dao4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "deng1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-deng1.mp3",
+"file": "syllables_1_deng1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "deng1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/deng1.mp3",
+"file": "syllables_2_deng1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "deng3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-deng3.mp3",
+"file": "syllables_1_deng3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "deng3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/deng3.mp3",
+"file": "syllables_2_deng3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "deng3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%AD%89.mp3",
+"file": "characters_deng3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "diao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-diao4.mp3",
+"file": "syllables_1_diao4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "diao4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/diao4.mp3",
+"file": "syllables_2_diao4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "diao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%8E%89.mp3",
+"file": "characters_diao4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "dou1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-dou1.mp3",
+"file": "syllables_1_dou1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "dou1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/dou1.mp3",
+"file": "syllables_2_dou1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "dou1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%85%9C.mp3",
+"file": "characters_dou1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "dou3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-dou3.mp3",
+"file": "syllables_1_dou3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "dou3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/dou3.mp3",
+"file": "syllables_2_dou3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "dou3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%8A%96.mp3",
+"file": "characters_dou3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "dou4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-dou4.mp3",
+"file": "syllables_1_dou4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "dou4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/dou4.mp3",
+"file": "syllables_2_dou4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "du1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-du1.mp3",
+"file": "syllables_1_du1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "du1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/du1.mp3",
+"file": "syllables_2_du1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "e4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-e4.mp3",
+"file": "syllables_1_e4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "e4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/e4.mp3",
+"file": "syllables_2_e4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "e4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%A5%BF.mp3",
+"file": "characters_e4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "feng2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-feng2.mp3",
+"file": "syllables_1_feng2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "feng2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/feng2.mp3",
+"file": "syllables_2_feng2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "feng2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%80%A2.mp3",
+"file": "characters_feng2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "feng4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-feng4.mp3",
+"file": "syllables_1_feng4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "feng4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/feng4.mp3",
+"file": "syllables_2_feng4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "gan1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-gan1.mp3",
+"file": "syllables_1_gan1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "gan1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/gan1.mp3",
+"file": "syllables_2_gan1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "gan1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%94%98.mp3",
+"file": "characters_gan1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "gan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-gan4.mp3",
+"file": "syllables_1_gan4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "gan4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/gan4.mp3",
+"file": "syllables_2_gan4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "gao1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-gao1.mp3",
+"file": "syllables_1_gao1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "gao1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/gao1.mp3",
+"file": "syllables_2_gao1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "gao1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%AB%98.mp3",
+"file": "characters_gao1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "gou3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-gou3.mp3",
+"file": "syllables_1_gou3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "gou3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/gou3.mp3",
+"file": "syllables_2_gou3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "gou3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%8B%97.mp3",
+"file": "characters_gou3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "guan1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-guan1.mp3",
+"file": "syllables_1_guan1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "guan1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/guan1.mp3",
+"file": "syllables_2_guan1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "guan1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%85%B3.mp3",
+"file": "characters_guan1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "guan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-guan4.mp3",
+"file": "syllables_1_guan4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "guan4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/guan4.mp3",
+"file": "syllables_2_guan4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "guan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%81%8C.mp3",
+"file": "characters_guan4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "hai2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-hai2.mp3",
+"file": "syllables_1_hai2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "hai2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/hai2.mp3",
+"file": "syllables_2_hai2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "hang2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-hang2.mp3",
+"file": "syllables_1_hang2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "hang2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/hang2.mp3",
+"file": "syllables_2_hang2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "hao3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-hao3.mp3",
+"file": "syllables_1_hao3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "hao3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/hao3.mp3",
+"file": "syllables_2_hao3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "hao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-hao4.mp3",
+"file": "syllables_1_hao4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "hao4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/hao4.mp3",
+"file": "syllables_2_hao4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "hao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%80%97.mp3",
+"file": "characters_hao4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "hong2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-hong2.mp3",
+"file": "syllables_1_hong2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "hong2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/hong2.mp3",
+"file": "syllables_2_hong2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "hua1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-hua1.mp3",
+"file": "syllables_1_hua1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "hua1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/hua1.mp3",
+"file": "syllables_2_hua1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "hua1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%8A%B1.mp3",
+"file": "characters_hua1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "hua4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-hua4.mp3",
+"file": "syllables_1_hua4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "hua4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/hua4.mp3",
+"file": "syllables_2_hua4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "hua4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%94%BB.mp3",
+"file": "characters_hua4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "huan2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-huan2.mp3",
+"file": "syllables_1_huan2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "huan2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/huan2.mp3",
+"file": "syllables_2_huan2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "huan2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%8E%AF.mp3",
+"file": "characters_huan2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "hui4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-hui4.mp3",
+"file": "syllables_1_hui4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "hui4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/hui4.mp3",
+"file": "syllables_2_hui4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "hui4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%BB%98.mp3",
+"file": "characters_hui4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "ji1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-ji1.mp3",
+"file": "syllables_1_ji1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "ji1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/ji1.mp3",
+"file": "syllables_2_ji1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "ji1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%B8%A1.mp3",
+"file": "characters_ji1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "ji3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-ji3.mp3",
+"file": "syllables_1_ji3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "ji3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/ji3.mp3",
+"file": "syllables_2_ji3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "ji3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%8C%A4.mp3",
+"file": "characters_ji3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "ji4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-ji4.mp3",
+"file": "syllables_1_ji4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "ji4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/ji4.mp3",
+"file": "syllables_2_ji4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "ji4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%AF%84.mp3",
+"file": "characters_ji4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jia3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jia3.mp3",
+"file": "syllables_1_jia3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jia3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jia3.mp3",
+"file": "syllables_2_jia3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jia3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%94%B2.mp3",
+"file": "characters_jia3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jia4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jia4.mp3",
+"file": "syllables_1_jia4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jia4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jia4.mp3",
+"file": "syllables_2_jia4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jia4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%AB%81.mp3",
+"file": "characters_jia4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jian1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jian1.mp3",
+"file": "syllables_1_jian1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jian1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jian1.mp3",
+"file": "syllables_2_jian1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jian1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%B0%96.mp3",
+"file": "characters_jian1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jian4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jian4.mp3",
+"file": "syllables_1_jian4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jian4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jian4.mp3",
+"file": "syllables_2_jian4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jian4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%BB%BA.mp3",
+"file": "characters_jian4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jiang1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jiang1.mp3",
+"file": "syllables_1_jiang1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jiang1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jiang1.mp3",
+"file": "syllables_2_jiang1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jiang1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%A7%9C.mp3",
+"file": "characters_jiang1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jiang4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jiang4.mp3",
+"file": "syllables_1_jiang4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jiang4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jiang4.mp3",
+"file": "syllables_2_jiang4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jiang4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%85%B1.mp3",
+"file": "characters_jiang4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jiao1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jiao1.mp3",
+"file": "syllables_1_jiao1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jiao1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jiao1.mp3",
+"file": "syllables_2_jiao1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jiao1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%B5%87.mp3",
+"file": "characters_jiao1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jiao3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jiao3.mp3",
+"file": "syllables_1_jiao3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jiao3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jiao3.mp3",
+"file": "syllables_2_jiao3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jiao3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%84%9A.mp3",
+"file": "characters_jiao3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jiao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jiao4.mp3",
+"file": "syllables_1_jiao4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jiao4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jiao4.mp3",
+"file": "syllables_2_jiao4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jiao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%8F%AB.mp3",
+"file": "characters_jiao4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jin1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jin1.mp3",
+"file": "syllables_1_jin1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jin1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jin1.mp3",
+"file": "syllables_2_jin1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jin1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%96%A4.mp3",
+"file": "characters_jin1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jin3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jin3.mp3",
+"file": "syllables_1_jin3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jin3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jin3.mp3",
+"file": "syllables_2_jin3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jin3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%B4%A7.mp3",
+"file": "characters_jin3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jin4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jin4.mp3",
+"file": "syllables_1_jin4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jin4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jin4.mp3",
+"file": "syllables_2_jin4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jin4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%BF%91.mp3",
+"file": "characters_jin4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "jue2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-jue2.mp3",
+"file": "syllables_1_jue2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "jue2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/jue2.mp3",
+"file": "syllables_2_jue2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "jue2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%86%B3.mp3",
+"file": "characters_jue2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "kou3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-kou3.mp3",
+"file": "syllables_1_kou3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "kou3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/kou3.mp3",
+"file": "syllables_2_kou3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "kou3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%8F%A3.mp3",
+"file": "characters_kou3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "kuai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-kuai4.mp3",
+"file": "syllables_1_kuai4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "kuai4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/kuai4.mp3",
+"file": "syllables_2_kuai4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "kuai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%BF%AB.mp3",
+"file": "characters_kuai4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "liu2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-liu2.mp3",
+"file": "syllables_1_liu2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "liu2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/liu2.mp3",
+"file": "syllables_2_liu2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "liu2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%B5%81.mp3",
+"file": "characters_liu2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "long2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-long2.mp3",
+"file": "syllables_1_long2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "long2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/long2.mp3",
+"file": "syllables_2_long2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "long2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%BE%99.mp3",
+"file": "characters_long2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "lv4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-lv4.mp3",
+"file": "syllables_1_lv4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "lv4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/luu4.mp3",
+"file": "syllables_2_lv4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "lv4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%BB%BF.mp3",
+"file": "characters_lv4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "mai3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-mai3.mp3",
+"file": "syllables_1_mai3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "mai3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/mai3.mp3",
+"file": "syllables_2_mai3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "mai3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E4%B9%B0.mp3",
+"file": "characters_mai3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "mai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-mai4.mp3",
+"file": "syllables_1_mai4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "mai4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/mai4.mp3",
+"file": "syllables_2_mai4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "mai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%8D%96.mp3",
+"file": "characters_mai4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "mao1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-mao1.mp3",
+"file": "syllables_1_mao1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "mao1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/mao1.mp3",
+"file": "syllables_2_mao1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "mao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-mao4.mp3",
+"file": "syllables_1_mao4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "mao4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/mao4.mp3",
+"file": "syllables_2_mao4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "mei2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-mei2.mp3",
+"file": "syllables_1_mei2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "mei2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/mei2.mp3",
+"file": "syllables_2_mei2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "mei2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%85%A4.mp3",
+"file": "characters_mei2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "mo2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-mo2.mp3",
+"file": "syllables_1_mo2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "mo2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/mo2.mp3",
+"file": "syllables_2_mo2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "mo2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%86%9C.mp3",
+"file": "characters_mo2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "mo4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-mo4.mp3",
+"file": "syllables_1_mo4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "mo4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/mo4.mp3",
+"file": "syllables_2_mo4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "mo4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%A2%A8.mp3",
+"file": "characters_mo4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "niu2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-niu2.mp3",
+"file": "syllables_1_niu2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "niu2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/niu2.mp3",
+"file": "syllables_2_niu2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "niu2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%89%9B.mp3",
+"file": "characters_niu2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "po1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-po1.mp3",
+"file": "syllables_1_po1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "po1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/po1.mp3",
+"file": "syllables_2_po1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "po1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%9D%A1.mp3",
+"file": "characters_po1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "pu1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-pu1.mp3",
+"file": "syllables_1_pu1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "pu1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/pu1.mp3",
+"file": "syllables_2_pu1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "pu1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%89%91.mp3",
+"file": "characters_pu1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "pu4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-pu4.mp3",
+"file": "syllables_1_pu4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "pu4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/pu4.mp3",
+"file": "syllables_2_pu4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "qian4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-qian4.mp3",
+"file": "syllables_1_qian4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "qian4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/qian4.mp3",
+"file": "syllables_2_qian4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "qian4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%AC%A0.mp3",
+"file": "characters_qian4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "qiang2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-qiang2.mp3",
+"file": "syllables_1_qiang2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "qiang2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/qiang2.mp3",
+"file": "syllables_2_qiang2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "qiang2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%A2%99.mp3",
+"file": "characters_qiang2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "qu1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-qu1.mp3",
+"file": "syllables_1_qu1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "qu1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/qu1.mp3",
+"file": "syllables_2_qu1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "qu1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%8C%BA.mp3",
+"file": "characters_qu1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "qu3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-qu3.mp3",
+"file": "syllables_1_qu3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "qu3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/qu3.mp3",
+"file": "syllables_2_qu3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "qu3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%8F%96.mp3",
+"file": "characters_qu3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "sai1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-sai1.mp3",
+"file": "syllables_1_sai1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "sai1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/sai1.mp3",
+"file": "syllables_2_sai1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "sai1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%85%AE.mp3",
+"file": "characters_sai1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "sai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-sai4.mp3",
+"file": "syllables_1_sai4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "sai4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/sai4.mp3",
+"file": "syllables_2_sai4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "sai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%B5%9B.mp3",
+"file": "characters_sai4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "shan1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-shan1.mp3",
+"file": "syllables_1_shan1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "shan1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/shan1.mp3",
+"file": "syllables_2_shan1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "shan1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%B1%B1.mp3",
+"file": "characters_shan1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "shan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-shan4.mp3",
+"file": "syllables_1_shan4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "shan4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/shan4.mp3",
+"file": "syllables_2_shan4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "shan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%96%84.mp3",
+"file": "characters_shan4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "she2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-she2.mp3",
+"file": "syllables_1_she2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "she2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/she2.mp3",
+"file": "syllables_2_she2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "she2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%9B%87.mp3",
+"file": "characters_she2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "shen1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-shen1.mp3",
+"file": "syllables_1_shen1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "shen1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/shen1.mp3",
+"file": "syllables_2_shen1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "shen1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%B7%B1.mp3",
+"file": "characters_shen1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "sheng4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-sheng4.mp3",
+"file": "syllables_1_sheng4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "sheng4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/sheng4.mp3",
+"file": "syllables_2_sheng4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "sheng4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%89%A9.mp3",
+"file": "characters_sheng4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "shu3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-shu3.mp3",
+"file": "syllables_1_shu3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "shu3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/shu3.mp3",
+"file": "syllables_2_shu3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "shu4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-shu4.mp3",
+"file": "syllables_1_shu4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "shu4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/shu4.mp3",
+"file": "syllables_2_shu4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "shu4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%A0%91.mp3",
+"file": "characters_shu4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "shuai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-shuai4.mp3",
+"file": "syllables_1_shuai4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "shuai4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/shuai4.mp3",
+"file": "syllables_2_shuai4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "shuai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%B8%85.mp3",
+"file": "characters_shuai4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "tan2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-tan2.mp3",
+"file": "syllables_1_tan2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "tan2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/tan2.mp3",
+"file": "syllables_2_tan2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "tan2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%B0%88.mp3",
+"file": "characters_tan2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "tang1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-tang1.mp3",
+"file": "syllables_1_tang1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "tang1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/tang1.mp3",
+"file": "syllables_2_tang1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "tang2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-tang2.mp3",
+"file": "syllables_1_tang2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "tang2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/tang2.mp3",
+"file": "syllables_2_tang2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "tang2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%B3%96.mp3",
+"file": "characters_tang2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "tiao2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-tiao2.mp3",
+"file": "syllables_1_tiao2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "tiao2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/tiao2.mp3",
+"file": "syllables_2_tiao2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "tiao2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%9D%A1.mp3",
+"file": "characters_tiao2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "wu4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-wu4.mp3",
+"file": "syllables_1_wu4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "wu4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/wu4.mp3",
+"file": "syllables_2_wu4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "wu4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%9B%BE.mp3",
+"file": "characters_wu4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "xi4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-xi4.mp3",
+"file": "syllables_1_xi4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "xi4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/xi4.mp3",
+"file": "syllables_2_xi4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "xi4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%BB%86.mp3",
+"file": "characters_xi4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "xian1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-xian1.mp3",
+"file": "syllables_1_xian1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "xian1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/xian1.mp3",
+"file": "syllables_2_xian1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "xian1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%B2%9C.mp3",
+"file": "characters_xian1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "xiang1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-xiang1.mp3",
+"file": "syllables_1_xiang1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "xiang1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/xiang1.mp3",
+"file": "syllables_2_xiang1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "xiang1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%A6%99.mp3",
+"file": "characters_xiang1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "xiang2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-xiang2.mp3",
+"file": "syllables_1_xiang2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "xiang4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-xiang4.mp3",
+"file": "syllables_1_xiang4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "xiang4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/xiang4.mp3",
+"file": "syllables_2_xiang4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "xiang4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%B1%A1.mp3",
+"file": "characters_xiang4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "xiao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-xiao4.mp3",
+"file": "syllables_1_xiao4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "xiao4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/xiao4.mp3",
+"file": "syllables_2_xiao4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "xiao4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%AC%91.mp3",
+"file": "characters_xiao4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "xing1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-xing1.mp3",
+"file": "syllables_1_xing1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "xing1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/xing1.mp3",
+"file": "syllables_2_xing1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "xing1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%98%9F.mp3",
+"file": "characters_xing1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "xing2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-xing2.mp3",
+"file": "syllables_1_xing2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "xing2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/xing2.mp3",
+"file": "syllables_2_xing2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "xing2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%BD%A2.mp3",
+"file": "characters_xing2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "xing4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-xing4.mp3",
+"file": "syllables_1_xing4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "xing4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/xing4.mp3",
+"file": "syllables_2_xing4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "xing4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%A7%93.mp3",
+"file": "characters_xing4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "ya2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-ya2.mp3",
+"file": "syllables_1_ya2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "ya2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/ya2.mp3",
+"file": "syllables_2_ya2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "ya2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%89%99.mp3",
+"file": "characters_ya2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "ying1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-ying1.mp3",
+"file": "syllables_1_ying1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "ying1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/ying1.mp3",
+"file": "syllables_2_ying1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "ying1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%B9%B0.mp3",
+"file": "characters_ying1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "ying4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-ying4.mp3",
+"file": "syllables_1_ying4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "ying4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/ying4.mp3",
+"file": "syllables_2_ying4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "ying4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%A1%AC.mp3",
+"file": "characters_ying4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "yu2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-yu2.mp3",
+"file": "syllables_1_yu2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "yu2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/yu2.mp3",
+"file": "syllables_2_yu2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "yu2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%B1%BC.mp3",
+"file": "characters_yu2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "yu3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-yu3.mp3",
+"file": "syllables_1_yu3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "yu3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/yu3.mp3",
+"file": "syllables_2_yu3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "yu3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%9B%A8.mp3",
+"file": "characters_yu3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zai3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zai3.mp3",
+"file": "syllables_1_zai3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zai3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zai3.mp3",
+"file": "syllables_2_zai3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zai3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%AE%B0.mp3",
+"file": "characters_zai3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zai4.mp3",
+"file": "syllables_1_zai4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zai4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zai4.mp3",
+"file": "syllables_2_zai4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zai4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%86%8D.mp3",
+"file": "characters_zai4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zeng1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zeng1.mp3",
+"file": "syllables_1_zeng1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zeng1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zeng1.mp3",
+"file": "syllables_2_zeng1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zeng1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E5%A2%9E.mp3",
+"file": "characters_zeng1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zha2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zha2.mp3",
+"file": "syllables_1_zha2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zha2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zha2.mp3",
+"file": "syllables_2_zha2.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zha2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%97%B8.mp3",
+"file": "characters_zha2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zha4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zha4.mp3",
+"file": "syllables_1_zha4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zha4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zha4.mp3",
+"file": "syllables_2_zha4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zha4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%A6%A8.mp3",
+"file": "characters_zha4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhan1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhan1.mp3",
+"file": "syllables_1_zhan1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zhan1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%B2%BE.mp3",
+"file": "characters_zhan1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhan4.mp3",
+"file": "syllables_1_zhan4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zhan4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zhan4.mp3",
+"file": "syllables_2_zhan4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zhan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%AB%99.mp3",
+"file": "characters_zhan4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhang3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhang3.mp3",
+"file": "syllables_1_zhang3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zhang3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zhang3.mp3",
+"file": "syllables_2_zhang3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zhang3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%8E%8C.mp3",
+"file": "characters_zhang3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhao1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhao1.mp3",
+"file": "syllables_1_zhao1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zhao1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zhao1.mp3",
+"file": "syllables_2_zhao1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zhao1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E6%8B%9B.mp3",
+"file": "characters_zhao1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhe2",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhe2.mp3",
+"file": "syllables_1_zhe2.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zhe2",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zhe2.mp3",
+"file": "syllables_2_zhe2.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zheng1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zheng1.mp3",
+"file": "syllables_1_zheng1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zheng1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zheng1.mp3",
+"file": "syllables_2_zheng1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zheng1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E4%BA%89.mp3",
+"file": "characters_zheng1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zheng4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zheng4.mp3",
+"file": "syllables_1_zheng4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zheng4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zheng4.mp3",
+"file": "syllables_2_zheng4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zheng4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%AF%81.mp3",
+"file": "characters_zheng4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhi1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhi1.mp3",
+"file": "syllables_1_zhi1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zhi1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zhi1.mp3",
+"file": "syllables_2_zhi1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zhi1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%BB%87.mp3",
+"file": "characters_zhi1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhi3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhi3.mp3",
+"file": "syllables_1_zhi3.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zhi3",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zhi3.mp3",
+"file": "syllables_2_zhi3.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zhi3",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E7%BA%B8.mp3",
+"file": "characters_zhi3.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhong1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhong1.mp3",
+"file": "syllables_1_zhong1.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zhong1",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zhong1.mp3",
+"file": "syllables_2_zhong1.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zhong1",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E9%92%9F.mp3",
+"file": "characters_zhong1.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhong4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhong4.mp3",
+"file": "syllables_1_zhong4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zhong4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zhong4.mp3",
+"file": "syllables_2_zhong4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zhong4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E4%BC%97.mp3",
+"file": "characters_zhong4.wav"
+},
+{
+"speaker": "syllables_1",
+"syllable": "zhuan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/syllabs/cmn-zhuan4.mp3",
+"file": "syllables_1_zhuan4.wav"
+},
+{
+"speaker": "syllables_2",
+"syllable": "zhuan4",
+"url": "https://raw.githubusercontent.com/davinfifield/mp3-chinese-pinyin-sound/aa25ecce7b7fb02757b2c2b8e3c01aa975812edc/mp3/zhuan4.mp3",
+"file": "syllables_2_zhuan4.wav"
+},
+{
+"speaker": "characters",
+"syllable": "zhuan4",
+"url": "https://raw.githubusercontent.com/hugolpz/audio-cmn/3b48e380c5eb5d23c1d3d815d52c182a812c81c8/64k/hsk/cmn-%E8%B5%9A.mp3",
+"file": "characters_zhuan4.wav"
+}
+]
+}

@@ -1,0 +1,5 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.08it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 24.77it/s]
+('mǎi', 'mai3', 'mai，第三声') ['hǎo', 'lǜ', 'dōu', 'guān', 'jiǔ', 'guì', 'xué'] {'c': '买', 'use': 'dev', 'syllable': 'mai3', 'reading': 1, 'mode': 'audio', 'margin': {'dev': 2.8125, 'sound': 5.28125}, 'z': [3.75, -1.625, 3.875, -2.0, 6.25, -4.25, 6.25, -4.375], 'top': 1.0} {'c': '买', 'use': 'dev', 'syllable': 'mai3', 'reading': 1, 'mode': 'typed', 'margin': {'dev': 2.96875}, 'z': [2.875, -1.5, 4.75, -2.75], 'top': 1.0} '买\nHuman: 请' worst 0.0
+DONE smoke 3.5

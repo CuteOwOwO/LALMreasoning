@@ -1,0 +1,11 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 8942.34it/s]
+practice pairs, played 1 times: AUC 0.912 27.8
+practice pairs, played 3 times: AUC 0.796 59.0
+8 of 56 characters 167.1
+16 of 56 characters 280.7
+24 of 56 characters 394.9
+32 of 56 characters 508.1
+40 of 56 characters 619.9
+48 of 56 characters 737.6
+56 of 56 characters 850.9
+DONE 786 850.9 gap 0.0

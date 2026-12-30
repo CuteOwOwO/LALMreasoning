@@ -1,0 +1,1052 @@
+{
+ "model": "omni7b",
+ "known": {
+  "characters": 21,
+  "audio same": [
+   0.899,
+   0.844,
+   0.952
+  ],
+  "audio diff1": [
+   0.918,
+   0.857,
+   0.968
+  ],
+  "audio diff2": [
+   0.909,
+   0.843,
+   0.966
+  ],
+  "audio diff3": [
+   0.907,
+   0.833,
+   0.968
+  ],
+  "audio sound": [
+   0.989,
+   0.968,
+   1.0
+  ],
+  "typed same": [
+   0.981,
+   0.955,
+   1.0
+  ],
+  "typed diff1": [
+   0.955,
+   0.915,
+   0.989
+  ],
+  "typed diff2": [
+   0.968,
+   0.939,
+   0.992
+  ],
+  "typed diff3": [
+   0.942,
+   0.897,
+   0.981
+  ],
+  "audio diff": [
+   0.913,
+   0.865,
+   0.958
+  ],
+  "typed diff": [
+   0.962,
+   0.934,
+   0.985
+  ],
+  "gap": [
+   0.014,
+   -0.038,
+   0.071
+  ],
+  "gap_typed": [
+   -0.02,
+   -0.049,
+   0.008
+  ],
+  "gap_beyond_typed": [
+   0.034,
+   -0.024,
+   0.091
+  ]
+ },
+ "all": {
+  "characters": 56,
+  "audio same": [
+   0.778,
+   0.695,
+   0.855
+  ],
+  "audio diff1": [
+   0.885,
+   0.827,
+   0.934
+  ],
+  "audio diff2": [
+   0.834,
+   0.76,
+   0.902
+  ],
+  "audio diff3": [
+   0.899,
+   0.838,
+   0.951
+  ],
+  "audio sound": [
+   0.996,
+   0.988,
+   1.0
+  ],
+  "typed same": [
+   0.83,
+   0.778,
+   0.879
+  ],
+  "typed diff1": [
+   0.796,
+   0.738,
+   0.85
+  ],
+  "typed diff2": [
+   0.749,
+   0.68,
+   0.813
+  ],
+  "typed diff3": [
+   0.757,
+   0.693,
+   0.819
+  ],
+  "audio diff": [
+   0.86,
+   0.809,
+   0.905
+  ],
+  "typed diff": [
+   0.772,
+   0.725,
+   0.819
+  ],
+  "gap": [
+   0.081,
+   0.011,
+   0.158
+  ],
+  "gap_typed": [
+   -0.058,
+   -0.106,
+   -0.01
+  ],
+  "gap_beyond_typed": [
+   0.139,
+   0.045,
+   0.233
+  ]
+ },
+ "known_tone_only": {
+  "characters": 4,
+  "audio same": [
+   0.875,
+   0.75,
+   1.0
+  ],
+  "audio diff1": [
+   0.889,
+   0.778,
+   1.0
+  ],
+  "audio diff2": [
+   0.861,
+   0.667,
+   1.0
+  ],
+  "audio diff3": [
+   0.889,
+   0.75,
+   1.0
+  ],
+  "audio sound": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "typed same": [
+   0.903,
+   0.819,
+   0.972
+  ],
+  "typed diff1": [
+   0.931,
+   0.833,
+   1.0
+  ],
+  "typed diff2": [
+   0.889,
+   0.847,
+   0.931
+  ],
+  "typed diff3": [
+   0.903,
+   0.847,
+   0.972
+  ],
+  "audio diff": [
+   0.875,
+   0.75,
+   1.0
+  ],
+  "typed diff": [
+   0.91,
+   0.875,
+   0.938
+  ],
+  "gap": [
+   0.0,
+   -0.083,
+   0.083
+  ],
+  "gap_typed": [
+   0.007,
+   -0.069,
+   0.097
+  ],
+  "gap_beyond_typed": [
+   -0.007,
+   -0.111,
+   0.097
+  ]
+ },
+ "known_other_sounds": {
+  "characters": 17,
+  "audio same": [
+   0.905,
+   0.84,
+   0.964
+  ],
+  "audio diff1": [
+   0.925,
+   0.85,
+   0.987
+  ],
+  "audio diff2": [
+   0.92,
+   0.855,
+   0.972
+  ],
+  "audio diff3": [
+   0.912,
+   0.824,
+   0.98
+  ],
+  "audio sound": [
+   0.987,
+   0.961,
+   1.0
+  ],
+  "typed same": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "typed diff1": [
+   0.961,
+   0.922,
+   1.0
+  ],
+  "typed diff2": [
+   0.987,
+   0.961,
+   1.0
+  ],
+  "typed diff3": [
+   0.951,
+   0.895,
+   1.0
+  ],
+  "audio diff": [
+   0.922,
+   0.871,
+   0.967
+  ],
+  "typed diff": [
+   0.974,
+   0.941,
+   1.0
+  ],
+  "gap": [
+   0.017,
+   -0.048,
+   0.085
+  ],
+  "gap_typed": [
+   -0.026,
+   -0.059,
+   0.0
+  ],
+  "gap_beyond_typed": [
+   0.043,
+   -0.024,
+   0.109
+  ]
+ },
+ "known_merged": {
+  "characters": 0,
+  "audio same": null,
+  "audio diff1": null,
+  "audio diff2": null,
+  "audio diff3": null,
+  "audio sound": null,
+  "typed same": null,
+  "typed diff1": null,
+  "typed diff2": null,
+  "typed diff3": null,
+  "audio diff": null,
+  "typed diff": null,
+  "gap": null,
+  "gap_typed": null,
+  "gap_beyond_typed": null
+ },
+ "verdict": {
+  "valid": true,
+  "P1_same_spelling_is_worse": false,
+  "P2_beyond_word_knowledge": true,
+  "passed": false
+ },
+ "per_character": {
+  "好": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 0.0,
+   "audio diff3": 0.0,
+   "audio sound": 1.0,
+   "typed same": 0.556,
+   "typed diff1": 0.833,
+   "typed diff2": 0.556,
+   "typed diff3": 0.333,
+   "audio diff": 0.5,
+   "typed diff": 0.694
+  },
+  "长": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 0.778,
+   "typed diff2": 1.0,
+   "typed diff3": 0.722,
+   "audio diff": 1.0,
+   "typed diff": 0.889
+  },
+  "行": {
+   "audio same": 0.667,
+   "audio diff1": 0.667,
+   "audio diff2": 0.917,
+   "audio diff3": 0.5,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 0.792,
+   "typed diff": 1.0
+  },
+  "重": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 1.0,
+   "typed diff": 1.0
+  },
+  "还": {
+   "audio same": 1.0,
+   "audio diff1": 0.5,
+   "audio diff2": 1.0,
+   "audio diff3": 0.667,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 0.75,
+   "typed diff": 1.0
+  },
+  "背": {
+   "audio same": 0.667,
+   "audio diff1": 1.0,
+   "audio diff2": 0.667,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.833,
+   "typed diff1": 0.778,
+   "typed diff2": 0.556,
+   "typed diff3": 0.556,
+   "audio diff": 0.833,
+   "typed diff": 0.667
+  },
+  "间": {
+   "audio same": 0.667,
+   "audio diff1": 1.0,
+   "audio diff2": 0.111,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.889,
+   "typed diff1": 0.833,
+   "typed diff2": 0.611,
+   "typed diff3": 0.944,
+   "audio diff": 0.556,
+   "typed diff": 0.722
+  },
+  "数": {
+   "audio same": 1.0,
+   "audio diff1": 0.667,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.667,
+   "typed diff1": 0.333,
+   "typed diff2": 0.667,
+   "typed diff3": 0.611,
+   "audio diff": 0.833,
+   "typed diff": 0.5
+  },
+  "扇": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.333,
+   "typed diff1": 0.667,
+   "typed diff2": 0.556,
+   "typed diff3": 0.778,
+   "audio diff": 1.0,
+   "typed diff": 0.611
+  },
+  "磨": {
+   "audio same": 0.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.889,
+   "typed diff1": 0.889,
+   "typed diff2": 0.333,
+   "typed diff3": 0.389,
+   "audio diff": 1.0,
+   "typed diff": 0.611
+  },
+  "倒": {
+   "audio same": 0.222,
+   "audio diff1": 0.556,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.667,
+   "typed diff1": 0.778,
+   "typed diff2": 0.222,
+   "typed diff3": 0.556,
+   "audio diff": 0.778,
+   "typed diff": 0.5
+  },
+  "缝": {
+   "audio same": 0.333,
+   "audio diff1": 0.417,
+   "audio diff2": 0.5,
+   "audio diff3": 0.417,
+   "audio sound": 1.0,
+   "typed same": 0.667,
+   "typed diff1": 0.556,
+   "typed diff2": 0.722,
+   "typed diff3": 0.778,
+   "audio diff": 0.458,
+   "typed diff": 0.639
+  },
+  "处": {
+   "audio same": 0.0,
+   "audio diff1": 1.0,
+   "audio diff2": 0.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.667,
+   "typed diff1": 0.667,
+   "typed diff2": 0.444,
+   "typed diff3": 0.444,
+   "audio diff": 0.5,
+   "typed diff": 0.556
+  },
+  "中": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 0.944,
+   "typed diff2": 0.889,
+   "typed diff3": 0.833,
+   "audio diff": 1.0,
+   "typed diff": 0.917
+  },
+  "假": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.611,
+   "typed diff1": 0.556,
+   "typed diff2": 0.333,
+   "typed diff3": 0.5,
+   "audio diff": 1.0,
+   "typed diff": 0.444
+  },
+  "冠": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 0.889,
+   "typed diff2": 0.667,
+   "typed diff3": 0.778,
+   "audio diff": 1.0,
+   "typed diff": 0.778
+  },
+  "教": {
+   "audio same": 0.833,
+   "audio diff1": 1.0,
+   "audio diff2": 0.889,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.556,
+   "typed diff1": 0.222,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 0.944,
+   "typed diff": 0.611
+  },
+  "相": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.778,
+   "typed diff1": 1.0,
+   "typed diff2": 0.833,
+   "typed diff3": 0.889,
+   "audio diff": 1.0,
+   "typed diff": 0.917
+  },
+  "弹": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 0.833,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 0.917,
+   "typed diff": 1.0
+  },
+  "降": {
+   "audio same": 0.333,
+   "audio diff1": 1.0,
+   "audio diff2": 0.333,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 0.222,
+   "typed diff3": 1.0,
+   "audio diff": 0.667,
+   "typed diff": 0.611
+  },
+  "调": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 0.833,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 0.778,
+   "typed diff2": 0.778,
+   "typed diff3": 1.0,
+   "audio diff": 0.917,
+   "typed diff": 0.778
+  },
+  "传": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.333,
+   "typed diff1": 1.0,
+   "typed diff2": 0.778,
+   "typed diff3": 1.0,
+   "audio diff": 1.0,
+   "typed diff": 0.889
+  },
+  "朝": {
+   "audio same": 1.0,
+   "audio diff1": 0.889,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 0.667,
+   "typed diff2": 1.0,
+   "typed diff3": 0.667,
+   "audio diff": 0.944,
+   "typed diff": 0.833
+  },
+  "曾": {
+   "audio same": 0.889,
+   "audio diff1": 1.0,
+   "audio diff2": 0.667,
+   "audio diff3": 0.667,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 0.833,
+   "typed diff": 1.0
+  },
+  "干": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 0.833,
+   "audio sound": 1.0,
+   "typed same": 0.611,
+   "typed diff1": 0.5,
+   "typed diff2": 0.944,
+   "typed diff3": 0.833,
+   "audio diff": 1.0,
+   "typed diff": 0.722
+  },
+  "只": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.778,
+   "typed diff1": 0.833,
+   "typed diff2": 0.556,
+   "typed diff3": 0.5,
+   "audio diff": 1.0,
+   "typed diff": 0.694
+  },
+  "几": {
+   "audio same": 1.0,
+   "audio diff1": 0.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.5,
+   "typed diff1": 0.444,
+   "typed diff2": 1.0,
+   "typed diff3": 0.722,
+   "audio diff": 0.5,
+   "typed diff": 0.722
+  },
+  "斗": {
+   "audio same": 0.333,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.778,
+   "typed diff1": 0.611,
+   "typed diff2": 0.833,
+   "typed diff3": 0.556,
+   "audio diff": 1.0,
+   "typed diff": 0.722
+  },
+  "尽": {
+   "audio same": 0.222,
+   "audio diff1": 0.722,
+   "audio diff2": 0.667,
+   "audio diff3": 0.889,
+   "audio sound": 1.0,
+   "typed same": 0.667,
+   "typed diff1": 0.389,
+   "typed diff2": 1.0,
+   "typed diff3": 0.722,
+   "audio diff": 0.694,
+   "typed diff": 0.694
+  },
+  "曲": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.556,
+   "typed diff1": 0.667,
+   "typed diff2": 0.556,
+   "typed diff3": 0.556,
+   "audio diff": 1.0,
+   "typed diff": 0.611
+  },
+  "强": {
+   "audio same": 0.667,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 0.778,
+   "audio diff": 1.0,
+   "typed diff": 1.0
+  },
+  "盛": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 0.944,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 0.667,
+   "audio diff": 0.972,
+   "typed diff": 1.0
+  },
+  "铺": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.833,
+   "typed diff1": 0.778,
+   "typed diff2": 0.556,
+   "typed diff3": 0.833,
+   "audio diff": 1.0,
+   "typed diff": 0.667
+  },
+  "应": {
+   "audio same": 0.667,
+   "audio diff1": 0.833,
+   "audio diff2": 0.778,
+   "audio diff3": 0.889,
+   "audio sound": 1.0,
+   "typed same": 0.556,
+   "typed diff1": 0.389,
+   "typed diff2": 0.556,
+   "typed diff3": 0.556,
+   "audio diff": 0.806,
+   "typed diff": 0.472
+  },
+  "正": {
+   "audio same": 1.0,
+   "audio diff1": 0.667,
+   "audio diff2": 1.0,
+   "audio diff3": 0.667,
+   "audio sound": 1.0,
+   "typed same": 0.556,
+   "typed diff1": 0.556,
+   "typed diff2": 1.0,
+   "typed diff3": 0.889,
+   "audio diff": 0.833,
+   "typed diff": 0.778
+  },
+  "差": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 0.889,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 0.944,
+   "typed diff": 1.0
+  },
+  "兴": {
+   "audio same": 0.722,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.556,
+   "typed diff1": 0.556,
+   "typed diff2": 0.667,
+   "typed diff3": 0.833,
+   "audio diff": 1.0,
+   "typed diff": 0.611
+  },
+  "载": {
+   "audio same": 0.167,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.722,
+   "typed diff1": 0.667,
+   "typed diff2": 0.556,
+   "typed diff3": 0.333,
+   "audio diff": 1.0,
+   "typed diff": 0.611
+  },
+  "占": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.833,
+   "typed diff1": 1.0,
+   "typed diff2": 0.556,
+   "typed diff3": 0.444,
+   "audio diff": 1.0,
+   "typed diff": 0.778
+  },
+  "折": {
+   "audio same": 0.833,
+   "audio diff1": 1.0,
+   "audio diff2": 0.833,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 0.778,
+   "typed diff2": 0.667,
+   "typed diff3": 0.333,
+   "audio diff": 0.917,
+   "typed diff": 0.722
+  },
+  "没": {
+   "audio same": 0.556,
+   "audio diff1": 0.333,
+   "audio diff2": 0.0,
+   "audio diff3": 0.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 0.333,
+   "typed diff2": 0.333,
+   "typed diff3": 0.0,
+   "audio diff": 0.167,
+   "typed diff": 0.333
+  },
+  "恶": {
+   "audio same": 0.333,
+   "audio diff1": 0.778,
+   "audio diff2": 0.778,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.556,
+   "typed diff1": 0.889,
+   "typed diff2": 0.333,
+   "typed diff3": 1.0,
+   "audio diff": 0.778,
+   "typed diff": 0.611
+  },
+  "会": {
+   "audio same": 0.778,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 1.0,
+   "typed diff": 1.0
+  },
+  "角": {
+   "audio same": 1.0,
+   "audio diff1": 0.778,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 0.889,
+   "typed diff": 1.0
+  },
+  "率": {
+   "audio same": 0.944,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 1.0,
+   "typed diff": 1.0
+  },
+  "塞": {
+   "audio same": 0.722,
+   "audio diff1": 0.778,
+   "audio diff2": 0.889,
+   "audio diff3": 0.889,
+   "audio sound": 1.0,
+   "typed same": 0.944,
+   "typed diff1": 1.0,
+   "typed diff2": 0.889,
+   "typed diff3": 1.0,
+   "audio diff": 0.833,
+   "typed diff": 0.944
+  },
+  "系": {
+   "audio same": 0.722,
+   "audio diff1": 0.778,
+   "audio diff2": 0.889,
+   "audio diff3": 0.722,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 0.667,
+   "typed diff2": 0.889,
+   "typed diff3": 0.889,
+   "audio diff": 0.833,
+   "typed diff": 0.778
+  },
+  "校": {
+   "audio same": 0.667,
+   "audio diff1": 0.778,
+   "audio diff2": 0.556,
+   "audio diff3": 0.667,
+   "audio sound": 0.778,
+   "typed same": 1.0,
+   "typed diff1": 0.778,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 0.667,
+   "typed diff": 0.889
+  },
+  "参": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 1.0,
+   "typed diff": 1.0
+  },
+  "都": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 1.0,
+   "typed diff": 1.0
+  },
+  "将": {
+   "audio same": 0.778,
+   "audio diff1": 0.778,
+   "audio diff2": 0.556,
+   "audio diff3": 0.667,
+   "audio sound": 1.0,
+   "typed same": 0.889,
+   "typed diff1": 0.778,
+   "typed diff2": 0.944,
+   "typed diff3": 0.889,
+   "audio diff": 0.667,
+   "typed diff": 0.861
+  },
+  "禁": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 0.667,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.889,
+   "typed diff1": 0.889,
+   "typed diff2": 0.0,
+   "typed diff3": 0.556,
+   "audio diff": 0.833,
+   "typed diff": 0.444
+  },
+  "泊": {
+   "audio same": 0.083,
+   "audio diff1": 0.667,
+   "audio diff2": 0.5,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 0.667,
+   "typed diff3": 0.556,
+   "audio diff": 0.583,
+   "typed diff": 0.833
+  },
+  "炸": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 0.944,
+   "typed diff1": 1.0,
+   "typed diff2": 0.722,
+   "typed diff3": 0.611,
+   "audio diff": 1.0,
+   "typed diff": 0.861
+  },
+  "纤": {
+   "audio same": 0.778,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 1.0,
+   "audio sound": 1.0,
+   "typed same": 1.0,
+   "typed diff1": 1.0,
+   "typed diff2": 1.0,
+   "typed diff3": 1.0,
+   "audio diff": 1.0,
+   "typed diff": 1.0
+  },
+  "观": {
+   "audio same": 1.0,
+   "audio diff1": 1.0,
+   "audio diff2": 1.0,
+   "audio diff3": 0.889,
+   "audio sound": 1.0,
+   "typed same": 0.889,
+   "typed diff1": 0.889,
+   "typed diff2": 0.556,
+   "typed diff3": 0.556,
+   "audio diff": 1.0,
+   "typed diff": 0.722
+  }
+ },
+ "A or B on top": {
+  "audio": 1.0,
+  "typed": 1.0
+ }
+}

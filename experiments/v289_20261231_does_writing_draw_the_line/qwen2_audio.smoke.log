@@ -1,0 +1,4 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 52.24it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+('mǎi', 'mai3', 'mai，第三声') ['hǎo', 'lǜ', 'dōu', 'guān', 'jiǔ', 'guì', 'xué'] {'c': '买', 'use': 'dev', 'syllable': 'mai3', 'reading': 1, 'mode': 'audio', 'margin': {'dev': -0.15625, 'sound': 0.875}, 'z': [-3.5, -4.0, -5.5, -4.375, -2.25, -4.125, -3.0, -4.625], 'top': 1.0} {'c': '买', 'use': 'dev', 'syllable': 'mai3', 'reading': 1, 'mode': 'typed', 'margin': {'dev': -0.375}, 'z': [-5.0, -4.0, -4.125, -3.625], 'top': 1.0} '买' worst 0.125
+DONE smoke 1.5

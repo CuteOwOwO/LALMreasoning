@@ -1,0 +1,3 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 11607.07it/s]
+('mǎi', 'mai3', 'mai，第三声') ['hǎo', 'lǜ', 'dōu', 'guān', 'jiǔ', 'guì', 'xué'] {'c': '买', 'use': 'dev', 'syllable': 'mai3', 'reading': 1, 'mode': 'audio', 'margin': {'dev': 0.40625, 'sound': 0.3125}, 'z': [1.625, 0.875, 1.25, 0.375, 1.5, 0.125, 0.375, 0.5], 'top': 1.0} {'c': '买', 'use': 'dev', 'syllable': 'mai3', 'reading': 1, 'mode': 'typed', 'margin': {'dev': 0.5625}, 'z': [1.375, 0.875, 2.5, 0.75], 'top': 1.0} 'mai' worst 0.0
+DONE smoke 2.1

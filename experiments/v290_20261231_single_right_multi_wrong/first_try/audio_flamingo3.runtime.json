@@ -1,0 +1,46 @@
+{
+ "host": "RLG00",
+ "gpu": {
+  "index": "1",
+  "uuid": "GPU-c83ca6b9-bf65-e90f-0eb1-0894ca113b7c",
+  "name": "NVIDIA GeForce RTX 3090",
+  "memory_mib": 4,
+  "utilization": 0
+ },
+ "weights": {
+  "model-00001-of-00004.safetensors": "df42e51f121d243a7bbfb253ba2d388046b6b9abb33b7770c789d431c04d21bf",
+  "model-00002-of-00004.safetensors": "36f6299c1e3137d431cf61044537c4dda0627d7092a5a44b5ce72eca4dcc56da",
+  "model-00003-of-00004.safetensors": "1e0c90ec3232d5a54c8722b19487fa2a117463fcd662ff6e93bab9970d0fe2f7",
+  "model-00004-of-00004.safetensors": "4050632946b7c60cf2855d9d7628589639bd06bc2d5d45a58988fe97c7d98af2"
+ },
+ "revision": "7d4bae64ee29878af6504ae6f6bb3e40492838ad",
+ "torch": "2.8.0+cu128",
+ "transformers": "5.3.0",
+ "script": "80f063bf602bfc9ff5c9f7223e910b23ae2a0e014a82729e166b540f47e35007",
+ "batch_start": {
+  "single": 24,
+  "open": 24,
+  "direct": 24,
+  "cot": 16,
+  "name_first": 16,
+  "foreign": 24,
+  "text_direct": 24,
+  "text_cot": 16
+ },
+ "batch_end": {
+  "single": 24,
+  "open": 24,
+  "direct": 24,
+  "cot": 16,
+  "name_first": 16,
+  "foreign": 24,
+  "text_direct": 24,
+  "text_cot": 16
+ },
+ "metadata": {
+  "Animal": "914c511ff75c2150c821f37178ffb11a38288e3c91c0d48d3f06f8e189413078",
+  "Gender": "3ebe06357b186a1704aac3a2899567190f7f5b6aec17ba862e964444f43b44b2",
+  "Emotion": "4fbc78c259139428cf94068645bb0806c07481cd63764a882c67f46e8a4a22b5",
+  "Language": "c90091cc799415e61b574043b3b7e3defbc9a1f3dc090f1942520e5e09cff8ad"
+ }
+}

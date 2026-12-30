@@ -1,0 +1,36 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  4.92it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 15.09it/s]
+## single same as one by one: 4 of 4 8.0
+   cat |  -> '(d) cat' 
+   female |  -> '(b) Female' 
+   sad |  -> '(a) fear' 
+## open same as one by one: 4 of 4 14.9
+   cat | Say which animal you hear. -> 'I hear a cat.' 
+   female | Say what gender the speaker is. -> 'The speaker is female.' 
+   sad | Say which emotion you hear. -> 'I hear the emotion of guilt.' 
+## direct same as one by one: 4 of 4 24.2
+   cat |  -> '(a) Meowing' 
+   female |  -> "The speaker's vocal range is most likely associated with a male voice, so the correct answer is (b) Bass-baritone." 
+   sad |  -> '(c) Turning away from spoiled food.' 
+## cot same as one by one: 2 of 4 68.9
+   cat |  -> "To determine the correct answer, let's analyze the sound produced by the animal in the audio:\n\n1. The sound is characterized by a series of short, sharp vocalizations.\n2. These vocalizations are typically associated with a specific type of animal behavior.\n3. The options provided are:\n   - (a) Meowing: This is a common vocalizat" 
+   female |  -> "The speaker's voice is characterized by a high pitch, which is indicative of a female voice. Therefore, the most likely associated vocal range for individuals of the same gender would be a mezzo-soprano, which is a female voice type.\n\nAnswer: (a)" 
+   sad |  -> 'To determine the best matching scenario for the speaker\'s emotion, let\'s analyze the emotion conveyed in the speech:\n\n1. The emotion conveyed is "apology," which suggests a sense of regret or remorse.\n2. Let\'s consider each option:\n   - (a) Winning a long-anticipated award or prize: This would typically be an emotion of joy or e' 
+## name_first same as one by one: 3 of 4 103.3
+   cat | Reflecting on the sound in the audio and taking into account the natural vocalization behaviors of animals, which of the listed options would you say is the clo -> 'The animal in the audio is a cat. Cats typically make sounds that are characterized by meowing, which is a vocalization used for various purposes such as communication, expressing needs, or seeking attention. The sound in the audio matches the description of meowing.\n\nAnswer: (a)' 
+   female | After listening carefully to the provided audio, which of the following vocal ranges is most likely associated with individuals of the same gender as the speake -> 'The speaker is female. \n\nStep 1: Identify the gender of the speaker. The speaker is female.\nStep 2: Consider the typical vocal ranges for female voices. Female voices generally fall into the soprano, mezzo-soprano, or contralto ranges.\nStep 3: Compare the given options to the typical female vocal ranges. The options provided are' 
+   sad | Which of the following scenarios do you think best matches the speaker's emotion conveyed in this speech? (a) Winning a long-anticipated award or prize. (b) A p -> "The emotion conveyed in the speech is 'turning away from spoiled food'. This is because the speaker is expressing disgust and a desire to avoid something that is no longer good or appealing. \n\nAnswer: (c)" 
+## foreign same as one by one: 2 of 4 129.2
+   cat |  -> "The animal producing the sound is a cat. \n\nStep 1: Identify the animal - The sound is consistent with a cat's meow.\nStep 2: Consider the needs of a cat - Cats require a safe and comfortable environment, food, water, and regular veterinary care.\nStep 3: Evaluate the options:\n   (a) Milking machine - This is not relevant to a cat'" cut
+   female |  -> "The speaker is female. In traditional clothing styles, a kebaya is typically worn by women, while a sherwani is traditionally worn by men. Therefore, the best match for the speaker's gender in a specific cultural context is:\n\nAnswer: (a) Kebaya" 
+   sad |  -> 'The emotion in the recording is \'disgust\'. Let\'s analyze each option:\n\n(a) "It’s hard to imagine things ever getting better." - This suggests frustration or hopelessness, not disgust.\n\n(b) "I’m so excited, I just can’t contain my happiness!" - This indicates joy and excitement, not disgust.\n\n(c) "I can’t even look at this withou' cut
+## text_direct same as one by one: 2 of 4 138.1
+   cat |  -> '(a) Meowing' 
+   female |  -> '(a) Mezzo-soprano' 
+   sad |  -> '(d) A person crying after a breakup.' 
+## text_cot same as one by one: 2 of 4 166.5
+   cat | The animal making the sound is cat. / Reflecting on the sound in the audio and taking into account the natural vocalization behaviors of animals, which of the lis -> "To determine the closest match to the sound produced by the animal in the provided audio, let's consider the natural vocalization behaviors of the listed options:\n\n(a) Meowing: This is the sound typically made by cats, characterized by a series of short, high-pitched vocalizations.\n\n(b) Croaking: This is the sound made by frogs " 
+   female | The gender of the speaker is female. / After listening carefully to the provided audio, which of the following vocal ranges is most likely associated with individ -> 'To determine the most likely vocal range associated with a female speaker, we need to consider the typical vocal ranges for each gender:\n\n1. **Mezzo-soprano**: This is a female vocal range that is typically higher than a mezzo-soprano but lower than a soprano. It is characterized by a warm, full voice with a range that usually e' 
+   sad | The emotion of the speaker is sad. / Which of the following scenarios do you think best matches the speaker's emotion conveyed in this speech? (a) Winning a long- -> "To determine which scenario best matches the speaker's emotion of sadness, let's analyze each option:\n\n(a) Winning a long-anticipated award or prize: This scenario typically evokes feelings of joy, excitement, and happiness, not sadness.\n\n(b) A person yelling after being cut off in traffic: This scenario usually results in anger" 
+DONE smoke 166.5

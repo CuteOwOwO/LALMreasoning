@@ -1,0 +1,522 @@
+{
+ "qwen2_audio": {
+  "Animal": {
+   "n": 441,
+   "direct": 0.517,
+   "cot": 0.594,
+   "name_first": 0.56,
+   "text_cot": 0.789,
+   "name_first_minus_cot": [
+    -0.034,
+    -0.086,
+    0.018
+   ],
+   "text_cot_minus_name_first": [
+    0.229,
+    0.181,
+    0.279
+   ],
+   "readable_only": {
+    "n": 420,
+    "name_first_minus_cot": [
+     -0.005,
+     -0.057,
+     0.045
+    ]
+   },
+   "says_right_name": 0.803,
+   "when_right_name": {
+    "n": 354,
+    "name_first": 0.579,
+    "text_cot": 0.794
+   }
+  },
+  "Gender": {
+   "n": 174,
+   "direct": 0.46,
+   "cot": 0.598,
+   "name_first": 0.759,
+   "text_cot": 0.73,
+   "name_first_minus_cot": [
+    0.161,
+    0.08,
+    0.247
+   ],
+   "text_cot_minus_name_first": [
+    -0.029,
+    -0.109,
+    0.052
+   ],
+   "readable_only": {
+    "n": 146,
+    "name_first_minus_cot": [
+     0.116,
+     0.034,
+     0.205
+    ]
+   },
+   "says_right_name": 0.989,
+   "when_right_name": {
+    "n": 172,
+    "name_first": 0.762,
+    "text_cot": 0.727
+   }
+  },
+  "Emotion": {
+   "n": 82,
+   "direct": 0.439,
+   "cot": 0.512,
+   "name_first": 0.244,
+   "text_cot": 0.854,
+   "name_first_minus_cot": [
+    -0.268,
+    -0.39,
+    -0.146
+   ],
+   "text_cot_minus_name_first": [
+    0.61,
+    0.5,
+    0.707
+   ],
+   "readable_only": {
+    "n": 39,
+    "name_first_minus_cot": [
+     0.026,
+     -0.128,
+     0.179
+    ]
+   },
+   "says_right_name": 0.671,
+   "when_right_name": {
+    "n": 55,
+    "name_first": 0.236,
+    "text_cot": 0.818
+   }
+  },
+  "Language": {
+   "n": 148,
+   "direct": 0.426,
+   "cot": 0.459,
+   "name_first": 0.52,
+   "text_cot": 0.811,
+   "name_first_minus_cot": [
+    0.061,
+    -0.02,
+    0.142
+   ],
+   "text_cot_minus_name_first": [
+    0.291,
+    0.203,
+    0.378
+   ],
+   "readable_only": {
+    "n": 135,
+    "name_first_minus_cot": [
+     0.037,
+     -0.044,
+     0.119
+    ]
+   },
+   "says_right_name": 0.797,
+   "when_right_name": {
+    "n": 118,
+    "name_first": 0.593,
+    "text_cot": 0.814
+   },
+   "wrong_language": {
+    "n": 11,
+    "an_option_points_to_it": 1
+   }
+  }
+ },
+ "omni": {
+  "Animal": {
+   "n": 479,
+   "direct": 0.764,
+   "cot": 0.82,
+   "name_first": 0.839,
+   "text_cot": 0.891,
+   "name_first_minus_cot": [
+    0.019,
+    -0.015,
+    0.054
+   ],
+   "text_cot_minus_name_first": [
+    0.052,
+    0.017,
+    0.086
+   ],
+   "readable_only": {
+    "n": 478,
+    "name_first_minus_cot": [
+     0.017,
+     -0.019,
+     0.05
+    ]
+   },
+   "says_right_name": 0.958,
+   "when_right_name": {
+    "n": 459,
+    "name_first": 0.858,
+    "text_cot": 0.889
+   }
+  },
+  "Gender": {
+   "n": 180,
+   "direct": 0.611,
+   "cot": 0.772,
+   "name_first": 0.867,
+   "text_cot": 0.917,
+   "name_first_minus_cot": [
+    0.094,
+    0.022,
+    0.172
+   ],
+   "text_cot_minus_name_first": [
+    0.05,
+    0.0,
+    0.106
+   ],
+   "readable_only": {
+    "n": 171,
+    "name_first_minus_cot": [
+     0.099,
+     0.029,
+     0.175
+    ]
+   },
+   "says_right_name": 0.978,
+   "when_right_name": {
+    "n": 176,
+    "name_first": 0.886,
+    "text_cot": 0.92
+   }
+  },
+  "Emotion": {
+   "n": 95,
+   "direct": 0.368,
+   "cot": 0.432,
+   "name_first": 0.526,
+   "text_cot": 0.874,
+   "name_first_minus_cot": [
+    0.095,
+    -0.011,
+    0.2
+   ],
+   "text_cot_minus_name_first": [
+    0.347,
+    0.242,
+    0.453
+   ],
+   "readable_only": {
+    "n": 94,
+    "name_first_minus_cot": [
+     0.096,
+     -0.011,
+     0.191
+    ]
+   },
+   "says_right_name": 0.537,
+   "when_right_name": {
+    "n": 51,
+    "name_first": 0.824,
+    "text_cot": 0.922
+   }
+  },
+  "Language": {
+   "n": 188,
+   "direct": 0.457,
+   "cot": 0.803,
+   "name_first": 0.809,
+   "text_cot": 0.936,
+   "name_first_minus_cot": [
+    0.005,
+    -0.064,
+    0.074
+   ],
+   "text_cot_minus_name_first": [
+    0.128,
+    0.064,
+    0.191
+   ],
+   "readable_only": {
+    "n": 181,
+    "name_first_minus_cot": [
+     -0.006,
+     -0.072,
+     0.061
+    ]
+   },
+   "says_right_name": 0.91,
+   "when_right_name": {
+    "n": 171,
+    "name_first": 0.86,
+    "text_cot": 0.953
+   },
+   "wrong_language": {
+    "n": 10,
+    "an_option_points_to_it": 1
+   }
+  }
+ },
+ "omni7b": {
+  "Animal": {
+   "n": 480,
+   "direct": 0.792,
+   "cot": 0.85,
+   "name_first": 0.904,
+   "text_cot": 0.898,
+   "name_first_minus_cot": [
+    0.054,
+    0.025,
+    0.083
+   ],
+   "text_cot_minus_name_first": [
+    -0.006,
+    -0.033,
+    0.021
+   ],
+   "readable_only": {
+    "n": 464,
+    "name_first_minus_cot": [
+     0.043,
+     0.015,
+     0.071
+    ]
+   },
+   "says_right_name": 0.921,
+   "when_right_name": {
+    "n": 442,
+    "name_first": 0.923,
+    "text_cot": 0.903
+   }
+  },
+  "Gender": {
+   "n": 187,
+   "direct": 0.604,
+   "cot": 0.845,
+   "name_first": 0.952,
+   "text_cot": 0.989,
+   "name_first_minus_cot": [
+    0.107,
+    0.053,
+    0.16
+   ],
+   "text_cot_minus_name_first": [
+    0.037,
+    0.005,
+    0.075
+   ],
+   "readable_only": {
+    "n": 182,
+    "name_first_minus_cot": [
+     0.088,
+     0.038,
+     0.138
+    ]
+   },
+   "says_right_name": 0.984,
+   "when_right_name": {
+    "n": 184,
+    "name_first": 0.962,
+    "text_cot": 0.989
+   }
+  },
+  "Emotion": {
+   "n": 121,
+   "direct": 0.405,
+   "cot": 0.496,
+   "name_first": 0.595,
+   "text_cot": 0.893,
+   "name_first_minus_cot": [
+    0.099,
+    0.008,
+    0.182
+   ],
+   "text_cot_minus_name_first": [
+    0.298,
+    0.215,
+    0.388
+   ],
+   "readable_only": {
+    "n": 120,
+    "name_first_minus_cot": [
+     0.092,
+     0.008,
+     0.183
+    ]
+   },
+   "says_right_name": 0.669,
+   "when_right_name": {
+    "n": 81,
+    "name_first": 0.815,
+    "text_cot": 0.877
+   }
+  },
+  "Language": {
+   "n": 195,
+   "direct": 0.785,
+   "cot": 0.903,
+   "name_first": 0.923,
+   "text_cot": 0.974,
+   "name_first_minus_cot": [
+    0.021,
+    -0.026,
+    0.072
+   ],
+   "text_cot_minus_name_first": [
+    0.051,
+    0.01,
+    0.092
+   ],
+   "readable_only": {
+    "n": 189,
+    "name_first_minus_cot": [
+     0.021,
+     -0.026,
+     0.069
+    ]
+   },
+   "says_right_name": 0.969,
+   "when_right_name": {
+    "n": 189,
+    "name_first": 0.947,
+    "text_cot": 0.979
+   },
+   "wrong_language": {
+    "n": 6,
+    "an_option_points_to_it": 1
+   }
+  }
+ },
+ "audio_flamingo3": {
+  "Animal": {
+   "n": 419,
+   "direct": 0.637,
+   "cot": 0.578,
+   "name_first": 0.561,
+   "text_cot": 0.783,
+   "name_first_minus_cot": [
+    -0.017,
+    -0.074,
+    0.038
+   ],
+   "text_cot_minus_name_first": [
+    0.222,
+    0.167,
+    0.274
+   ],
+   "readable_only": {
+    "n": 279,
+    "name_first_minus_cot": [
+     0.022,
+     -0.029,
+     0.075
+    ]
+   },
+   "says_right_name": 0.928,
+   "when_right_name": {
+    "n": 389,
+    "name_first": 0.578,
+    "text_cot": 0.784
+   }
+  },
+  "Gender": {
+   "n": 126,
+   "direct": 0.532,
+   "cot": 0.675,
+   "name_first": 0.706,
+   "text_cot": 0.913,
+   "name_first_minus_cot": [
+    0.032,
+    -0.048,
+    0.119
+   ],
+   "text_cot_minus_name_first": [
+    0.206,
+    0.119,
+    0.294
+   ],
+   "readable_only": {
+    "n": 98,
+    "name_first_minus_cot": [
+     0.031,
+     -0.051,
+     0.102
+    ]
+   },
+   "says_right_name": 0.937,
+   "when_right_name": {
+    "n": 118,
+    "name_first": 0.746,
+    "text_cot": 0.907
+   }
+  },
+  "Emotion": {
+   "n": 124,
+   "direct": 0.565,
+   "cot": 0.54,
+   "name_first": 0.024,
+   "text_cot": 0.79,
+   "name_first_minus_cot": [
+    -0.516,
+    -0.605,
+    -0.419
+   ],
+   "text_cot_minus_name_first": [
+    0.766,
+    0.685,
+    0.839
+   ],
+   "readable_only": {
+    "n": 5,
+    "name_first_minus_cot": [
+     0.2,
+     0.0,
+     0.6
+    ]
+   },
+   "says_right_name": 0.847,
+   "when_right_name": {
+    "n": 105,
+    "name_first": 0.01,
+    "text_cot": 0.819
+   }
+  },
+  "Language": {
+   "n": 181,
+   "direct": 0.53,
+   "cot": 0.635,
+   "name_first": 0.58,
+   "text_cot": 0.812,
+   "name_first_minus_cot": [
+    -0.055,
+    -0.133,
+    0.022
+   ],
+   "text_cot_minus_name_first": [
+    0.232,
+    0.155,
+    0.309
+   ],
+   "readable_only": {
+    "n": 150,
+    "name_first_minus_cot": [
+     -0.007,
+     -0.087,
+     0.073
+    ]
+   },
+   "says_right_name": 0.801,
+   "when_right_name": {
+    "n": 145,
+    "name_first": 0.697,
+    "text_cot": 0.848
+   },
+   "wrong_language": {
+    "n": 31,
+    "an_option_points_to_it": 19
+   }
+  }
+ }
+}

@@ -1,0 +1,23 @@
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:00<00:00,  6.65it/s]Loading checkpoint shards: 100%|██████████| 3/3 [00:00<00:00, 14.93it/s]
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+## single same as one by one: 4 of 4 6.2
+   cat |  -> '(d) cat' 
+   female |  -> '(b) Female' 
+   sad |  -> '(c) angry' 
+## open same as one by one: 3 of 4 11.5
+   cat | Say which animal you hear. -> 'cat' 
+   female | Say what gender the speaker is. -> 'Female' 
+   sad | Say which emotion you hear. -> "The emotion heard is 'shame'." 
+## direct same as one by one: 4 of 4 18.7
+   cat |  -> '(a) Meowing' 
+   female |  -> '(b) Bass-baritone' 
+   sad |  -> '(d) A person crying after a breakup.' 
+## cot same as one by one: 2 of 4 53.2
+   cat |  -> "The sound in the audio is a cat's meow, which is a common natural vocalization of cats. Therefore, the closest match to the sound produced by the animal in the provided audio is (a) Meowing.\n\nAnswer: (a)" 
+   female |  -> 'Answer: (b)' 
+   sad |  -> 'To determine the best match for the speaker\'s emotion, let\'s analyze the speech:\n\n1. The speaker says, "I\'m sorry, I didn\'t mean to scare you. I just have to clean that up." This indicates a sense of regret and a need to address a situation that caused discomfort or fear.\n\n2. The tone of the speech suggests a mix of apology and ' 
+## name_first same as one by one: 2 of 4 71.8
+   cat | Reflecting on the sound in the audio and taking into account the natural vocalization behaviors of animals, which of the listed options would you say is the clo -> 'The animal in the audio is a cat, as indicated by the meowing sound. The meowing is a natural vocalization behavior of cats, so the closest match to the sound produced by the animal in the provided audio is (a) Meowing.\n\nAnswer: (a)' 
+   female | After listening carefully to the provided audio, which of the following vocal ranges is most likely associated with individuals of the same gender as the speake -> 'The speaker is female.\nFemale speakers typically have a higher vocal range, which is more commonly associated with mezzo-soprano or soprano vocalists.\nAnswer: (a)' 
+   sad | Which of the following scenarios do you think best matches the speaker's emotion conveyed in this speech? (a) Winning a long-anticipated award or prize. (b) A p -> 'The emotion conveyed in the speech is anger. The speaker is apologizing and expressing frustration, which is typically associated with anger. The phrase "I didn\'t mean to scare you" suggests that the speaker feels they have been interrupted or interrupted someone, which can lead to anger. The speaker also mentions needing to cle' 

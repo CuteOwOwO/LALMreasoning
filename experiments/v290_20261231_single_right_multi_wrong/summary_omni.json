@@ -1,0 +1,682 @@
+{
+ "Animal": {
+  "items": 500,
+  "accuracy": {
+   "single": [
+    0.958,
+    0.94,
+    0.974
+   ],
+   "direct": [
+    0.752,
+    0.714,
+    0.79
+   ],
+   "cot": [
+    0.81,
+    0.776,
+    0.844
+   ],
+   "name_first": [
+    0.834,
+    0.8,
+    0.866
+   ],
+   "text_direct": [
+    0.854,
+    0.824,
+    0.884
+   ],
+   "text_cot": [
+    0.886,
+    0.856,
+    0.914
+   ]
+  },
+  "unclear": {
+   "single": 0.0,
+   "direct": 0.012,
+   "cot": 0.002,
+   "name_first": 0.0,
+   "text_direct": 0.01,
+   "text_cot": 0.018
+  },
+  "single_right": 479,
+  "of single right": {
+   "accuracy": {
+    "direct": [
+     0.764,
+     0.727,
+     0.804
+    ],
+    "cot": [
+     0.82,
+     0.785,
+     0.854
+    ],
+    "name_first": [
+     0.839,
+     0.808,
+     0.873
+    ],
+    "text_direct": [
+     0.858,
+     0.827,
+     0.889
+    ],
+    "text_cot": [
+     0.891,
+     0.862,
+     0.919
+    ]
+   },
+   "name": {
+    "open": {
+     "right": 0.973,
+     "wrong": 0.027,
+     "none": 0.0
+    },
+    "cot": {
+     "right": 0.689,
+     "wrong": 0.081,
+     "none": 0.23
+    },
+    "name_first": {
+     "right": 0.958,
+     "wrong": 0.04,
+     "none": 0.002
+    }
+   },
+   "A_wrong_name": [
+    0.04,
+    0.023,
+    0.058
+   ],
+   "B_more_than_open": [
+    0.013,
+    -0.006,
+    0.033
+   ],
+   "failures": {
+    "cot": {
+     "n": 86,
+     "right": 0.512,
+     "wrong": 0.093,
+     "none": 0.395
+    },
+    "name_first": {
+     "n": 77,
+     "right": 0.844,
+     "wrong": 0.143,
+     "none": 0.013
+    }
+   },
+   "accuracy_by_name": {
+    "cot": {
+     "right": [
+      330,
+      0.867
+     ],
+     "wrong": [
+      39,
+      0.795
+     ],
+     "none": [
+      110,
+      0.691
+     ]
+    },
+    "name_first": {
+     "right": [
+      459,
+      0.858
+     ],
+     "wrong": [
+      19,
+      0.421
+     ],
+     "none": [
+      1,
+      0.0
+     ]
+    }
+   }
+  },
+  "pull": {
+   "says_the_animal_of_the_other_question": {
+    "open": 0.006,
+    "name_first": 0.004,
+    "foreign": 0.02
+   },
+   "C_more_than_open": [
+    0.014,
+    0.002,
+    0.026
+   ],
+   "C_more_than_own_question": [
+    0.016,
+    0.004,
+    0.03
+   ],
+   "right_name": {
+    "open": 0.96,
+    "name_first": 0.95,
+    "foreign": 0.924
+   }
+  },
+  "verdict": {
+   "A": false,
+   "B": false,
+   "C": false
+  }
+ },
+ "Gender": {
+  "items": 200,
+  "accuracy": {
+   "single": [
+    0.9,
+    0.86,
+    0.94
+   ],
+   "direct": [
+    0.615,
+    0.545,
+    0.68
+   ],
+   "cot": [
+    0.74,
+    0.68,
+    0.8
+   ],
+   "name_first": [
+    0.845,
+    0.795,
+    0.89
+   ],
+   "text_direct": [
+    0.79,
+    0.73,
+    0.845
+   ],
+   "text_cot": [
+    0.925,
+    0.89,
+    0.96
+   ]
+  },
+  "unclear": {
+   "single": 0.0,
+   "direct": 0.01,
+   "cot": 0.025,
+   "name_first": 0.025,
+   "text_direct": 0.13,
+   "text_cot": 0.055
+  },
+  "single_right": 180,
+  "of single right": {
+   "accuracy": {
+    "direct": [
+     0.611,
+     0.539,
+     0.678
+    ],
+    "cot": [
+     0.772,
+     0.711,
+     0.833
+    ],
+    "name_first": [
+     0.867,
+     0.817,
+     0.917
+    ],
+    "text_direct": [
+     0.772,
+     0.711,
+     0.833
+    ],
+    "text_cot": [
+     0.917,
+     0.872,
+     0.956
+    ]
+   },
+   "name": {
+    "open": {
+     "right": 0.978,
+     "wrong": 0.022,
+     "none": 0.0
+    },
+    "cot": {
+     "right": 0.606,
+     "wrong": 0.139,
+     "none": 0.256
+    },
+    "name_first": {
+     "right": 0.978,
+     "wrong": 0.022,
+     "none": 0.0
+    }
+   },
+   "A_wrong_name": [
+    0.022,
+    0.006,
+    0.044
+   ],
+   "B_more_than_open": [
+    0.0,
+    -0.022,
+    0.022
+   ],
+   "failures": {
+    "cot": {
+     "n": 41,
+     "right": 0.268,
+     "wrong": 0.244,
+     "none": 0.488
+    },
+    "name_first": {
+     "n": 24,
+     "right": 0.833,
+     "wrong": 0.167,
+     "none": 0.0
+    }
+   },
+   "accuracy_by_name": {
+    "cot": {
+     "right": [
+      109,
+      0.899
+     ],
+     "wrong": [
+      25,
+      0.6
+     ],
+     "none": [
+      46,
+      0.565
+     ]
+    },
+    "name_first": {
+     "right": [
+      176,
+      0.886
+     ],
+     "wrong": [
+      4,
+      0.0
+     ]
+    }
+   }
+  },
+  "pull": {
+   "says_the_animal_of_the_other_question": {
+    "open": 0.06,
+    "name_first": 0.06,
+    "foreign": 0.065
+   },
+   "C_more_than_open": [
+    0.005,
+    -0.01,
+    0.025
+   ],
+   "C_more_than_own_question": [
+    0.005,
+    -0.015,
+    0.025
+   ],
+   "right_name": {
+    "open": 0.94,
+    "name_first": 0.94,
+    "foreign": 0.935
+   }
+  },
+  "verdict": {
+   "A": false,
+   "B": false,
+   "C": false
+  }
+ },
+ "Emotion": {
+  "items": 200,
+  "accuracy": {
+   "single": [
+    0.475,
+    0.41,
+    0.545
+   ],
+   "direct": [
+    0.345,
+    0.28,
+    0.415
+   ],
+   "cot": [
+    0.36,
+    0.295,
+    0.425
+   ],
+   "name_first": [
+    0.425,
+    0.355,
+    0.49
+   ],
+   "text_direct": [
+    0.895,
+    0.85,
+    0.935
+   ],
+   "text_cot": [
+    0.895,
+    0.855,
+    0.935
+   ]
+  },
+  "unclear": {
+   "single": 0.0,
+   "direct": 0.0,
+   "cot": 0.005,
+   "name_first": 0.015,
+   "text_direct": 0.005,
+   "text_cot": 0.0
+  },
+  "single_right": 95,
+  "of single right": {
+   "accuracy": {
+    "direct": [
+     0.368,
+     0.274,
+     0.463
+    ],
+    "cot": [
+     0.432,
+     0.337,
+     0.526
+    ],
+    "name_first": [
+     0.526,
+     0.421,
+     0.632
+    ],
+    "text_direct": [
+     0.895,
+     0.832,
+     0.947
+    ],
+    "text_cot": [
+     0.874,
+     0.8,
+     0.937
+    ]
+   },
+   "name": {
+    "open": {
+     "right": 0.6,
+     "wrong": 0.389,
+     "none": 0.011
+    },
+    "cot": {
+     "right": 0.168,
+     "wrong": 0.453,
+     "none": 0.379
+    },
+    "name_first": {
+     "right": 0.537,
+     "wrong": 0.4,
+     "none": 0.063
+    }
+   },
+   "A_wrong_name": [
+    0.4,
+    0.305,
+    0.495
+   ],
+   "B_more_than_open": [
+    0.011,
+    -0.095,
+    0.116
+   ],
+   "failures": {
+    "cot": {
+     "n": 54,
+     "right": 0.074,
+     "wrong": 0.481,
+     "none": 0.444
+    },
+    "name_first": {
+     "n": 45,
+     "right": 0.2,
+     "wrong": 0.733,
+     "none": 0.067
+    }
+   },
+   "accuracy_by_name": {
+    "cot": {
+     "right": [
+      16,
+      0.75
+     ],
+     "wrong": [
+      43,
+      0.395
+     ],
+     "none": [
+      36,
+      0.333
+     ]
+    },
+    "name_first": {
+     "right": [
+      51,
+      0.824
+     ],
+     "wrong": [
+      38,
+      0.132
+     ],
+     "none": [
+      6,
+      0.5
+     ]
+    }
+   }
+  },
+  "pull": {
+   "says_the_animal_of_the_other_question": {
+    "open": 0.05,
+    "name_first": 0.12,
+    "foreign": 0.12
+   },
+   "C_more_than_open": [
+    0.07,
+    0.03,
+    0.115
+   ],
+   "C_more_than_own_question": [
+    0.0,
+    -0.06,
+    0.06
+   ],
+   "right_name": {
+    "open": 0.37,
+    "name_first": 0.395,
+    "foreign": 0.345
+   }
+  },
+  "verdict": {
+   "A": true,
+   "B": false,
+   "C": true
+  }
+ },
+ "Language": {
+  "items": 200,
+  "accuracy": {
+   "single": [
+    0.94,
+    0.905,
+    0.97
+   ],
+   "direct": [
+    0.45,
+    0.38,
+    0.52
+   ],
+   "cot": [
+    0.775,
+    0.715,
+    0.835
+   ],
+   "name_first": [
+    0.785,
+    0.73,
+    0.84
+   ],
+   "text_direct": [
+    0.85,
+    0.8,
+    0.9
+   ],
+   "text_cot": [
+    0.935,
+    0.9,
+    0.965
+   ]
+  },
+  "unclear": {
+   "single": 0.0,
+   "direct": 0.0,
+   "cot": 0.02,
+   "name_first": 0.015,
+   "text_direct": 0.01,
+   "text_cot": 0.025
+  },
+  "single_right": 188,
+  "of single right": {
+   "accuracy": {
+    "direct": [
+     0.457,
+     0.388,
+     0.532
+    ],
+    "cot": [
+     0.803,
+     0.739,
+     0.856
+    ],
+    "name_first": [
+     0.809,
+     0.75,
+     0.862
+    ],
+    "text_direct": [
+     0.851,
+     0.803,
+     0.899
+    ],
+    "text_cot": [
+     0.936,
+     0.899,
+     0.968
+    ]
+   },
+   "name": {
+    "open": {
+     "right": 0.989,
+     "wrong": 0.011,
+     "none": 0.0
+    },
+    "cot": {
+     "right": 0.787,
+     "wrong": 0.149,
+     "none": 0.064
+    },
+    "name_first": {
+     "right": 0.91,
+     "wrong": 0.053,
+     "none": 0.037
+    }
+   },
+   "A_wrong_name": [
+    0.053,
+    0.021,
+    0.085
+   ],
+   "B_more_than_open": [
+    0.043,
+    0.016,
+    0.074
+   ],
+   "failures": {
+    "cot": {
+     "n": 37,
+     "right": 0.378,
+     "wrong": 0.405,
+     "none": 0.216
+    },
+    "name_first": {
+     "n": 36,
+     "right": 0.667,
+     "wrong": 0.25,
+     "none": 0.083
+    }
+   },
+   "accuracy_by_name": {
+    "cot": {
+     "right": [
+      148,
+      0.905
+     ],
+     "wrong": [
+      28,
+      0.464
+     ],
+     "none": [
+      12,
+      0.333
+     ]
+    },
+    "name_first": {
+     "right": [
+      171,
+      0.86
+     ],
+     "wrong": [
+      10,
+      0.1
+     ],
+     "none": [
+      7,
+      0.571
+     ]
+    }
+   }
+  },
+  "pull": {
+   "says_the_animal_of_the_other_question": {
+    "open": 0.005,
+    "name_first": 0.01,
+    "foreign": 0.035
+   },
+   "C_more_than_open": [
+    0.03,
+    0.01,
+    0.055
+   ],
+   "C_more_than_own_question": [
+    0.025,
+    0.0,
+    0.05
+   ],
+   "right_name": {
+    "open": 0.975,
+    "name_first": 0.89,
+    "foreign": 0.845
+   }
+  },
+  "verdict": {
+   "A": false,
+   "B": false,
+   "C": false
+  }
+ }
+}

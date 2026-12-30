@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights:  77%|███████▋  | 636/830 [00:00<00:00, 6357.46it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 6445.40it/s]
+single 131.7
+open 259.3
+direct 418.8
+cot 803.0
+name_first 1164.3
+foreign 1531.3
+text_direct 1631.9
+text_cot 1854.1
+DONE 1854.1

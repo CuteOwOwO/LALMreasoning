@@ -1,0 +1,11 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:00<00:00, 38.92it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 48.34it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+single 299.1
+open 500.2
+direct 1188.2
+cot 2043.0
+name_first 2455.2
+foreign 2842.4
+text_direct 3327.7
+text_cot 4174.7
+DONE 4174.7

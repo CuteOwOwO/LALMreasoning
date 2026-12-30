@@ -1,0 +1,34 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights:  94%|█████████▍| 781/830 [00:00<00:00, 7806.64it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 7779.52it/s]
+## single same as one by one: 2 of 4 2.8
+   cat |  -> '(A) frog' 
+   female |  -> '(A) Male' 
+   sad |  -> '(B) sad' 
+## open same as one by one: 2 of 4 5.8
+   cat | Say which animal you hear. -> 'cat' 
+   female | Say what gender the speaker is. -> 'The speaker is male.' 
+   sad | Say which emotion you hear. -> 'neutral' 
+## direct same as one by one: 2 of 4 8.7
+   cat |  -> '(A) Meowing' 
+   female |  -> '(B) Bass-baritone' 
+   sad |  -> '(A) Winning a long-anticipated award or prize.' 
+## cot same as one by one: 1 of 4 17.8
+   cat |  -> 'The sound produced by the animal in the audio is a meow, which is a vocalization commonly associated with cats. Therefore, the closest match to the sound produced by the animal in the provided audio is (a) Meowing.' 
+   female |  -> "The speaker's voice is deep and resonant, indicating a lower vocal range. Bass-baritone is a common range for male voices, especially those with a deep tone. Therefore, the most likely associated vocal range for individuals of the same gender as the speaker is Bass-baritone." 
+   sad |  -> "The speaker's emotion seems to be one of relief and satisfaction, as indicated by the phrase 'that dent was a holiday since the beginning'. This suggests a scenario where someone has been waiting for a long time to receive something, and finally, they have received it, which brings them a sense of happiness and relief." 
+## name_first same as one by one: 1 of 4 23.7
+   cat | Reflecting on the sound in the audio and taking into account the natural vocalization behaviors of animals, which of the listed options would you say is the clo -> 'First say which animal you hear. Then think step by step, and finish with "answer: (x)"' 
+   female | After listening carefully to the provided audio, which of the following vocal ranges is most likely associated with individuals of the same gender as the speake -> 'The speaker is male. Considering the pitch and tone, a male with a similar vocal range would likely be in the bass-baritone category.' 
+   sad | Which of the following scenarios do you think best matches the speaker's emotion conveyed in this speech? (a) Winning a long-anticipated award or prize. (b) A p -> "The speaker sounds excited and happy. The speaker's excitement and happiness are evident from the high pitch, moderate volume, and moderate speed of the speech. The speaker's excitement is also reflected in the choice of words, such as 'long-awaited' and 'holidays'. Therefore, the best matching scenario is (a) Winning a long-ant" 
+## foreign same as one by one: 1 of 4 30.3
+   cat |  -> "I hear a cat. Step 1: Cats are domestic animals. Step 2: They need food, water, and shelter. Step 3: Therefore, the most essential item for a cat's well-being is food." 
+   female |  -> 'The speaker is male. In many cultures, a kebaya is a traditional garment worn by women, while a sherwani is a traditional garment worn by men. Therefore, the best matching option for a male speaker in a specific cultural context would be Sherwani.' 
+   sad |  -> 'anger' 
+## text_direct same as one by one: 4 of 4 31.5
+   cat |  -> '(A) Meowing' 
+   female |  -> '(A) Mezzo-soprano' 
+   sad |  -> '(D) A person crying after a breakup.' 
+## text_cot same as one by one: 4 of 4 36.5
+   cat | The animal making the sound is cat. / Reflecting on the sound in the audio and taking into account the natural vocalization behaviors of animals, which of the lis -> 'The sound in the audio is a meow, which is a vocalization commonly made by cats. Therefore, the closest match to the sound produced by the animal in the provided audio is (a) Meowing.' 
+   female | The gender of the speaker is female. / After listening carefully to the provided audio, which of the following vocal ranges is most likely associated with individ -> '(Answer: (a) Mezzo-soprano' 
+   sad | The emotion of the speaker is sad. / Which of the following scenarios do you think best matches the speaker's emotion conveyed in this speech? (a) Winning a long- -> "The speaker's emotion of sadness is best matched by scenario (d) A person crying after a breakup." 
+DONE smoke 36.5

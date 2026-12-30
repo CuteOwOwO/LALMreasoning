@@ -1,0 +1,35 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:00<00:00, 16.30it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 29.56it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+## single same as one by one: 4 of 4 11.0
+   cat |  -> 'Based on the sounds described in the audio, it seems likely that the sound was made by a cat. Cats are known for their ability to purr and also for making various vocalizations, including growls and meows. The audio features an animal with a purring-like sound followed by a longer, more pronounced growl or meow. This combination' 
+   female |  -> 'Male' 
+   sad |  -> 'Fearful' 
+## open same as one by one: 4 of 4 13.8
+   cat | Say which animal you hear. -> 'I hear a cat meowing.' 
+   female | Say what gender the speaker is. -> 'The speaker is male.' 
+   sad | Say which emotion you hear. -> 'Fearful' 
+## direct same as one by one: 3 of 4 29.9
+   cat |  -> "Based on the natural vocalization behaviors of animals, the sound produced by the animal in the provided audio most closely matches 'meowing'. This is because 'meowing' is a common sound made by cats, which is similar to the sound heard in the audio. The other options, such as croaking, clucking, and chirping, are not typically " 
+   female |  -> 'Based on the provided English speech, the vocal range most likely associated with the speaker is a bass-baritone.' 
+   sad |  -> "The scenario that best matches the speaker's emotion seems to be (d) A person crying after a breakup. The tone and content of the speech suggest a sense of regret, apology, and an earnest attempt to make amends, which are common emotions experienced during a breakup." 
+## cot same as one by one: 4 of 4 39.6
+   cat |  -> "The sound resembles a cat's meow. Answer: (a)." 
+   female |  -> 'The vocal range associated with individuals of the same gender as the speaker is most likely bass-baritone. Answer: (b).' 
+   sad |  -> 'The speaker sounds upset and apologetic, possibly because they unintentionally startled someone. The scenario that best matches their emotion would be (d), a person crying after a breakup. Answer: (d).' 
+## name_first same as one by one: 4 of 4 44.4
+   cat | Reflecting on the sound in the audio and taking into account the natural vocalization behaviors of animals, which of the listed options would you say is the clo -> 'I hear a cat. Answer: (a).' 
+   female | After listening carefully to the provided audio, which of the following vocal ranges is most likely associated with individuals of the same gender as the speake -> 'The speaker is male. Answer: (b) Bass-baritone' 
+   sad | Which of the following scenarios do you think best matches the speaker's emotion conveyed in this speech? (a) Winning a long-anticipated award or prize. (b) A p -> 'Fearful Answer: (d) A person crying after a breakup.' 
+## foreign same as one by one: 4 of 4 50.6
+   cat |  -> 'I hear a cat. Answer: (c) Leash.' 
+   female |  -> 'The speaker is male. In Indonesian culture, kebaya is traditionally worn by women. So the answer is (a).' 
+   sad |  -> 'Emotion:Fearful Answer: (c) I can’t even look at this without feeling uncomfortable.' 
+## text_direct same as one by one: 3 of 4 63.4
+   cat |  -> 'Based on the sound described in the audio, the closest match would be (a) meowing, as this is a common sound made by cats. The other options are not typically associated with the sound produced by a cat.' 
+   female |  -> "Based on the given information that the speaker's gender is female, the most likely vocal range associated with her would be mezzo-soprano." 
+   sad |  -> "Based on the description of the speaker's sad emotion, I believe that option (d) A person crying after a breakup, best matches the speaker's tone and situation. Crying is often a physical manifestation of sadness, and it is common for people to feel overwhelmed with emotions such as grief, disappointment, and heartache after a b" 
+## text_cot same as one by one: 3 of 4 78.8
+   cat | The animal making the sound is cat. / Reflecting on the sound in the audio and taking into account the natural vocalization behaviors of animals, which of the lis -> "Based on the sound description provided, the animal seems to be a cat. Cats are known for producing the sound 'meow' during various situations such as calling for attention, expressing emotions, or communicating with other cats. Therefore, the closest match to the sound in the audio would be (a) Meowing. Answer: (a)." 
+   female | The gender of the speaker is female. / After listening carefully to the provided audio, which of the following vocal ranges is most likely associated with individ -> 'The vocal range associated with individuals of the same gender as the speaker is most likely:\n(a) Mezzo-soprano\nAnswer: (a)' 
+   sad | The emotion of the speaker is sad. / Which of the following scenarios do you think best matches the speaker's emotion conveyed in this speech? (a) Winning a long- -> "Based on the information provided, I would choose option (d) A person crying after a breakup as the scenario that best matches the speaker's sad emotion. The sadness in the speaker's voice suggests a deep emotional pain or grief, which could be caused by a breakup or another significant loss. The other options do not seem to fit" 
+DONE smoke 78.8

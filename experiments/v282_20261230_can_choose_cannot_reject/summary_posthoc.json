@@ -1,0 +1,146 @@
+{
+ "omni": {
+  "v282 ten things": {
+   "sound": {
+    "clips": 77,
+    "kept_yes": 0.69,
+    "kept_no": 0.318,
+    "yes_minus_no": [
+     0.372,
+     0.196,
+     0.593
+    ]
+   }
+  },
+  "v274/v275 animals": {
+   "tts": {
+    "clips": 28,
+    "kept_yes": 0.634,
+    "kept_no": 0.637,
+    "yes_minus_no": [
+     -0.003,
+     -0.118,
+     0.099
+    ]
+   },
+   "sound": {
+    "clips": 112,
+    "kept_yes": 0.648,
+    "kept_no": 0.559,
+    "yes_minus_no": [
+     0.089,
+     0.009,
+     0.165
+    ]
+   }
+  }
+ },
+ "omni7b": {
+  "v282 ten things": {
+   "sound": {
+    "clips": 73,
+    "kept_yes": 0.743,
+    "kept_no": 0.512,
+    "yes_minus_no": [
+     0.231,
+     0.024,
+     0.426
+    ]
+   }
+  },
+  "v274/v275 animals": {
+   "tts": {
+    "clips": 14,
+    "kept_yes": 0.596,
+    "kept_no": 0.823,
+    "yes_minus_no": [
+     -0.227,
+     -0.372,
+     -0.102
+    ]
+   },
+   "sound": {
+    "clips": 54,
+    "kept_yes": 0.601,
+    "kept_no": 0.673,
+    "yes_minus_no": [
+     -0.072,
+     -0.148,
+     0.014
+    ]
+   }
+  }
+ },
+ "qwen2_audio": {
+  "v282 ten things": {
+   "sound": {
+    "clips": 79,
+    "kept_yes": 0.673,
+    "kept_no": 0.47,
+    "yes_minus_no": [
+     0.204,
+     -0.01,
+     0.38
+    ]
+   }
+  },
+  "v274/v275 animals": {
+   "tts": {
+    "clips": 14,
+    "kept_yes": 0.128,
+    "kept_no": 0.432,
+    "yes_minus_no": [
+     -0.304,
+     -0.637,
+     -0.043
+    ]
+   },
+   "sound": {
+    "clips": 55,
+    "kept_yes": 0.179,
+    "kept_no": 0.719,
+    "yes_minus_no": [
+     -0.54,
+     -0.791,
+     -0.358
+    ]
+   }
+  }
+ },
+ "audio_flamingo3": {
+  "v282 ten things": {
+   "sound": {
+    "clips": 65,
+    "kept_yes": 0.715,
+    "kept_no": 0.207,
+    "yes_minus_no": [
+     0.507,
+     0.277,
+     0.739
+    ]
+   }
+  },
+  "v274/v275 animals": {
+   "tts": {
+    "clips": 10,
+    "kept_yes": 0.544,
+    "kept_no": 0.56,
+    "yes_minus_no": [
+     -0.016,
+     -0.245,
+     0.175
+    ]
+   },
+   "sound": {
+    "clips": 48,
+    "kept_yes": 0.79,
+    "kept_no": 0.454,
+    "yes_minus_no": [
+     0.336,
+     0.283,
+     0.398
+    ]
+   }
+  }
+ }
+}

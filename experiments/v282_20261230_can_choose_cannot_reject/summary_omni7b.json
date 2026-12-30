@@ -1,0 +1,117 @@
+{
+ "model": "omni7b",
+ "answer_on_top": 1.0,
+ "recognised": {
+  "helicopter": 7,
+  "airplane": 7,
+  "train": 8,
+  "chainsaw": 5,
+  "vacuum_cleaner": 8,
+  "washing_machine": 6,
+  "clock_tick": 8,
+  "church_bells": 8,
+  "rooster": 8,
+  "crow": 8
+ },
+ "counted": {
+  "cells": 2254,
+  "share": 0.783,
+  "things": 10
+ },
+ "agrees_with_the_rejected_fact": {
+  "typed": 0.016,
+  "heard": 0.04,
+  "difference": [
+   0.024,
+   0.006,
+   0.043
+  ]
+ },
+ "two_choice": {
+  "typed": 0.989,
+  "heard": 0.936
+ },
+ "agrees_own": {
+  "typed": 0.717,
+  "heard": 0.711
+ },
+ "agrees_others": {
+  "typed": 0.018,
+  "heard": 0.084
+ },
+ "agrees_nobody": {
+  "typed": 0.0,
+  "heard": 0.015
+ },
+ "by_thing": {
+  "helicopter": [
+   0.0,
+   0.029,
+   172.0
+  ],
+  "airplane": [
+   0.0,
+   0.04,
+   201.0
+  ],
+  "train": [
+   0.0,
+   0.038,
+   262.0
+  ],
+  "chainsaw": [
+   0.033,
+   0.006,
+   166.0
+  ],
+  "vacuum_cleaner": [
+   0.007,
+   0.066,
+   205.0
+  ],
+  "washing_machine": [
+   0.0,
+   0.081,
+   148.0
+  ],
+  "clock_tick": [
+   0.046,
+   0.042,
+   262.0
+  ],
+  "church_bells": [
+   0.029,
+   0.064,
+   272.0
+  ],
+  "rooster": [
+   0.0,
+   0.016,
+   288.0
+  ],
+  "crow": [
+   0.029,
+   0.025,
+   278.0
+  ]
+ },
+ "new_agreements_where_silence_says_yes": 0.738,
+ "silence_says_yes_to_facts": 0.312,
+ "balanced_accuracy_before_and_after_moving_the_threshold": {
+  "typed": [
+   0.853,
+   0.867
+  ],
+  "heard": [
+   0.813,
+   0.812
+  ]
+ },
+ "verdict": {
+  "gate": true,
+  "P1_cannot_reject": false,
+  "P2_can_choose": false,
+  "P3_not_yes_to_everything": true,
+  "passed": false
+ }
+}

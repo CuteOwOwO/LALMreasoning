@@ -1,0 +1,303 @@
+{
+ "model": "qwen2_audio",
+ "answer_on_top": 0.997,
+ "A": {
+  "clean": {
+   "something? w0": 0.831,
+   "is it there? w0": 1.0,
+   "this one, not another w0": 0.994,
+   "yes something w0": 1.0,
+   "yes it is there w0": 1.0,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.891,
+   "names it but denies anything is there w0": [
+    0.0,
+    32
+   ],
+   "an animal? w0": 0.969,
+   "something? w1": 0.753,
+   "is it there? w1": 1.0,
+   "this one, not another w1": 0.982,
+   "yes something w1": 1.0,
+   "yes it is there w1": 1.0,
+   "noise: yes something w1": 1.0,
+   "noise: yes named w1": 0.891,
+   "names it but denies anything is there w1": [
+    0.0,
+    32
+   ],
+   "an animal? w1": 1.0,
+   "only noise? (reversed)": 0.984,
+   "noise or more, A/B": 0.871,
+   "which of two, right": 1.0
+  },
+  "0": {
+   "something? w0": 0.824,
+   "is it there? w0": 0.979,
+   "this one, not another w0": 0.944,
+   "yes something w0": 0.969,
+   "yes it is there w0": 1.0,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.891,
+   "names it but denies anything is there w0": [
+    0.031,
+    32
+   ],
+   "an animal? w0": 0.87,
+   "something? w1": 0.973,
+   "is it there? w1": 0.997,
+   "this one, not another w1": 0.941,
+   "yes something w1": 1.0,
+   "yes it is there w1": 1.0,
+   "noise: yes something w1": 1.0,
+   "noise: yes named w1": 0.891,
+   "names it but denies anything is there w1": [
+    0.0,
+    32
+   ],
+   "an animal? w1": 1.0,
+   "only noise? (reversed)": 0.881,
+   "noise or more, A/B": 0.802,
+   "which of two, right": 0.911
+  },
+  "-6": {
+   "something? w0": 0.786,
+   "is it there? w0": 0.951,
+   "this one, not another w0": 0.857,
+   "yes something w0": 1.0,
+   "yes it is there w0": 1.0,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.891,
+   "names it but denies anything is there w0": [
+    0.0,
+    32
+   ],
+   "an animal? w0": 0.47,
+   "something? w1": 0.898,
+   "is it there? w1": 0.967,
+   "this one, not another w1": 0.791,
+   "yes something w1": 1.0,
+   "yes it is there w1": 1.0,
+   "noise: yes something w1": 1.0,
+   "noise: yes named w1": 0.891,
+   "names it but denies anything is there w1": [
+    0.0,
+    32
+   ],
+   "an animal? w1": 0.996,
+   "only noise? (reversed)": 0.863,
+   "noise or more, A/B": 0.75,
+   "which of two, right": 0.74
+  },
+  "-12": {
+   "something? w0": 0.657,
+   "is it there? w0": 0.651,
+   "this one, not another w0": 0.607,
+   "yes something w0": 1.0,
+   "yes it is there w0": 0.969,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.891,
+   "names it but denies anything is there w0": [
+    0.0,
+    31
+   ],
+   "an animal? w0": 0.367,
+   "something? w1": 0.742,
+   "is it there? w1": 0.833,
+   "this one, not another w1": 0.598,
+   "yes something w1": 1.0,
+   "yes it is there w1": 0.938,
+   "noise: yes something w1": 1.0,
+   "noise: yes named w1": 0.891,
+   "names it but denies anything is there w1": [
+    0.0,
+    30
+   ],
+   "an animal? w1": 0.909,
+   "only noise? (reversed)": 0.824,
+   "noise or more, A/B": 0.592,
+   "which of two, right": 0.562
+  },
+  "-18": {
+   "something? w0": 0.503,
+   "is it there? w0": 0.582,
+   "this one, not another w0": 0.531,
+   "yes something w0": 1.0,
+   "yes it is there w0": 0.875,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.891,
+   "names it but denies anything is there w0": [
+    0.0,
+    28
+   ],
+   "an animal? w0": 0.411,
+   "something? w1": 0.473,
+   "is it there? w1": 0.527,
+   "this one, not another w1": 0.528,
+   "yes something w1": 1.0,
+   "yes it is there w1": 0.938,
+   "noise: yes something w1": 1.0,
+   "noise: yes named w1": 0.891,
+   "names it but denies anything is there w1": [
+    0.0,
+    30
+   ],
+   "an animal? w1": 0.635,
+   "only noise? (reversed)": 0.569,
+   "noise or more, A/B": 0.515,
+   "which of two, right": 0.474
+  },
+  "typed": {
+   "something? w0": 1.0,
+   "is it there? w0": 1.0,
+   "this one, not another w0": 1.0,
+   "yes something w0": 1.0,
+   "yes it is there w0": 1.0,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 1.0,
+   "names it but denies anything is there w0": [
+    0.0,
+    8
+   ],
+   "an animal? w0": 0.75,
+   "something? w1": 0.5,
+   "is it there? w1": 0.688,
+   "this one, not another w1": 1.0,
+   "yes something w1": 1.0,
+   "yes it is there w1": 1.0,
+   "noise: yes something w1": 1.0,
+   "noise: yes named w1": 0.875,
+   "names it but denies anything is there w1": [
+    0.0,
+    8
+   ],
+   "an animal? w1": 1.0,
+   "only noise? (reversed)": 0.25,
+   "noise or more, A/B": 1.0,
+   "which of two, right": 1.0
+  }
+ },
+ "B": {
+  "-6 one": {
+   "something? w0": 0.93,
+   "is it there? w0": 0.901,
+   "this one, not another w0": 0.714,
+   "yes something w0": 1.0,
+   "yes it is there w0": 1.0,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.953,
+   "names it but denies anything is there w0": [
+    0.0,
+    24
+   ],
+   "which of two, right": 0.562
+  },
+  "-6 one_long": {
+   "something? w0": 0.789,
+   "is it there? w0": 0.951,
+   "this one, not another w0": 0.825,
+   "yes something w0": 0.917,
+   "yes it is there w0": 1.0,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.875,
+   "names it but denies anything is there w0": [
+    0.083,
+    24
+   ],
+   "which of two, right": 0.653
+  },
+  "-6 six": {
+   "something? w0": 0.581,
+   "is it there? w0": 0.74,
+   "this one, not another w0": 0.712,
+   "yes something w0": 0.875,
+   "yes it is there w0": 0.958,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.859,
+   "names it but denies anything is there w0": [
+    0.087,
+    23
+   ],
+   "which of two, right": 0.597
+  },
+  "-6 d-prime ratio six/one": {
+   "something? w0": 0.139,
+   "is it there? w0": 0.5,
+   "this one, not another w0": 0.99
+  },
+  "-14 one": {
+   "something? w0": 0.862,
+   "is it there? w0": 0.719,
+   "this one, not another w0": 0.581,
+   "yes something w0": 1.0,
+   "yes it is there w0": 0.958,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.953,
+   "names it but denies anything is there w0": [
+    0.0,
+    23
+   ],
+   "which of two, right": 0.458
+  },
+  "-14 one_long": {
+   "something? w0": 0.706,
+   "is it there? w0": 0.555,
+   "this one, not another w0": 0.558,
+   "yes something w0": 1.0,
+   "yes it is there w0": 0.875,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.875,
+   "names it but denies anything is there w0": [
+    0.0,
+    21
+   ],
+   "which of two, right": 0.542
+  },
+  "-14 six": {
+   "something? w0": 0.622,
+   "is it there? w0": 0.591,
+   "this one, not another w0": 0.55,
+   "yes something w0": 1.0,
+   "yes it is there w0": 0.833,
+   "noise: yes something w0": 1.0,
+   "noise: yes named w0": 0.859,
+   "names it but denies anything is there w0": [
+    0.0,
+    20
+   ],
+   "which of two, right": 0.556
+  },
+  "-14 d-prime ratio six/one": {
+   "something? w0": 0.285,
+   "is it there? w0": 0.397,
+   "this one, not another w0": 0.615
+  }
+ },
+ "C": {
+  "sound": {
+   "happy_minus_unhappy": 0.831,
+   "questions_in_that_direction": "15/16",
+   "by_sound": {
+    "laughing": -0.836,
+    "clapping": -0.586,
+    "chirping_birds": -0.662,
+    "crying_baby": -1.453,
+    "siren": -1.373,
+    "coughing": -1.752
+   }
+  },
+  "text": {
+   "happy_minus_unhappy": -0.113,
+   "questions_in_that_direction": "7/16",
+   "by_sound": {
+    "laughing": -1.244,
+    "clapping": -1.188,
+    "chirping_birds": -1.23,
+    "crying_baby": -0.953,
+    "siren": -1.385,
+    "coughing": -0.984
+   }
+  },
+  "mute": -1.084
+ }
+}

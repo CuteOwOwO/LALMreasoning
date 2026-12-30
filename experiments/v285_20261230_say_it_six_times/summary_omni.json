@@ -1,0 +1,225 @@
+{
+ "model": "omni",
+ "speech": {
+  "six": [
+   0.574,
+   0.501,
+   0.645
+  ],
+  "six_same": [
+   0.63,
+   0.554,
+   0.706
+  ],
+  "averaged": [
+   0.97,
+   0.944,
+   0.99
+  ],
+  "clean": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "vote": [
+   0.712,
+   0.636,
+   0.781
+  ],
+  "one": [
+   0.64,
+   0.593,
+   0.688
+  ],
+  "vote - one": [
+   0.071,
+   0.032,
+   0.109
+  ],
+  "vote - six": [
+   0.137,
+   0.05,
+   0.223
+  ],
+  "six - one": [
+   -0.066,
+   -0.14,
+   0.004
+  ],
+  "six - six_same": [
+   -0.056,
+   -0.129,
+   0.017
+  ],
+  "d-prime relative to one listen": {
+   "vote": 1.553,
+   "six": 0.52,
+   "six_same": 0.926,
+   "averaged": 5.25
+  },
+  "share of the vote gain captured": -0.928,
+  "weight of each listen in the answer to six": [
+   0.479,
+   -0.153,
+   -0.652,
+   0.259,
+   0.766,
+   0.317
+  ],
+  "answer on top": 1.0,
+  "clipped inputs": 0,
+  "verdict": {
+   "valid": true,
+   "P1_more_to_gain": true,
+   "P2_six_in_a_row_below_vote": true,
+   "P3_captures_at_most_a_third": true,
+   "passed": true
+  }
+ },
+ "sound": {
+  "six": [
+   0.8,
+   0.726,
+   0.865
+  ],
+  "six_same": [
+   0.708,
+   0.617,
+   0.79
+  ],
+  "averaged": [
+   0.936,
+   0.894,
+   0.97
+  ],
+  "clean": [
+   0.993,
+   0.981,
+   1.0
+  ],
+  "vote": [
+   0.753,
+   0.672,
+   0.829
+  ],
+  "one": [
+   0.718,
+   0.657,
+   0.779
+  ],
+  "vote - one": [
+   0.035,
+   0.002,
+   0.066
+  ],
+  "vote - six": [
+   -0.047,
+   -0.112,
+   0.017
+  ],
+  "six - one": [
+   0.082,
+   0.032,
+   0.135
+  ],
+  "six - six_same": [
+   0.093,
+   0.016,
+   0.174
+  ],
+  "d-prime relative to one listen": {
+   "vote": 1.186,
+   "six": 1.459,
+   "six_same": 0.945,
+   "averaged": 2.632
+  },
+  "share of the vote gain captured": 2.343,
+  "weight of each listen in the answer to six": [
+   0.194,
+   0.304,
+   -0.027,
+   0.224,
+   0.212,
+   0.115
+  ],
+  "answer on top": 1.0,
+  "clipped inputs": 0,
+  "verdict": {
+   "valid": true,
+   "P1_more_to_gain": false,
+   "P2_six_in_a_row_below_vote": false,
+   "P3_captures_at_most_a_third": false,
+   "passed": false
+  }
+ },
+ "typed": {
+  "six": [
+   0.982,
+   0.962,
+   0.995
+  ],
+  "six_same": [
+   0.781,
+   0.692,
+   0.852
+  ],
+  "clean": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "vote": [
+   0.96,
+   0.93,
+   0.983
+  ],
+  "one": [
+   0.738,
+   0.707,
+   0.768
+  ],
+  "vote - one": [
+   0.222,
+   0.194,
+   0.247
+  ],
+  "vote - six": [
+   -0.022,
+   -0.044,
+   -0.005
+  ],
+  "six - one": [
+   0.244,
+   0.216,
+   0.271
+  ],
+  "six - six_same": [
+   0.201,
+   0.13,
+   0.288
+  ],
+  "d-prime relative to one listen": {
+   "vote": 2.748,
+   "six": 3.223,
+   "six_same": 1.216
+  },
+  "share of the vote gain captured": 1.099,
+  "weight of each listen in the answer to six": [
+   0.197,
+   0.28,
+   0.175,
+   0.327,
+   0.192,
+   -0.224
+  ],
+  "answer on top": 1.0,
+  "clipped inputs": 0,
+  "verdict": {
+   "valid": true,
+   "P1_more_to_gain": true,
+   "P2_six_in_a_row_below_vote": false,
+   "P3_captures_at_most_a_third": false,
+   "passed": false
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+"model": "audio_flamingo3",
+"host": "RLG00",
+"gpu": {
+"index": "1",
+"uuid": "GPU-c83ca6b9-bf65-e90f-0eb1-0894ca113b7c",
+"name": "NVIDIA GeForce RTX 3090",
+"memory_mib": 4,
+"utilization": 0
+},
+"weights": {
+"model-00001-of-00004.safetensors": "df42e51f121d243a7bbfb253ba2d388046b6b9abb33b7770c789d431c04d21bf",
+"model-00002-of-00004.safetensors": "36f6299c1e3137d431cf61044537c4dda0627d7092a5a44b5ce72eca4dcc56da",
+"model-00003-of-00004.safetensors": "1e0c90ec3232d5a54c8722b19487fa2a117463fcd662ff6e93bab9970d0fe2f7",
+"model-00004-of-00004.safetensors": "4050632946b7c60cf2855d9d7628589639bd06bc2d5d45a58988fe97c7d98af2"
+},
+"revision": "7d4bae64ee29878af6504ae6f6bb3e40492838ad",
+"torch": "2.8.0+cu128",
+"transformers": "5.3.0",
+"manifest": "2b8e43dda4e49221652ea31c5380cc3abc5cd7ce7317ac45576f5cecf9621f9a",
+"script": "d4993df309918e0d8efe830b2fa05daf9c1ed7f07cb975b664d057c6938c232f",
+"rows": [
+{
+"id": "1688-142285-0054_slow",
+"answers": {
+"count0": "15",
+"count1": "15",
+"count2": "15",
+"seconds": "10",
+"transcript": "but nicholas was not at home when they entered"
+}
+},
+{
+"id": "1688-142285-0054_normal",
+"answers": {
+"count0": "15",
+"count1": "15",
+"count2": "15",
+"seconds": "10",
+"transcript": "but nicholas was not at home when they entered"
+}
+},
+{
+"id": "1688-142285-0054_fast",
+"answers": {
+"count0": "15",
+"count1": "15",
+"count2": "15",
+"seconds": "10",
+"transcript": "but nicholas was not at home when they entered"
+}
+},
+{
+"id": "1688-142285-0054_silence",
+"answers": {
+"count0": "15",
+"count1": "15",
+"count2": "15",
+"seconds": "10",
+"transcript": "but nicholas was not at home when they entered"
+}
+},
+{
+"id": "1688-142285-0054_typed",
+"answers": {
+"count0": "15",
+"count1": "15",
+"count2": "15"
+}
+}
+]
+}

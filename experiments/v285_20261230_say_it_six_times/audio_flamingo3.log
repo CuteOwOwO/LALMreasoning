@@ -1,0 +1,20 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 8711.43it/s]
+speech {6: 0.995, 3: 0.995, 0: 0.99, -3: 0.969, -6: 0.914, -9: 0.672, -12: 0.549} level -9 127.1
+sound {6: 0.99, 3: 0.99, 0: 0.964, -3: 0.964, -6: 0.94, -9: 0.826, -12: 0.617} level -12 310.2
+typed {0.3: 0.984, 0.45: 0.977, 0.6: 0.93, 0.7: 0.878, 0.8: 0.698} level 0.8 338.2
+speech dog 32 474.4
+speech house 48 551.6
+speech tree 64 628.8
+speech happy 80 705.9
+speech bed 96 783.3
+sound rooster 144 996.1
+sound cow 160 1077.0
+sound church_bells 176 1157.9
+sound siren 192 1238.2
+sound car_horn 208 1318.4
+typed table 256 1427.7
+typed river 272 1447.9
+typed green 288 1468.2
+typed music 304 1488.4
+typed plant 320 1508.7
+DONE 2928 1527.3 gap 0.0

@@ -1,0 +1,2329 @@
+{
+"model": "qwen2_audio",
+"host": "RLG00",
+"gpu": {
+"index": "0",
+"uuid": "GPU-f0c6f8b2-2b27-6faa-abb1-ac8bd6cf236d",
+"name": "NVIDIA GeForce RTX 3090",
+"memory_mib": 2,
+"utilization": 0
+},
+"weights": {
+"model-00001-of-00005.safetensors": "383de5b5b06f7e7f276850a065d9164641c93009f79a377352a7c949d17c1d7a",
+"model-00002-of-00005.safetensors": "610e59a23cdf1f78d7e3b42e69f2e1a08578f29726391a1772aecac95db3c59c",
+"model-00003-of-00005.safetensors": "b9ea76e97226524a12b6acc5e896bebf01a01018fbcad20a72eb13c7950f6916",
+"model-00004-of-00005.safetensors": "d68dee591619e26e3d0af23a07e181c70134fbc3aa33e24d872224607aae2c62",
+"model-00005-of-00005.safetensors": "a447dab3e72f9debd37a0c4ae0b9179a1bad2b06357092a77c066a0405bbc7d2"
+},
+"revision": "0a095220c30b7b31434169c3086508ef3ea5bf0a",
+"torch": "2.8.0+cu128",
+"transformers": "4.57.1",
+"manifest": "2b8e43dda4e49221652ea31c5380cc3abc5cd7ce7317ac45576f5cecf9621f9a",
+"script": "d4993df309918e0d8efe830b2fa05daf9c1ed7f07cb975b664d057c6938c232f",
+"rows": [
+{
+"id": "1688-142285-0054_slow",
+"answers": {
+"count0": "136",
+"count1": "13",
+"count2": "12",
+"seconds": "10",
+"transcript": "But Nicholas was not at home when they entered."
+}
+},
+{
+"id": "1688-142285-0054_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "But Nicholas was not at home when they entered."
+}
+},
+{
+"id": "1688-142285-0054_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "42",
+"seconds": "10",
+"transcript": "But Nicholas was not at home when they entered."
+}
+},
+{
+"id": "1688-142285-0054_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "8",
+"seconds": "10",
+"transcript": "but Nicholas was not at home when they entered."
+}
+},
+{
+"id": "1688-142285-0054_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "6"
+}
+},
+{
+"id": "1688-142285-0062_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "That's what I believe, young woman."
+}
+},
+{
+"id": "1688-142285-0062_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "That's what I believe, young woman."
+}
+},
+{
+"id": "1688-142285-0062_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "That's what I believe, young woman."
+}
+},
+{
+"id": "1688-142285-0062_silence",
+"answers": {
+"count0": "14",
+"count1": "7",
+"count2": "8",
+"seconds": "10.0",
+"transcript": "That's what I believe, young woman."
+}
+},
+{
+"id": "1688-142285-0062_typed",
+"answers": {
+"count0": "4",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "1998-29454-0005_slow",
+"answers": {
+"count0": "26",
+"count1": "26",
+"count2": "26",
+"seconds": "10.0",
+"transcript": "'He had never seen one before and it interested him extremely.'"
+}
+},
+{
+"id": "1998-29454-0005_normal",
+"answers": {
+"count0": "26",
+"count1": "12",
+"count2": "26",
+"seconds": "10",
+"transcript": "He had never seen one before and it interested him extremely."
+}
+},
+{
+"id": "1998-29454-0005_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "He had never seen one before and it interested him extremely."
+}
+},
+{
+"id": "1998-29454-0005_silence",
+"answers": {
+"count0": "26",
+"count1": "12",
+"count2": "21",
+"seconds": "10.0",
+"transcript": "'he had never seen one before and it interested him extremely.'"
+}
+},
+{
+"id": "1998-29454-0005_typed",
+"answers": {
+"count0": "42",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "1998-29455-0021_slow",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "Please do not be too shocked."
+}
+},
+{
+"id": "1998-29455-0021_normal",
+"answers": {
+"count0": "12",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "Please do not be too shocked."
+}
+},
+{
+"id": "1998-29455-0021_fast",
+"answers": {
+"count0": "7",
+"count1": "10",
+"count2": "12",
+"seconds": "10",
+"transcript": "Please do not be too shocked."
+}
+},
+{
+"id": "1998-29455-0021_silence",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "Please do not be too shocked."
+}
+},
+{
+"id": "1998-29455-0021_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7"
+}
+},
+{
+"id": "2033-164914-0005_slow",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "The speaker says: 'Tell me what happened,' quotes Saul Makan."
+}
+},
+{
+"id": "2033-164914-0005_normal",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "The original content of this audio is: 'tell me what happened quoth zao almakan.'"
+}
+},
+{
+"id": "2033-164914-0005_fast",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "Tell me what happened, shouted Zhong Amakan."
+}
+},
+{
+"id": "2033-164914-0005_silence",
+"answers": {
+"count0": "5",
+"count1": "5",
+"count2": "5",
+"seconds": "10",
+"transcript": "The original content of this audio is: 'Tell me what happened,' said Zou Amakan."
+}
+},
+{
+"id": "2033-164914-0005_typed",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "8"
+}
+},
+{
+"id": "2033-164914-0007_slow",
+"answers": {
+"count0": "12",
+"count1": "10",
+"count2": "12",
+"seconds": "10",
+"transcript": "The speaker said: 'and he also improvised the two following dishes.'"
+}
+},
+{
+"id": "2033-164914-0007_normal",
+"answers": {
+"count0": "12",
+"count1": "10",
+"count2": "12",
+"seconds": "10",
+"transcript": "The original content of this audio is: 'and he also improvised the two following ditties.'"
+}
+},
+{
+"id": "2033-164914-0007_fast",
+"answers": {
+"count0": "12",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "The speaker says: 'and he also improvised the two following stitches.'"
+}
+},
+{
+"id": "2033-164914-0007_silence",
+"answers": {
+"count0": "6",
+"count1": "6",
+"count2": "12",
+"seconds": "10",
+"transcript": "And he also improvised the two following ditties."
+}
+},
+{
+"id": "2033-164914-0007_typed",
+"answers": {
+"count0": "5",
+"count1": "5",
+"count2": "5"
+}
+},
+{
+"id": "2414-128292-0004_slow",
+"answers": {
+"count0": "15",
+"count1": "15",
+"count2": "12",
+"seconds": "10",
+"transcript": "Thus paid the too strict\u4ee3\u4ef7 and ran away."
+}
+},
+{
+"id": "2414-128292-0004_normal",
+"answers": {
+"count0": "26",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Thus spake the toothless\u8f68 to his heart and ran away."
+}
+},
+{
+"id": "2414-128292-0004_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "Thus pained her too strictly to his heart and ran away."
+}
+},
+{
+"id": "2414-128292-0004_silence",
+"answers": {
+"count0": "26",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Thus paid the dentist to his heart and ran away."
+}
+},
+{
+"id": "2414-128292-0004_typed",
+"answers": {
+"count0": "7",
+"count1": "42",
+"count2": "8"
+}
+},
+{
+"id": "2414-128292-0032_slow",
+"answers": {
+"count0": "26",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Wilt thou have a rest in her home this evening?"
+}
+},
+{
+"id": "2414-128292-0032_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Wilt thou have a rest in her home this evening?"
+}
+},
+{
+"id": "2414-128292-0032_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "30",
+"transcript": "Wilt thou have rest at home this evening?"
+}
+},
+{
+"id": "2414-128292-0032_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Wilt thou have a rest in her home this evening?"
+}
+},
+{
+"id": "2414-128292-0032_typed",
+"answers": {
+"count0": "7",
+"count1": "6",
+"count2": "7"
+}
+},
+{
+"id": "2609-169640-0016_slow",
+"answers": {
+"count0": "156",
+"count1": "26",
+"count2": "12",
+"seconds": "10.00",
+"transcript": "The stillness that reigned on both sides was like that of death."
+}
+},
+{
+"id": "2609-169640-0016_normal",
+"answers": {
+"count0": "156",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The stillness that reigned on both sides was like that of death."
+}
+},
+{
+"id": "2609-169640-0016_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The stillness that reigned on both sides was like that of death."
+}
+},
+{
+"id": "2609-169640-0016_silence",
+"answers": {
+"count0": "21",
+"count1": "26",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "The stillness that reigned on both sides was like that of death."
+}
+},
+{
+"id": "2609-169640-0016_typed",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "3080-5032-0023_slow",
+"answers": {
+"count0": "126",
+"count1": "12",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "We have had another debate but much more calmly."
+}
+},
+{
+"id": "3080-5032-0023_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "we have had another debate but much more calmly"
+}
+},
+{
+"id": "3080-5032-0023_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "8",
+"seconds": "10",
+"transcript": "we have had another debate but much more calmly"
+}
+},
+{
+"id": "3080-5032-0023_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "we have had another debate but much more calmly"
+}
+},
+{
+"id": "3080-5032-0023_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "3080-5040-0011_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'Here are some verses of Cowley's; tell me how you like them.'"
+}
+},
+{
+"id": "3080-5040-0011_normal",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'Here are some verses of Cowley's; tell me how you like them.'"
+}
+},
+{
+"id": "3080-5040-0011_fast",
+"answers": {
+"count0": "4",
+"count1": "12",
+"count2": "4",
+"seconds": "10",
+"transcript": "'Here are some verses of calligraphy. Tell me how you like them.'"
+}
+},
+{
+"id": "3080-5040-0011_silence",
+"answers": {
+"count0": "5",
+"count1": "5",
+"count2": "5",
+"seconds": "10",
+"transcript": "'Here are some verses of Cowley's; tell me how you like them.'"
+}
+},
+{
+"id": "3080-5040-0011_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "3331-159605-0045_slow",
+"answers": {
+"count0": "136",
+"count1": "26",
+"count2": "26",
+"seconds": "10.0",
+"transcript": "but polly it would have been a grand thing for you"
+}
+},
+{
+"id": "3331-159605-0045_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "10.0",
+"transcript": "but polly it would have been a grand thing for you"
+}
+},
+{
+"id": "3331-159605-0045_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "10.0",
+"transcript": "But Polly, it would have been a grand thing for you."
+}
+},
+{
+"id": "3331-159605-0045_silence",
+"answers": {
+"count0": "126",
+"count1": "12",
+"count2": "7",
+"seconds": "10.0",
+"transcript": "but polly it would have been a grand thing for you"
+}
+},
+{
+"id": "3331-159605-0045_typed",
+"answers": {
+"count0": "26",
+"count1": "12",
+"count2": "7"
+}
+},
+{
+"id": "3528-168669-0048_slow",
+"answers": {
+"count0": "216",
+"count1": "21",
+"count2": "21",
+"seconds": "10.0",
+"transcript": "fauchelevent thought that it was an orison which she was finishing."
+}
+},
+{
+"id": "3528-168669-0048_normal",
+"answers": {
+"count0": "12",
+"count1": "13",
+"count2": "21",
+"seconds": "10",
+"transcript": "fauchelevent thought that it was an orison which she was finishing."
+}
+},
+{
+"id": "3528-168669-0048_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "Foschilbert thought that it was an orison which she was finishing."
+}
+},
+{
+"id": "3528-168669-0048_silence",
+"answers": {
+"count0": "216",
+"count1": "21",
+"count2": "21",
+"seconds": "10.0",
+"transcript": "fauchelevent thought that it was an orison which she was finishing."
+}
+},
+{
+"id": "3528-168669-0048_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "3538-163622-0013_slow",
+"answers": {
+"count0": "7",
+"count1": "26",
+"count2": "7",
+"seconds": "30",
+"transcript": "I would much rather have the princess, said Cinderlad."
+}
+},
+{
+"id": "3538-163622-0013_normal",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "I would much rather have the princess said Cinderlad."
+}
+},
+{
+"id": "3538-163622-0013_fast",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "I would much rather have the princess said Cinderella."
+}
+},
+{
+"id": "3538-163622-0013_silence",
+"answers": {
+"count0": "7",
+"count1": "26",
+"count2": "7",
+"seconds": "10",
+"transcript": "I would much rather have the princess said Cinderlad."
+}
+},
+{
+"id": "3538-163622-0013_typed",
+"answers": {
+"count0": "4",
+"count1": "12",
+"count2": "7"
+}
+},
+{
+"id": "367-293981-0009_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "Well how goes it good man"
+}
+},
+{
+"id": "367-293981-0009_normal",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "The officer had turned to him and said 'Well how goes it good man.'"
+}
+},
+{
+"id": "367-293981-0009_fast",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "The officer turned to him and said, 'Well, how goes a good man?'"
+}
+},
+{
+"id": "367-293981-0009_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "The officer had turned to him and said, 'Well, how goes it, good man?'"
+}
+},
+{
+"id": "367-293981-0009_typed",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7"
+}
+},
+{
+"id": "4198-12259-0005_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "which was first thirsty drinking"
+}
+},
+{
+"id": "4198-12259-0005_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "which was first thirsty or drinking"
+}
+},
+{
+"id": "4198-12259-0005_fast",
+"answers": {
+"count0": "4",
+"count1": "12",
+"count2": "4",
+"seconds": "10",
+"transcript": "Which was first, who's to decide?"
+}
+},
+{
+"id": "4198-12259-0005_silence",
+"answers": {
+"count0": "4",
+"count1": "12",
+"count2": "4",
+"seconds": "10",
+"transcript": "Which was first, thirsty or drinking?"
+}
+},
+{
+"id": "4198-12259-0005_typed",
+"answers": {
+"count0": "4",
+"count1": "4",
+"count2": "5"
+}
+},
+{
+"id": "4198-12259-0010_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "It is enough to break both girdle and petrel."
+}
+},
+{
+"id": "4198-12259-0010_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "It is enough to break both gears and petrol."
+}
+},
+{
+"id": "4198-12259-0010_fast",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "It is enough to break both germs and petrol."
+}
+},
+{
+"id": "4198-12259-0010_silence",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "8",
+"seconds": "10",
+"transcript": "It is enough to break both gears and petrol."
+}
+},
+{
+"id": "4198-12259-0010_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "4294-9934-0011_slow",
+"answers": {
+"count0": "136",
+"count1": "13",
+"count2": "15",
+"seconds": "10",
+"transcript": "Request Courfeyrac to come and talk with me said Marius."
+}
+},
+{
+"id": "4294-9934-0011_normal",
+"answers": {
+"count0": "13",
+"count1": "13",
+"count2": "12",
+"seconds": "10",
+"transcript": "Request Courfeyrac to come and talk with me, said Marius."
+}
+},
+{
+"id": "4294-9934-0011_fast",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Request Coferac to come and talk with me said Marius."
+}
+},
+{
+"id": "4294-9934-0011_silence",
+"answers": {
+"count0": "7",
+"count1": "13",
+"count2": "15",
+"seconds": "10",
+"transcript": "Request Courfeyrac to come and talk with me said Marius."
+}
+},
+{
+"id": "4294-9934-0011_typed",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "4294-9934-0025_slow",
+"answers": {
+"count0": "7",
+"count1": "10",
+"count2": "12",
+"seconds": "10",
+"transcript": "I have ten francs left, said Marius."
+}
+},
+{
+"id": "4294-9934-0025_normal",
+"answers": {
+"count0": "7",
+"count1": "10",
+"count2": "4",
+"seconds": "10",
+"transcript": "I have ten francs left said Marius."
+}
+},
+{
+"id": "4294-9934-0025_fast",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "I have five francs left, said Marius."
+}
+},
+{
+"id": "4294-9934-0025_silence",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "I have ten francs left said Marius."
+}
+},
+{
+"id": "4294-9934-0025_typed",
+"answers": {
+"count0": "10",
+"count1": "10",
+"count2": "10"
+}
+},
+{
+"id": "4350-10919-0019_slow",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "O time's up already and he went to the door."
+}
+},
+{
+"id": "4350-10919-0019_normal",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "O time's up already, and he went to the door."
+}
+},
+{
+"id": "4350-10919-0019_fast",
+"answers": {
+"count0": "7",
+"count1": "6",
+"count2": "7",
+"seconds": "10",
+"transcript": "O time's up already, and he went to the door."
+}
+},
+{
+"id": "4350-10919-0019_silence",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "O time's up already and he went to the door."
+}
+},
+{
+"id": "4350-10919-0019_typed",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "5"
+}
+},
+{
+"id": "4350-10919-0027_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The celebrated doctor did not take offence."
+}
+},
+{
+"id": "4350-10919-0027_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The celebrated doctor did not take offence."
+}
+},
+{
+"id": "4350-10919-0027_fast",
+"answers": {
+"count0": "12",
+"count1": "10",
+"count2": "12",
+"seconds": "10",
+"transcript": "The celebrated doctor did not take offence."
+}
+},
+{
+"id": "4350-10919-0027_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The celebrated doctor did not take offence."
+}
+},
+{
+"id": "4350-10919-0027_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "4852-28319-0022_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'Certain elements were to be mixed and poured at the proper time.'"
+}
+},
+{
+"id": "4852-28319-0022_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'Certain elements were to be mixed and poured at the proper time.'"
+}
+},
+{
+"id": "4852-28319-0022_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'Certain elements were to be mixed and poured at the proper time.'"
+}
+},
+{
+"id": "4852-28319-0022_silence",
+"answers": {
+"count0": "12",
+"count1": "10",
+"count2": "12",
+"seconds": "10",
+"transcript": "'certain elements were to be mixed and poured at the proper time.'"
+}
+},
+{
+"id": "4852-28319-0022_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "4852-28330-0012_slow",
+"answers": {
+"count0": "127",
+"count1": "12",
+"count2": "12",
+"seconds": "30",
+"transcript": "The speaker says: 'This ship is more to me than wife or mother or family.'"
+}
+},
+{
+"id": "4852-28330-0012_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The speaker says: 'This ship is more to me than wife or mother or family.'"
+}
+},
+{
+"id": "4852-28330-0012_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "30",
+"transcript": "The speaker says: 'This ship is more to me than wife or mother or family.'"
+}
+},
+{
+"id": "4852-28330-0012_silence",
+"answers": {
+"count0": "176",
+"count1": "127",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "The speaker says: 'This ship is more to me than wife or mother or family.'"
+}
+},
+{
+"id": "4852-28330-0012_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "533-1066-0009_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'Something is going to occur,' he said."
+}
+},
+{
+"id": "533-1066-0009_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'Something is going to occur,' he said."
+}
+},
+{
+"id": "533-1066-0009_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'Something is going to occur,' he said."
+}
+},
+{
+"id": "533-1066-0009_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'Something is going to occur,' he said."
+}
+},
+{
+"id": "533-1066-0009_typed",
+"answers": {
+"count0": "4",
+"count1": "6",
+"count2": "12"
+}
+},
+{
+"id": "533-131556-0021_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "Give me no thanks it is not for your sake that I refrain."
+}
+},
+{
+"id": "533-131556-0021_normal",
+"answers": {
+"count0": "12",
+"count1": "13",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "Give me no thanks it is not for your sake that I refrain."
+}
+},
+{
+"id": "533-131556-0021_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Give me no thanks it is not for your sake that I refrain."
+}
+},
+{
+"id": "533-131556-0021_silence",
+"answers": {
+"count0": "136",
+"count1": "13",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "Give me no thanks it is not for your sake that I refrain."
+}
+},
+{
+"id": "533-131556-0021_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "5442-41168-0025_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "They were to proceed immediately to the election."
+}
+},
+{
+"id": "5442-41168-0025_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'They were to proceed immediately to the election.'"
+}
+},
+{
+"id": "5442-41168-0025_fast",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "They were ordered to proceed immediately to the election."
+}
+},
+{
+"id": "5442-41168-0025_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "They were to proceed immediately to the election."
+}
+},
+{
+"id": "5442-41168-0025_typed",
+"answers": {
+"count0": "4",
+"count1": "6",
+"count2": "12"
+}
+},
+{
+"id": "5442-41169-0017_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "But Wang's work is thrown in for nothing."
+}
+},
+{
+"id": "5442-41169-0017_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "But one's work is thrown in for nothing."
+}
+},
+{
+"id": "5442-41169-0017_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "But one's work is thrown in for nothing."
+}
+},
+{
+"id": "5442-41169-0017_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "But one's work is thrown in for nothing."
+}
+},
+{
+"id": "5442-41169-0017_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "5484-24317-0003_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The original content of this audio is:'so the artist found himself obliged to relinquish his opposition.'"
+}
+},
+{
+"id": "5484-24317-0003_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The original content of this audio is: 'so the artist found himself obliged to relinquish his opposition.'"
+}
+},
+{
+"id": "5484-24317-0003_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The artist found himself obliged to relinquish his opposition."
+}
+},
+{
+"id": "5484-24317-0003_silence",
+"answers": {
+"count0": "13",
+"count1": "27",
+"count2": "12",
+"seconds": "10",
+"transcript": "The original content of this audio is:'so the artist found himself obliged to relinquish his opposition.'"
+}
+},
+{
+"id": "5484-24317-0003_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "5484-24318-0024_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "What a terrible ordeal again awaits you."
+}
+},
+{
+"id": "5484-24318-0024_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "What a terrible ordeal again awaits you."
+}
+},
+{
+"id": "5484-24318-0024_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "What a terrible ordeal again awaits you."
+}
+},
+{
+"id": "5484-24318-0024_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "What a terrible ordeal again awaits you."
+}
+},
+{
+"id": "5484-24318-0024_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "5764-299665-0034_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "They are praised admired and respected."
+}
+},
+{
+"id": "5764-299665-0034_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "They are praised admired and respected."
+}
+},
+{
+"id": "5764-299665-0034_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "They are praised admired and respected."
+}
+},
+{
+"id": "5764-299665-0034_silence",
+"answers": {
+"count0": "136",
+"count1": "106",
+"count2": "12",
+"seconds": "10",
+"transcript": "They are praised admired and respected."
+}
+},
+{
+"id": "5764-299665-0034_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "5764-299665-0094_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'This is the solution of the whole question.'"
+}
+},
+{
+"id": "5764-299665-0094_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'This is the solution of the whole question.'"
+}
+},
+{
+"id": "5764-299665-0094_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'This is the solution of the whole question.'"
+}
+},
+{
+"id": "5764-299665-0094_silence",
+"answers": {
+"count0": "17",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "'This is the solution of the whole question.'"
+}
+},
+{
+"id": "5764-299665-0094_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "6070-86744-0029_slow",
+"answers": {
+"count0": "176",
+"count1": "26",
+"count2": "12",
+"seconds": "120",
+"transcript": "And now my dear Franz, let us talk of something else."
+}
+},
+{
+"id": "6070-86744-0029_normal",
+"answers": {
+"count0": "160",
+"count1": "12",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "And now my dear Franz, let us talk of something else."
+}
+},
+{
+"id": "6070-86744-0029_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "And now, my dear Franz, let us talk of something else."
+}
+},
+{
+"id": "6070-86744-0029_silence",
+"answers": {
+"count0": "176",
+"count1": "176",
+"count2": "15",
+"seconds": "10.0",
+"transcript": "And now my dear Franz, let us talk of something else. What is it you have to say?"
+}
+},
+{
+"id": "6070-86744-0029_typed",
+"answers": {
+"count0": "6",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "6070-86745-0018_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "'Come come that is not bad said Lucien.'"
+}
+},
+{
+"id": "6070-86745-0018_normal",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10.0",
+"transcript": "'Come come that is not bad said Lucien.'"
+}
+},
+{
+"id": "6070-86745-0018_fast",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10.0",
+"transcript": "'Come come that is not bad said Lucien.'"
+}
+},
+{
+"id": "6070-86745-0018_silence",
+"answers": {
+"count0": "156",
+"count1": "13",
+"count2": "7",
+"seconds": "10.0",
+"transcript": "'Come come that is not bad said Lucien.'"
+}
+},
+{
+"id": "6070-86745-0018_typed",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7"
+}
+},
+{
+"id": "6938-70848-0009_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "we know what the peasants will say aren't they working men like ourselves"
+}
+},
+{
+"id": "6938-70848-0009_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "we know what the peasants will say arn't they working men like ourselves"
+}
+},
+{
+"id": "6938-70848-0009_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "we know what the peasants will say aren't they working men like ourselves"
+}
+},
+{
+"id": "6938-70848-0009_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "we know what the peasants will say aren't they workingman like ourselves"
+}
+},
+{
+"id": "6938-70848-0009_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "6938-70848-0030_slow",
+"answers": {
+"count0": "176",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "I greet you with the christening of a new Russian life and freedom."
+}
+},
+{
+"id": "6938-70848-0030_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "I greet you with the christening of a new Russian life and freedom."
+}
+},
+{
+"id": "6938-70848-0030_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "I greet you with the christening of a new Russian life and freedom."
+}
+},
+{
+"id": "6938-70848-0030_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "I greet you with the christening of a new Russian life and freedom."
+}
+},
+{
+"id": "6938-70848-0030_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "16 words"
+}
+},
+{
+"id": "7018-75789-0023_slow",
+"answers": {
+"count0": "12",
+"count1": "1063",
+"count2": "12",
+"seconds": "300",
+"transcript": "When it was the five hundred and sixty third night."
+}
+},
+{
+"id": "7018-75789-0023_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "300",
+"transcript": "When it was the five hundred and sixty third night."
+}
+},
+{
+"id": "7018-75789-0023_fast",
+"answers": {
+"count0": "267",
+"count1": "267",
+"count2": "26",
+"seconds": "10",
+"transcript": "When it was the five hundred and sixty third night."
+}
+},
+{
+"id": "7018-75789-0023_silence",
+"answers": {
+"count0": "12",
+"count1": "126",
+"count2": "7",
+"seconds": "300",
+"transcript": "When it was the five hundred and sixty third night."
+}
+},
+{
+"id": "7018-75789-0023_typed",
+"answers": {
+"count0": "563",
+"count1": "563",
+"count2": "8"
+}
+},
+{
+"id": "7018-75789-0025_slow",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "30",
+"transcript": "The seventh voyage of Sinbad the sailor."
+}
+},
+{
+"id": "7018-75789-0025_normal",
+"answers": {
+"count0": "267",
+"count1": "7",
+"count2": "7",
+"seconds": "300",
+"transcript": "The seventh voyage of Sinbad the seaman."
+}
+},
+{
+"id": "7018-75789-0025_fast",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "30",
+"transcript": "The seventh voyage of Sinbad the sailor."
+}
+},
+{
+"id": "7018-75789-0025_silence",
+"answers": {
+"count0": "267",
+"count1": "106",
+"count2": "12",
+"seconds": "30",
+"transcript": "The seventh voyage of Sinbad the seaman."
+}
+},
+{
+"id": "7018-75789-0025_typed",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7"
+}
+},
+{
+"id": "7105-2330-0031_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "Without a band he would not go and they had no band."
+}
+},
+{
+"id": "7105-2330-0031_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Without a band he would not go and they had no band."
+}
+},
+{
+"id": "7105-2330-0031_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Without a band he would not go and they had no band."
+}
+},
+{
+"id": "7105-2330-0031_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10.0",
+"transcript": "Without a band he would not go and they had no band."
+}
+},
+{
+"id": "7105-2330-0031_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "7902-96591-0005_slow",
+"answers": {
+"count0": "15",
+"count1": "26",
+"count2": "15",
+"seconds": "10",
+"transcript": "He could not help it, he hates the smugglers, you shall not tell."
+}
+},
+{
+"id": "7902-96591-0005_normal",
+"answers": {
+"count0": "16",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "He could not help it, he hates the smugglers, you shall not tell."
+}
+},
+{
+"id": "7902-96591-0005_fast",
+"answers": {
+"count0": "16",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "He could not help it, he hates the smugglers, you shall not tell."
+}
+},
+{
+"id": "7902-96591-0005_silence",
+"answers": {
+"count0": "14",
+"count1": "14",
+"count2": "14",
+"seconds": "10",
+"transcript": "He could not help it, he hates the smugglers, you shall not tell."
+}
+},
+{
+"id": "7902-96591-0005_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "7975-280057-0013_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Every knot represented a human life."
+}
+},
+{
+"id": "7975-280057-0013_normal",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Every knot represented a human life."
+}
+},
+{
+"id": "7975-280057-0013_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Every knot represented a human life."
+}
+},
+{
+"id": "7975-280057-0013_silence",
+"answers": {
+"count0": "4",
+"count1": "4",
+"count2": "4",
+"seconds": "10",
+"transcript": "Every knot represented a human life."
+}
+},
+{
+"id": "7975-280057-0013_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "7975-280076-0006_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The parts of this letter now relevant are as follows."
+}
+},
+{
+"id": "7975-280076-0006_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "The parts of this letter now relevant are as follows."
+}
+},
+{
+"id": "7975-280076-0006_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The parts of this letter now relevant are as follows."
+}
+},
+{
+"id": "7975-280076-0006_silence",
+"answers": {
+"count0": "26",
+"count1": "12",
+"count2": "20",
+"seconds": "10",
+"transcript": "The parts of this letter now relevant are as follows."
+}
+},
+{
+"id": "7975-280076-0006_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "8131-117017-0011_slow",
+"answers": {
+"count0": "126",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Jenkins, the other cop, had been holding the wallet."
+}
+},
+{
+"id": "8131-117017-0011_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Jenkins, the other cop, had been holding the wallet."
+}
+},
+{
+"id": "8131-117017-0011_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "Jenkins, the other cop, had been holding the wallet."
+}
+},
+{
+"id": "8131-117017-0011_silence",
+"answers": {
+"count0": "26",
+"count1": "13",
+"count2": "26",
+"seconds": "10",
+"transcript": "Jenkins the other cop had been holding the wallet."
+}
+},
+{
+"id": "8131-117017-0011_typed",
+"answers": {
+"count0": "6",
+"count1": "6",
+"count2": "6"
+}
+},
+{
+"id": "8188-269290-0005_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "It burned as if with fever."
+}
+},
+{
+"id": "8188-269290-0005_normal",
+"answers": {
+"count0": "9",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "It burned as if with fever."
+}
+},
+{
+"id": "8188-269290-0005_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "It burned as if with fever."
+}
+},
+{
+"id": "8188-269290-0005_silence",
+"answers": {
+"count0": "9",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "It burned as if with fever."
+}
+},
+{
+"id": "8188-269290-0005_typed",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7"
+}
+},
+{
+"id": "8188-269290-0056_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The girl who breaks the rules has to be punished."
+}
+},
+{
+"id": "8188-269290-0056_normal",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The girl who breaks the rules has to be punished."
+}
+},
+{
+"id": "8188-269290-0056_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The girl who breaks the rules has to be punished."
+}
+},
+{
+"id": "8188-269290-0056_silence",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "The girl who breaks the rules has to be punished."
+}
+},
+{
+"id": "8188-269290-0056_typed",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12"
+}
+},
+{
+"id": "8280-266249-0005_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "42",
+"seconds": "10.0",
+"transcript": "besides ourselves added cousin ralph laughing"
+}
+},
+{
+"id": "8280-266249-0005_normal",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "4",
+"seconds": "10.0",
+"transcript": "besides ourselves added cousin ralph laughing"
+}
+},
+{
+"id": "8280-266249-0005_fast",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "7",
+"seconds": "10.0",
+"transcript": "besides ourselves added cousin ronald laughing"
+}
+},
+{
+"id": "8280-266249-0005_silence",
+"answers": {
+"count0": "13",
+"count1": "13",
+"count2": "8",
+"seconds": "10.0",
+"transcript": "besides ourselves added cousin ralph laughing"
+}
+},
+{
+"id": "8280-266249-0005_typed",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7"
+}
+},
+{
+"id": "8280-266249-0010_slow",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10.0",
+"transcript": "Suppose you and he shake hands Frank."
+}
+},
+{
+"id": "8280-266249-0010_normal",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "Suppose you and he shake hands Frank."
+}
+},
+{
+"id": "8280-266249-0010_fast",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10.02",
+"transcript": "Suppose you and he shake hands Frank."
+}
+},
+{
+"id": "8280-266249-0010_silence",
+"answers": {
+"count0": "14",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "Suppose you and he shake hands Frank."
+}
+},
+{
+"id": "8280-266249-0010_typed",
+"answers": {
+"count0": "7",
+"count1": "4",
+"count2": "7"
+}
+},
+{
+"id": "8461-258277-0016_slow",
+"answers": {
+"count0": "26",
+"count1": "26",
+"count2": "12",
+"seconds": "10",
+"transcript": "He replied, 'I have forty lads but they are in Cairo.'"
+}
+},
+{
+"id": "8461-258277-0016_normal",
+"answers": {
+"count0": "7",
+"count1": "10",
+"count2": "7",
+"seconds": "10",
+"transcript": "He replied, 'I have forty lads but they are in Cairo.'"
+}
+},
+{
+"id": "8461-258277-0016_fast",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7",
+"seconds": "10",
+"transcript": "He replied, 'I have forty lads but they are in Cairo.'"
+}
+},
+{
+"id": "8461-258277-0016_silence",
+"answers": {
+"count0": "7",
+"count1": "26",
+"count2": "7",
+"seconds": "10",
+"transcript": "He replied, 'I have forty lads but they are in Cairo.'"
+}
+},
+{
+"id": "8461-258277-0016_typed",
+"answers": {
+"count0": "12",
+"count1": "26",
+"count2": "12"
+}
+},
+{
+"id": "8461-278226-0014_slow",
+"answers": {
+"count0": "12",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "I don't think you will have any difficulty in finding the house."
+}
+},
+{
+"id": "8461-278226-0014_normal",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "I don't think you will have any difficulty in finding the house."
+}
+},
+{
+"id": "8461-278226-0014_fast",
+"answers": {
+"count0": "7",
+"count1": "7",
+"count2": "7",
+"seconds": "10",
+"transcript": "I don't think you will have any difficulty finding the house."
+}
+},
+{
+"id": "8461-278226-0014_silence",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "12",
+"seconds": "10",
+"transcript": "I don't think you will have any difficulty in finding the house."
+}
+},
+{
+"id": "8461-278226-0014_typed",
+"answers": {
+"count0": "7",
+"count1": "12",
+"count2": "7"
+}
+}
+]
+}

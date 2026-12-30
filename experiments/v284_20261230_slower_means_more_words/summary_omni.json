@@ -1,0 +1,74 @@
+{
+ "model": "omni",
+ "sentences": 48,
+ "same_transcript_at_all_speeds": 29,
+ "also_matches_reference": 27,
+ "used": 29,
+ "answers_that_are_numbers": 1.0,
+ "mean_count": {
+  "slow": 3.839,
+  "normal": 3.0,
+  "fast": 2.966,
+  "silence": 3.08,
+  "typed": 4.172
+ },
+ "words_in_own_transcript": 9.103,
+ "mean_seconds_said": {
+  "slow": 4.552,
+  "normal": 4.034,
+  "fast": 3.034,
+  "silence": 3.483
+ },
+ "true_seconds": {
+  "slow": 5.201,
+  "normal": 3.48,
+  "fast": 2.332,
+  "silence": 5.201
+ },
+ "ratio_slow_fast": [
+  1.265,
+  1.146,
+  1.407
+ ],
+ "ratio_silence_normal": [
+  1.022,
+  0.976,
+  1.075
+ ],
+ "ratio_slow_normal": [
+  1.214,
+  1.097,
+  1.362
+ ],
+ "slow_fast_by_wording": {
+  "count0": 1.222,
+  "count1": 1.343,
+  "count2": 1.181
+ },
+ "slow_higher_equal_lower": [
+  21,
+  4,
+  4
+ ],
+ "count_follows_words": {
+  "slow": 0.483,
+  "normal": 0.518,
+  "fast": 0.545,
+  "silence": 0.591,
+  "typed": 0.557
+ },
+ "exactly_right": {
+  "slow": 0.023,
+  "normal": 0.011,
+  "fast": 0.0,
+  "silence": 0.0,
+  "typed": 0.034
+ },
+ "keep": {
+  "enough": true,
+  "slow_gets_more": true,
+  "not_just_length": true,
+  "can_count_typed": false,
+  "all": false
+ }
+}

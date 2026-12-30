@@ -1,0 +1,9 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 51.20it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+2414-128292-0032_typed 37.3 {'count0': '7', 'count1': '6', 'count2': '7'}
+4198-12259-0005_typed 76.2 {'count0': '4', 'count1': '4', 'count2': '5'}
+533-1066-0009_typed 113.3 {'count0': '4', 'count1': '6', 'count2': '12'}
+6070-86744-0029_typed 150.9 {'count0': '6', 'count1': '12', 'count2': '12'}
+7975-280057-0013_typed 188.9 {'count0': '12', 'count1': '12', 'count2': '12'}
+8461-278226-0014_typed 224.3 {'count0': '7', 'count1': '12', 'count2': '7'}
+DONE 240 224.3

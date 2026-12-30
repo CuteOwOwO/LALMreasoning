@@ -1,0 +1,8 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 50.93it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+1688-142285-0054_slow 1.8 {'count0': '136', 'count1': '13', 'count2': '12', 'seconds': '10', 'transcript': 'But Nicholas was not at home when they entered.'}
+1688-142285-0054_normal 2.7 {'count0': '12', 'count1': '12', 'count2': '7', 'seconds': '10', 'transcript': 'But Nicholas was not at home when they entered.'}
+1688-142285-0054_fast 3.7 {'count0': '12', 'count1': '12', 'count2': '42', 'seconds': '10', 'transcript': 'But Nicholas was not at home when they entered.'}
+1688-142285-0054_silence 4.8 {'count0': '12', 'count1': '12', 'count2': '8', 'seconds': '10', 'transcript': 'but Nicholas was not at home when they entered.'}
+1688-142285-0054_typed 5.0 {'count0': '12', 'count1': '12', 'count2': '6'}
+DONE 5 5.0

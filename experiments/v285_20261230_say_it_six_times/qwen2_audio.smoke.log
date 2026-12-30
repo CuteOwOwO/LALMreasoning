@@ -1,0 +1,31 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:00<00:00, 39.08it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 48.56it/s]
+speech bird one0 {'cat': 0.56, 'seven': 0.22, 'tree': 0.91} on top 1.0 1.5
+speech bird one1 {'cat': 0.47, 'seven': -0.03, 'tree': 0.16} on top 1.0 1.5
+speech bird one2 {'cat': 1.59, 'seven': 1.12, 'tree': 1.19} on top 1.0 1.5
+speech bird one3 {'cat': 1.81, 'seven': 1.66, 'tree': 1.72} on top 1.0 1.5
+speech bird one4 {'cat': 1.03, 'seven': 0.0, 'tree': 1.41} on top 1.0 1.5
+speech bird one5 {'cat': 2.22, 'seven': 2.22, 'tree': 2.34} on top 1.0 1.5
+speech bird six {'cat': 0.12, 'seven': -0.41, 'tree': 0.62} on top 1.0 9.0
+speech bird six_same {'cat': -0.25, 'seven': -1.12, 'tree': -0.19} on top 1.0 9.0
+speech bird averaged {'cat': 1.47, 'seven': 1.28, 'tree': 0.94} on top 1.0 1.5
+speech bird clean {'cat': 2.09, 'seven': 2.09, 'tree': 2.81} on top 1.0 1.5
+sound dog one0 {'cat': 4.34, 'clock_alarm': 4.31, 'church_bells': 4.22} on top 1.0 1.5
+sound dog one1 {'cat': 1.03, 'clock_alarm': 2.31, 'church_bells': 2.41} on top 1.0 1.5
+sound dog one2 {'cat': 2.0, 'clock_alarm': 2.94, 'church_bells': 3.0} on top 1.0 1.5
+sound dog one3 {'cat': 1.59, 'clock_alarm': 3.09, 'church_bells': 3.03} on top 1.0 1.5
+sound dog one4 {'cat': 0.88, 'clock_alarm': 2.38, 'church_bells': 2.28} on top 1.0 1.5
+sound dog one5 {'cat': 3.47, 'clock_alarm': 3.97, 'church_bells': 3.75} on top 1.0 1.5
+sound dog six {'cat': 4.22, 'clock_alarm': 4.28, 'church_bells': 4.12} on top 1.0 9.0
+sound dog six_same {'cat': 3.97, 'clock_alarm': 4.0, 'church_bells': 4.0} on top 1.0 9.0
+sound dog averaged {'cat': 4.09, 'clock_alarm': 4.47, 'church_bells': 4.34} on top 1.0 1.5
+sound dog clean {'cat': 3.97, 'clock_alarm': 4.59, 'church_bells': 4.5} on top 1.0 1.5
+typed house one0 {'seven': -0.88, 'happy': 0.53, 'green': 0.78} on top 0.5 halse
+typed house one1 {'seven': -0.97, 'happy': 0.5, 'green': 0.69} on top 0.3333333333333333 dtuse
+typed house one2 {'seven': -0.97, 'happy': 0.94, 'green': 0.75} on top 0.16666666666666666 pofqe
+typed house one3 {'seven': -1.06, 'happy': 0.72, 'green': 0.69} on top 0.16666666666666666 hgmne
+typed house one4 {'seven': -0.94, 'happy': 0.66, 'green': 0.75} on top 0.16666666666666666 hojnh
+typed house one5 {'seven': -1.12, 'happy': 0.75, 'green': 0.47} on top 0.5 uqwsu
+typed house six {'seven': -0.34, 'happy': -0.16, 'green': 0.0} on top 0.5 halse, dtuse, pofqe, hgmne, hojnh, uqwsu
+typed house six_same {'seven': -0.47, 'happy': 0.03, 'green': 0.28} on top 0.5 halse, halse, halse, halse, halse, halse
+typed house clean {'seven': -0.5, 'happy': 0.19, 'green': 0.5} on top 0.6666666666666666 house
+DONE smoke, largest gap to single runs 0.125 13.7

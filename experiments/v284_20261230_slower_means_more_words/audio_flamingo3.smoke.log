@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 10078.81it/s]
+1688-142285-0054_slow 1.8 {'count0': '15', 'count1': '15', 'count2': '15', 'seconds': '10', 'transcript': 'but nicholas was not at home when they entered'}
+1688-142285-0054_normal 2.7 {'count0': '15', 'count1': '15', 'count2': '15', 'seconds': '10', 'transcript': 'but nicholas was not at home when they entered'}
+1688-142285-0054_fast 3.6 {'count0': '15', 'count1': '15', 'count2': '15', 'seconds': '10', 'transcript': 'but nicholas was not at home when they entered'}
+1688-142285-0054_silence 4.7 {'count0': '15', 'count1': '15', 'count2': '15', 'seconds': '10', 'transcript': 'but nicholas was not at home when they entered'}
+1688-142285-0054_typed 5.0 {'count0': '15', 'count1': '15', 'count2': '15'}
+DONE 5 5.0

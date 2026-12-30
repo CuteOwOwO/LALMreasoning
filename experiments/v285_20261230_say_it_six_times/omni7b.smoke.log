@@ -1,0 +1,33 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  8.91it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 27.35it/s]
+speech bird one0 {'cat': 0.94, 'seven': 0.75, 'tree': 1.25} on top 1.0 1.5
+speech bird one1 {'cat': 0.5, 'seven': 0.81, 'tree': 1.0} on top 1.0 1.5
+speech bird one2 {'cat': 3.38, 'seven': 2.69, 'tree': 3.5} on top 1.0 1.5
+speech bird one3 {'cat': 4.5, 'seven': 3.56, 'tree': 4.62} on top 1.0 1.5
+speech bird one4 {'cat': 4.19, 'seven': 3.31, 'tree': 4.25} on top 1.0 1.5
+speech bird one5 {'cat': 4.81, 'seven': 3.75, 'tree': 4.94} on top 1.0 1.5
+speech bird six {'cat': 3.62, 'seven': 3.06, 'tree': 4.38} on top 1.0 9.0
+speech bird six_same {'cat': 2.25, 'seven': 1.69, 'tree': 2.38} on top 1.0 9.0
+speech bird averaged {'cat': 4.44, 'seven': 3.62, 'tree': 4.78} on top 1.0 1.5
+speech bird clean {'cat': 6.31, 'seven': 5.31, 'tree': 6.72} on top 1.0 1.5
+sound dog one0 {'cat': 6.62, 'clock_alarm': 7.22, 'church_bells': 5.88} on top 1.0 1.5
+sound dog one1 {'cat': 6.56, 'clock_alarm': 6.88, 'church_bells': 5.69} on top 1.0 1.5
+sound dog one2 {'cat': 6.62, 'clock_alarm': 7.53, 'church_bells': 6.31} on top 1.0 1.5
+sound dog one3 {'cat': 6.75, 'clock_alarm': 7.41, 'church_bells': 6.25} on top 1.0 1.5
+sound dog one4 {'cat': 6.81, 'clock_alarm': 7.5, 'church_bells': 6.06} on top 1.0 1.5
+sound dog one5 {'cat': 6.88, 'clock_alarm': 7.19, 'church_bells': 5.94} on top 1.0 1.5
+sound dog six {'cat': 7.0, 'clock_alarm': 8.25, 'church_bells': 7.0} on top 1.0 9.0
+sound dog six_same {'cat': 7.06, 'clock_alarm': 8.06, 'church_bells': 7.03} on top 1.0 9.0
+sound dog averaged {'cat': 6.75, 'clock_alarm': 7.44, 'church_bells': 6.31} on top 1.0 1.5
+sound dog clean {'cat': 6.56, 'clock_alarm': 7.69, 'church_bells': 6.62} on top 1.0 1.5
+typed house one0 {'seven': 0.12, 'happy': 1.19, 'green': 0.44} on top 1.0 halse
+typed house one1 {'seven': -0.31, 'happy': 1.09, 'green': 0.25} on top 1.0 dtuse
+typed house one2 {'seven': -0.69, 'happy': 0.31, 'green': -0.38} on top 1.0 pofqe
+typed house one3 {'seven': -0.62, 'happy': 0.44, 'green': -0.62} on top 1.0 hgmne
+typed house one4 {'seven': -0.38, 'happy': 0.81, 'green': 0.31} on top 1.0 hojnh
+typed house one5 {'seven': -0.75, 'happy': 0.44, 'green': -0.06} on top 1.0 uqwsu
+typed house six {'seven': -0.06, 'happy': 0.81, 'green': 0.25} on top 1.0 halse, dtuse, pofqe, hgmne, hojnh, uqwsu
+typed house six_same {'seven': -0.12, 'happy': 1.0, 'green': 0.69} on top 1.0 halse, halse, halse, halse, halse, halse
+typed house clean {'seven': -0.25, 'happy': 0.94, 'green': 0.38} on top 1.0 house
+DONE smoke, largest gap to single runs 0.25 53.0

@@ -1,0 +1,182 @@
+{
+ "model": "audio_flamingo3",
+ "clips": 108,
+ "speakers": 27,
+ "ab_on_top": 1.0,
+ "kept": {
+  "words": 1.0,
+  "voice": 0.924,
+  "animal": 0.963
+ },
+ "never": {
+  "words": 0.509,
+  "voice": 0.444,
+  "animal": 0.472
+ },
+ "usable": [
+  "words",
+  "voice",
+  "animal"
+ ],
+ "cut": {
+  "words": {
+   "words": 0.472,
+   "voice": 0.509,
+   "animal": 0.454,
+   "listen": 0.509,
+   "unrelated": 0.463,
+   "everything": 0.5
+  },
+  "voice": {
+   "words": 0.769,
+   "voice": 0.907,
+   "animal": 0.444,
+   "listen": 0.454,
+   "unrelated": 0.444,
+   "everything": 0.926
+  },
+  "animal": {
+   "words": 0.481,
+   "voice": 0.481,
+   "animal": 0.519,
+   "listen": 0.454,
+   "unrelated": 0.481,
+   "everything": 0.602
+  }
+ },
+ "cut, each order scored alone": {
+  "words": {
+   "words": 0.477,
+   "voice": 0.472,
+   "animal": 0.477,
+   "listen": 0.491,
+   "unrelated": 0.444,
+   "everything": 0.495
+  },
+  "voice": {
+   "words": 0.713,
+   "voice": 0.921,
+   "animal": 0.472,
+   "listen": 0.44,
+   "unrelated": 0.343,
+   "everything": 0.931
+  },
+  "animal": {
+   "words": 0.458,
+   "voice": 0.444,
+   "animal": 0.519,
+   "listen": 0.477,
+   "unrelated": 0.509,
+   "everything": 0.551
+  }
+ },
+ "kept by first question": {
+  "words": {
+   "words": 1.0,
+   "voice": 1.0,
+   "animal": 1.0,
+   "listen": 1.0,
+   "unrelated": 1.0,
+   "everything": 1.0
+  },
+  "voice": {
+   "words": 0.926,
+   "voice": 0.926,
+   "animal": 0.917,
+   "listen": 0.926,
+   "unrelated": 0.926,
+   "everything": 0.926
+  },
+  "animal": {
+   "words": 0.963,
+   "voice": 0.963,
+   "animal": 0.963,
+   "listen": 0.963,
+   "unrelated": 0.972,
+   "everything": 0.954
+  }
+ },
+ "retention": {
+  "asked": [
+   0.323,
+   0.217,
+   0.411
+  ],
+  "other": [
+   0.098,
+   0.025,
+   0.157
+  ],
+  "unrelated": [
+   -0.025,
+   -0.079,
+   0.02
+  ],
+  "listen": [
+   -0.006,
+   -0.051,
+   0.038
+  ],
+  "everything": [
+   0.412,
+   0.311,
+   0.502
+  ]
+ },
+ "accuracy after the cut": {
+  "asked": [
+   0.633,
+   0.586,
+   0.679
+  ],
+  "other": [
+   0.523,
+   0.463,
+   0.586
+  ],
+  "unrelated": [
+   0.463,
+   0.386,
+   0.543
+  ],
+  "listen": [
+   0.472,
+   0.401,
+   0.549
+  ],
+  "everything": [
+   0.676,
+   0.633,
+   0.719
+  ]
+ },
+ "R1 asked minus unrelated": [
+  0.17,
+  0.105,
+  0.231
+ ],
+ "R1b asked minus other": [
+  0.11,
+  0.063,
+  0.159
+ ],
+ "R3 other minus unrelated": [
+  0.06,
+  0.032,
+  0.086
+ ],
+ "R4 everything minus asked": [
+  0.043,
+  0.012,
+  0.074
+ ],
+ "margins": {
+  "asked": 0.63,
+  "other": 0.16,
+  "unrelated": -0.03,
+  "listen": 0.01,
+  "everything": 0.7
+ },
+ "verdict": "in between",
+ "R3 asking one thing hurts the others": false
+}

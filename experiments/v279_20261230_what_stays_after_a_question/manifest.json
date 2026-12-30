@@ -1,0 +1,2166 @@
+{
+"seed": 2791230,
+"snr": 5,
+"items": [
+{
+"id": "2078_0_dog",
+"speaker": "2078",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2078_0_dog.wav",
+"sha": "95cf222525f0cce70324ce7a90d23069db99fd39494c09edd5cb776adfd441c8",
+"seconds": 5.0,
+"background": "00_12",
+"words": [
+"to make good home made bread",
+"seventeen twenty four"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"dog",
+"frog"
+]
+},
+{
+"id": "2078_1_pig",
+"speaker": "2078",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2078_1_pig.wav",
+"sha": "d95c3a04aff839d4ba4c278c103b3110fa61cf5c342773eac474035e77a62b97",
+"seconds": 5.0,
+"background": "01_25",
+"words": [
+"illustration italian millet",
+"to make dry toast"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"pig",
+"cat"
+]
+},
+{
+"id": "2078_2_cow",
+"speaker": "2078",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2078_2_cow.wav",
+"sha": "ee2b5161f37f5f47e8447ef85afa2959b567c2e7739ba05cbe89fac46b0628c5",
+"seconds": 5.0,
+"background": "02_38",
+"words": [
+"seventeen twenty four",
+"to make good home made bread"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cow",
+"bird"
+]
+},
+{
+"id": "2078_3_frog",
+"speaker": "2078",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2078_3_frog.wav",
+"sha": "5edd3672631a46dbf43831b9e970ba16b9b4da460da6a3cb57cf3df126818267",
+"seconds": 5.0,
+"background": "03_13",
+"words": [
+"to make dry toast",
+"seventeen twenty four"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"frog",
+"cow"
+]
+},
+{
+"id": "2086_0_cat",
+"speaker": "2086",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2086_0_cat.wav",
+"sha": "07ee5dc6f0cf067113aebad53c34cf95a07de6b0d49ff886c8a0ffd108d48da2",
+"seconds": 5.0,
+"background": "04_32",
+"words": [
+"i turn up the earth by way of pastime",
+"phoebe merely glanced at it and gave it back"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cat",
+"dog"
+]
+},
+{
+"id": "2086_1_sheep",
+"speaker": "2086",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2086_1_sheep.wav",
+"sha": "49d543d125fe16ddc9464c588a053dcc8ccdd71ce4a6511cdf34fe23868da42a",
+"seconds": 5.0,
+"background": "05_38",
+"words": [
+"it is like a bandage over one's eyes to come into it",
+"i turn up the earth by way of pastime"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"sheep",
+"cat"
+]
+},
+{
+"id": "2086_2_chirping_birds",
+"speaker": "2086",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2086_2_chirping_birds.wav",
+"sha": "d07397a02ba2f1f9cb17175584ddc2dac8fc13feffa71d1b3118a9a714855644",
+"seconds": 5.0,
+"background": "06_32",
+"words": [
+"phoebe merely glanced at it and gave it back",
+"it is like a bandage over one's eyes to come into it"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"bird",
+"dog"
+]
+},
+{
+"id": "2086_3_dog",
+"speaker": "2086",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2086_3_dog.wav",
+"sha": "0fc20d32ec603fb07125f4ffa0e6e6b0826d341f7d0aeb5a1fd42cb735448500",
+"seconds": 5.0,
+"background": "00_27",
+"words": [
+"she did not altogether like him",
+"i turn up the earth by way of pastime"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"dog",
+"sheep"
+]
+},
+{
+"id": "2277_0_dog",
+"speaker": "2277",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2277_0_dog.wav",
+"sha": "0bcbe2901cc7786f99657653457545be2676530889943debfaecdea54fd87481",
+"seconds": 5.0,
+"background": "00_18",
+"words": [
+"his ambition was some day to build a house on them",
+"the walls of the rooms were discordantly papered"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"dog",
+"cat"
+]
+},
+{
+"id": "2277_1_pig",
+"speaker": "2277",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2277_1_pig.wav",
+"sha": "dc7e29191d2a6d809b27803763d4a7485b4cb165172e3bb7f3146c8548434aef",
+"seconds": 5.0,
+"background": "01_01",
+"words": [
+"the walls of the rooms were discordantly papered",
+"his ambition was some day to build a house on them"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"pig",
+"cow"
+]
+},
+{
+"id": "2277_2_cow",
+"speaker": "2277",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2277_2_cow.wav",
+"sha": "92a1d93f9a697d08671da1dd5e12bf059aec7ba20a8285402554960750c43b4f",
+"seconds": 5.0,
+"background": "02_17",
+"words": [
+"he seemed to be thinking of something else",
+"you could get home easy too it isn't very far"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cow",
+"sheep"
+]
+},
+{
+"id": "2277_3_frog",
+"speaker": "2277",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2277_3_frog.wav",
+"sha": "fe36f0a62e494713e50612eee25d1401086b3f3820554601fcf5c4d1dc88ccce",
+"seconds": 5.0,
+"background": "03_18",
+"words": [
+"you could get home easy too it isn't very far",
+"his ambition was some day to build a house on them"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"frog",
+"dog"
+]
+},
+{
+"id": "2412_0_cat",
+"speaker": "2412",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2412_0_cat.wav",
+"sha": "52f03f58097ed2e52c398d4b27810ab6b5ca489fd7409d389f9bd057ca58f143",
+"seconds": 5.0,
+"background": "04_33",
+"words": [
+"preface to second edition",
+"i was delighted with the country and the manner of life"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cat",
+"dog"
+]
+},
+{
+"id": "2412_1_sheep",
+"speaker": "2412",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2412_1_sheep.wav",
+"sha": "b623c18e7f23d29b6aeecd861f8d9bca747036afce5bfd0f405722d4177ef7d7",
+"seconds": 5.0,
+"background": "05_36",
+"words": [
+"this is a mistake though a perfectly natural one",
+"i was delighted with the country and the manner of life"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"sheep",
+"cat"
+]
+},
+{
+"id": "2412_2_chirping_birds",
+"speaker": "2412",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2412_2_chirping_birds.wav",
+"sha": "58eddecc88e372c909514be1f5edc4a63b7f44f124969f31304cb61089e4b521",
+"seconds": 5.0,
+"background": "06_22",
+"words": [
+"there was also another cause",
+"i was delighted with the country and the manner of life"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"bird",
+"cat"
+]
+},
+{
+"id": "2412_3_dog",
+"speaker": "2412",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2412_3_dog.wav",
+"sha": "715f03c5d6fb1f867be79a6977b768e74589273dc2065c3c4b5d9cb4d1a2e31c",
+"seconds": 5.0,
+"background": "00_04",
+"words": [
+"i was delighted with the country and the manner of life",
+"there was also another cause"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"dog",
+"sheep"
+]
+},
+{
+"id": "2428_0_pig",
+"speaker": "2428",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2428_0_pig.wav",
+"sha": "29870fbf1e92c5676694846219805b81ec7d0bf9a1db78408adb74bb071bf2fb",
+"seconds": 5.0,
+"background": "01_02",
+"words": [
+"the whole thing was a trifle odd",
+"all night it had been blowing and raining"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"pig",
+"cat"
+]
+},
+{
+"id": "2428_1_cow",
+"speaker": "2428",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2428_1_cow.wav",
+"sha": "4b81b220e11d46a060fb7901bd39a6045a5fce14c59a6528c9fa7a19af26f514",
+"seconds": 5.0,
+"background": "02_25",
+"words": [
+"i had no illusions",
+"all night it had been blowing and raining"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cow",
+"sheep"
+]
+},
+{
+"id": "2428_2_frog",
+"speaker": "2428",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2428_2_frog.wav",
+"sha": "ccd386c52d433953fd942bec6d311113d2b73603369afcf52e263ec8af8c6a8e",
+"seconds": 5.0,
+"background": "03_04",
+"words": [
+"i did not expect a princely entertainment",
+"the whole thing was a trifle odd"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"frog",
+"pig"
+]
+},
+{
+"id": "2428_3_cat",
+"speaker": "2428",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2428_3_cat.wav",
+"sha": "fa3a04644f5f4a5eb07a4bdb1f3c2730ab36cf4fbeddaa0a467772151c9cba4a",
+"seconds": 5.0,
+"background": "04_24",
+"words": [
+"all night it had been blowing and raining",
+"i did not expect a princely entertainment"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cat",
+"dog"
+]
+},
+{
+"id": "2803_0_sheep",
+"speaker": "2803",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2803_0_sheep.wav",
+"sha": "b0c7bb641c75d4c6f0cde19784193aaad9d96da9abf1888879c3c2e7e0c27660",
+"seconds": 5.0,
+"background": "05_11",
+"words": [
+"what then my lord",
+"yes my lord we should try in vain"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"sheep",
+"cat"
+]
+},
+{
+"id": "2803_1_chirping_birds",
+"speaker": "2803",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2803_1_chirping_birds.wav",
+"sha": "29706c8424233b125876b3942cf169cc67f2ceb6eb821bec246ea97ae264f492",
+"seconds": 5.0,
+"background": "06_14",
+"words": [
+"yes my lord we should try in vain",
+"what then my lord"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"bird",
+"pig"
+]
+},
+{
+"id": "2803_2_dog",
+"speaker": "2803",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2803_2_dog.wav",
+"sha": "21e86092b15d8ef9bb25cc54e56b6d61dd4586a574fc948d47ce7066f73145e9",
+"seconds": 5.0,
+"background": "00_05",
+"words": [
+"the meal ended",
+"what then my lord"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"dog",
+"cat"
+]
+},
+{
+"id": "2803_3_pig",
+"speaker": "2803",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/2803_3_pig.wav",
+"sha": "afd2dadf4ea18b2e46a77d13ac46d500080fce218ddaec793bbbf3f0b1687a5b",
+"seconds": 5.0,
+"background": "01_37",
+"words": [
+"what could be the object",
+"the meal ended"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"pig",
+"cow"
+]
+},
+{
+"id": "3000_0_cow",
+"speaker": "3000",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3000_0_cow.wav",
+"sha": "6e3a0d7f8e3f8588585ec3629d9ef0f7fd22d0eab96d5f7880a35e554126c8bd",
+"seconds": 5.0,
+"background": "02_20",
+"words": [
+"shasta rambles and modoc memories",
+"but it is far better to go afoot"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cow",
+"frog"
+]
+},
+{
+"id": "3000_1_frog",
+"speaker": "3000",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3000_1_frog.wav",
+"sha": "71b6271ea1d9b9416d40e376a24e09b89526ca1486b12cc931bba81d8b97a165",
+"seconds": 5.0,
+"background": "03_39",
+"words": [
+"but it is far better to go afoot",
+"the mule deer are nearly as heavy"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"frog",
+"pig"
+]
+},
+{
+"id": "3000_2_cat",
+"speaker": "3000",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3000_2_cat.wav",
+"sha": "c60f9b7ed62a42e84f78e8144b600e7a64678526e5c336efea7203171f788615",
+"seconds": 5.0,
+"background": "04_13",
+"words": [
+"only a little food will be required",
+"the mule deer are nearly as heavy"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cat",
+"dog"
+]
+},
+{
+"id": "3000_3_sheep",
+"speaker": "3000",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3000_3_sheep.wav",
+"sha": "c9fbbb9199903b626ac039558f565736dc1af62f5bc54f8e8e3b5d6f711cee97",
+"seconds": 5.0,
+"background": "05_04",
+"words": [
+"the mule deer are nearly as heavy",
+"only a little food will be required"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"sheep",
+"frog"
+]
+},
+{
+"id": "3081_0_pig",
+"speaker": "3081",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3081_0_pig.wav",
+"sha": "eec9bc64002d37150d0b81af1d0e0d46c6ffedc94af2615a3fcd2248afe37cb1",
+"seconds": 5.0,
+"background": "01_16",
+"words": [
+"yes and a very respectable one",
+"i am looking at him now"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"pig",
+"frog"
+]
+},
+{
+"id": "3081_1_cow",
+"speaker": "3081",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3081_1_cow.wav",
+"sha": "650ced5c7dadd834cc5777b4bd895ef1e330dd0c4ecaa492caf653cf5203b371",
+"seconds": 5.0,
+"background": "02_16",
+"words": [
+"i am looking at him now",
+"yes and a very respectable one"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cow",
+"cat"
+]
+},
+{
+"id": "3081_2_frog",
+"speaker": "3081",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3081_2_frog.wav",
+"sha": "283bb1e0a895c91b4b8090aa41c83de15ec233606d67e757222b4c8f9010fa02",
+"seconds": 5.0,
+"background": "03_03",
+"words": [
+"what does he want",
+"i am looking at him now"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"frog",
+"sheep"
+]
+},
+{
+"id": "3081_3_cat",
+"speaker": "3081",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3081_3_cat.wav",
+"sha": "51e8f5b1eff31663329036c51409fba77d43c550c6b8601386747594471585db",
+"seconds": 5.0,
+"background": "04_29",
+"words": [
+"i emphasised complacently",
+"i am looking at him now"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cat",
+"sheep"
+]
+},
+{
+"id": "3170_0_chirping_birds",
+"speaker": "3170",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3170_0_chirping_birds.wav",
+"sha": "bd8fa4ea06af180d547faf9e34a42bc49791d8f779639df5a5ea5ab9e91055c0",
+"seconds": 5.0,
+"background": "06_00",
+"words": [
+"we took our three prisoners to a large boat",
+"he entreated me to tell him the truth"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"bird",
+"cow"
+]
+},
+{
+"id": "3170_1_dog",
+"speaker": "3170",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3170_1_dog.wav",
+"sha": "0ab9012f71872ef8cee2568e764cde89435b85d9c728dcff19a893b561dd22e7",
+"seconds": 5.0,
+"background": "00_35",
+"words": [
+"where is my husband",
+"we took our three prisoners to a large boat"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"dog",
+"pig"
+]
+},
+{
+"id": "3170_2_pig",
+"speaker": "3170",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3170_2_pig.wav",
+"sha": "22687079d5e77ec29cab90ce8854e4a9a89020f30825d9df9d560b0035f8c37e",
+"seconds": 5.0,
+"background": "01_24",
+"words": [
+"he entreated me to tell him the truth",
+"we took our three prisoners to a large boat"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"pig",
+"bird"
+]
+},
+{
+"id": "3170_3_cow",
+"speaker": "3170",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3170_3_cow.wav",
+"sha": "301fdb8691bd3d66f3ffc26e7dbe274ff6e22e51df2e7ff1833c7011a637403e",
+"seconds": 5.0,
+"background": "02_04",
+"words": [
+"the three friends were astounded",
+"where is my husband"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cow",
+"dog"
+]
+},
+{
+"id": "3536_0_sheep",
+"speaker": "3536",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3536_0_sheep.wav",
+"sha": "3e8599087e17738fe20d8ea5d22deaef06f2b51cc042c7d4a071fd851a918000",
+"seconds": 5.0,
+"background": "05_34",
+"words": [
+"i hope miss milner you pass this evening at home",
+"it's that as makes em i won't say what"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"sheep",
+"frog"
+]
+},
+{
+"id": "3536_1_chirping_birds",
+"speaker": "3536",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3536_1_chirping_birds.wav",
+"sha": "2833326fb344126975214b10bcdd92af8919964ec1df88c61f464e2650f6741f",
+"seconds": 5.0,
+"background": "06_35",
+"words": [
+"of course it ain't said missus bozzle",
+"he can't suckle em can he"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"bird",
+"cow"
+]
+},
+{
+"id": "3536_2_dog",
+"speaker": "3536",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3536_2_dog.wav",
+"sha": "c1b2522bfe6c4cecd3753ae3a328a1bb6fdb691853c19641e2f73eb16d18cde6",
+"seconds": 5.0,
+"background": "00_31",
+"words": [
+"he can't suckle em can he",
+"of course it ain't said missus bozzle"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"dog",
+"cow"
+]
+},
+{
+"id": "3536_3_pig",
+"speaker": "3536",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3536_3_pig.wav",
+"sha": "3b8b770b4aa20fb625c84738b56d1bd4e6c80c78bb07c8ed89da3a3531db1b86",
+"seconds": 5.0,
+"background": "01_36",
+"words": [
+"it's that as makes em i won't say what",
+"he can't suckle em can he"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"pig",
+"dog"
+]
+},
+{
+"id": "3752_0_frog",
+"speaker": "3752",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3752_0_frog.wav",
+"sha": "1fa9e1c5868656bd6488b2211a2bfc36ac353ef8dc05e6b22d623a3b2c367710",
+"seconds": 5.0,
+"background": "03_00",
+"words": [
+"a prisoner refractory your reverence said the watchman",
+"wants to come out mister north"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"frog",
+"pig"
+]
+},
+{
+"id": "3752_1_cat",
+"speaker": "3752",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3752_1_cat.wav",
+"sha": "02841e5a3d46a3bbdadd1213baf3869c84ff5e8d0483cf3e763dc9c30976cea0",
+"seconds": 5.0,
+"background": "04_18",
+"words": [
+"wants to come out mister north",
+"you can guess what that unhappy boy has suffered"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cat",
+"cow"
+]
+},
+{
+"id": "3752_2_sheep",
+"speaker": "3752",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3752_2_sheep.wav",
+"sha": "ee722bc96928691ee29637114d71fa24555ff1df27647f5fb339009141ae41cf",
+"seconds": 5.0,
+"background": "05_24",
+"words": [
+"let him out cried north again stamping his foot",
+"you can guess what that unhappy boy has suffered"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"sheep",
+"frog"
+]
+},
+{
+"id": "3752_3_chirping_birds",
+"speaker": "3752",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3752_3_chirping_birds.wav",
+"sha": "be54864f318d8017c1e33616060ce19c85b1889f4e7f0ce0e24159d4d3b9fdde",
+"seconds": 5.0,
+"background": "06_39",
+"words": [
+"you can guess what that unhappy boy has suffered",
+"a prisoner refractory your reverence said the watchman"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"bird",
+"cow"
+]
+},
+{
+"id": "3853_0_cow",
+"speaker": "3853",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3853_0_cow.wav",
+"sha": "f6a552626a9a4555ac4e94c82a3b88fe6a9b245c7448b37d8356ae7105832382",
+"seconds": 5.0,
+"background": "02_26",
+"words": [
+"i shall wait for time to show",
+"now cynthy be you satisfied"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cow",
+"dog"
+]
+},
+{
+"id": "3853_1_frog",
+"speaker": "3853",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3853_1_frog.wav",
+"sha": "9f1a12be62e16198035abfc406b6943d5ff1f1c476213a975d12b9b58977f5c4",
+"seconds": 5.0,
+"background": "03_37",
+"words": [
+"it is terrible and yet glorious",
+"now let's be brave and enjoy every minute of it"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"frog",
+"cat"
+]
+},
+{
+"id": "3853_2_cat",
+"speaker": "3853",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3853_2_cat.wav",
+"sha": "e2a391ab61b406315901b3b6655b06ab8ebea73aca8d4120afffe65a34b236f9",
+"seconds": 5.0,
+"background": "04_38",
+"words": [
+"now cynthy be you satisfied",
+"now let's be brave and enjoy every minute of it"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cat",
+"dog"
+]
+},
+{
+"id": "3853_3_sheep",
+"speaker": "3853",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/3853_3_sheep.wav",
+"sha": "1f9145e8360c8527fea4f25b4a901d5a94aa222e3e072f912fd4ce3610bdf801",
+"seconds": 5.0,
+"background": "05_35",
+"words": [
+"now let's be brave and enjoy every minute of it",
+"now cynthy be you satisfied"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"sheep",
+"cow"
+]
+},
+{
+"id": "5338_0_chirping_birds",
+"speaker": "5338",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5338_0_chirping_birds.wav",
+"sha": "236bbd6ca0536721767cff6dee5a5b38ef733f539b2c40ecf8c12dc147453883",
+"seconds": 5.0,
+"background": "06_05",
+"words": [
+"chapter thirty three a confidant",
+"what that little cabin"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"bird",
+"dog"
+]
+},
+{
+"id": "5338_1_dog",
+"speaker": "5338",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5338_1_dog.wav",
+"sha": "e86a3e92c387a5568dd9388da9d3356b362a38bbea4f97f5a527604e95f0692c",
+"seconds": 5.0,
+"background": "00_19",
+"words": [
+"what that little cabin",
+"what is it coralie she asked the woman"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"dog",
+"sheep"
+]
+},
+{
+"id": "5338_2_pig",
+"speaker": "5338",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5338_2_pig.wav",
+"sha": "f89730e8a7ab0e253d51a2ffcbfa7f513aa5f16a9470211d433e3fc42177c770",
+"seconds": 5.0,
+"background": "01_23",
+"words": [
+"exclaimed trot of course",
+"chapter thirty three a confidant"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"pig",
+"bird"
+]
+},
+{
+"id": "5338_3_cow",
+"speaker": "5338",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5338_3_cow.wav",
+"sha": "70d1db2f57deb4b0c67b3f80c24ad7e254bbf6715862ae0d40364c78b724e908",
+"seconds": 5.0,
+"background": "02_33",
+"words": [
+"what is it coralie she asked the woman",
+"what that little cabin"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cow",
+"cat"
+]
+},
+{
+"id": "5536_0_dog",
+"speaker": "5536",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5536_0_dog.wav",
+"sha": "2288bec462b757096973d1031b48f1a07b49cac4ae4f4535e03b52e090f0e208",
+"seconds": 5.0,
+"background": "00_10",
+"words": [
+"the savage philosopher the dual mind",
+"this is the material or physical prayer"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"dog",
+"frog"
+]
+},
+{
+"id": "5536_1_pig",
+"speaker": "5536",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5536_1_pig.wav",
+"sha": "3a32742d9a9f7dbc1bc7b69639dc5bc61d050508592e71c890fb23069e6ceafe",
+"seconds": 5.0,
+"background": "01_09",
+"words": [
+"this is the material or physical prayer",
+"who may condemn his superstition"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"pig",
+"cow"
+]
+},
+{
+"id": "5536_2_cow",
+"speaker": "5536",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5536_2_cow.wav",
+"sha": "c06f96ca5074061bd2782fc564efb51fb94351eca8328a2fe1699509168622e9",
+"seconds": 5.0,
+"background": "02_13",
+"words": [
+"who may condemn his superstition",
+"the savage philosopher the dual mind"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cow",
+"bird"
+]
+},
+{
+"id": "5536_3_frog",
+"speaker": "5536",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5536_3_frog.wav",
+"sha": "97495105556ea7077cde5896df5173c58edf9eebeb5664580f436e8890fc28af",
+"seconds": 5.0,
+"background": "03_01",
+"words": [
+"he had neither a national army nor an organized church",
+"the savage philosopher the dual mind"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"frog",
+"cat"
+]
+},
+{
+"id": "5694_0_cat",
+"speaker": "5694",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5694_0_cat.wav",
+"sha": "52b8a88a3a8510181380014f6f9c1b61f78e7e92f0e91ff7db3402d2a24b67ba",
+"seconds": 5.0,
+"background": "04_28",
+"words": [
+"we were supporting an alabama brigade",
+"on monday the tide was reversed"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cat",
+"frog"
+]
+},
+{
+"id": "5694_1_sheep",
+"speaker": "5694",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5694_1_sheep.wav",
+"sha": "a915d02aca43891935425468109dc15c1308cdfc736b63c1fd392a3560748d1d",
+"seconds": 5.0,
+"background": "05_10",
+"words": [
+"the fact was kept from the troops",
+"we were supporting an alabama brigade"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"sheep",
+"dog"
+]
+},
+{
+"id": "5694_2_chirping_birds",
+"speaker": "5694",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5694_2_chirping_birds.wav",
+"sha": "f2b58a5f651455250d729c871250b9a8d6db7905a584de8f5405d8b9feafe291",
+"seconds": 5.0,
+"background": "06_12",
+"words": [
+"officers could not curb the men to keep in line",
+"on monday the tide was reversed"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"bird",
+"pig"
+]
+},
+{
+"id": "5694_3_dog",
+"speaker": "5694",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5694_3_dog.wav",
+"sha": "4bb9111a533570c8977c1e249ea427efb5fcfc304e257cfd978549264c0feec0",
+"seconds": 5.0,
+"background": "00_11",
+"words": [
+"on monday the tide was reversed",
+"the fact was kept from the troops"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"dog",
+"cow"
+]
+},
+{
+"id": "5895_0_frog",
+"speaker": "5895",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5895_0_frog.wav",
+"sha": "a0efeb20c99a80128bba00f35766cd56eb74662feae075a47d98001fa62f4132",
+"seconds": 5.0,
+"background": "03_09",
+"words": [
+"but is laughter a synonym of joy",
+"he showed himself on the platform"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"frog",
+"cow"
+]
+},
+{
+"id": "5895_1_cat",
+"speaker": "5895",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5895_1_cat.wav",
+"sha": "abf9d8a570cb41e5875dd9f27eed26d22a94ee0eb51770b01e61925c38ae7750",
+"seconds": 5.0,
+"background": "04_08",
+"words": [
+"such perfect completeness is not in nature",
+"but is laughter a synonym of joy"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cat",
+"dog"
+]
+},
+{
+"id": "5895_2_sheep",
+"speaker": "5895",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5895_2_sheep.wav",
+"sha": "2370d46a2225fc9038bc63f4c7480e93e0b2513c4496c2598f79b9e24ae2d51d",
+"seconds": 5.0,
+"background": "05_06",
+"words": [
+"gwynplaine was a mountebank",
+"he showed himself on the platform"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"sheep",
+"frog"
+]
+},
+{
+"id": "5895_3_chirping_birds",
+"speaker": "5895",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/5895_3_chirping_birds.wav",
+"sha": "b758194847594ace0c599cabc0d21fb05af9be3871c0eb7cd138ab3ac934ef30",
+"seconds": 5.0,
+"background": "06_17",
+"words": [
+"he showed himself on the platform",
+"but is laughter a synonym of joy"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"bird",
+"pig"
+]
+},
+{
+"id": "6241_0_pig",
+"speaker": "6241",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6241_0_pig.wav",
+"sha": "b835e3ed8e801c08ee9317359aa7734546c26f6a14525a9fe10786f834b95627",
+"seconds": 5.0,
+"background": "01_32",
+"words": [
+"but in the cause of science men are expected to suffer",
+"at all events we shall get there some day"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"pig",
+"dog"
+]
+},
+{
+"id": "6241_1_cow",
+"speaker": "6241",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6241_1_cow.wav",
+"sha": "abb36e60d978b9adf4cfba72d5d4ba31742ecdfbde6a9e2e3754b38a8ad29145",
+"seconds": 5.0,
+"background": "02_23",
+"words": [
+"well and have we a fair wind",
+"at all events we shall get there some day"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cow",
+"bird"
+]
+},
+{
+"id": "6241_2_frog",
+"speaker": "6241",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6241_2_frog.wav",
+"sha": "776d7e3825d3ef2a96cb6e87ca49dcd8c06937955b04c3eefd69af625242a79b",
+"seconds": 5.0,
+"background": "03_21",
+"words": [
+"but no ghost or anything else appeared upon the ancient walls",
+"at all events we shall get there some day"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"frog",
+"pig"
+]
+},
+{
+"id": "6241_3_cat",
+"speaker": "6241",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6241_3_cat.wav",
+"sha": "a1ac7ef3215db5849a478ef048890a3eac90579bb0c61f484cc501c216898b06",
+"seconds": 5.0,
+"background": "04_37",
+"words": [
+"at all events we shall get there some day",
+"well and have we a fair wind"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cat",
+"cow"
+]
+},
+{
+"id": "6295_0_sheep",
+"speaker": "6295",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6295_0_sheep.wav",
+"sha": "2beece6e8b7852d40d07b872de27c8f74f535459a12bc4a646eb9a377a6eb927",
+"seconds": 5.0,
+"background": "05_07",
+"words": [
+"chapter seven the homecoming",
+"there was not a single note of gloom"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"sheep",
+"frog"
+]
+},
+{
+"id": "6295_1_chirping_birds",
+"speaker": "6295",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6295_1_chirping_birds.wav",
+"sha": "7df956e1345968185b884cb6020435eca0daca2583a1ca4b7aede51d0e2c2c8d",
+"seconds": 5.0,
+"background": "06_10",
+"words": [
+"boats put out both from the fort and the shore",
+"chapter seven the homecoming"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"bird",
+"pig"
+]
+},
+{
+"id": "6295_2_dog",
+"speaker": "6295",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6295_2_dog.wav",
+"sha": "b7388f43f6304edc4f441e8bbe1f631aa17c2708e84ac7a589f69af2d183c2c5",
+"seconds": 5.0,
+"background": "00_36",
+"words": [
+"but the negotiations were soon completed",
+"there was not a single note of gloom"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"dog",
+"sheep"
+]
+},
+{
+"id": "6295_3_pig",
+"speaker": "6295",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6295_3_pig.wav",
+"sha": "661420e6efae88b529763ebebe7ae49c4914b01faab346e2515a35ff44b5c45e",
+"seconds": 5.0,
+"background": "01_39",
+"words": [
+"there was not a single note of gloom",
+"chapter seven the homecoming"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"pig",
+"dog"
+]
+},
+{
+"id": "6313_0_dog",
+"speaker": "6313",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6313_0_dog.wav",
+"sha": "16847e74cea37d3efecbeca4708524ef43972281a5b5129a8e1181167432ad34",
+"seconds": 5.0,
+"background": "00_22",
+"words": [
+"you'll all be over if you don't have a care",
+"no i am the lighter of the two urged tad"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"dog",
+"sheep"
+]
+},
+{
+"id": "6313_1_pig",
+"speaker": "6313",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6313_1_pig.wav",
+"sha": "57380983d4ad9807ebe7cbb15e1776df2bc6c01bdb4e1b296f33b0c2dbdbe3bf",
+"seconds": 5.0,
+"background": "01_22",
+"words": [
+"yes agreed tad that does look like bushes",
+"i protest shouted the professor"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"pig",
+"bird"
+]
+},
+{
+"id": "6313_2_cow",
+"speaker": "6313",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6313_2_cow.wav",
+"sha": "1152873a064467c870dbedd79b8b79c94f024d68a29e05a7d5f43511a5391c90",
+"seconds": 5.0,
+"background": "02_08",
+"words": [
+"no i am the lighter of the two urged tad",
+"i protest shouted the professor"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cow",
+"sheep"
+]
+},
+{
+"id": "6313_3_frog",
+"speaker": "6313",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6313_3_frog.wav",
+"sha": "4bdbe0521f367cf9c96f76d7ee3be8d4ff87bd956540b537d79739244ab7d1ca",
+"seconds": 5.0,
+"background": "03_15",
+"words": [
+"i protest shouted the professor",
+"you'll all be over if you don't have a care"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"frog",
+"cat"
+]
+},
+{
+"id": "6345_0_cat",
+"speaker": "6345",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6345_0_cat.wav",
+"sha": "1297bffe8a6873545525ba14724181b464288c84c9c389f46b95b5ce9eaefd2a",
+"seconds": 5.0,
+"background": "04_34",
+"words": [
+"at the end of it she was in a place of tombs",
+"but living soul there could be none to meet"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cat",
+"pig"
+]
+},
+{
+"id": "6345_1_sheep",
+"speaker": "6345",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6345_1_sheep.wav",
+"sha": "6907cfc442576d056a832fdbe9f94ef14da402c3c867df039d809c505c10c482",
+"seconds": 5.0,
+"background": "05_17",
+"words": [
+"but living soul there could be none to meet",
+"he came to her side and she gave him no greeting"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"sheep",
+"cat"
+]
+},
+{
+"id": "6345_2_chirping_birds",
+"speaker": "6345",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6345_2_chirping_birds.wav",
+"sha": "54235701c8a9a06b6aa92e728d07fcdc568edfb41f7fb466f93c6aeb96ce4868",
+"seconds": 5.0,
+"background": "06_24",
+"words": [
+"he came to her side and she gave him no greeting",
+"i know it and there is no waking"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"bird",
+"pig"
+]
+},
+{
+"id": "6345_3_dog",
+"speaker": "6345",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/6345_3_dog.wav",
+"sha": "f1cc49ec109499cd74c9c8cde9271ac0b21f7584ea504878e51f7d2b50cc8645",
+"seconds": 5.0,
+"background": "00_24",
+"words": [
+"i know it and there is no waking",
+"at the end of it she was in a place of tombs"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"dog",
+"sheep"
+]
+},
+{
+"id": "7729_0_cow",
+"speaker": "7729",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7729_0_cow.wav",
+"sha": "b1cd8a489ea7f213585ec23e5876c23cf931d01f48c39cd29924abc9f0a66748",
+"seconds": 5.0,
+"background": "02_05",
+"words": [
+"the bogus legislature numbered thirty six members",
+"this was at the march election eighteen fifty five"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cow",
+"sheep"
+]
+},
+{
+"id": "7729_1_frog",
+"speaker": "7729",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7729_1_frog.wav",
+"sha": "2ee8b19652c860bb7d689501cd8c2fbb96bc96acd34f73a2bde230f4e05421d3",
+"seconds": 5.0,
+"background": "03_14",
+"words": [
+"this was at the march election eighteen fifty five",
+"to their sorrow they were soon undeceived"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"frog",
+"sheep"
+]
+},
+{
+"id": "7729_2_cat",
+"speaker": "7729",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7729_2_cat.wav",
+"sha": "ee924ffc824a01ee1c716d98072471d5b82ab28413b582ceed1a43b28d4b48cc",
+"seconds": 5.0,
+"background": "04_30",
+"words": [
+"it was in fact the best weapon of its day",
+"to their sorrow they were soon undeceived"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cat",
+"pig"
+]
+},
+{
+"id": "7729_3_sheep",
+"speaker": "7729",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7729_3_sheep.wav",
+"sha": "cae1de0115cc3f0fe96d8090403bc3a408b59b62a25056d7fa978dd68ce7d734",
+"seconds": 5.0,
+"background": "05_14",
+"words": [
+"to their sorrow they were soon undeceived",
+"this was at the march election eighteen fifty five"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"sheep",
+"frog"
+]
+},
+{
+"id": "7850_0_pig",
+"speaker": "7850",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7850_0_pig.wav",
+"sha": "8f9153d8ed6b82136499cce58912fe2cda90b814b7025522faa990ea85f8b0e3",
+"seconds": 5.0,
+"background": "01_21",
+"words": [
+"general halleck in speaking of this battle said",
+"oh what shall we do for a home"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"pig",
+"dog"
+]
+},
+{
+"id": "7850_1_cow",
+"speaker": "7850",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7850_1_cow.wav",
+"sha": "9a5289acc76435f174384bb543276f60d881698ce3138e2e5f077b0a30e0d0cf",
+"seconds": 5.0,
+"background": "02_00",
+"words": [
+"he was now commander of all the federal forces",
+"oh what shall we do for a home"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cow",
+"dog"
+]
+},
+{
+"id": "7850_2_frog",
+"speaker": "7850",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7850_2_frog.wav",
+"sha": "f0c6b61865e919c83a75445f29835126344e9224680da052ec38171be3812d10",
+"seconds": 5.0,
+"background": "03_20",
+"words": [
+"oh what shall we do for a home",
+"she was indeed a clever bird"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"frog",
+"bird"
+]
+},
+{
+"id": "7850_3_cat",
+"speaker": "7850",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7850_3_cat.wav",
+"sha": "a3dc2a7b3ca6566c642b4087490352dacbc1c0ad9a553a9bede97d8bb26cca2f",
+"seconds": 5.0,
+"background": "04_19",
+"words": [
+"she was indeed a clever bird",
+"general halleck in speaking of this battle said"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cat",
+"frog"
+]
+},
+{
+"id": "7976_0_chirping_birds",
+"speaker": "7976",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7976_0_chirping_birds.wav",
+"sha": "46e5aad020d1dda87052c599f0ccb9628118f3156476d10667bc3d6056da6e31",
+"seconds": 5.0,
+"background": "06_38",
+"words": [
+"my own regiment was in the advance",
+"our brigade was fearfully outnumbered"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"bird",
+"dog"
+]
+},
+{
+"id": "7976_1_dog",
+"speaker": "7976",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7976_1_dog.wav",
+"sha": "b93cf1ea3b5edbe829fce15fadf73071f84ec33d014660644b22b364218820cf",
+"seconds": 5.0,
+"background": "00_06",
+"words": [
+"our brigade was fearfully outnumbered",
+"my own regiment was in the advance"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"dog",
+"pig"
+]
+},
+{
+"id": "7976_2_pig",
+"speaker": "7976",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7976_2_pig.wav",
+"sha": "4eca3dcddaccf389819fda9fbc393d464b002c31c4f265d13d2acfa9eed4f24c",
+"seconds": 5.0,
+"background": "01_31",
+"words": [
+"i could not help my friend",
+"our brigade was fearfully outnumbered"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"pig",
+"frog"
+]
+},
+{
+"id": "7976_3_cow",
+"speaker": "7976",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/7976_3_cow.wav",
+"sha": "46c3ac4fea51be06163676e6539fed8474aa870fc604d147fa1b4b0ce1ceca81",
+"seconds": 5.0,
+"background": "02_27",
+"words": [
+"i hastened back to the lines",
+"i could not help my friend"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cow",
+"bird"
+]
+},
+{
+"id": "8297_0_frog",
+"speaker": "8297",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8297_0_frog.wav",
+"sha": "7a641fc3f6b4e09d25c6bc136f62f88f041fe4980122fb5d46f802de102f1708",
+"seconds": 5.0,
+"background": "03_32",
+"words": [
+"had her beauty fascinated him",
+"i will do neither the one nor the other"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"frog",
+"sheep"
+]
+},
+{
+"id": "8297_1_cat",
+"speaker": "8297",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8297_1_cat.wav",
+"sha": "8b87d51d521a2be12a831afbcd95bff111b383ac229ffe5ca8b5fe540650cbb5",
+"seconds": 5.0,
+"background": "04_02",
+"words": [
+"he drank the wine greedily",
+"i'm alone do you hear that alone"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cat",
+"dog"
+]
+},
+{
+"id": "8297_2_sheep",
+"speaker": "8297",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8297_2_sheep.wav",
+"sha": "53f711d392b1a6b55bce4c1bcd4aea891fe3dc9b024e9c17c2966c50cf2d4bcc",
+"seconds": 5.0,
+"background": "05_00",
+"words": [
+"i will do neither the one nor the other",
+"had her beauty fascinated him"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"sheep",
+"dog"
+]
+},
+{
+"id": "8297_3_chirping_birds",
+"speaker": "8297",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8297_3_chirping_birds.wav",
+"sha": "c3da08f82d4d26ec984f4a25c1d8f77e068d1277a50459f1a89d7a2a6bda7b06",
+"seconds": 5.0,
+"background": "06_34",
+"words": [
+"i'm alone do you hear that alone",
+"he drank the wine greedily"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"bird",
+"frog"
+]
+},
+{
+"id": "8455_0_dog",
+"speaker": "8455",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8455_0_dog.wav",
+"sha": "55fbdab3bf252f58e8440b0798025985ec7ef520808af7df616576ee22817f5e",
+"seconds": 5.0,
+"background": "00_16",
+"words": [
+"quite satisfied said eva",
+"but i mean to have my innings before long"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"dog",
+"pig"
+]
+},
+{
+"id": "8455_1_pig",
+"speaker": "8455",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8455_1_pig.wav",
+"sha": "0e1e6406a59df8685fe180ea2eb1b82574ff8a0737ae4a7c47b7b676a0808432",
+"seconds": 5.0,
+"background": "01_04",
+"words": [
+"their masters said missus neverbend",
+"oh yes said jack and i'm nowhere"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"pig",
+"dog"
+]
+},
+{
+"id": "8455_2_cow",
+"speaker": "8455",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8455_2_cow.wav",
+"sha": "fbeedfdd2d35463ceba505eb15b95f1ea1016f92fbb49aef402248291bf03183",
+"seconds": 5.0,
+"background": "02_06",
+"words": [
+"oh yes said jack and i'm nowhere",
+"but i mean to have my innings before long"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"cow",
+"dog"
+]
+},
+{
+"id": "8455_3_frog",
+"speaker": "8455",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8455_3_frog.wav",
+"sha": "f8eb1fc08f5e1dbf5e5d0994f9b9c7a5a2a8576c43e825b051118cfc308ebd82",
+"seconds": 5.0,
+"background": "03_17",
+"words": [
+"but i mean to have my innings before long",
+"quite satisfied said eva"
+],
+"voice": [
+"man",
+"woman"
+],
+"animal": [
+"frog",
+"dog"
+]
+},
+{
+"id": "8463_0_sheep",
+"speaker": "8463",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8463_0_sheep.wav",
+"sha": "c0d44a23f161691c56c105cd47546517c4f3ead09e5c42a00b5404cc01695441",
+"seconds": 5.0,
+"background": "05_18",
+"words": [
+"as usual nothing was done in the way of punishment",
+"of starting i didn't know the way to come"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"sheep",
+"cow"
+]
+},
+{
+"id": "8463_1_chirping_birds",
+"speaker": "8463",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8463_1_chirping_birds.wav",
+"sha": "1a67d0925823b63752eedade950bcacecee089acc3809d0b290cc0a265a2c414",
+"seconds": 5.0,
+"background": "06_16",
+"words": [
+"of starting i didn't know the way to come",
+"as usual nothing was done in the way of punishment"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"bird",
+"cat"
+]
+},
+{
+"id": "8463_2_dog",
+"speaker": "8463",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8463_2_dog.wav",
+"sha": "b1c47df72e1fea350dff7bae943c23a580acccfe8a1f0a43d5a660288538974f",
+"seconds": 5.0,
+"background": "00_39",
+"words": [
+"it's almost beyond conjecture",
+"he's swiftly punished"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"dog",
+"cat"
+]
+},
+{
+"id": "8463_3_pig",
+"speaker": "8463",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8463_3_pig.wav",
+"sha": "47857399deae86756642128ea39142c4c0b6a8d1d769df05fd730981af6bff53",
+"seconds": 5.0,
+"background": "01_34",
+"words": [
+"he's swiftly punished",
+"as usual nothing was done in the way of punishment"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"pig",
+"dog"
+]
+},
+{
+"id": "8555_0_cow",
+"speaker": "8555",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8555_0_cow.wav",
+"sha": "42f6eba5c78f30a7e032191c787bd5133c4aaeef293b806bb5222ee2f5a3bad2",
+"seconds": 5.0,
+"background": "02_37",
+"words": [
+"mornin girls hope ye feel as well as ye look",
+"the captain shook his head"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cow",
+"sheep"
+]
+},
+{
+"id": "8555_1_frog",
+"speaker": "8555",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8555_1_frog.wav",
+"sha": "477d1f1f7288ab4af7c94799e7bbc0c43a4c7f91f6c4744f3c1d00cb8ba164d7",
+"seconds": 5.0,
+"background": "03_38",
+"words": [
+"suppose it's a friend",
+"when he finished she said cheerfully"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"frog",
+"dog"
+]
+},
+{
+"id": "8555_2_cat",
+"speaker": "8555",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8555_2_cat.wav",
+"sha": "bc0e88f4f3c835f851f99f99b5ceb35ede2e88a84a6e365ed8cb386dce544f9a",
+"seconds": 5.0,
+"background": "04_25",
+"words": [
+"the captain shook his head",
+"mornin girls hope ye feel as well as ye look"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"cat",
+"cow"
+]
+},
+{
+"id": "8555_3_sheep",
+"speaker": "8555",
+"path": "/mnt/local/i_Angus/lalm_reasoning/v279/8555_3_sheep.wav",
+"sha": "73d5fc7c62675b8ce49828fc9631317078e090a3ffee2c538b29f5bf842ce905",
+"seconds": 5.0,
+"background": "05_01",
+"words": [
+"when he finished she said cheerfully",
+"mornin girls hope ye feel as well as ye look"
+],
+"voice": [
+"woman",
+"man"
+],
+"animal": [
+"sheep",
+"cat"
+]
+}
+]
+}

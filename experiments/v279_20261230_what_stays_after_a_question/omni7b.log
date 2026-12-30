@@ -1,0 +1,17 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  9.17it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 28.05it/s]
+0 2078_0_dog 16.1 tokens 212 audio 125 max gap to native 0.125 A/B on top 1.0
+1 2078_1_pig 31.8 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+2 2078_2_cow 46.7 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+10 2277_2_cow 165.8 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+20 2803_0_sheep 313.2 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+30 3081_2_frog 461.4 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+40 3752_0_frog 610.1 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+50 5338_2_pig 758.8 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+60 5895_0_frog 907.0 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+70 6295_2_dog 1054.6 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+80 7729_0_cow 1201.3 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+90 7976_2_pig 1348.5 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+100 8463_0_sheep 1497.5 tokens 212 audio 125 max gap to native 0.1875 A/B on top 1.0
+DONE 8424 1600.7 max gap 0.1875

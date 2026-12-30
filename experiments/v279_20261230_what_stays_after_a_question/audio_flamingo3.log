@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/830 [00:00<?, ?it/s]Loading weights:  90%|█████████ | 747/830 [00:00<00:00, 7468.19it/s]Loading weights: 100%|██████████| 830/830 [00:00<00:00, 7454.94it/s]
+0 2078_0_dog 12.1 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+1 2078_1_pig 23.6 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+2 2078_2_cow 33.6 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+10 2277_2_cow 114.5 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+20 2803_0_sheep 215.7 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+30 3081_2_frog 317.0 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+40 3752_0_frog 418.2 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+50 5338_2_pig 519.3 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+60 5895_0_frog 620.4 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+70 6295_2_dog 721.5 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+80 7729_0_cow 822.7 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+90 7976_2_pig 923.9 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+100 8463_0_sheep 1025.0 tokens 206 audio 125 max gap to native 0.125 A/B on top 1.0
+DONE 8424 1095.7 max gap 0.125

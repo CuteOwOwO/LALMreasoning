@@ -1,0 +1,15 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 52.82it/s]
+0 2078_0_dog 12.3 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.974
+1 2078_1_pig 23.8 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.949
+2 2078_2_cow 34.0 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.957
+10 2277_2_cow 116.4 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.95
+20 2803_0_sheep 219.8 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.946
+30 3081_2_frog 323.0 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.939
+40 3752_0_frog 426.2 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.937
+50 5338_2_pig 529.4 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.939
+60 5895_0_frog 632.6 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.934
+70 6295_2_dog 735.9 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.938
+80 7729_0_cow 839.1 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.937
+90 7976_2_pig 942.4 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.938
+100 8463_0_sheep 1045.6 tokens 201 audio 125 max gap to native 0.125 A/B on top 0.939
+DONE 8424 1117.8 max gap 0.125

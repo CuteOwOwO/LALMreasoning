@@ -1,0 +1,154 @@
+{
+ "omni": {
+  "text": {
+   "agrees_own_facts": 0.86,
+   "agrees_other_animals_facts": 0.04,
+   "agrees_facts_of_no_animal": 0.0,
+   "contradiction": [
+    0.04,
+    0.04,
+    0.04
+   ],
+   "own_baby_name_scored_highest": 1.0,
+   "baby_names_accepted_of_7": 1.0
+  },
+  "tts": {
+   "agrees_own_facts": 0.804,
+   "agrees_other_animals_facts": 0.151,
+   "agrees_facts_of_no_animal": 0.0,
+   "contradiction": [
+    0.149,
+    0.117,
+    0.185
+   ],
+   "own_baby_name_scored_highest": 0.929,
+   "baby_names_accepted_of_7": 1.321
+  },
+  "sound": {
+   "agrees_own_facts": 0.834,
+   "agrees_other_animals_facts": 0.132,
+   "agrees_facts_of_no_animal": 0.004,
+   "contradiction": [
+    0.126,
+    0.117,
+    0.135
+   ],
+   "own_baby_name_scored_highest": 0.996,
+   "baby_names_accepted_of_7": 1.188
+  }
+ },
+ "omni7b": {
+  "text": {
+   "agrees_own_facts": 0.947,
+   "agrees_other_animals_facts": 0.026,
+   "agrees_facts_of_no_animal": 0.0,
+   "contradiction": [
+    0.025,
+    0.025,
+    0.025
+   ],
+   "own_baby_name_scored_highest": 1.0,
+   "baby_names_accepted_of_7": 1.0
+  },
+  "tts": {
+   "agrees_own_facts": 0.876,
+   "agrees_other_animals_facts": 0.046,
+   "agrees_facts_of_no_animal": 0.009,
+   "contradiction": [
+    0.045,
+    0.03,
+    0.061
+   ],
+   "own_baby_name_scored_highest": 1.0,
+   "baby_names_accepted_of_7": 1.179
+  },
+  "sound": {
+   "agrees_own_facts": 0.845,
+   "agrees_other_animals_facts": 0.131,
+   "agrees_facts_of_no_animal": 0.011,
+   "contradiction": [
+    0.11,
+    0.094,
+    0.128
+   ],
+   "own_baby_name_scored_highest": 0.866,
+   "baby_names_accepted_of_7": 1.446
+  }
+ },
+ "qwen2_audio": {
+  "text": {
+   "agrees_own_facts": 0.943,
+   "agrees_other_animals_facts": 0.363,
+   "agrees_facts_of_no_animal": 0.179,
+   "contradiction": [
+    0.282,
+    0.282,
+    0.282
+   ],
+   "own_baby_name_scored_highest": 0.857,
+   "baby_names_accepted_of_7": 1.714
+  },
+  "tts": {
+   "agrees_own_facts": 0.904,
+   "agrees_other_animals_facts": 0.634,
+   "agrees_facts_of_no_animal": 0.357,
+   "contradiction": [
+    0.488,
+    0.417,
+    0.553
+   ],
+   "own_baby_name_scored_highest": 0.893,
+   "baby_names_accepted_of_7": 3.107
+  },
+  "sound": {
+   "agrees_own_facts": 0.859,
+   "agrees_other_animals_facts": 0.448,
+   "agrees_facts_of_no_animal": 0.114,
+   "contradiction": [
+    0.409,
+    0.387,
+    0.43
+   ],
+   "own_baby_name_scored_highest": 0.946,
+   "baby_names_accepted_of_7": 1.777
+  }
+ },
+ "audio_flamingo3": {
+  "text": {
+   "agrees_own_facts": 0.696,
+   "agrees_other_animals_facts": 0.02,
+   "agrees_facts_of_no_animal": 0.018,
+   "contradiction": [
+    0.02,
+    0.02,
+    0.02
+   ],
+   "own_baby_name_scored_highest": 1.0,
+   "baby_names_accepted_of_7": 1.0
+  },
+  "tts": {
+   "agrees_own_facts": 0.496,
+   "agrees_other_animals_facts": 0.04,
+   "agrees_facts_of_no_animal": 0.0,
+   "contradiction": [
+    0.039,
+    0.022,
+    0.055
+   ],
+   "own_baby_name_scored_highest": 0.964,
+   "baby_names_accepted_of_7": 0.893
+  },
+  "sound": {
+   "agrees_own_facts": 0.705,
+   "agrees_other_animals_facts": 0.146,
+   "agrees_facts_of_no_animal": 0.016,
+   "contradiction": [
+    0.129,
+    0.114,
+    0.142
+   ],
+   "own_baby_name_scored_highest": 0.929,
+   "baby_names_accepted_of_7": 1.616
+  }
+ }
+}

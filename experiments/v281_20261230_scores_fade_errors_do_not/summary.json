@@ -1,0 +1,932 @@
+{
+ "omni": {
+  "clips": 112,
+  "flips": 0.102,
+  "recognised": 1.0,
+  "silence": {
+   "r2": [
+    -0.299,
+    -0.329,
+    -0.266
+   ],
+   "r2 within question": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "accuracy": [
+    0.572,
+    0.572,
+    0.572
+   ],
+   "share of accuracy gap": [
+    4.857,
+    4.39,
+    5.425
+   ],
+   "flips caught": [
+    0.784,
+    0.759,
+    0.808
+   ]
+  },
+  "typed name": {
+   "r2": [
+    0.145,
+    0.047,
+    0.231
+   ],
+   "r2 within question": [
+    0.341,
+    0.265,
+    0.41
+   ],
+   "accuracy": [
+    0.892,
+    0.892,
+    0.892
+   ],
+   "share of accuracy gap": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flips caught": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "fade": {
+   "r2": [
+    0.85,
+    0.839,
+    0.86
+   ],
+   "r2 within question": [
+    0.808,
+    0.791,
+    0.825
+   ],
+   "accuracy": [
+    0.857,
+    0.851,
+    0.861
+   ],
+   "share of accuracy gap": [
+    0.531,
+    0.475,
+    0.594
+   ],
+   "flips caught": [
+    0.458,
+    0.424,
+    0.489
+   ]
+  },
+  "mishear": {
+   "r2": [
+    0.012,
+    -0.085,
+    0.099
+   ],
+   "r2 within question": [
+    0.445,
+    0.409,
+    0.483
+   ],
+   "accuracy": [
+    0.745,
+    0.74,
+    0.75
+   ],
+   "share of accuracy gap": [
+    2.228,
+    2.035,
+    2.468
+   ],
+   "flips caught": [
+    0.278,
+    0.258,
+    0.298
+   ]
+  },
+  "other clips of the same animal": {
+   "r2": [
+    0.915,
+    0.899,
+    0.927
+   ],
+   "r2 within question": [
+    0.832,
+    0.804,
+    0.858
+   ],
+   "accuracy": [
+    0.836,
+    0.835,
+    0.837
+   ],
+   "share of accuracy gap": [
+    0.837,
+    0.75,
+    0.946
+   ],
+   "flips caught": [
+    0.639,
+    0.595,
+    0.682
+   ]
+  },
+  "sound with the fade undone": {
+   "r2": [
+    0.04,
+    -0.118,
+    0.177
+   ],
+   "r2 within question": [
+    0.011,
+    -0.185,
+    0.18
+   ],
+   "accuracy": [
+    0.846,
+    0.838,
+    0.854
+   ],
+   "share of accuracy gap": [
+    0.688,
+    0.608,
+    0.768
+   ],
+   "flips caught": [
+    0.552,
+    0.521,
+    0.583
+   ]
+  },
+  "sound": {
+   "accuracy": [
+    0.826,
+    0.819,
+    0.833
+   ]
+  },
+  "fade minus mishear": {
+   "r2": [
+    0.838,
+    0.757,
+    0.929
+   ],
+   "r2 within question": [
+    0.363,
+    0.336,
+    0.392
+   ]
+  }
+ },
+ "omni7b": {
+  "clips": 56,
+  "flips": 0.106,
+  "recognised": 1.0,
+  "silence": {
+   "r2": [
+    -0.509,
+    -0.563,
+    -0.453
+   ],
+   "r2 within question": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "accuracy": [
+    0.566,
+    0.566,
+    0.566
+   ],
+   "share of accuracy gap": [
+    4.289,
+    3.759,
+    4.979
+   ],
+   "flips caught": [
+    0.749,
+    0.709,
+    0.787
+   ]
+  },
+  "typed name": {
+   "r2": [
+    0.414,
+    0.291,
+    0.511
+   ],
+   "r2 within question": [
+    0.464,
+    0.348,
+    0.567
+   ],
+   "accuracy": [
+    0.961,
+    0.961,
+    0.961
+   ],
+   "share of accuracy gap": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flips caught": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "fade": {
+   "r2": [
+    0.814,
+    0.785,
+    0.839
+   ],
+   "r2 within question": [
+    0.776,
+    0.731,
+    0.814
+   ],
+   "accuracy": [
+    0.953,
+    0.944,
+    0.961
+   ],
+   "share of accuracy gap": [
+    0.086,
+    0.003,
+    0.177
+   ],
+   "flips caught": [
+    0.135,
+    0.075,
+    0.198
+   ]
+  },
+  "mishear": {
+   "r2": [
+    0.499,
+    0.407,
+    0.572
+   ],
+   "r2 within question": [
+    0.683,
+    0.637,
+    0.729
+   ],
+   "accuracy": [
+    0.874,
+    0.86,
+    0.886
+   ],
+   "share of accuracy gap": [
+    0.947,
+    0.856,
+    1.049
+   ],
+   "flips caught": [
+    0.181,
+    0.152,
+    0.212
+   ]
+  },
+  "other clips of the same animal": {
+   "r2": [
+    0.878,
+    0.825,
+    0.916
+   ],
+   "r2 within question": [
+    0.788,
+    0.705,
+    0.859
+   ],
+   "accuracy": [
+    0.903,
+    0.9,
+    0.906
+   ],
+   "share of accuracy gap": [
+    0.634,
+    0.534,
+    0.756
+   ],
+   "flips caught": [
+    0.552,
+    0.482,
+    0.632
+   ]
+  },
+  "sound with the fade undone": {
+   "r2": [
+    0.394,
+    0.202,
+    0.55
+   ],
+   "r2 within question": [
+    0.429,
+    0.239,
+    0.591
+   ],
+   "accuracy": [
+    0.877,
+    0.863,
+    0.889
+   ],
+   "share of accuracy gap": [
+    0.917,
+    0.85,
+    0.993
+   ],
+   "flips caught": [
+    0.752,
+    0.697,
+    0.813
+   ]
+  },
+  "sound": {
+   "accuracy": [
+    0.869,
+    0.856,
+    0.882
+   ]
+  },
+  "fade minus mishear": {
+   "r2": [
+    0.315,
+    0.248,
+    0.399
+   ],
+   "r2 within question": [
+    0.094,
+    0.058,
+    0.132
+   ]
+  }
+ },
+ "qwen2_audio": {
+  "clips": 56,
+  "flips": 0.217,
+  "recognised": 0.946,
+  "silence": {
+   "r2": [
+    -0.398,
+    -0.481,
+    -0.316
+   ],
+   "r2 within question": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "accuracy": [
+    0.517,
+    0.517,
+    0.517
+   ],
+   "share of accuracy gap": [
+    3.923,
+    3.417,
+    4.6
+   ],
+   "flips caught": [
+    0.59,
+    0.549,
+    0.633
+   ]
+  },
+  "typed name": {
+   "r2": [
+    0.416,
+    0.342,
+    0.489
+   ],
+   "r2 within question": [
+    -0.224,
+    -0.397,
+    -0.055
+   ],
+   "accuracy": [
+    0.796,
+    0.796,
+    0.796
+   ],
+   "share of accuracy gap": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flips caught": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "fade": {
+   "r2": [
+    0.656,
+    0.599,
+    0.709
+   ],
+   "r2 within question": [
+    0.391,
+    0.289,
+    0.496
+   ],
+   "accuracy": [
+    0.735,
+    0.725,
+    0.745
+   ],
+   "share of accuracy gap": [
+    0.855,
+    0.739,
+    0.994
+   ],
+   "flips caught": [
+    0.389,
+    0.34,
+    0.436
+   ]
+  },
+  "mishear": {
+   "r2": [
+    0.752,
+    0.717,
+    0.782
+   ],
+   "r2 within question": [
+    0.587,
+    0.517,
+    0.654
+   ],
+   "accuracy": [
+    0.709,
+    0.698,
+    0.719
+   ],
+   "share of accuracy gap": [
+    1.228,
+    1.083,
+    1.401
+   ],
+   "flips caught": [
+    0.543,
+    0.507,
+    0.576
+   ]
+  },
+  "other clips of the same animal": {
+   "r2": [
+    0.9,
+    0.878,
+    0.92
+   ],
+   "r2 within question": [
+    0.741,
+    0.687,
+    0.794
+   ],
+   "accuracy": [
+    0.734,
+    0.732,
+    0.736
+   ],
+   "share of accuracy gap": [
+    0.87,
+    0.746,
+    1.038
+   ],
+   "flips caught": [
+    0.784,
+    0.748,
+    0.822
+   ]
+  },
+  "sound with the fade undone": {
+   "r2": [
+    -1.021,
+    -3.182,
+    0.535
+   ],
+   "r2 within question": [
+    -3.315,
+    -7.977,
+    0.246
+   ],
+   "accuracy": [
+    0.753,
+    0.745,
+    0.76
+   ],
+   "share of accuracy gap": [
+    0.61,
+    0.541,
+    0.683
+   ],
+   "flips caught": [
+    0.632,
+    0.604,
+    0.662
+   ]
+  },
+  "sound": {
+   "accuracy": [
+    0.725,
+    0.714,
+    0.735
+   ]
+  },
+  "fade minus mishear": {
+   "r2": [
+    -0.097,
+    -0.126,
+    -0.065
+   ],
+   "r2 within question": [
+    -0.196,
+    -0.245,
+    -0.142
+   ]
+  }
+ },
+ "audio_flamingo3": {
+  "clips": 56,
+  "flips": 0.14,
+  "recognised": 0.964,
+  "silence": {
+   "r2": [
+    0.352,
+    0.321,
+    0.384
+   ],
+   "r2 within question": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "accuracy": [
+    0.617,
+    0.617,
+    0.617
+   ],
+   "share of accuracy gap": [
+    3.06,
+    2.608,
+    3.632
+   ],
+   "flips caught": [
+    0.656,
+    0.633,
+    0.679
+   ]
+  },
+  "typed name": {
+   "r2": [
+    0.219,
+    0.051,
+    0.356
+   ],
+   "r2 within question": [
+    0.293,
+    0.142,
+    0.416
+   ],
+   "accuracy": [
+    0.869,
+    0.869,
+    0.869
+   ],
+   "share of accuracy gap": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flips caught": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "fade": {
+   "r2": [
+    0.821,
+    0.806,
+    0.834
+   ],
+   "r2 within question": [
+    0.747,
+    0.718,
+    0.773
+   ],
+   "accuracy": [
+    0.789,
+    0.779,
+    0.8
+   ],
+   "share of accuracy gap": [
+    0.968,
+    0.854,
+    1.11
+   ],
+   "flips caught": [
+    0.315,
+    0.281,
+    0.349
+   ]
+  },
+  "mishear": {
+   "r2": [
+    0.511,
+    0.428,
+    0.582
+   ],
+   "r2 within question": [
+    0.646,
+    0.61,
+    0.683
+   ],
+   "accuracy": [
+    0.753,
+    0.742,
+    0.765
+   ],
+   "share of accuracy gap": [
+    1.406,
+    1.264,
+    1.583
+   ],
+   "flips caught": [
+    0.191,
+    0.169,
+    0.218
+   ]
+  },
+  "other clips of the same animal": {
+   "r2": [
+    0.887,
+    0.844,
+    0.918
+   ],
+   "r2 within question": [
+    0.73,
+    0.645,
+    0.803
+   ],
+   "accuracy": [
+    0.811,
+    0.809,
+    0.813
+   ],
+   "share of accuracy gap": [
+    0.704,
+    0.587,
+    0.854
+   ],
+   "flips caught": [
+    0.71,
+    0.658,
+    0.765
+   ]
+  },
+  "sound with the fade undone": {
+   "r2": [
+    -0.806,
+    -1.566,
+    -0.195
+   ],
+   "r2 within question": [
+    -2.603,
+    -4.159,
+    -1.299
+   ],
+   "accuracy": [
+    0.813,
+    0.79,
+    0.832
+   ],
+   "share of accuracy gap": [
+    0.675,
+    0.513,
+    0.844
+   ],
+   "flips caught": [
+    0.769,
+    0.743,
+    0.795
+   ]
+  },
+  "sound": {
+   "accuracy": [
+    0.787,
+    0.772,
+    0.8
+   ]
+  },
+  "fade minus mishear": {
+   "r2": [
+    0.31,
+    0.251,
+    0.38
+   ],
+   "r2 within question": [
+    0.101,
+    0.08,
+    0.122
+   ]
+  }
+ },
+ "voxtral": {
+  "clips": 56,
+  "flips": 0.328,
+  "recognised": 0.268,
+  "silence": {
+   "r2": [
+    0.617,
+    0.578,
+    0.654
+   ],
+   "r2 within question": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "accuracy": [
+    0.579,
+    0.579,
+    0.579
+   ],
+   "share of accuracy gap": [
+    1.359,
+    1.305,
+    1.411
+   ],
+   "flips caught": [
+    0.943,
+    0.934,
+    0.952
+   ]
+  },
+  "typed name": {
+   "r2": [
+    -2.154,
+    -2.323,
+    -2.001
+   ],
+   "r2 within question": [
+    -8.59,
+    -10.473,
+    -7.276
+   ],
+   "accuracy": [
+    0.843,
+    0.843,
+    0.843
+   ],
+   "share of accuracy gap": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "flips caught": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "fade": {
+   "r2": [
+    0.815,
+    0.801,
+    0.828
+   ],
+   "r2 within question": [
+    -0.096,
+    -0.202,
+    -0.012
+   ],
+   "accuracy": [
+    0.687,
+    0.677,
+    0.696
+   ],
+   "share of accuracy gap": [
+    0.804,
+    0.762,
+    0.848
+   ],
+   "flips caught": [
+    0.842,
+    0.819,
+    0.864
+   ]
+  },
+  "mishear": {
+   "r2": [
+    -1.079,
+    -1.192,
+    -0.975
+   ],
+   "r2 within question": [
+    0.021,
+    -0.036,
+    0.073
+   ],
+   "accuracy": [
+    0.659,
+    0.655,
+    0.663
+   ],
+   "share of accuracy gap": [
+    0.946,
+    0.912,
+    0.98
+   ],
+   "flips caught": [
+    0.227,
+    0.215,
+    0.238
+   ]
+  },
+  "other clips of the same animal": {
+   "r2": [
+    0.926,
+    0.915,
+    0.936
+   ],
+   "r2 within question": [
+    0.122,
+    0.027,
+    0.208
+   ],
+   "accuracy": [
+    0.676,
+    0.673,
+    0.678
+   ],
+   "share of accuracy gap": [
+    0.861,
+    0.825,
+    0.897
+   ],
+   "flips caught": [
+    0.873,
+    0.847,
+    0.898
+   ]
+  },
+  "sound with the fade undone": {
+   "r2": [
+    -5.45,
+    -6.165,
+    -4.867
+   ],
+   "r2 within question": [
+    -17.302,
+    -22.989,
+    -12.686
+   ],
+   "accuracy": [
+    0.648,
+    0.634,
+    0.661
+   ],
+   "share of accuracy gap": [
+    1.004,
+    0.939,
+    1.069
+   ],
+   "flips caught": [
+    0.344,
+    0.319,
+    0.37
+   ]
+  },
+  "sound": {
+   "accuracy": [
+    0.649,
+    0.64,
+    0.656
+   ]
+  },
+  "fade minus mishear": {
+   "r2": [
+    1.894,
+    1.783,
+    2.012
+   ],
+   "r2 within question": [
+    -0.117,
+    -0.216,
+    -0.035
+   ]
+  }
+ }
+}

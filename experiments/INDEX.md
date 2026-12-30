@@ -387,5 +387,6 @@
 | v278 | [two_kinds_of_traps](v278_20261230_two_kinds_of_traps/README.md) | v274/v275 | 完成，不支持 | 五種新否定寫法與錯誤提示，四個模型只有 Qwen2-Audio、Audio Flamingo 3 同時通過。兩個 Omni 上文字與真聲的差距跨零，依事前規則放棄「聽得越清楚錯越多」的一般說法。v277 的雜訊現象大半是算術。 |
 | v279 | [what_stays_after_a_question](v279_20261230_what_stays_after_a_question/README.md) | v203/v248 | 完成 | 兩輪問答，第一題後切斷音訊。四個模型都沒有留下整體印象（問別件事保留率 ≤ .10）；「只留被問的」也未達標。事後發現的「記得男女、忘了內容」已被 v280 否定，原因是兩種指標不對等。 |
 | v280 | [voice_without_words](v280_20261230_voice_without_words/README.md) | v279 | 完成，不支持 | 32 位新說話者、三種問法，四個模型都沒通過。男女資訊大多只跟著「What sentence does the speaker say?」這一種問法；句子其實也有微弱資訊。打字描述的同樣現象更強，不是聲音特有。 |
+| v281 | [scores_fade_errors_do_not](v281_20261230_scores_fade_errors_do_not/README.md) | v274/v275 | 完成，事後分析 | 「往靜音淡掉」在三個模型解釋 81–85% 的分數，卻只解釋 9–97% 的正確率落差，不能說答錯是因為變淡。線索：聽到牛叫後說「是牛、不是羊」，仍有 11–41% 會同意羊的專屬事實，打字為 2–28%。待 v282 事前判準重測。 |
 
-下一個實驗版本從 v281 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。
+v282 準備中。下一個實驗版本從 v283 開始。版本日期以 Asia/Taipei 為準；版本表示一次可追溯的工作，不保證假說成立。

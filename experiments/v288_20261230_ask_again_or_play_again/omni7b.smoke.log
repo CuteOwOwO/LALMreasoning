@@ -1,0 +1,28 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+Unrecognized keys in `rope_scaling` for 'rope_type'='default': {'mrope_section'}
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:00,  9.10it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 27.86it/s]
+speech stop ask1 {'nine': 5.12, 'four': 5.31, 'left': 5.31} on top 1.0 2.0
+speech stop ask2 {'nine': 4.94, 'four': 5.25, 'left': 5.16} on top 1.0 2.0
+speech stop ask3 {'nine': 4.66, 'four': 5.0, 'left': 4.88} on top 1.0 2.0
+speech stop other_question {'nine': 0.16, 'four': 0.28, 'left': 0.25} on top 1.0 2.0
+speech stop please_listen {'nine': 5.5, 'four': 5.56, 'left': 5.56} on top 1.0 2.0
+speech stop play2 {'nine': 4.56, 'four': 4.56, 'left': 4.44} on top 1.0 4.0
+speech stop easier {'nine': 5.25, 'four': 5.44, 'left': 5.38} on top 1.0 2.0
+speech stop clean {'nine': 5.69, 'four': 5.75, 'left': 6.12} on top 1.0 2.0
+sound pig ask1 {'frog': -0.06, 'door_wood_knock': 5.12, 'crow': 4.56} on top 1.0 2.0
+sound pig ask2 {'frog': -0.12, 'door_wood_knock': 4.38, 'crow': 4.12} on top 1.0 2.0
+sound pig ask3 {'frog': -0.12, 'door_wood_knock': 4.41, 'crow': 4.06} on top 1.0 2.0
+sound pig other_question {'frog': 0.12, 'door_wood_knock': 1.25, 'crow': 0.94} on top 1.0 2.0
+sound pig please_listen {'frog': -0.06, 'door_wood_knock': 4.75, 'crow': 4.5} on top 1.0 2.0
+sound pig play2 {'frog': -0.12, 'door_wood_knock': 5.19, 'crow': 4.75} on top 1.0 4.0
+sound pig easier {'frog': 0.31, 'door_wood_knock': 5.25, 'crow': 4.88} on top 1.0 2.0
+sound pig clean {'frog': 1.12, 'door_wood_knock': 3.94, 'crow': 5.06} on top 1.0 2.0
+typed water ask1 {'chair': -0.12, 'grass': -0.5, 'paper': 0.25} on top 1.0 water
+typed water ask2 {'chair': -0.25, 'grass': -0.38, 'paper': 0.25} on top 1.0 water
+typed water ask3 {'chair': -0.19, 'grass': -0.25, 'paper': 0.06} on top 1.0 water
+typed water other_question {'chair': 0.81, 'grass': 0.62, 'paper': 0.75} on top 1.0 water
+typed water please_listen {'chair': 0.06, 'grass': -0.31, 'paper': 0.44} on top 1.0 water
+typed water play2 {'chair': -0.44, 'grass': -0.5, 'paper': 0.19} on top 1.0 water, water
+typed water easier {'chair': -0.12, 'grass': -0.5, 'paper': 0.25} on top 1.0 water
+typed water clean {'chair': -0.12, 'grass': -0.5, 'paper': 0.25} on top 1.0 water
+DONE smoke, largest gap to single runs 0.125 41.0

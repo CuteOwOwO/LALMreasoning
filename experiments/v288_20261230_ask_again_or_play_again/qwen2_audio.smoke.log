@@ -1,0 +1,26 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 51.22it/s]
+speech stop ask1 {'nine': 6.62, 'four': 6.47, 'left': 6.69} on top 1.0 2.0
+speech stop ask2 {'nine': 5.38, 'four': 5.31, 'left': 5.16} on top 1.0 2.0
+speech stop ask3 {'nine': 5.97, 'four': 6.09, 'left': 5.81} on top 1.0 2.0
+speech stop other_question {'nine': 1.28, 'four': 1.38, 'left': 1.5} on top 1.0 2.0
+speech stop please_listen {'nine': 5.91, 'four': 5.94, 'left': 6.28} on top 1.0 2.0
+speech stop play2 {'nine': 5.91, 'four': 5.81, 'left': 5.97} on top 1.0 4.0
+speech stop easier {'nine': 6.88, 'four': 6.69, 'left': 6.91} on top 1.0 2.0
+speech stop clean {'nine': 6.41, 'four': 6.34, 'left': 6.56} on top 1.0 2.0
+sound pig ask1 {'frog': 3.06, 'door_wood_knock': 8.22, 'crow': 7.66} on top 1.0 2.0
+sound pig ask2 {'frog': 2.41, 'door_wood_knock': 7.09, 'crow': 6.72} on top 1.0 2.0
+sound pig ask3 {'frog': 2.81, 'door_wood_knock': 7.47, 'crow': 7.28} on top 1.0 2.0
+sound pig other_question {'frog': 1.0, 'door_wood_knock': 2.56, 'crow': 1.88} on top 1.0 2.0
+sound pig please_listen {'frog': 3.84, 'door_wood_knock': 9.59, 'crow': 9.0} on top 1.0 2.0
+sound pig play2 {'frog': 1.75, 'door_wood_knock': 7.47, 'crow': 6.19} on top 1.0 4.0
+sound pig easier {'frog': 3.75, 'door_wood_knock': 8.56, 'crow': 8.09} on top 1.0 2.0
+sound pig clean {'frog': 5.03, 'door_wood_knock': 8.09, 'crow': 8.0} on top 1.0 2.0
+typed water ask1 {'chair': 0.56, 'grass': 0.78, 'paper': 0.22} on top 0.3333333333333333 water
+typed water ask2 {'chair': 1.38, 'grass': 1.28, 'paper': 0.97} on top 1.0 water
+typed water ask3 {'chair': 1.31, 'grass': 1.34, 'paper': 0.88} on top 1.0 water
+typed water other_question {'chair': 0.28, 'grass': 0.09, 'paper': 0.19} on top 1.0 water
+typed water please_listen {'chair': -0.38, 'grass': -0.44, 'paper': -0.62} on top 1.0 water
+typed water play2 {'chair': 2.97, 'grass': 2.94, 'paper': 2.19} on top 1.0 water, water
+typed water easier {'chair': 0.56, 'grass': 0.78, 'paper': 0.22} on top 0.3333333333333333 water
+typed water clean {'chair': 0.56, 'grass': 0.78, 'paper': 0.22} on top 0.3333333333333333 water
+DONE smoke, largest gap to single runs 0.125 11.7

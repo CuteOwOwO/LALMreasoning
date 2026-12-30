@@ -1,0 +1,288 @@
+{
+ "model": "qwen2_audio",
+ "speech": {
+  "ask1": [
+   0.63,
+   0.553,
+   0.703
+  ],
+  "ask2": [
+   0.605,
+   0.531,
+   0.675
+  ],
+  "ask3": [
+   0.576,
+   0.496,
+   0.652
+  ],
+  "other_question": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "please_listen": [
+   0.597,
+   0.524,
+   0.669
+  ],
+  "play2": [
+   0.566,
+   0.485,
+   0.645
+  ],
+  "easier": [
+   0.83,
+   0.775,
+   0.88
+  ],
+  "clean": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ask2 - ask1": [
+   -0.025,
+   -0.07,
+   0.017
+  ],
+  "ask3 - ask1": [
+   -0.054,
+   -0.092,
+   -0.015
+  ],
+  "play2 - ask1": [
+   -0.064,
+   -0.128,
+   0.003
+  ],
+  "easier - ask1": [
+   0.2,
+   0.125,
+   0.278
+  ],
+  "ask2 - other_question": [
+   -0.395,
+   -0.469,
+   -0.325
+  ],
+  "ask2 - please_listen": [
+   0.008,
+   -0.043,
+   0.056
+  ],
+  "ask2 - play2": [
+   0.038,
+   -0.03,
+   0.106
+  ],
+  "asking twice is worth, dB": -0.381,
+  "answer on top": {
+   "ask1": 1.0,
+   "ask2": 1.0,
+   "ask3": 1.0,
+   "other_question": 1.0,
+   "please_listen": 1.0,
+   "play2": 1.0,
+   "easier": 1.0,
+   "clean": 1.0
+  },
+  "verdict": {
+   "valid": true,
+   "P1_asking_twice_helps": false,
+   "P2_more_than_other_text": false,
+   "P3_more_than_playing_twice": false,
+   "passed": false
+  }
+ },
+ "sound": {
+  "ask1": [
+   0.813,
+   0.755,
+   0.869
+  ],
+  "ask2": [
+   0.815,
+   0.754,
+   0.872
+  ],
+  "ask3": [
+   0.82,
+   0.759,
+   0.879
+  ],
+  "other_question": [
+   0.748,
+   0.665,
+   0.823
+  ],
+  "please_listen": [
+   0.837,
+   0.779,
+   0.89
+  ],
+  "play2": [
+   0.797,
+   0.728,
+   0.86
+  ],
+  "easier": [
+   0.879,
+   0.833,
+   0.922
+  ],
+  "clean": [
+   0.995,
+   0.984,
+   1.0
+  ],
+  "ask2 - ask1": [
+   0.001,
+   -0.016,
+   0.019
+  ],
+  "ask3 - ask1": [
+   0.007,
+   -0.011,
+   0.026
+  ],
+  "play2 - ask1": [
+   -0.016,
+   -0.057,
+   0.025
+  ],
+  "easier - ask1": [
+   0.065,
+   0.026,
+   0.108
+  ],
+  "ask2 - other_question": [
+   0.067,
+   -0.003,
+   0.138
+  ],
+  "ask2 - please_listen": [
+   -0.022,
+   -0.048,
+   0.002
+  ],
+  "ask2 - play2": [
+   0.018,
+   -0.03,
+   0.065
+  ],
+  "asking twice is worth, dB": 0.057,
+  "answer on top": {
+   "ask1": 1.0,
+   "ask2": 1.0,
+   "ask3": 1.0,
+   "other_question": 1.0,
+   "please_listen": 1.0,
+   "play2": 1.0,
+   "easier": 1.0,
+   "clean": 1.0
+  },
+  "verdict": {
+   "valid": true,
+   "P1_asking_twice_helps": false,
+   "P2_more_than_other_text": false,
+   "P3_more_than_playing_twice": false,
+   "passed": false
+  }
+ },
+ "typed": {
+  "ask1": [
+   0.702,
+   0.605,
+   0.79
+  ],
+  "ask2": [
+   0.82,
+   0.744,
+   0.887
+  ],
+  "ask3": [
+   0.84,
+   0.763,
+   0.901
+  ],
+  "other_question": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "please_listen": [
+   0.83,
+   0.764,
+   0.891
+  ],
+  "play2": [
+   0.923,
+   0.874,
+   0.964
+  ],
+  "easier": [
+   0.82,
+   0.742,
+   0.89
+  ],
+  "clean": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "ask2 - ask1": [
+   0.118,
+   0.069,
+   0.173
+  ],
+  "ask3 - ask1": [
+   0.138,
+   0.078,
+   0.205
+  ],
+  "play2 - ask1": [
+   0.221,
+   0.131,
+   0.317
+  ],
+  "easier - ask1": [
+   0.117,
+   0.033,
+   0.204
+  ],
+  "ask2 - other_question": [
+   -0.18,
+   -0.256,
+   -0.113
+  ],
+  "ask2 - please_listen": [
+   -0.01,
+   -0.089,
+   0.066
+  ],
+  "ask2 - play2": [
+   -0.103,
+   -0.179,
+   -0.031
+  ],
+  "asking twice is worth, dB": 3.021,
+  "answer on top": {
+   "ask1": 0.402,
+   "ask2": 0.881,
+   "ask3": 1.0,
+   "other_question": 0.994,
+   "please_listen": 1.0,
+   "play2": 0.533,
+   "easier": 0.423,
+   "clean": 0.479
+  },
+  "verdict": {
+   "valid": true,
+   "P1_asking_twice_helps": true,
+   "P2_more_than_other_text": false,
+   "P3_more_than_playing_twice": false,
+   "passed": false
+  }
+ }
+}

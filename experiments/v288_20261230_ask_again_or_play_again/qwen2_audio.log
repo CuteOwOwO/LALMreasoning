@@ -1,0 +1,23 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 50.63it/s]
+speech {6: 0.997, 3: 0.995, 0: 0.995, -3: 0.984, -6: 0.958, -9: 0.818, -12: 0.734} level -12 79.3
+sound {6: 0.953, 3: 0.945, 0: 0.904, -3: 0.844, -6: 0.792, -9: 0.586, -12: 0.479} level -6 251.9
+typed {0.3: 0.849, 0.45: 0.565, 0.6: 0.396, 0.7: 0.464, 0.8: 0.497} level 0.45 268.5
+speech stop 16 309.2
+speech nine 32 346.0
+speech zero 48 382.8
+speech three 64 419.3
+speech left 96 505.4
+speech right 112 542.0
+speech yes 128 578.6
+speech four 144 615.6
+sound hen 192 749.0
+sound sheep 208 798.4
+sound crow 224 847.7
+sound helicopter 240 896.8
+sound train 256 945.5
+typed light 304 1011.9
+typed stone 320 1023.5
+typed paper 336 1035.3
+typed bread 352 1047.1
+typed clock 368 1058.8
+DONE 2912 1069.4 gap 0.125

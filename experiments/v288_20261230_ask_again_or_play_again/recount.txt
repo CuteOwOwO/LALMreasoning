@@ -1,0 +1,22 @@
+Prompts that differ between the two sides although both words are at the same place (must be 0):
+  ask1            0 of 72
+  ask2            0 of 72
+  ask3            0 of 72
+  other_question  72 of 72
+  please_listen   0 of 72
+qwen2_audio largest gap to analyze.py 0.00042
+  speech ask1 0.630  ask2 0.605  ask3 0.576  please_listen 0.597  play2 0.566  easier 0.830  clean 1.000  other_question 1.000
+  sound  ask1 0.813  ask2 0.815  ask3 0.820  please_listen 0.837  play2 0.797  easier 0.879  clean 0.995  other_question 0.748
+  typed  ask1 0.702  ask2 0.820  ask3 0.840  please_listen 0.830  play2 0.923  easier 0.820  clean 1.000  other_question 1.000
+audio_flamingo3 largest gap to analyze.py 0.0005
+  speech ask1 0.787  ask2 0.760  ask3 0.754  please_listen 0.783  play2 0.763  easier 0.933  clean 1.000  other_question 0.261
+  sound  ask1 0.827  ask2 0.815  ask3 0.813  please_listen 0.819  play2 0.834  easier 0.917  clean 1.000  other_question 0.540
+  typed  ask1 0.715  ask2 0.716  ask3 0.725  please_listen 0.697  play2 0.697  easier 0.821  clean 0.000  other_question 0.050
+omni7b largest gap to analyze.py 0.0005
+  speech ask1 0.568  ask2 0.556  ask3 0.566  please_listen 0.613  play2 0.601  easier 0.797  clean 1.000  other_question 0.770
+  sound  ask1 0.828  ask2 0.836  ask3 0.829  please_listen 0.842  play2 0.850  easier 0.907  clean 0.998  other_question 0.978
+  typed  ask1 0.699  ask2 0.690  ask3 0.678  please_listen 0.720  play2 0.701  easier 0.855  clean 0.625  other_question 0.000
+omni largest gap to analyze.py 0.0005
+  speech ask1 0.694  ask2 0.705  ask3 0.706  please_listen 0.704  play2 0.691  easier 0.932  clean 1.000  other_question 1.000
+  sound  ask1 0.900  ask2 0.897  ask3 0.902  please_listen 0.901  play2 0.905  easier 0.939  clean 0.998  other_question 1.000
+  typed  ask1 0.619  ask2 0.651  ask3 0.630  please_listen 0.670  play2 0.665  easier 0.737  clean 1.000  other_question 0.988

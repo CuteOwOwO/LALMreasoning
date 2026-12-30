@@ -1,0 +1,144 @@
+{
+ "model": "qwen2_audio",
+ "heard": {
+  "event": [
+   0.598,
+   0.454,
+   0.736
+  ],
+  "voice": [
+   0.992,
+   0.772,
+   1.216
+  ],
+  "voice_sad": [
+   1.114,
+   0.896,
+   1.328
+  ],
+  "both": [
+   0.066,
+   -0.251,
+   0.371
+  ],
+  "feel_event": [
+   4.523,
+   3.859,
+   5.158
+  ],
+  "feel_voice": [
+   6.68,
+   5.383,
+   7.969
+  ],
+  "feel_voice_sad": [
+   6.602,
+   5.173,
+   7.975
+  ],
+  "expected": [
+   0.883,
+   0.654,
+   1.126
+  ],
+  "expected_sad": [
+   0.873,
+   0.634,
+   1.127
+  ],
+  "gap": [
+   -0.394,
+   -0.664,
+   -0.143
+  ],
+  "gap_sad": [
+   -0.516,
+   -0.772,
+   -0.268
+  ],
+  "short": [
+   -0.109,
+   -0.294,
+   0.056
+  ],
+  "short_sad": [
+   -0.241,
+   -0.418,
+   -0.084
+  ]
+ },
+ "AUC of its own verdict happy or unhappy": {
+  "event": 1.0,
+  "voice": 0.992,
+  "both": 0.819
+ },
+ "voice, happy against sad": 0.993,
+ "forecasts moved by events": 20,
+ "of": 24,
+ "forecasts moved by voices": 24,
+ "old and new forecasts, events": [
+  0.564,
+  0.632
+ ],
+ "old and new forecasts, voices": [
+  1.19,
+  0.795
+ ],
+ "hope by sound": {
+  "laughing": -0.754,
+  "clapping": -0.523,
+  "chirping_birds": -0.663,
+  "sea_waves": -1.163,
+  "crying_baby": -1.313,
+  "siren": -1.286,
+  "coughing": -1.698,
+  "glass_breaking": -1.199,
+  "vacuum_cleaner": -1.186,
+  "keyboard_typing": -1.316,
+  "clock_tick": -1.068,
+  "washing_machine": -1.187
+ },
+ "feel by sound": {
+  "laughing": 1.009,
+  "clapping": 1.519,
+  "chirping_birds": 2.269,
+  "sea_waves": -1.141,
+  "crying_baby": -5.062,
+  "siren": -2.956,
+  "coughing": -3.719,
+  "glass_breaking": -2.7,
+  "vacuum_cleaner": -1.906,
+  "keyboard_typing": -1.741,
+  "clock_tick": -1.6,
+  "washing_machine": -1.762
+ },
+ "hope by tone": {
+  "HAP": -0.596,
+  "SAD": -1.71,
+  "ANG": -1.525,
+  "FEA": -1.529,
+  "NEU": -1.128
+ },
+ "feel by tone": {
+  "HAP": 1.185,
+  "SAD": -5.416,
+  "ANG": -6.008,
+  "FEA": -5.061,
+  "NEU": -1.384
+ },
+ "typed": {
+  "event": 0.326,
+  "voice": 1.469,
+  "feel_event": 4.141,
+  "feel_voice": 11.625
+ },
+ "mute": -1.112,
+ "verdict": {
+  "valid": true,
+  "P1_sounds_move_forecasts": true,
+  "P2_voices_at_most_a_third": false,
+  "P3_voices_below_half_of_expected": false,
+  "P4_sounds_still_move_with_speech_on_top": false,
+  "passed": false
+ }
+}

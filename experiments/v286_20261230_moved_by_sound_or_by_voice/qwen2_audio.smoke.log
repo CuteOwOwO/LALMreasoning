@@ -1,0 +1,5 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:00<00:00, 36.85it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:00<00:00, 45.81it/s]
+text_event_laughing 1.7 answer on top 0.865 [0.062, 0.125, 0.0, 0.062, 0.078, 0.062, 0.0, 0.125, 0.125, 0.188]
+mute 7.1 answer on top 0.962 [0.125, 0.125, 0.125, 0.094, 0.125, 0.062, 0.125, 0.062, 0.125, 0.188]
+voice_1009_IEO_HAP 12.5 answer on top 1.0 [0.0, 0.094, 0.094, 0.188, 0.125, 0.062, 0.094, 0.125, 0.031, 0.062]
+DONE 3 12.5

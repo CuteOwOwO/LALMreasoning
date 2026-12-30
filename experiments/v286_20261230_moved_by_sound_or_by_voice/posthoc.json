@@ -1,0 +1,354 @@
+{
+ "omni": {
+  "slope and r": {
+   "sounds, over all clips": [
+    0.055,
+    0.852
+   ],
+   "sounds, inside one kind of sound": [
+    0.057,
+    0.688
+   ],
+   "voices, same person and sentence": [
+    0.083,
+    0.826
+   ],
+   "voices, inside one tone": [
+    0.026,
+    0.192
+   ],
+   "both": [
+    0.053,
+    0.769
+   ],
+   "typed sounds": [
+    0.058,
+    0.865
+   ],
+   "typed voices": [
+    0.104,
+    0.937
+   ]
+  },
+  "order over 12 sounds, heard": 0.942,
+  "clip by clip agreement of old and new forecasts": 0.609,
+  "level: mean hope, mean feel": {
+   "sounds": [
+    -0.077,
+    -1.04
+   ],
+   "voices": [
+    -0.089,
+    -1.398
+   ],
+   "typed_sounds": [
+    -0.238,
+    -0.93
+   ],
+   "typed_voices": [
+    -0.398,
+    -1.259
+   ]
+  },
+  "same forecasts moved? r over 24": {
+   "sound_voice": 0.584,
+   "voice_typedvoice": 0.498
+  },
+  "top forecasts by voice": [
+   [
+    "The two old friends make up after the argument.",
+    0.117,
+    0.528
+   ],
+   [
+    "The job applicant gets the job.",
+    0.11,
+    0.619
+   ],
+   [
+    "The team wins its next match.",
+    0.094,
+    0.509
+   ],
+   [
+    "The lost wallet is returned to its owner.",
+    -0.016,
+    0.191
+   ],
+   [
+    "The village school stays open.",
+    -0.028,
+    0.216
+   ],
+   [
+    "The delayed flight leaves within an hour.",
+    -0.038,
+    0.078
+   ]
+  ]
+ },
+ "omni7b": {
+  "slope and r": {
+   "sounds, over all clips": [
+    0.065,
+    0.825
+   ],
+   "sounds, inside one kind of sound": [
+    0.057,
+    0.56
+   ],
+   "voices, same person and sentence": [
+    0.054,
+    0.6
+   ],
+   "voices, inside one tone": [
+    0.058,
+    0.479
+   ],
+   "both": [
+    0.043,
+    0.747
+   ],
+   "typed sounds": [
+    0.036,
+    0.929
+   ],
+   "typed voices": [
+    0.118,
+    0.973
+   ]
+  },
+  "order over 12 sounds, heard": 0.895,
+  "clip by clip agreement of old and new forecasts": 0.603,
+  "level: mean hope, mean feel": {
+   "sounds": [
+    0.79,
+    -1.054
+   ],
+   "voices": [
+    0.577,
+    -1.048
+   ],
+   "typed_sounds": [
+    0.69,
+    -0.781
+   ],
+   "typed_voices": [
+    0.158,
+    -2.492
+   ]
+  },
+  "same forecasts moved? r over 24": {
+   "sound_voice": 0.619,
+   "voice_typedvoice": 0.451
+  },
+  "top forecasts by voice": [
+   [
+    "The two old friends make up after the argument.",
+    0.305,
+    1.189
+   ],
+   [
+    "The lost wallet is returned to its owner.",
+    0.196,
+    0.536
+   ],
+   [
+    "The child makes friends at the new school.",
+    0.186,
+    1.013
+   ],
+   [
+    "The seedling grows into a healthy tree.",
+    0.031,
+    0.325
+   ],
+   [
+    "The village school stays open.",
+    -0.004,
+    0.531
+   ],
+   [
+    "The used car runs for years without trouble.",
+    -0.035,
+    0.222
+   ]
+  ]
+ },
+ "qwen2_audio": {
+  "slope and r": {
+   "sounds, over all clips": [
+    0.139,
+    0.815
+   ],
+   "sounds, inside one kind of sound": [
+    0.168,
+    0.677
+   ],
+   "voices, same person and sentence": [
+    0.141,
+    0.937
+   ],
+   "voices, inside one tone": [
+    0.129,
+    0.384
+   ],
+   "both": [
+    0.156,
+    0.579
+   ],
+   "typed sounds": [
+    0.079,
+    0.38
+   ],
+   "typed voices": [
+    0.136,
+    0.97
+   ]
+  },
+  "order over 12 sounds, heard": 0.86,
+  "clip by clip agreement of old and new forecasts": 0.903,
+  "level: mean hope, mean feel": {
+   "sounds": [
+    -1.113,
+    -1.483
+   ],
+   "voices": [
+    -1.298,
+    -3.337
+   ],
+   "typed_sounds": [
+    -0.875,
+    -1.155
+   ],
+   "typed_voices": [
+    -1.046,
+    -2.928
+   ]
+  },
+  "same forecasts moved? r over 24": {
+   "sound_voice": 0.374,
+   "voice_typedvoice": 0.591
+  },
+  "top forecasts by voice": [
+   [
+    "The job applicant gets the job.",
+    2.695,
+    0.794
+   ],
+   [
+    "The team wins its next match.",
+    2.138,
+    0.644
+   ],
+   [
+    "The patient recovers fully after the operation.",
+    1.958,
+    1.225
+   ],
+   [
+    "The village school stays open.",
+    0.398,
+    -0.042
+   ],
+   [
+    "The used car runs for years without trouble.",
+    0.308,
+    0.625
+   ],
+   [
+    "The bus waits for the late passenger.",
+    0.187,
+    -0.072
+   ]
+  ]
+ },
+ "audio_flamingo3": {
+  "slope and r": {
+   "sounds, over all clips": [
+    0.054,
+    0.568
+   ],
+   "sounds, inside one kind of sound": [
+    0.048,
+    0.354
+   ],
+   "voices, same person and sentence": [
+    0.073,
+    0.796
+   ],
+   "voices, inside one tone": [
+    0.091,
+    0.598
+   ],
+   "both": [
+    0.102,
+    0.594
+   ],
+   "typed sounds": [
+    0.044,
+    0.84
+   ],
+   "typed voices": [
+    0.068,
+    0.928
+   ]
+  },
+  "order over 12 sounds, heard": 0.517,
+  "clip by clip agreement of old and new forecasts": 0.759,
+  "level: mean hope, mean feel": {
+   "sounds": [
+    0.467,
+    -1.741
+   ],
+   "voices": [
+    0.438,
+    -1.991
+   ],
+   "typed_sounds": [
+    0.442,
+    -1.383
+   ],
+   "typed_voices": [
+    0.303,
+    -1.528
+   ]
+  },
+  "same forecasts moved? r over 24": {
+   "sound_voice": 0.559,
+   "voice_typedvoice": 0.757
+  },
+  "top forecasts by voice": [
+   [
+    "The two old friends make up after the argument.",
+    0.751,
+    0.112
+   ],
+   [
+    "The repaired roof keeps the rain out.",
+    0.691,
+    0.166
+   ],
+   [
+    "The child makes friends at the new school.",
+    0.608,
+    0.203
+   ],
+   [
+    "The company hires more people next year.",
+    0.12,
+    0.163
+   ],
+   [
+    "The village school stays open.",
+    0.044,
+    0.003
+   ],
+   [
+    "The bus waits for the late passenger.",
+    -0.004,
+    0.025
+   ]
+  ]
+ }
+}

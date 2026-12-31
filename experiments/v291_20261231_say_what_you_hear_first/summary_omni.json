@@ -1,0 +1,134 @@
+{
+ "Gender": {
+  "single_right": [
+   282,
+   300
+  ],
+  "accuracy": {
+   "cot": [
+    0.716,
+    0.663,
+    0.77
+   ],
+   "name_first": [
+    0.887,
+    0.848,
+    0.922
+   ],
+   "count_first": [
+    0.755,
+    0.706,
+    0.801
+   ],
+   "words_first": [
+    0.649,
+    0.592,
+    0.702
+   ]
+  },
+  "unclear": {
+   "cot": 0.004,
+   "name_first": 0.007,
+   "count_first": 0.011,
+   "words_first": 0.014
+  },
+  "says_right_gender_first": 0.979,
+  "D": {
+   "name_first_minus": "cot",
+   "all": [
+    0.17,
+    0.117,
+    0.223
+   ],
+   "readable_only": [
+    279,
+    0.172,
+    0.122,
+    0.222
+   ]
+  },
+  "E": {
+   "name_first_minus": "count_first",
+   "all": [
+    0.131,
+    0.078,
+    0.181
+   ],
+   "readable_only": [
+    277,
+    0.13,
+    0.079,
+    0.181
+   ]
+  },
+  "F": {
+   "name_first_minus": "words_first",
+   "all": [
+    0.238,
+    0.177,
+    0.294
+   ],
+   "readable_only": [
+    276,
+    0.228,
+    0.167,
+    0.286
+   ]
+  },
+  "verdict": {
+   "D": true,
+   "E": true,
+   "F": true
+  }
+ },
+ "Animal": {
+  "single_right": 479,
+  "accuracy": {
+   "question_sound": [
+    0.894,
+    0.866,
+    0.921
+   ],
+   "question_nosound": [
+    0.889,
+    0.86,
+    0.916
+   ],
+   "reply_sound": [
+    0.875,
+    0.846,
+    0.904
+   ],
+   "reply_nosound": [
+    0.854,
+    0.823,
+    0.883
+   ]
+  },
+  "unclear": {
+   "question_sound": 0.015,
+   "question_nosound": 0.019,
+   "reply_sound": 0.013,
+   "reply_nosound": 0.002
+  },
+  "G_cost_of_the_sound": [
+   -0.013,
+   -0.035,
+   0.013
+  ],
+  "H_cost_of_own_words": [
+   0.027,
+   0.006,
+   0.049
+  ],
+  "interaction": [
+   -0.017,
+   -0.061,
+   0.025
+  ],
+  "verdict": {
+   "G": false,
+   "H": false
+  }
+ }
+}

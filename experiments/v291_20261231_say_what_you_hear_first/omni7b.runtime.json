@@ -1,0 +1,34 @@
+{
+ "host": "RLG00",
+ "gpu": {
+  "index": "0",
+  "uuid": "GPU-f0c6f8b2-2b27-6faa-abb1-ac8bd6cf236d",
+  "name": "NVIDIA GeForce RTX 3090",
+  "memory_mib": 2,
+  "utilization": 0
+ },
+ "weights": {
+  "model-00001-of-00005.safetensors": "d6b4b07b81813480912347e72f42e66c85c21730af8cb4a15e231011be4bd1b8",
+  "model-00002-of-00005.safetensors": "cb2c14b80bbc3e2ebd75873b29b92136ed44310643a9a0de10c46b5886c4c89e",
+  "model-00003-of-00005.safetensors": "5bfc0ec435bca3f1b87b727b6dc30c318adf84f8adef246aa271cf5765464a05",
+  "model-00004-of-00005.safetensors": "b8f52529980dcccaf409baf4e1efb8eab733fe6dd98669067ca4d8aadb04db2b"
+ },
+ "revision": "ae9e1690543ffd5c0221dc27f79834d0294cba00",
+ "torch": "2.8.0+cu128",
+ "transformers": "4.57.1",
+ "script": "7d68928599c7a983cf2dab0f9fb6883d9b58344dddafb6a5210cbff67b84fe57",
+ "batch_start": 16,
+ "batch_end": {
+  "single": 16,
+  "cot": 16,
+  "name_first": 16,
+  "count_first": 16,
+  "words_first": 16,
+  "question_sound": 16,
+  "question_nosound": 16,
+  "reply_sound": 16,
+  "reply_nosound": 16
+ },
+ "v290_items": "9485b2b24c94549fe090542e1174db908e61e51778b47d91c80c7b59068e2707",
+ "metadata": "3ebe06357b186a1704aac3a2899567190f7f5b6aec17ba862e964444f43b44b2"
+}

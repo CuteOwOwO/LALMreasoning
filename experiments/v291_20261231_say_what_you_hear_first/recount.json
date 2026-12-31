@@ -1,0 +1,462 @@
+{
+ "qwen2_audio": {
+  "gender": {
+   "cot": 0.513,
+   "name_first": 0.586,
+   "count_first": 0.516,
+   "words_first": 0.447
+  },
+  "unclear": {
+   "cot": 0.117,
+   "name_first": 0.132,
+   "count_first": 0.139,
+   "words_first": 0.125
+  },
+  "D": [
+   0.073,
+   -0.007,
+   0.154
+  ],
+  "E": [
+   0.07,
+   -0.015,
+   0.154
+  ],
+  "F": [
+   0.139,
+   0.062,
+   0.209
+  ],
+  "correct_by_what_it_says": {
+   "cot": {
+    "right": [
+     84,
+     0.655
+    ],
+    "wrong": [
+     9,
+     0.111
+    ],
+    "never": [
+     180,
+     0.467
+    ]
+   },
+   "name_first": {
+    "right": [
+     269,
+     0.591
+    ],
+    "wrong": [
+     4,
+     0.25
+    ],
+    "never": [
+     0,
+     null
+    ]
+   },
+   "count_first": {
+    "right": [
+     39,
+     0.615
+    ],
+    "wrong": [
+     8,
+     0.25
+    ],
+    "never": [
+     226,
+     0.509
+    ]
+   },
+   "words_first": {
+    "right": [
+     20,
+     0.65
+    ],
+    "wrong": [
+     3,
+     0.0
+    ],
+    "never": [
+     250,
+     0.436
+    ]
+   }
+  },
+  "cot_failures": {
+   "n": 133,
+   "right": 0.218,
+   "wrong": 0.06,
+   "never": 0.722
+  },
+  "animal": {
+   "question_sound": 0.751,
+   "question_nosound": 0.771,
+   "reply_sound": 0.698,
+   "reply_nosound": 0.671
+  },
+  "animal_unclear": {
+   "question_sound": 0.009,
+   "question_nosound": 0.018,
+   "reply_sound": 0.023,
+   "reply_nosound": 0.027
+  },
+  "G": [
+   -0.003,
+   -0.034,
+   0.027
+  ],
+  "H": [
+   0.076,
+   0.04,
+   0.111
+  ]
+ },
+ "omni": {
+  "gender": {
+   "cot": 0.716,
+   "name_first": 0.89,
+   "count_first": 0.762,
+   "words_first": 0.652
+  },
+  "unclear": {
+   "cot": 0.004,
+   "name_first": 0.0,
+   "count_first": 0.0,
+   "words_first": 0.007
+  },
+  "D": [
+   0.174,
+   0.121,
+   0.227
+  ],
+  "E": [
+   0.128,
+   0.078,
+   0.181
+  ],
+  "F": [
+   0.238,
+   0.177,
+   0.298
+  ],
+  "correct_by_what_it_says": {
+   "cot": {
+    "right": [
+     98,
+     0.969
+    ],
+    "wrong": [
+     11,
+     0.0
+    ],
+    "never": [
+     173,
+     0.618
+    ]
+   },
+   "name_first": {
+    "right": [
+     276,
+     0.909
+    ],
+    "wrong": [
+     6,
+     0.0
+    ],
+    "never": [
+     0,
+     null
+    ]
+   },
+   "count_first": {
+    "right": [
+     185,
+     0.962
+    ],
+    "wrong": [
+     20,
+     0.05
+    ],
+    "never": [
+     77,
+     0.468
+    ]
+   },
+   "words_first": {
+    "right": [
+     76,
+     0.855
+    ],
+    "wrong": [
+     21,
+     0.19
+    ],
+    "never": [
+     185,
+     0.622
+    ]
+   }
+  },
+  "cot_failures": {
+   "n": 80,
+   "right": 0.037,
+   "wrong": 0.138,
+   "never": 0.825
+  },
+  "animal": {
+   "question_sound": 0.894,
+   "question_nosound": 0.889,
+   "reply_sound": 0.875,
+   "reply_nosound": 0.854
+  },
+  "animal_unclear": {
+   "question_sound": 0.015,
+   "question_nosound": 0.013,
+   "reply_sound": 0.013,
+   "reply_nosound": 0.002
+  },
+  "G": [
+   -0.013,
+   -0.037,
+   0.01
+  ],
+  "H": [
+   0.027,
+   0.005,
+   0.049
+  ]
+ },
+ "omni7b": {
+  "gender": {
+   "cot": 0.858,
+   "name_first": 0.955,
+   "count_first": 0.941,
+   "words_first": 0.844
+  },
+  "unclear": {
+   "cot": 0.01,
+   "name_first": 0.0,
+   "count_first": 0.003,
+   "words_first": 0.01
+  },
+  "D": [
+   0.097,
+   0.052,
+   0.142
+  ],
+  "E": [
+   0.014,
+   -0.017,
+   0.048
+  ],
+  "F": [
+   0.111,
+   0.062,
+   0.159
+  ],
+  "correct_by_what_it_says": {
+   "cot": {
+    "right": [
+     229,
+     0.974
+    ],
+    "wrong": [
+     8,
+     0.25
+    ],
+    "never": [
+     52,
+     0.442
+    ]
+   },
+   "name_first": {
+    "right": [
+     286,
+     0.965
+    ],
+    "wrong": [
+     3,
+     0.0
+    ],
+    "never": [
+     0,
+     null
+    ]
+   },
+   "count_first": {
+    "right": [
+     266,
+     0.992
+    ],
+    "wrong": [
+     8,
+     0.0
+    ],
+    "never": [
+     15,
+     0.533
+    ]
+   },
+   "words_first": {
+    "right": [
+     221,
+     0.986
+    ],
+    "wrong": [
+     30,
+     0.0
+    ],
+    "never": [
+     38,
+     0.684
+    ]
+   }
+  },
+  "cot_failures": {
+   "n": 41,
+   "right": 0.146,
+   "wrong": 0.146,
+   "never": 0.707
+  },
+  "animal": {
+   "question_sound": 0.921,
+   "question_nosound": 0.908,
+   "reply_sound": 0.908,
+   "reply_nosound": 0.933
+  },
+  "animal_unclear": {
+   "question_sound": 0.008,
+   "question_nosound": 0.04,
+   "reply_sound": 0.006,
+   "reply_nosound": 0.006
+  },
+  "G": [
+   0.006,
+   -0.011,
+   0.025
+  ],
+  "H": [
+   -0.006,
+   -0.024,
+   0.01
+  ]
+ },
+ "audio_flamingo3": {
+  "gender": {
+   "cot": 0.659,
+   "name_first": 0.823,
+   "count_first": 0.72,
+   "words_first": 0.421
+  },
+  "unclear": {
+   "cot": 0.037,
+   "name_first": 0.012,
+   "count_first": 0.037,
+   "words_first": 0.348
+  },
+  "D": [
+   0.165,
+   0.085,
+   0.244
+  ],
+  "E": [
+   0.104,
+   0.03,
+   0.177
+  ],
+  "F": [
+   0.402,
+   0.323,
+   0.482
+  ],
+  "correct_by_what_it_says": {
+   "cot": {
+    "right": [
+     80,
+     0.825
+    ],
+    "wrong": [
+     4,
+     0.0
+    ],
+    "never": [
+     80,
+     0.525
+    ]
+   },
+   "name_first": {
+    "right": [
+     159,
+     0.849
+    ],
+    "wrong": [
+     5,
+     0.0
+    ],
+    "never": [
+     0,
+     null
+    ]
+   },
+   "count_first": {
+    "right": [
+     119,
+     0.84
+    ],
+    "wrong": [
+     11,
+     0.182
+    ],
+    "never": [
+     34,
+     0.471
+    ]
+   },
+   "words_first": {
+    "right": [
+     14,
+     0.929
+    ],
+    "wrong": [
+     3,
+     0.0
+    ],
+    "never": [
+     147,
+     0.381
+    ]
+   }
+  },
+  "cot_failures": {
+   "n": 56,
+   "right": 0.25,
+   "wrong": 0.071,
+   "never": 0.679
+  },
+  "animal": {
+   "question_sound": 0.771,
+   "question_nosound": 0.845,
+   "reply_sound": 0.57,
+   "reply_nosound": 0.637
+  },
+  "animal_unclear": {
+   "question_sound": 0.074,
+   "question_nosound": 0.033,
+   "reply_sound": 0.344,
+   "reply_nosound": 0.169
+  },
+  "G": [
+   0.07,
+   0.037,
+   0.105
+  ],
+  "H": [
+   0.204,
+   0.171,
+   0.239
+  ]
+ }
+}

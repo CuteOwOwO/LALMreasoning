@@ -1,0 +1,426 @@
+{
+ "qwen2_audio": {
+  "cot": {
+   "right": {
+    "share": 0.308,
+    "n": 84,
+    "correct": 0.643
+   },
+   "wrong": {
+    "share": 0.033,
+    "n": 9,
+    "correct": 0.111
+   },
+   "never": {
+    "share": 0.659,
+    "n": 180,
+    "correct": 0.467
+   }
+  },
+  "name_first": {
+   "right": {
+    "share": 0.985,
+    "n": 269,
+    "correct": 0.591
+   },
+   "wrong": {
+    "share": 0.015,
+    "n": 4,
+    "correct": 0.25
+   },
+   "never": {
+    "share": 0.0,
+    "n": 0,
+    "correct": null
+   }
+  },
+  "count_first": {
+   "right": {
+    "share": 0.143,
+    "n": 39,
+    "correct": 0.564
+   },
+   "wrong": {
+    "share": 0.029,
+    "n": 8,
+    "correct": 0.25
+   },
+   "never": {
+    "share": 0.828,
+    "n": 226,
+    "correct": 0.473
+   }
+  },
+  "words_first": {
+   "right": {
+    "share": 0.073,
+    "n": 20,
+    "correct": 0.65
+   },
+   "wrong": {
+    "share": 0.011,
+    "n": 3,
+    "correct": 0.0
+   },
+   "never": {
+    "share": 0.916,
+    "n": 250,
+    "correct": 0.436
+   }
+  },
+  "animal_readable_in_all_four": {
+   "n": 414,
+   "accuracy": {
+    "question_sound": 0.761,
+    "question_nosound": 0.787,
+    "reply_sound": 0.713,
+    "reply_nosound": 0.684
+   },
+   "G": [
+    -0.001,
+    -0.033,
+    0.029
+   ],
+   "H": [
+    0.076,
+    0.04,
+    0.112
+   ]
+  },
+  "gender_minus_cot": {
+   "name_first": [
+    0.077,
+    -0.004,
+    0.161
+   ],
+   "count_first": [
+    -0.029,
+    -0.103,
+    0.048
+   ],
+   "words_first": [
+    -0.062,
+    -0.136,
+    0.011
+   ]
+  }
+ },
+ "omni": {
+  "cot": {
+   "right": {
+    "share": 0.348,
+    "n": 98,
+    "correct": 0.969
+   },
+   "wrong": {
+    "share": 0.039,
+    "n": 11,
+    "correct": 0.0
+   },
+   "never": {
+    "share": 0.613,
+    "n": 173,
+    "correct": 0.618
+   }
+  },
+  "name_first": {
+   "right": {
+    "share": 0.979,
+    "n": 276,
+    "correct": 0.906
+   },
+   "wrong": {
+    "share": 0.021,
+    "n": 6,
+    "correct": 0.0
+   },
+   "never": {
+    "share": 0.0,
+    "n": 0,
+    "correct": null
+   }
+  },
+  "count_first": {
+   "right": {
+    "share": 0.656,
+    "n": 185,
+    "correct": 0.957
+   },
+   "wrong": {
+    "share": 0.071,
+    "n": 20,
+    "correct": 0.05
+   },
+   "never": {
+    "share": 0.273,
+    "n": 77,
+    "correct": 0.455
+   }
+  },
+  "words_first": {
+   "right": {
+    "share": 0.27,
+    "n": 76,
+    "correct": 0.855
+   },
+   "wrong": {
+    "share": 0.074,
+    "n": 21,
+    "correct": 0.19
+   },
+   "never": {
+    "share": 0.656,
+    "n": 185,
+    "correct": 0.616
+   }
+  },
+  "animal_readable_in_all_four": {
+   "n": 458,
+   "accuracy": {
+    "question_sound": 0.915,
+    "question_nosound": 0.913,
+    "reply_sound": 0.897,
+    "reply_nosound": 0.865
+   },
+   "G": [
+    -0.017,
+    -0.04,
+    0.004
+   ],
+   "H": [
+    0.033,
+    0.012,
+    0.053
+   ]
+  },
+  "gender_minus_cot": {
+   "name_first": [
+    0.17,
+    0.121,
+    0.223
+   ],
+   "count_first": [
+    0.039,
+    -0.021,
+    0.099
+   ],
+   "words_first": [
+    -0.067,
+    -0.128,
+    -0.007
+   ]
+  }
+ },
+ "omni7b": {
+  "cot": {
+   "right": {
+    "share": 0.792,
+    "n": 229,
+    "correct": 0.974
+   },
+   "wrong": {
+    "share": 0.028,
+    "n": 8,
+    "correct": 0.25
+   },
+   "never": {
+    "share": 0.18,
+    "n": 52,
+    "correct": 0.442
+   }
+  },
+  "name_first": {
+   "right": {
+    "share": 0.99,
+    "n": 286,
+    "correct": 0.965
+   },
+   "wrong": {
+    "share": 0.01,
+    "n": 3,
+    "correct": 0.0
+   },
+   "never": {
+    "share": 0.0,
+    "n": 0,
+    "correct": null
+   }
+  },
+  "count_first": {
+   "right": {
+    "share": 0.92,
+    "n": 266,
+    "correct": 0.992
+   },
+   "wrong": {
+    "share": 0.028,
+    "n": 8,
+    "correct": 0.0
+   },
+   "never": {
+    "share": 0.052,
+    "n": 15,
+    "correct": 0.533
+   }
+  },
+  "words_first": {
+   "right": {
+    "share": 0.765,
+    "n": 221,
+    "correct": 0.986
+   },
+   "wrong": {
+    "share": 0.104,
+    "n": 30,
+    "correct": 0.0
+   },
+   "never": {
+    "share": 0.131,
+    "n": 38,
+    "correct": 0.684
+   }
+  },
+  "animal_readable_in_all_four": {
+   "n": 454,
+   "accuracy": {
+    "question_sound": 0.952,
+    "question_nosound": 0.952,
+    "reply_sound": 0.93,
+    "reply_nosound": 0.947
+   },
+   "G": [
+    0.009,
+    -0.007,
+    0.025
+   ],
+   "H": [
+    0.013,
+    -0.002,
+    0.029
+   ]
+  },
+  "gender_minus_cot": {
+   "name_first": [
+    0.097,
+    0.055,
+    0.142
+   ],
+   "count_first": [
+    0.083,
+    0.038,
+    0.128
+   ],
+   "words_first": [
+    -0.014,
+    -0.066,
+    0.038
+   ]
+  }
+ },
+ "audio_flamingo3": {
+  "cot": {
+   "right": {
+    "share": 0.488,
+    "n": 80,
+    "correct": 0.812
+   },
+   "wrong": {
+    "share": 0.024,
+    "n": 4,
+    "correct": 0.0
+   },
+   "never": {
+    "share": 0.488,
+    "n": 80,
+    "correct": 0.525
+   }
+  },
+  "name_first": {
+   "right": {
+    "share": 0.97,
+    "n": 159,
+    "correct": 0.78
+   },
+   "wrong": {
+    "share": 0.03,
+    "n": 5,
+    "correct": 0.0
+   },
+   "never": {
+    "share": 0.0,
+    "n": 0,
+    "correct": null
+   }
+  },
+  "count_first": {
+   "right": {
+    "share": 0.726,
+    "n": 119,
+    "correct": 0.807
+   },
+   "wrong": {
+    "share": 0.067,
+    "n": 11,
+    "correct": 0.091
+   },
+   "never": {
+    "share": 0.207,
+    "n": 34,
+    "correct": 0.265
+   }
+  },
+  "words_first": {
+   "right": {
+    "share": 0.085,
+    "n": 14,
+    "correct": 0.786
+   },
+   "wrong": {
+    "share": 0.018,
+    "n": 3,
+    "correct": 0.0
+   },
+   "never": {
+    "share": 0.896,
+    "n": 147,
+    "correct": 0.361
+   }
+  },
+  "animal_readable_in_all_four": {
+   "n": 221,
+   "accuracy": {
+    "question_sound": 0.905,
+    "question_nosound": 0.923,
+    "reply_sound": 0.905,
+    "reply_nosound": 0.805
+   },
+   "G": [
+    -0.041,
+    -0.07,
+    -0.009
+   ],
+   "H": [
+    0.059,
+    0.027,
+    0.093
+   ]
+  },
+  "gender_minus_cot": {
+   "name_first": [
+    0.104,
+    0.018,
+    0.189
+   ],
+   "count_first": [
+    -0.006,
+    -0.098,
+    0.085
+   ],
+   "words_first": [
+    -0.262,
+    -0.354,
+    -0.171
+   ]
+  }
+ }
+}
